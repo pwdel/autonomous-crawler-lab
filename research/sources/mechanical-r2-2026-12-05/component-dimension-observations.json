@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "scope": "Exact component dimension follow-ups; no native execution or physical measurements",
+  "records": [
+    {
+      "mpn": "SRN5040-470M",
+      "reference": "L401",
+      "source_kind": "manufacturer_specification",
+      "source": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/bourns-srn5040.pdf",
+        "sha256": "7f56bd887b5ac0f9b6af9b9e466ddee5b1773e175e641debd83fbf6722a219de",
+        "url": "https://www.bourns.com/docs/product-datasheets/SRN5040.pdf"
+      },
+      "nominal_xy_mm": [
+        5,
+        5
+      ],
+      "plus_minus_xy_mm": [
+        0.2,
+        0.2
+      ],
+      "height_max_mm": 4,
+      "revision": "08/17",
+      "scope": "Body dimensions; retain thermal and solder allowances separately"
+    },
+    {
+      "mpn": "XFL4020-152MEC",
+      "reference": "L601",
+      "source_kind": "manufacturer_specification",
+      "source": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xfl4020.pdf",
+        "sha256": "6dca915ac1daa47210f7708a7540221ffef4f34a88a8621c94bd50cdf48647e6",
+        "url": "https://www.coilcraft.com/getmedia/50632d43-da1b-4cdb-8ab4-3029cab51df3/xfl4020.pdf"
+      },
+      "height_max_mm": 2.1,
+      "scope": "Part-family drawing; no generic KiCad Z value substituted"
+    },
+    {
+      "mpn": "XAL5030-102MEC",
+      "reference": "L201",
+      "source_kind": "manufacturer_specification",
+      "source": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xal5000-dimensions.gif",
+        "sha256": "97b4af0cfe2a6ef61ac8b465a2e88e00f7c904d8a1b28917238a06c312c7894a",
+        "url": "https://www.coilcraft.com/getattachment/6feccfd5-e7e4-46e3-aa0b-2222b11f7450/xal5000d.gif?lang=en-US"
+      },
+      "nominal_xy_mm": [
+        5.48,
+        5.28
+      ],
+      "plus_minus_xy_mm": [
+        0.2,
+        0.2
+      ],
+      "height_max_mm": 3.1,
+      "scope": "Exact dash-102 table entry; optional T/S termination pre-mount height note does not silently change E selected termination"
+    },
+    {
+      "mpn": "7201SYZQE",
+      "reference": "SW1101",
+      "source_kind": "manufacturer_document_via_distributor",
+      "source": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/ck-7000-manufacturer-via-rs.pdf",
+        "sha256": "769d1fb2d3346d8ca221124168589acb6ef3b0abc06a6c95cb6296bee79a8098",
+        "url": "https://assets.rs-online.com/v1698840112/Datasheets/c3cf0fc01fec167b6e59503708f02270.pdf"
+      },
+      "document_revision": "PDF metadata 2018-02-01, C&K7000Series; page2 DPDT drawing explicitly names7201SYZQE",
+      "body_nominal_xyz_mm": [
+        12.7,
+        11.43,
+        8.89
+      ],
+      "bushing_thread": "1/4-40 UNS-2A",
+      "bushing_length_mm": 8.89,
+      "actuator_length_mm": 10.67,
+      "actuator_diameter_mm": 2.92,
+      "actuator_travel_deg": 25,
+      "solder_lug_extension_mm": 3.94,
+      "dimension_tolerances_mm": null,
+      "hardware": "Matching nut, locking ring and lockwasher in manufacturer hardware system; additions must match imperial thread. Catalog says additional nuts/rings/washers separately available.",
+      "scope": "Use extra cable and lever travel allocations; no invented metric mating nut"
+    },
+    {
+      "mpn": "0430250400",
+      "source_kind": "manufacturer_drawing_observed_via_web",
+      "manual_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43025/430250400_sd.pdf",
+      "drawing_revision": "430250000-SD A,2018-06-01",
+      "datum_A_width_mm": {
+        "nominal": 6.85,
+        "plus": 0.35,
+        "minus": 0.25
+      },
+      "nominal_axial_mm": 14,
+      "mated_axial_with_43020_mm": 24.77,
+      "scope": "Datum width does not alone define latch/body height; original download timed out, not locally archived"
+    },
+    {
+      "mpn": "0430200400",
+      "source_kind": "manufacturer_family_drawing_observed_via_web",
+      "manual_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43020/430200601_sd.pdf?inline=",
+      "drawing_revision": "SDA-43020 family G4,2016-10-07; family table explicitly includes43020-0400",
+      "panel_mount_ears": true,
+      "nominal_A_mm": 6.85,
+      "nominal_B_mm": 3,
+      "nominal_panel_C_mm": 7.09,
+      "nominal_panel_D_mm": 10.9,
+      "body_axial_reference_mm": 16.89,
+      "panel_thickness_mm": {
+        "minimum": 1.4,
+        "maximum": 2.54
+      },
+      "scope": "C/D are panel-cutout dimensions, not guaranteed overall uncompressed ear width. Do not promote them to whole-body maximum. Original download timed out; keep clip bearing dimensions conditional."
+    }
+  ]
+}

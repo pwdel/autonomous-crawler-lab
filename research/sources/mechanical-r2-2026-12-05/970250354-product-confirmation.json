@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "mpn": "970250354",
+  "manufacturer": "Wurth Elektronik",
+  "vendor": "DigiKey",
+  "vendor_sku": "732-12881-ND",
+  "observed_date": "2026-12-05",
+  "source_kind": "distributor_observation",
+  "product_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970250354/9488585",
+  "manual_url": "https://www.we-online.com/components/products/datasheet/970250354.pdf",
+  "length_mm": 25,
+  "thread": "M3 female/female",
+  "hex_across_flats_mm": 5,
+  "material": "Brass, nickel plated",
+  "quantity_break_usd": {
+    "1": 1.17,
+    "10": 1.089,
+    "50": 0.9528,
+    "100": 0.837
+  },
+  "stock_observed": 2472,
+  "selection_status": "mechanical sizing candidate, quantities and final stack not selected",
+  "capture_status": "Online listing inspected; no checkout quote or stock reservation; distributor HTML not yet archived",
+  "supersedes_vendor_link_status": "Direct ordering page now confirmed; previous observation retained model-page link only"
+}

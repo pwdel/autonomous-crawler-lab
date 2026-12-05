@@ -477,6 +477,486 @@
     "research/sources/interconnect-2026-12-04/wire-purchase-and-crimp-fit.json": [
       "interconnect-sourcing-043",
       "junction-carrier-046"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/source-inspection-manifest.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/original-user-goal.txt": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/sparkfun-native-mechanical-evidence.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw-source-manifest.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-options.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/findings.md": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-decision.md": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/hammond-1554VB2GY.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/rpi-camera3-standard.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/espressif-devkitc1-v1-dimensions.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-dimensions.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VAPL.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/vector-fr4-catalog.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-v10.zip": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/rpi-camera3-standard.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "docs/superpowers/specs/2026-12-05-mechanical-r2-design.md": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    "docs/superpowers/plans/2026-12-05-mechanical-r2.md": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    ".github/workflows/mechanical-r2.yml": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-gea50002s14nv-manufacturer.html": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "configs/mechanical-r2/selection.json": [
+      "mechanical-sourcing-047"
+    ],
+    "experiments/mechanical_r2_inventory.py": [
+      "mechanical-sourcing-047"
+    ],
+    "tests/test_mechanical_r2_inventory.py": [
+      "mechanical-sourcing-047"
+    ],
+    "configs/mechanical-r2/cad-requirements-lock.txt": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/source-commit.txt": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/synthetic-toolchain-probe.step": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/toolchain-check.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/python-version.txt": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/requirements-lock.txt": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/rpi-zero2-source.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-physical-spec.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-mechanical.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-mechanical.pdf": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-product-brief.pdf": [
+      "mechanical-subassemblies-048"
+    ],
+    "experiments/mechanical_r2_geometry.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    "tests/test_mechanical_r2_geometry.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    "configs/mechanical-r2/protocol.json": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_2x20_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Bourns_SRN5040.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RNM0015A.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Carrier_Wire_Lands_044.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_JST--JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-6.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Fuse--Fuse_Littelfuse-NANO2-451_453.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DRZ0012A.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2512_6332Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XxL4020.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--WQFN-38-1EP_5x7mm_P0.5mm_EP3.15x5.15mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1206_3216Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_2.3x2mm_P0.5mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1210_3225Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_THT--CP_Radial_D10.0mm_P5.00mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--Vishay_PowerPAK_1212-8_Single.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--MSOP-10_3x3mm_P0.5mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-563.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Drive_Splitter_Lands_044.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--SOIC-14_3.9x8.7mm_P1.27mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DNH0008A.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0805_2012Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_DIP--DIP-14_W7.62mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0603_1608Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RPW0010A.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_VQFN-HR-12_2x2.5mm_P0.5mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Button_Switch_SMD--SW_SPST_PTS645Sx43SMTR92.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x02_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--ESP_Fanout_Lands_044.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SON--Texas_S-PVSON-N8.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_0603_1608Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-523.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2010_5025Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_3x3mm_P0.65mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_THT--TO-92_Inline.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-5.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XAL5030-XXX.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_2x20_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0402_1005Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-323.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x03_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Infineon_TSDSON8.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_Molex--Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_1x22_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprint-source-manifest.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/970250354-product-confirmation.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/signal-wire-candidate.json": [
+      "mechanical-sourcing-047",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-manufacturer-page.html": [
+      "mechanical-sourcing-047",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-spec.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-system-cad-049"
+    ],
+    "experiments/mechanical_r2_cad.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "tests/test_mechanical_r2_cad.py": [
+      "mechanical-subassemblies-048"
+    ],
+    "results/junction-carrier/run-05/harness/wire-cut-list.csv": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/mechanical-followup-observations.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/mechanical-followup-source-manifest.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-pcb.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-outline.dxf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-610.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-976.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-product.html": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-specs.html": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-product.html": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/samtec-ssw-series-drawing.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/prusament-petg-properties.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-610.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-switch-blocks.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-976.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/esp32-v1.1-outline.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m-detail.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/samtec-ssw.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-onepiece.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/mechanical-followup-inspection-manifest.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-dimensions.jpg": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "configs/mechanical-r2/assemblies.json": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/component-dimension-source-manifest.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/component-dimension-observations.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/bourns-srn5040.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xfl4020.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/ck-7000-manufacturer-via-rs.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xal5000-dimensions.gif": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/ck-7000-dpdt.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "experiments/mechanical_r2_subassembly_run.py": [
+      "mechanical-subassemblies-048"
+    ],
+    "tests/test_mechanical_r2_subassembly_run.py": [
+      "mechanical-subassemblies-048"
     ]
   }
 }

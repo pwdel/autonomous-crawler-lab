@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "status": "preregistration_draft",
+  "selection_path": "configs/mechanical-r2/selection.json",
+  "assemblies_path": "configs/mechanical-r2/assemblies.json",
+  "seed": null,
+  "seed_basis": "The case coordinates and checks are deterministic.",
+  "units": {
+    "length": "mm",
+    "volume": "mm³"
+  },
+  "coordinate_frame": {
+    "origin": "Modeled chassis datum. Freeze its transform to each native CAD assembly before execution.",
+    "positive_x": "forward",
+    "positive_y": "left",
+    "positive_z": "up",
+    "basis": "Signed chassis coordinates follow the convention in notes/solar-packaging.md."
+  },
+  "design_assumptions": {
+    "separate_rigid_assembly_clearance_mm": 2.0,
+    "printed_manufacturing_expansion_mm_per_face": 0.5,
+    "rigid_clearance_scope": "Apply the clearance between separate rigid assemblies outside listed mating regions. Use actual footprint, solder land, board edge, mounting and thermal or routing requirements for components within populated boards.",
+    "print_expansion_scope": "Offset each checked printed material boundary by 0.5 mm into adjoining space for the adverse manufacturing envelope, reducing available space at cavity or opening faces. Apply the allowance once per printed face and track it separately from supplier tolerances and design clearances."
+  },
+  "fit_acceptance": {
+    "unintended_native_solid_intersections": 0,
+    "containment_failures": 0,
+    "intentional_contacts": [],
+    "intentional_contact_rule": "Before execution list the exact two native instance IDs, allowed contact region and mating or bearing rationale for each accepted joint or interface. A contact allowance applies only to the named pair in the bounded region. Check the rest of both solids for interference.",
+    "fastener_rule": "Check each purchased length, measured or sourced stack thickness and usable thread depth. Require minimum engagement on both ends, clearance to the thread bottom, a positive opposing-tips gap meeting the declared minimum, head seating and tool access.",
+    "cable_rule": "Retain sourced lead lengths or explicit sourced replacements. Check connector endpoints and release travel, slack and bend allowances, and clearance of the routed bundle volume derived from conductor counts, insulation outer diameters and packing."
+  },
+  "case_families": [
+    {
+      "id": "nominal-selected",
+      "pack_selection_key": "battery",
+      "scope": "Screen the selected single-pack complete assembly with nominal supplier dimensions, native mating geometry and the declared clearances."
+    },
+    {
+      "id": "worst-supplier-print-tolerance",
+      "pack_selection_key": "battery",
+      "scope": "Check the maximum supplier envelopes, least available cavity or service opening, adverse fastener stacks and printed expansion. Record unknown supplier tolerances as unresolved inputs."
+    },
+    {
+      "id": "service-extraction",
+      "pack_selection_key": "battery",
+      "sweeps_to_define": [
+        "lid removal",
+        "connector release and withdrawal",
+        "tool access and fastener removal",
+        "each populated tray extraction",
+        "battery extraction",
+        "harness travel and bend clearance during service",
+        "camera mast and tether travel",
+        "chassis suspension and steering clearance"
+      ],
+      "scope": "Freeze starting poses, moving solids, travel limits, intermediate samples or swept-volume methods and clearance acceptance for each operation."
+    },
+    {
+      "id": "old-box-negative-control",
+      "pack_selection_key": "battery",
+      "enclosure_exterior_lwh_mm": [190, 130, 100],
+      "scope": "Test the same selected population and service requirements against the historical enclosure's actual cavity and obstructions. Preserve the outcome and all failures."
+    },
+    {
+      "id": "larger-pack-adverse",
+      "pack_selection_key": "adverse_battery_comparison",
+      "scope": "Substitute the 4000 mAh comparator for the single selected pack in the same R2 layout. Check its body and connector envelopes, lead budgets, restraint, and removal, recording fit and service outcomes."
+    }
+  ],
+  "before_native_execution": [
+    "Register each new stage and freeze exact case coordinates, selected native inputs and source hashes for the relevant subassembly or integrated study.",
+    "Freeze software versions, sourced envelopes, fastener and cable inputs, exact intentional pair contacts and the tolerance, service and control case definitions from committed inputs.",
+    "Record case outcomes, including failures, with tool and source provenance."
+  ],
+  "result_boundary": "This draft records case families and design assumptions. Native geometry, physical retention, electrical qualification and completed hardware fit have no R2 results here."
+}

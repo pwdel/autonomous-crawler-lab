@@ -1,0 +1,4 @@
+(footprint "Drive_Splitter_Lands_044" (version 20240108) (generator "rover_interconnect") (layer "F.Cu")
+ (attr exclude_from_bom) (descr "Separate marked AWG24 throttle and steering solder lands")
+ (pad "1" thru_hole rect (at 0 0) (size 1.9 1.9) (drill 1) (layers "*.Cu" "*.Mask"))
+ (pad "2" thru_hole circle (at 2.54 0) (size 1.9 1.9) (drill 1) (layers "*.Cu" "*.Mask")))

@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-05T17:18:59.662927+00:00",
+  "scope": "Source observations for frozen R2 layout preparation, not measured hardware or native project results",
+  "records": [
+    {
+      "mpn": "SSCF-M2.5-10-A2",
+      "manufacturer": "AccuScrews",
+      "source_kind": "manufacturer_product_specification_observed_via_web",
+      "vendor_url": "https://accu-components.com/us/metric-cap-head-screws/3806-SSCF-M2-5-10-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=3806",
+      "raw_capture_status": "Direct product HTML returns HTTP403; fields inspected through web tool. Native CAD unavailable without vendor account; no download requested.",
+      "thread": "M2.5x0.45 metric coarse",
+      "standard": "DIN912 / ISO4762",
+      "material": "A2 stainless steel",
+      "nominal_length_mm": 10,
+      "length_tolerance_mm": null,
+      "head_diameter_mm": {
+        "nominal": 4.5,
+        "minimum": 4.32,
+        "maximum": 4.5
+      },
+      "head_height_mm": {
+        "nominal": 2.5,
+        "minimum": 2.36,
+        "maximum": 2.5
+      },
+      "hex_key_mm": 2,
+      "drive_depth_mm": 1.1,
+      "supplier_unit_mass_g": 0.52,
+      "mass_basis": "Published weight per100 divided by100; supplier value not a weighing",
+      "observed_price_usd": null,
+      "stock_status": "Not inferred from mutually hidden product-page availability templates"
+    },
+    {
+      "mpn": "SSCF-M2.5-12-A2",
+      "manufacturer": "AccuScrews",
+      "source_kind": "manufacturer_product_specification_observed_via_web",
+      "vendor_url": "https://accu-components.com/us/metric-cap-head-screws/3807-SSCF-M2-5-12-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=3807",
+      "raw_capture_status": "Direct product HTML returns HTTP403; fields inspected through web tool. Native CAD unavailable without vendor account; no download requested.",
+      "thread": "M2.5x0.45 metric coarse",
+      "standard": "DIN912 / ISO4762",
+      "material": "A2 stainless steel",
+      "nominal_length_mm": 12,
+      "length_tolerance_mm": null,
+      "head_diameter_mm": {
+        "nominal": 4.5,
+        "minimum": 4.32,
+        "maximum": 4.5
+      },
+      "head_height_mm": {
+        "nominal": 2.5,
+        "minimum": 2.36,
+        "maximum": 2.5
+      },
+      "hex_key_mm": 2,
+      "drive_depth_mm": 1.1,
+      "supplier_unit_mass_g": 0.58,
+      "mass_basis": "Published weight per100 divided by100; supplier value not a weighing",
+      "observed_price_usd": null,
+      "stock_status": "Not inferred from mutually hidden product-page availability templates"
+    },
+    {
+      "mpn": "SSCF-M2.5-16-A2",
+      "manufacturer": "AccuScrews",
+      "source_kind": "manufacturer_product_specification_observed_via_web",
+      "vendor_url": "https://accu-components.com/us/metric-cap-head-screws/3809-SSCF-M2-5-16-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=3809",
+      "raw_capture_status": "Direct product HTML returns HTTP403; fields inspected through web tool. Native CAD unavailable without vendor account; no download requested.",
+      "thread": "M2.5x0.45 metric coarse",
+      "standard": "DIN912 / ISO4762",
+      "material": "A2 stainless steel",
+      "nominal_length_mm": 16,
+      "length_tolerance_mm": null,
+      "head_diameter_mm": {
+        "nominal": 4.5,
+        "minimum": 4.32,
+        "maximum": 4.5
+      },
+      "head_height_mm": {
+        "nominal": 2.5,
+        "minimum": 2.36,
+        "maximum": 2.5
+      },
+      "hex_key_mm": 2,
+      "drive_depth_mm": 1.1,
+      "supplier_unit_mass_g": 0.7,
+      "mass_basis": "Published weight per100 divided by100; supplier value not a weighing",
+      "observed_price_usd": null,
+      "stock_status": "Not inferred from mutually hidden product-page availability templates"
+    },
+    {
+      "mpn": "HPN-M2.5-A2",
+      "manufacturer": "AccuScrews",
+      "source_kind": "manufacturer_product_specification_observed_via_web",
+      "vendor_url": "https://accu-components.com/us/hexagon-nuts/7886-HPN-M2-5-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=7886",
+      "raw_capture_status": "Direct product HTML returnedHTTP403; dimensions inspected through web tool",
+      "thread": "M2.5x0.45 metric coarse",
+      "standard": "DIN934",
+      "material": "A2 stainless steel",
+      "across_flats_mm": {
+        "nominal": 5,
+        "minimum": 4.82,
+        "maximum": 5
+      },
+      "thickness_mm": {
+        "nominal": 2,
+        "minimum": 1.75,
+        "maximum": 2
+      },
+      "supplier_unit_mass_g": 0.28,
+      "observed_price_usd": null,
+      "stock_status": "Unresolved dynamic availability"
+    },
+    {
+      "mpn": "Prusament PETG",
+      "manufacturer": "Prusa Polymers",
+      "source_kind": "manufacturer_specification",
+      "vendor_url": "https://www.prusa3d.com/en/product/prusament-petg-filament/",
+      "manual_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2023/10/9f8d2165-tds_prusament-petg_n_en.pdf",
+      "evidence": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf",
+        "sha256": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9",
+        "url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2023/10/9f8d2165-tds_prusament-petg_n_en.pdf"
+      },
+      "revision": "TDS1.1,2022-02-16 (current linked sheet)",
+      "density_g_cm3": 1.27,
+      "heat_deflection_C": 68,
+      "filament_yield_MPa": {
+        "nominal": 46,
+        "plus_minus": 1
+      },
+      "printed_interlayer_adhesion_MPa": {
+        "nominal": 18,
+        "plus_minus": 4
+      },
+      "printed_flexural_modulus_GPa": {
+        "horizontal": {
+          "nominal": 1.7,
+          "plus_minus": 0.1
+        },
+        "vertical_xz": {
+          "nominal": 1.6,
+          "plus_minus": 0.1
+        }
+      },
+      "printed_flexural_strength_MPa": {
+        "horizontal": {
+          "nominal": 66,
+          "plus_minus": 2
+        },
+        "vertical_xz": {
+          "nominal": 70,
+          "plus_minus": 1
+        }
+      },
+      "limits": "Typical coupon data, not structural allowable. Specified printer/slicer/100%infill/process apply. Temperature, anisotropy, creep, print voids and stress concentrations require derating and physical qualification. Mass uses net solid CADvolume at density with explicit uncertainty. Not an enclosure ingress rating."
+    },
+    {
+      "mpn": "2850 / D24V25F5",
+      "manufacturer": "Pololu",
+      "source_kind": "manufacturer_specification",
+      "vendor_url": "https://www.pololu.com/product/2850",
+      "manual_url": "https://www.pololu.com/product/2850/specs",
+      "evidence": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-specs.html",
+        "sha256": "25d7eb09c0e3f6d6f59c4ade2265ce895c47fa0c1de69f3636297104ec7b37c3",
+        "url": "https://www.pololu.com/product/2850/specs"
+      },
+      "body_nominal_xyz_mm": [
+        17.78,
+        17.78,
+        8.89
+      ],
+      "supplier_tolerance_mm": null,
+      "supplier_mass_g": 2.6,
+      "source_note": "Size0.7x0.7x0.35inch; dimensions and mass exclude included optionalheaders. Capture mounting dimensions separately before drilling; use edge support until bores verified.",
+      "observed_unit_usd": 25.95,
+      "price_basis": "Manufacturer listing, qty1 before freight/tax",
+      "mounting_hole_nominal_diameter_mm": 2.1844,
+      "mounting_hole_count": 2,
+      "mounting_hole_centres_mm": null,
+      "mounting_source_note": "Manufacturer product text says two 0.086 inch holes for M2/#2 screws. The retained photo dimensions only the outer square; bore centre coordinates are unresolved."
+    },
+    {
+      "mpn": "MB100-G2",
+      "manufacturer": "INJORA",
+      "source_kind": "manufacturer_product_listing_observed_via_web",
+      "vendor_url": "https://www.injora.com/products/injora-mb100-g2-waterproof-brushed-esc-40a-for-1-24-1-18-rc-crawler-scx24-ax24-trx4m",
+      "manual_url": null,
+      "manual_gap": "Instruction manual supplied with product; publicly retrievable matching official manual not established.",
+      "body_nominal_xyz_mm": [
+        25.2,
+        18.3,
+        14.0
+      ],
+      "supplier_tolerance_mm": null,
+      "supplier_mass_g": 10,
+      "mass_boundary": "Listing does not establish detachable cable inclusion",
+      "raw_capture_status": "DirectHTMLreturned429; namedlistingreadviawebtool",
+      "observed_unit_usd": 24.99,
+      "price_basis": "Manufacturer listing qty1 before freight/tax",
+      "limits": "Dimensions exclude unverified lead exit/mating and bend keepouts. Keep additional explicit allocation. No mounting holes assumed."
+    },
+    {
+      "mpn": "ESP32-S3-DevKitC-1-N8R8 v1.1",
+      "manufacturer": "Espressif",
+      "source_kind": "manufacturer_drawing",
+      "vendor_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "manual_url": "https://dl.espressif.com/dl/schematics/PCB_ESP32-S3-DevKitC-1_V1.1_20220429.pdf",
+      "evidence": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-pcb.pdf",
+        "sha256": "3f67160841a5a730297b754befab33344c8fce5318950d688717dfc999dca562",
+        "url": "https://dl.espressif.com/dl/schematics/PCB_ESP32-S3-DevKitC-1_V1.1_20220429.pdf"
+      },
+      "native_outline_evidence": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-outline.dxf",
+        "sha256": "02c88dea5acf89ef20c8073acd19f1c5fd1ac908fc57a5c0fd005cd021304983",
+        "url": "https://dl.espressif.com/dl/schematics/esp_idf/DXF_ESP32-S3-DevKitC-1_V1.1_20220429.dxf"
+      },
+      "drawing_page": 4,
+      "board_nominal_lw_mm": [
+        62.74,
+        25.4
+      ],
+      "pin_pitch_mm": 2.54,
+      "outer_pin_centres_edge_offset_mm": 1.27,
+      "board_thickness_mm": null,
+      "assembled_height_mm": null,
+      "tolerance_mm": null,
+      "limits": "Bottom-view PCBdimensions confirm v1.1outline; not total assembled module/headers/USBheight. Avoid transferring v1.0LEDpin assignment. Current guide orderingtable omits this exactN8R8variant; retain purchase revision verification."
+    },
+    {
+      "mpn": "M20-6102045",
+      "manufacturer": "Harwin",
+      "source_kind": "manufacturer_drawing",
+      "vendor_url": "https://www.harwin.com/products/M20-6102045",
+      "manual_url": "https://content.harwin.com/asset/731f475e-fe93-49c3-b8a7-8e899172a3fa/DRG-00380-Technical-Drawing-Datasheet-M20-610-pdf.pdf",
+      "evidence": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-610.pdf",
+        "sha256": "5ee523aa0a77faa692a0ecdb3c9a639f1d66df21d93ac76a67dfeabd5fbdee88",
+        "url": "https://content.harwin.com/asset/731f475e-fe93-49c3-b8a7-8e899172a3fa/DRG-00380-Technical-Drawing-Datasheet-M20-610-pdf.pdf"
+      },
+      "revision": "13,2018-04-16",
+      "housing_nominal_xyz_mm": [
+        51.46,
+        5,
+        11.05
+      ],
+      "housing_plus_minus_xyz_mm": [
+        0.3,
+        0.2,
+        0.2
+      ],
+      "overall_nominal_height_mm": 23.24,
+      "overall_height_plus_minus_mm": 0.2,
+      "tail_reference_mm": 12.19,
+      "tail_reference_is_separate_tolerance": false,
+      "max_insertion_mm": 6.5,
+      "contact_point_depth_mm": 2.26,
+      "pin_pitch_mm": 2.54,
+      "pin_square_mm": {
+        "nominal": 0.64,
+        "plus_minus": 0.02
+      },
+      "pin_rows": 2,
+      "pins_per_row": 20,
+      "recommended_pcb_hole_diameter_mm": 1.02,
+      "supplier_mass_g": 6.186,
+      "mass_source_url": "https://www.harwin.com/products/M20-6102045",
+      "limits": "Tail reference derived from overall and housing dimensions; conservatively reserve difference of overallmax and housingmin before wire/insulation access. Library generic socket height does not represent this tall part."
+    },
+    {
+      "mpn": "M20-9762046",
+      "manufacturer": "Harwin",
+      "source_kind": "manufacturer_drawing",
+      "vendor_url": "https://www.harwin.com/products/M20-9762046",
+      "manual_url": "https://content.harwin.com/asset/d95dacd1-aa98-4f5f-9070-38c78e4db761/DRG-00457-Technical-Drawing-Datasheet-M20-976-pdf.pdf",
+      "evidence": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-976.pdf",
+        "sha256": "16212ab5256bfe0ec8c4181a9a967ddff583c2c0cabd7fa20d2dc6d28780d048",
+        "url": "https://content.harwin.com/asset/d95dacd1-aa98-4f5f-9070-38c78e4db761/DRG-00457-Technical-Drawing-Datasheet-M20-976-pdf.pdf"
+      },
+      "revision": "14,2018-12-03",
+      "housing_nominal_xyz_mm": [
+        50.8,
+        5.08,
+        2.54
+      ],
+      "housing_plus_minus_xyz_mm": [
+        0.5,
+        0.2,
+        0.1
+      ],
+      "contact_protrusion_mm": {
+        "nominal": 5.8,
+        "plus_minus": 0.25
+      },
+      "tail_mm": {
+        "nominal": 3.1,
+        "plus_minus": 0.25
+      },
+      "pin_pitch_mm": 2.54,
+      "pin_pitch_plus_minus_mm": 0.1,
+      "pin_square_mm": {
+        "nominal": 0.64,
+        "plus_minus": 0.02
+      },
+      "recommended_pcb_hole_mm": {
+        "nominal": 1.02,
+        "plus_minus": 0.05
+      },
+      "supplier_mass_g": 2.112,
+      "mass_source_url": "https://www.harwin.com/products/M20-9762046",
+      "limits": "Drawing overall11.4 is reference/rounded; product page11.44 includes housing+pin+tail. Worststack must combine component tolerances explicitly."
+    },
+    {
+      "mpn": "SSW-122-01-G-S",
+      "manufacturer": "Samtec",
+      "source_kind": "manufacturer_drawing",
+      "vendor_url": "https://www.samtec.com/products/ssw-122-01-g-s",
+      "manual_url": "https://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf",
+      "evidence": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/samtec-ssw-series-drawing.pdf",
+        "sha256": "890f20796637b7947c7655aabf919d055b56988a01c20338b635f2daf35b051f",
+        "url": "https://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf"
+      },
+      "revision": "CM",
+      "housing_length_mm": {
+        "nominal": 56.39,
+        "plus_minus": 0.25
+      },
+      "housing_width_reference_mm": 2.41,
+      "housing_height_mm": {
+        "nominal": 8.51,
+        "plus_minus": 0.13
+      },
+      "tail_mm": {
+        "nominal": 2.64,
+        "plus_minus": 0.13
+      },
+      "pin_pitch_mm": 2.54,
+      "max_cut_flash_mm": 0.38,
+      "max_bow_mm_per_inch": 0.08,
+      "pin_sway_deg": 2,
+      "limits": "Width isREF, not guaranteed maximum. Drawing notes include bow, cutflash and shear/endwall tolerances. Use declared added envelope; verify delivered configuration before fabrication. Tail not the12.19mmHarwinpart."
+    },
+    {
+      "mpn": "A22E-M operator + A22-01 + A22-01S on A22-3200 latch",
+      "manufacturer": "Omron",
+      "source_kind": "manufacturer_catalog",
+      "vendor_url": "https://www.ia.omron.com/products/family/1111/lineup.html",
+      "manual_url": "https://assets.omron.eu/downloads/latest/datasheet/en/a22e_a22ne-p_aa22ne-pd_datasheet_en.pdf",
+      "evidence": {
+        "path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+        "sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2",
+        "url": "https://assets.omron.eu/downloads/latest/datasheet/en/a22e_a22ne-p_aa22ne-pd_datasheet_en.pdf"
+      },
+      "catalog_identity": "A263-E1-03, 2018-09, served by the latest EU URL; this is an older document revision.",
+      "pdf_pages": {
+        "subassembled_blocks": 35,
+        "single_and_microload_blocks": 38,
+        "nominal_operator_dimensions": 41,
+        "onepiece_comparator": 42
+      },
+      "front_head_diameter_mm": 40,
+      "front_face_to_panel_mm": 32,
+      "panel_to_back_mm": 54.7,
+      "body_height_mm": 34,
+      "general_plus_minus_mm": 0.8,
+      "overall_axial_nominal_mm": 86.7,
+      "overall_axial_basis": "Calculated32+54.7; separate dimensiontolerances propagate",
+      "body_width_mm": null,
+      "individual_contact_block_dimensions_mm": null,
+      "retained_nc": "A22-01 standard load",
+      "replacement_nc": "A22-01S microload",
+      "onepiece_two_nc_comparator": "A22-02 is a different one-piece body with larger drawing spans; do not substitute its geometry for two individual blocks.",
+      "limits": "Up to three separate switch blocks are allowed on the standard latch. SW701 retains one standard-load A22-01 from the purchased package and uses separate SW704 A22-01S for microload sensing. Confirm exact block/latch dimensions before machining. Front and rear datums were visually inspected; one-piece 2NC dimensions are not transferred."
+    }
+  ]
+}

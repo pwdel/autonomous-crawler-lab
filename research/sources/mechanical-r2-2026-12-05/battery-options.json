@@ -1,0 +1,900 @@
+{
+  "schema_version": 1,
+  "reviewed_date": "2026-12-05",
+  "evidence_kind": "documentation",
+  "scope": "One shared standard-voltage 2S LiPo per modeled rover. Compare trackable pack choices and provisional interfaces. Source observations and calculations only.",
+  "compared_to": "GEA222S60X76GT",
+  "preferred_design_candidate": "GEA352S60X6GT",
+  "root_input_commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+  "repository_inputs": [
+    {
+      "path": "baseline-harness-bom.json",
+      "record": "BT1 from stage 046 run 05",
+      "kind": "released candidate population"
+    },
+    {
+      "path": "../../../configs/pi-wake-battery/packs.json",
+      "commit": "55e472dfdfd66aecbe1772e72ec89cef14cfac4c",
+      "source_date": "2026-12-03",
+      "kind": "previous source and sensitivity screen"
+    },
+    {
+      "path": "../interconnect-2026-12-04/core-pricing-followup.json",
+      "source_date": "2026-12-04",
+      "kind": "previous manufacturer direct listing observations"
+    },
+    {
+      "path": "../interconnect-2026-12-04/power-reference-audit.md",
+      "source_date": "2026-12-04",
+      "kind": "provisional pack protection and charger architecture"
+    }
+  ],
+  "calculation_basis": {
+    "energy": "capacity_mah / 1000 × nominal_voltage_v. Nominal stored energy only; voltage sag, discharge reserve, conversion losses and run time unresolved.",
+    "body": "Product-page dimensions interpreted as pack-body axes for packaging. Upper bounds add stated per-axis tolerances. Wire sweeps, plug housings, finger access, padding and retention are separate.",
+    "mass": "Vendor product net mass, never shipping mass or bare-cell mass. Scope of factory lead inclusion is not separately certified; weigh the delivered assembly as installed and add only vehicle-side components once.",
+    "price": "Compare matching sale/display prices and matching regular prices in USD as observed. EUR and GBP observations have no US landed-price comparison.",
+    "legacy_pack_included_in_donor_final_fallback": false
+  },
+  "preferred_vs_2200": {
+    "source_kind": "calculation_from_specification_and_listing",
+    "upper_body_axis_delta_lwh_mm": [
+      13.2,
+      3.2,
+      4.4
+    ],
+    "factory_main_lead_length_delta_mm": 40,
+    "whole_pack_net_mass_delta_range_g": [
+      24,
+      104
+    ],
+    "current_to_regular_price_cross_extreme_delta_usd": [
+      3.5,
+      9.8
+    ],
+    "current_to_regular_price_cross_extreme_added_wh_per_usd": [
+      0.982,
+      2.749
+    ],
+    "historic_2200_price_vs_current_3500_sale_delta_usd": 9.1,
+    "historic_2200_price_vs_current_3500_sale_added_wh_per_usd": 1.057,
+    "legacy_whole_vehicle_comparison_kg": 1.59,
+    "whole_vehicle_nominal_pack_only_substitution_kg": 1.654,
+    "whole_vehicle_pack_only_substitution_caveat": "Arithmetic comparison. Excludes cradle, changed harness, enclosure, suspension and other updates. Legacy total is rounded and modeled.",
+    "legacy_whole_vehicle_source_path": "../../../docs/superpowers/specs/2026-12-05-mechanical-r2-design.md"
+  },
+  "charging_boundary": {
+    "source_kind": "manufacturer_family_operations_instructions",
+    "observed_date": "2026-12-05",
+    "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+    "guide_url": "https://genstattu.com/bw/",
+    "selected_us_pack_charge_rate_exception": {
+      "sku": "GEA352S60X6GT",
+      "manufacturer_part_number": "GA-A-60C-3500-2S1P-XT60-GT",
+      "confirmed_applicable": false,
+      "observed_date": "2026-12-05",
+      "basis": "The selected US listing gives no specific charge-rate exception. The EU page publishes rates for the same SKU text, but the exact revision equivalence and applicability to the selected US pack are unconfirmed."
+    },
+    "supervised_off_model_charge_only": true,
+    "unattended_installed_solar_charging_admissible": false,
+    "research_pack_charge_default": "inhibited",
+    "standard_lipo_guide_max_cell_v": 4.2,
+    "standard_2s_calculated_max_pack_v": 8.4,
+    "generic_guide_ceiling_c": 1,
+    "generic_guide_ceiling_exceptions": "Product documentation or specified battery/charger pair may specify a different rate. Generic ceiling is not pack-specific approval.",
+    "directions_summary": "Remove the pack from the model, use a compatible LiPo charger, supervise the session in an appropriate open area, and disconnect when full.",
+    "previous_solar_model": {
+      "source_ref": "../../../configs/pi-wake-battery/packs.json#/recharge_boundary",
+      "source_kind": "previous modeling assumption",
+      "pack_charge_current_cap_a": 0.15,
+      "upper_charge_power_w": 1.26,
+      "calculated_extra_3500_ideal_full_cap_hours": 7.635,
+      "interpretation": "Illustrative time to add the nominal increment at the old hypothetical upper power cap, with constant cap, no loads or losses. Not a charge authorization or forecast."
+    },
+    "manufacturer_requires_discharge_monitoring": true,
+    "general_family_discharge_constraints": {
+      "adhere_to_delivered_label_current_and_voltage_limits": true,
+      "adequate_cooling_required": true,
+      "max_discharge_temperature_f": 140,
+      "max_discharge_temperature_c": 60,
+      "generic_minimum_cell_voltage_under_load_v": 3.0,
+      "source_kind": "manufacturer_family_operations_instructions",
+      "source_location": "Discharging, page 1"
+    },
+    "manual_source_snapshot": {
+      "path": "battery-family-operating-instructions.pdf",
+      "source_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "retrieved_utc": "2026-12-05T16:22:29Z",
+      "bytes": 600911,
+      "sha256": "9a6d5ceab1fcdbf72611490cc443c6f0150c23629592ae0fd28c43005ae35cce",
+      "kind": "manufacturer_family_manual_raw_pdf"
+    }
+  },
+  "candidates": [
+    {
+      "mpn": "GEA222S60X76GT",
+      "manufacturer_part_number": "GA-B-60C-2200-2S1P-HardCase-76-GT",
+      "manufacturer": "Gens ace",
+      "region": "US",
+      "manufacturer_product_url": "https://www.genstattu.com/gens-ace-2200mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-with-xt60-plug/",
+      "vendor_url": "https://www.genstattu.com/gens-ace-2200mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-with-xt60-plug/",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+      "product_guide_url": "https://genstattu.com/bw/",
+      "observed_date": "2026-12-05",
+      "status": "released BT1 comparator and minimum capacity",
+      "vendor_observation": {
+        "source_kind": "manufacturer_direct_listing",
+        "currency": "USD",
+        "displayed_price": 25.19,
+        "regular_price_if_identified": 27.99,
+        "stock_text": "711",
+        "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+      },
+      "manufacturer_specification": {
+        "source_kind": "manufacturer_specification",
+        "capacity_mah": 2200,
+        "nominal_voltage_v": 7.4,
+        "configuration": "2S1P",
+        "advertised_discharge_c": 60,
+        "product_page_charge_rate_recommendation": null,
+        "nominal_body_lwh_mm": [
+          92.8,
+          31.8,
+          17.6
+        ],
+        "body_tolerance_plus_minus_lwh_mm": [
+          5,
+          2,
+          2
+        ],
+        "whole_pack_net_mass_g": 107,
+        "net_mass_tolerance_plus_minus_g": 20,
+        "main_connector": "XT60",
+        "main_factory_lead_length_mm": 80,
+        "main_factory_wire_awg": 12,
+        "balance_connector": "G-Tech-3P",
+        "balance_factory_lead_length_mm": 65,
+        "plug_geometry_mm": null,
+        "installed_plug_mating_and_release_envelope_mm": null,
+        "lead_length_tolerance_mm": null,
+        "wire_outer_diameter_mm": null,
+        "min_bend_radius_mm": null,
+        "pack_specific_temperature_cc_cv_and_termination": null
+      },
+      "calculated": {
+        "source_kind": "calculation_from_specification_and_listing",
+        "body_max_lwh_mm": [
+          97.8,
+          33.8,
+          19.6
+        ],
+        "whole_pack_net_mass_range_g": [
+          87,
+          127
+        ],
+        "nominal_energy_wh": 16.28,
+        "nominal_g_per_wh": 6.572,
+        "relative_to_current_2200": {
+          "nominal_energy_delta_wh": 0,
+          "net_mass_delta_g": 0,
+          "displayed_price_delta_usd": 0,
+          "net_mass_delta_per_added_wh": null,
+          "added_wh_per_displayed_price_delta_usd": null,
+          "regular_price_delta_usd": 0,
+          "added_wh_per_regular_price_delta_usd": null,
+          "displayed_price_usd_per_added_wh": null,
+          "regular_price_usd_per_added_wh": null
+        }
+      },
+      "notes": [
+        "Exact-MPN Specs table and discharge specification say XT60. Application copy says Deans. Inspect delivered pack and verify connector before energizing.",
+        "The US shop retail price observed for this review differs from the frozen interconnect follow-up price."
+      ],
+      "additional_evidence": {
+        "source_kind": "prior_manufacturer_direct_listing_record",
+        "path": "../interconnect-2026-12-04/core-pricing-followup.json",
+        "source_date": "2026-12-04",
+        "price_usd": 22.39
+      },
+      "retained_current_snapshot": {
+        "path": "battery-gea222s60x76gt-manufacturer.html",
+        "source_url": "https://www.genstattu.com/gens-ace-2200mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-with-xt60-plug/",
+        "retrieved_utc": "2026-12-05T16:22:28Z",
+        "bytes": 376193,
+        "sha256": "a4682cced28201648a1d9c841d7c33611ce0b2de02339a5d4ecf98cb5d415be0",
+        "kind": "manufacturer_product_page_raw_html",
+        "captured_raw_page_stock": 711
+      }
+    },
+    {
+      "mpn": "GEA30002STXJ",
+      "manufacturer_part_number": "GA-B-TX-3000-2S1P-JST",
+      "manufacturer": "Gens ace",
+      "region": "US",
+      "manufacturer_product_url": "https://www.genstattu.com/GA-B-TX-3000-2S1P-JST",
+      "vendor_url": "https://www.genstattu.com/GA-B-TX-3000-2S1P-JST",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+      "product_guide_url": "https://genstattu.com/bw/",
+      "observed_date": "2026-12-05",
+      "status": "excluded from shared propulsion shortlist",
+      "vendor_observation": {
+        "source_kind": "manufacturer_direct_listing",
+        "currency": "USD",
+        "displayed_price": 26,
+        "regular_price_if_identified": 28.89,
+        "stock_text": "114",
+        "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+      },
+      "manufacturer_specification": {
+        "source_kind": "manufacturer_specification",
+        "capacity_mah": 3000,
+        "nominal_voltage_v": 7.4,
+        "configuration": "2S1P",
+        "advertised_discharge_c": null,
+        "product_page_charge_rate_recommendation": null,
+        "nominal_body_lwh_mm": [
+          98,
+          28,
+          18
+        ],
+        "body_tolerance_plus_minus_lwh_mm": [
+          5,
+          2,
+          2
+        ],
+        "whole_pack_net_mass_g": 104,
+        "net_mass_tolerance_plus_minus_g": 20,
+        "main_connector": "JST-SYP-2P",
+        "main_factory_lead_length_mm": 100,
+        "main_factory_wire_awg": 22,
+        "balance_connector": "JST-XHR-3",
+        "balance_factory_lead_length_mm": 60,
+        "plug_geometry_mm": null,
+        "installed_plug_mating_and_release_envelope_mm": null,
+        "lead_length_tolerance_mm": null,
+        "wire_outer_diameter_mm": null,
+        "min_bend_radius_mm": null,
+        "pack_specific_temperature_cc_cv_and_termination": null
+      },
+      "calculated": {
+        "source_kind": "calculation_from_specification_and_listing",
+        "body_max_lwh_mm": [
+          103,
+          30,
+          20
+        ],
+        "whole_pack_net_mass_range_g": [
+          84,
+          124
+        ],
+        "nominal_energy_wh": 22.2,
+        "nominal_g_per_wh": 4.685,
+        "relative_to_current_2200": {
+          "nominal_energy_delta_wh": 5.92,
+          "net_mass_delta_g": -3,
+          "displayed_price_delta_usd": 0.81,
+          "net_mass_delta_per_added_wh": -0.507,
+          "added_wh_per_displayed_price_delta_usd": 7.309,
+          "regular_price_delta_usd": 0.9,
+          "added_wh_per_regular_price_delta_usd": 6.578,
+          "displayed_price_usd_per_added_wh": 0.137,
+          "regular_price_usd_per_added_wh": 0.152
+        }
+      },
+      "notes": [
+        "Use structured Specs dimensions and mass tolerance for a conservative nominal body screen. Manufacturer description conflicts at 97 mm long and 104 g ±10 g; structured dimensions are 98 mm with ±5 mm length and ±20 g mass.",
+        "Manufacturer lists discharge category TX and gives no numerical shared-propulsion current or burst rating. The JST power plug and 22 AWG lead differ from released BT1; no substitute for propulsion qualification."
+      ]
+    },
+    {
+      "mpn": "GEA332S30X6GT",
+      "manufacturer_part_number": null,
+      "manufacturer": "Gens ace",
+      "region": "EU",
+      "manufacturer_product_url": "https://gensace.de/products/gea332s30x6gt",
+      "vendor_url": "https://gensace.de/products/gea332s30x6gt",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+      "product_guide_url": "https://gensace.de/pages/lipo-battery-guide",
+      "observed_date": "2026-12-05",
+      "status": "thin-body comparator; US supply and installed envelope unresolved",
+      "vendor_observation": {
+        "source_kind": "manufacturer_direct_listing",
+        "currency": "EUR",
+        "displayed_price": 24.99,
+        "regular_price_if_identified": null,
+        "stock_text": "200+ and add-to-cart shown alongside an Unavailable label",
+        "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+      },
+      "manufacturer_specification": {
+        "source_kind": "manufacturer_specification",
+        "capacity_mah": 3300,
+        "nominal_voltage_v": 7.4,
+        "configuration": "2S1P",
+        "advertised_discharge_c": 30,
+        "product_page_charge_rate_recommendation": "1–3C recommended",
+        "nominal_body_lwh_mm": [
+          134,
+          43,
+          13
+        ],
+        "body_tolerance_plus_minus_lwh_mm": null,
+        "whole_pack_net_mass_g": 172,
+        "net_mass_tolerance_plus_minus_g": null,
+        "main_connector": "XT60",
+        "main_factory_lead_length_mm": null,
+        "main_factory_wire_awg": null,
+        "balance_connector": null,
+        "balance_factory_lead_length_mm": null,
+        "plug_geometry_mm": null,
+        "installed_plug_mating_and_release_envelope_mm": null,
+        "lead_length_tolerance_mm": null,
+        "wire_outer_diameter_mm": null,
+        "min_bend_radius_mm": null,
+        "pack_specific_temperature_cc_cv_and_termination": null
+      },
+      "calculated": {
+        "source_kind": "calculation_from_specification_and_listing",
+        "body_max_lwh_mm": null,
+        "whole_pack_net_mass_range_g": null,
+        "nominal_energy_wh": 24.42,
+        "nominal_g_per_wh": 7.043,
+        "relative_to_current_2200": {
+          "nominal_energy_delta_wh": 8.14,
+          "net_mass_delta_g": 65,
+          "displayed_price_delta_usd": null,
+          "net_mass_delta_per_added_wh": 7.985,
+          "added_wh_per_displayed_price_delta_usd": null,
+          "regular_price_delta_usd": null,
+          "added_wh_per_regular_price_delta_usd": null,
+          "displayed_price_usd_per_added_wh": null,
+          "regular_price_usd_per_added_wh": null
+        }
+      },
+      "notes": [
+        "Manufacturer exact part page gives approximate pack dimensions and mass; no tolerance or leads/port details found. Some collection entries show approximately 173 g.",
+        "Product copy identifies G-Tech family; matching balance housing, pinout and dimensions remain unresolved. No exact US quote identified. Do not use the EUR listing as a USD comparator."
+      ]
+    },
+    {
+      "mpn": "GEA352S60X6GT",
+      "manufacturer_part_number": "GA-A-60C-3500-2S1P-XT60-GT",
+      "manufacturer": "Gens ace",
+      "region": "US",
+      "manufacturer_product_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+      "vendor_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+      "product_guide_url": "https://genstattu.com/bw/",
+      "observed_date": "2026-12-05",
+      "status": "preferred R2 packaging candidate; pending fit, harness and physical qualification",
+      "vendor_observation": {
+        "source_kind": "manufacturer_direct_listing",
+        "currency": "USD",
+        "displayed_price": 31.49,
+        "regular_price_if_identified": 34.99,
+        "stock_text": ">100",
+        "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+      },
+      "manufacturer_specification": {
+        "source_kind": "manufacturer_specification",
+        "capacity_mah": 3500,
+        "nominal_voltage_v": 7.4,
+        "configuration": "2S1P",
+        "advertised_discharge_c": 60,
+        "product_page_charge_rate_recommendation": null,
+        "nominal_body_lwh_mm": [
+          106,
+          35,
+          22
+        ],
+        "body_tolerance_plus_minus_lwh_mm": [
+          5,
+          2,
+          2
+        ],
+        "whole_pack_net_mass_g": 171,
+        "net_mass_tolerance_plus_minus_g": 20,
+        "main_connector": "XT60",
+        "main_factory_lead_length_mm": 120,
+        "main_factory_wire_awg": 14,
+        "balance_connector": "G-Tech-3P",
+        "balance_factory_lead_length_mm": 65,
+        "plug_geometry_mm": null,
+        "installed_plug_mating_and_release_envelope_mm": null,
+        "lead_length_tolerance_mm": null,
+        "wire_outer_diameter_mm": null,
+        "min_bend_radius_mm": null,
+        "pack_specific_temperature_cc_cv_and_termination": null
+      },
+      "calculated": {
+        "source_kind": "calculation_from_specification_and_listing",
+        "body_max_lwh_mm": [
+          111,
+          37,
+          24
+        ],
+        "whole_pack_net_mass_range_g": [
+          151,
+          191
+        ],
+        "nominal_energy_wh": 25.9,
+        "nominal_g_per_wh": 6.602,
+        "relative_to_current_2200": {
+          "nominal_energy_delta_wh": 9.62,
+          "net_mass_delta_g": 64,
+          "displayed_price_delta_usd": 6.3,
+          "net_mass_delta_per_added_wh": 6.653,
+          "added_wh_per_displayed_price_delta_usd": 1.527,
+          "regular_price_delta_usd": 7,
+          "added_wh_per_regular_price_delta_usd": 1.374,
+          "displayed_price_usd_per_added_wh": 0.655,
+          "regular_price_usd_per_added_wh": 0.728
+        }
+      },
+      "notes": [
+        "Specs separately identify power and balance plugs. The description's XT-60 balance heading conflicts with those fields.",
+        "The supplier gives body and wire length specifications. Lead exit geometry, housing drawings, lengths measured to specific plug datums, wire bend limits, complete transformed envelope and delivered pack revision remain unresolved.",
+        "The selected US product page gives no pack-specific charge limits, full CC/CV or pack protection description. Confirm actual factory plug and polarity, cell taps and G-Tech interface behavior before energized tests.",
+        "Verify the delivered SKU and manufacturer part number together, along with revision and physical interface. The conflicting reported UPCs cannot identify the pack by themselves."
+      ],
+      "additional_evidence": {
+        "path": "battery-gea352s60x6gt-manufacturer.html",
+        "sha256": "6f7bdff62b51a3e0bb2d7856d2e29c9c647d76d8206bf5a1e89502ba09f6c03d",
+        "bytes": 391001,
+        "retrieved_utc": "2026-12-05T16:12:40Z",
+        "kind": "manufacturer_product_page_raw_html",
+        "stock_text": "548 on captured direct page; browser text reported >100",
+        "upc_observations": {
+          "source_kind": "manufacturer_product_page_conflicting_identifiers",
+          "observed_date": "2026-12-05",
+          "html_product_metadata_upc": "889551121804",
+          "html_specification_table_upc": "889551120500",
+          "identity_basis": "US product metadata SKU and manufacturer part number agree with the page's product SKU and Specs Part N. A universal UPC is unresolved."
+        },
+        "source_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/"
+      },
+      "regional_observations": [
+        {
+          "source_kind": "manufacturer_regional_product_listing",
+          "observed_date": "2026-12-05",
+          "region": "EU",
+          "listing_url": "https://gensace.de/products/gea352s60x6gt",
+          "listing_sku": "GEA352S60X6GT",
+          "manufacturer_part_number": null,
+          "nominal_body_lwh_mm_approximate": [
+            109,
+            34,
+            22
+          ],
+          "whole_pack_net_mass_g_approximate": 173,
+          "charge_rate_recommendation_c": [
+            1,
+            3
+          ],
+          "charge_rate_max_c": 5,
+          "application_copy": "EU description calls it a TRX LiPo for Traxxas 1:16 VXL models, while the title says XT60 and the US page names Mini Maxx.",
+          "revision_equivalence_to_selected_us_pack_confirmed": false,
+          "use_boundary": "Regional listing observation only. Use selected US geometry and mass with the US tolerances. Keep the research pack charge inhibited and leave the EU charge rates unassigned to the selected US pack.",
+          "retained_current_snapshot": {
+            "path": "battery-gea352s60x6gt-eu-manufacturer.html",
+            "source_url": "https://gensace.de/products/gea352s60x6gt",
+            "retrieved_utc": "2026-12-05T16:22:29Z",
+            "bytes": 987542,
+            "sha256": "3c6f5ac66ee109e48151c382041abb550949f4503cdb89006479eb4e47cef59d",
+            "kind": "manufacturer_product_page_raw_html"
+          }
+        }
+      ],
+      "interconnect_crosswalk_qualification": {
+        "source_basis": "baseline-harness-bom.json",
+        "J1103": {
+          "released_mpn": "XT60-F",
+          "r2_status": "unresolved factory XT60 interface included in BT1; preserve reference and quantity without additional cost or mass"
+        },
+        "J1104": {
+          "released_mpn": "XT60-M",
+          "r2_status": "vehicle-side mate, orientation and access unverified"
+        },
+        "J1105": {
+          "released_mpn": "B3B-XH-A(LF)(SN)",
+          "r2_status": "provisional midpoint-only JST-XH adapter; G-Tech-3P contact order and mating unresolved"
+        },
+        "distributor_observation": {
+          "source_kind": "distributor_observation",
+          "observed_date": "2026-12-05",
+          "url": "https://amr-rc.com/2s-3500mah-60c-7-4v-lipo-battery-pack-with-xt60-plug-gea352s60x6gt.html",
+          "connector_wording": "male XT60 plug",
+          "consequence": "The distributor wording differs from inherited J1103. Verify actual pins or sockets, polarity, geometrical mate and balance pinout on the delivered pack."
+        }
+      }
+    },
+    {
+      "mpn": "GEA402S60DGT",
+      "manufacturer_part_number": "GA-B-60C-4000-2S1P-HardCase-8-GT",
+      "manufacturer": "Gens ace",
+      "region": "US",
+      "manufacturer_product_url": "https://genstattu.com/gens-ace-4000mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-8-with-deans-plug/",
+      "vendor_url": "https://genstattu.com/gens-ace-4000mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-8-with-deans-plug/",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+      "product_guide_url": "https://genstattu.com/bw/",
+      "observed_date": "2026-12-05",
+      "status": "low-price adverse packaging comparator",
+      "vendor_observation": {
+        "source_kind": "manufacturer_direct_listing",
+        "currency": "USD",
+        "displayed_price": 33.38,
+        "regular_price_if_identified": 37.09,
+        "stock_text": ">100",
+        "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+      },
+      "manufacturer_specification": {
+        "source_kind": "manufacturer_specification",
+        "capacity_mah": 4000,
+        "nominal_voltage_v": 7.4,
+        "configuration": "2S1P",
+        "advertised_discharge_c": 60,
+        "product_page_charge_rate_recommendation": null,
+        "nominal_body_lwh_mm": [
+          138,
+          48,
+          22
+        ],
+        "body_tolerance_plus_minus_lwh_mm": [
+          5,
+          2,
+          2
+        ],
+        "whole_pack_net_mass_g": 240,
+        "net_mass_tolerance_plus_minus_g": 20,
+        "main_connector": "Deans",
+        "main_factory_lead_length_mm": 100,
+        "main_factory_wire_awg": 12,
+        "balance_connector": "G-Tech-3P",
+        "balance_factory_lead_length_mm": null,
+        "plug_geometry_mm": null,
+        "installed_plug_mating_and_release_envelope_mm": null,
+        "lead_length_tolerance_mm": null,
+        "wire_outer_diameter_mm": null,
+        "min_bend_radius_mm": null,
+        "pack_specific_temperature_cc_cv_and_termination": null
+      },
+      "calculated": {
+        "source_kind": "calculation_from_specification_and_listing",
+        "body_max_lwh_mm": [
+          143,
+          50,
+          24
+        ],
+        "whole_pack_net_mass_range_g": [
+          220,
+          260
+        ],
+        "nominal_energy_wh": 29.6,
+        "nominal_g_per_wh": 8.108,
+        "relative_to_current_2200": {
+          "nominal_energy_delta_wh": 13.32,
+          "net_mass_delta_g": 133,
+          "displayed_price_delta_usd": 8.19,
+          "net_mass_delta_per_added_wh": 9.985,
+          "added_wh_per_displayed_price_delta_usd": 1.626,
+          "regular_price_delta_usd": 9.1,
+          "added_wh_per_regular_price_delta_usd": 1.464,
+          "displayed_price_usd_per_added_wh": 0.615,
+          "regular_price_usd_per_added_wh": 0.683
+        }
+      },
+      "notes": [
+        "Balance wire length unlisted. Requires a revised vehicle-side main mate or a separately approved adapter. Adapter mass and cable envelope are unresolved."
+      ]
+    },
+    {
+      "mpn": "GEA40002S14NV",
+      "manufacturer_part_number": null,
+      "manufacturer": "Gens ace",
+      "region": "US",
+      "manufacturer_product_url": "https://genstattu.com/gens-ace-4000mah-2s-140c-7-4v-hardcase-130-shorty-redline-2-0-series-lipo-battery-with-5-0mm-bullet/",
+      "vendor_url": "https://genstattu.com/gens-ace-4000mah-2s-140c-7-4v-hardcase-130-shorty-redline-2-0-series-lipo-battery-with-5-0mm-bullet/",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+      "product_guide_url": "https://genstattu.com/bw/",
+      "observed_date": "2026-12-05",
+      "status": "excluded from fit shortlist pending exact identity and harness evidence",
+      "vendor_observation": {
+        "source_kind": "manufacturer_direct_listing",
+        "currency": "USD",
+        "displayed_price": 49.99,
+        "regular_price_if_identified": null,
+        "stock_text": ">100",
+        "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+      },
+      "manufacturer_specification": {
+        "source_kind": "manufacturer_specification",
+        "capacity_mah": 4000,
+        "nominal_voltage_v": 7.4,
+        "configuration": "2S1P",
+        "advertised_discharge_c": 140,
+        "product_page_charge_rate_recommendation": null,
+        "nominal_body_lwh_mm": [
+          96.54,
+          46.42,
+          19.73
+        ],
+        "body_tolerance_plus_minus_lwh_mm": [
+          5,
+          2,
+          2
+        ],
+        "whole_pack_net_mass_g": 173.67,
+        "net_mass_tolerance_plus_minus_g": 20,
+        "main_connector": "5.0 mm bullet",
+        "main_factory_lead_length_mm": null,
+        "main_factory_wire_awg": null,
+        "balance_connector": null,
+        "balance_factory_lead_length_mm": null,
+        "plug_geometry_mm": null,
+        "installed_plug_mating_and_release_envelope_mm": null,
+        "lead_length_tolerance_mm": null,
+        "wire_outer_diameter_mm": null,
+        "min_bend_radius_mm": null,
+        "pack_specific_temperature_cc_cv_and_termination": null
+      },
+      "calculated": {
+        "source_kind": "calculation_from_specification_and_listing",
+        "body_max_lwh_mm": [
+          101.54,
+          48.42,
+          21.73
+        ],
+        "whole_pack_net_mass_range_g": [
+          153.67,
+          193.67
+        ],
+        "nominal_energy_wh": 29.6,
+        "nominal_g_per_wh": 5.867,
+        "relative_to_current_2200": {
+          "nominal_energy_delta_wh": 13.32,
+          "net_mass_delta_g": 66.67,
+          "displayed_price_delta_usd": 24.8,
+          "net_mass_delta_per_added_wh": 5.005,
+          "added_wh_per_displayed_price_delta_usd": 0.537,
+          "regular_price_delta_usd": null,
+          "added_wh_per_regular_price_delta_usd": null,
+          "displayed_price_usd_per_added_wh": 1.862,
+          "regular_price_usd_per_added_wh": null
+        }
+      },
+      "notes": [
+        "The retail title and spec table describe a 4000 mAh 7.4 V pack, but the part-number field displays GA-R-140C-4400-2S1P-HC111-HV. Treat data as disputed listing observations; confirm exact battery label and manufacturer drawing.",
+        "Optional 5.0 mm bullet-to-Deans cable listed; stock harness has XT60/G-Tech 3P. No adapter geometry, price, balance interface or lead length verified.",
+        "Displayed exact-page price is $49.99; a related-product tile displays $44.99 for the same link. Calculations use the exact-page price."
+      ]
+    },
+    {
+      "mpn": "GEA50002S14NV",
+      "manufacturer_part_number": "GA-B-RL-140C-5000-2S1P-HC63",
+      "manufacturer": "Gens ace",
+      "region": "US",
+      "manufacturer_product_url": "https://www.genstattu.com/gens-ace-5000mah-2s-140c-7-4v-hardcase-63-shorty-redline-2-0-series-lipo-battery-with-5-0mm-bullet/",
+      "vendor_url": "https://www.genstattu.com/gens-ace-5000mah-2s-140c-7-4v-hardcase-63-shorty-redline-2-0-series-lipo-battery-with-5-0mm-bullet/",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+      "product_guide_url": "https://genstattu.com/bw/",
+      "observed_date": "2026-12-05",
+      "status": "high-capacity short-body adverse comparator",
+      "vendor_observation": {
+        "source_kind": "manufacturer_direct_listing",
+        "currency": "USD",
+        "displayed_price": 62.99,
+        "regular_price_if_identified": 69.99,
+        "stock_text": ">100",
+        "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+      },
+      "manufacturer_specification": {
+        "source_kind": "manufacturer_specification",
+        "capacity_mah": 5000,
+        "nominal_voltage_v": 7.4,
+        "configuration": "2S1P",
+        "advertised_discharge_c": 140,
+        "product_page_charge_rate_recommendation": null,
+        "nominal_body_lwh_mm": [
+          96.2,
+          46.18,
+          24.66
+        ],
+        "body_tolerance_plus_minus_lwh_mm": [
+          5,
+          2,
+          2
+        ],
+        "whole_pack_net_mass_g": 213.66,
+        "net_mass_tolerance_plus_minus_g": 20,
+        "main_connector": "5.0 mm bullet",
+        "main_factory_lead_length_mm": null,
+        "main_factory_wire_awg": null,
+        "balance_connector": null,
+        "balance_factory_lead_length_mm": null,
+        "plug_geometry_mm": null,
+        "installed_plug_mating_and_release_envelope_mm": null,
+        "lead_length_tolerance_mm": null,
+        "wire_outer_diameter_mm": null,
+        "min_bend_radius_mm": null,
+        "pack_specific_temperature_cc_cv_and_termination": null
+      },
+      "calculated": {
+        "source_kind": "calculation_from_specification_and_listing",
+        "body_max_lwh_mm": [
+          101.2,
+          48.18,
+          26.66
+        ],
+        "whole_pack_net_mass_range_g": [
+          193.66,
+          233.66
+        ],
+        "nominal_energy_wh": 37,
+        "nominal_g_per_wh": 5.775,
+        "relative_to_current_2200": {
+          "nominal_energy_delta_wh": 20.72,
+          "net_mass_delta_g": 106.66,
+          "displayed_price_delta_usd": 37.8,
+          "net_mass_delta_per_added_wh": 5.148,
+          "added_wh_per_displayed_price_delta_usd": 0.548,
+          "regular_price_delta_usd": 42,
+          "added_wh_per_regular_price_delta_usd": 0.493,
+          "displayed_price_usd_per_added_wh": 1.824,
+          "regular_price_usd_per_added_wh": 2.027
+        }
+      },
+      "notes": [
+        "The exact SKU short title and spec say 7.4 V. Expanded title contains HV; use of any version depends on delivered identifier and voltage marking. A distinct 7.6 V listing exists.",
+        "Pack lists optional 5.0 mm bullet-to-Deans cable; price basis excludes it. Balance interface, cable geometry, connector overhead, and XT60/G-Tech harness changes are unresolved."
+      ],
+      "retained_current_snapshot": {
+        "path": "battery-gea50002s14nv-manufacturer.html",
+        "source_url": "https://www.genstattu.com/gens-ace-5000mah-2s-140c-7-4v-hardcase-63-shorty-redline-2-0-series-lipo-battery-with-5-0mm-bullet/",
+        "retrieved_utc": "2026-12-05T16:22:29Z",
+        "bytes": 448272,
+        "sha256": "ee351348cc112db2965e784c6352a13c5e55063265ad844af971c5e80e5a4cdd",
+        "kind": "manufacturer_product_page_raw_html",
+        "captured_raw_page_stock": 483
+      }
+    },
+    {
+      "mpn": "GEA502S60X6HGT",
+      "manufacturer_part_number": null,
+      "manufacturer": "Gens ace",
+      "region": "EU",
+      "manufacturer_product_url": "https://gensace.de/products/gea502s60x6hgt",
+      "vendor_url": "https://gensace.de/products/gea502s60x6hgt",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+      "product_guide_url": "https://gensace.de/pages/lipo-battery-guide",
+      "observed_date": "2026-12-05",
+      "status": "high-capacity low-price adverse packaging comparator",
+      "vendor_observation": {
+        "source_kind": "manufacturer_direct_listing",
+        "currency": "EUR",
+        "displayed_price": 21.99,
+        "regular_price_if_identified": null,
+        "stock_text": "out of stock",
+        "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+      },
+      "manufacturer_specification": {
+        "source_kind": "manufacturer_specification",
+        "capacity_mah": 5000,
+        "nominal_voltage_v": 7.4,
+        "configuration": "2S1P",
+        "advertised_discharge_c": 60,
+        "product_page_charge_rate_recommendation": "1–3C recommended",
+        "nominal_body_lwh_mm": [
+          138,
+          47,
+          25
+        ],
+        "body_tolerance_plus_minus_lwh_mm": null,
+        "whole_pack_net_mass_g": 250,
+        "net_mass_tolerance_plus_minus_g": null,
+        "main_connector": "XT60",
+        "main_factory_lead_length_mm": null,
+        "main_factory_wire_awg": null,
+        "balance_connector": null,
+        "balance_factory_lead_length_mm": null,
+        "plug_geometry_mm": null,
+        "installed_plug_mating_and_release_envelope_mm": null,
+        "lead_length_tolerance_mm": null,
+        "wire_outer_diameter_mm": null,
+        "min_bend_radius_mm": null,
+        "pack_specific_temperature_cc_cv_and_termination": null
+      },
+      "calculated": {
+        "source_kind": "calculation_from_specification_and_listing",
+        "body_max_lwh_mm": null,
+        "whole_pack_net_mass_range_g": null,
+        "nominal_energy_wh": 37,
+        "nominal_g_per_wh": 6.757,
+        "relative_to_current_2200": {
+          "nominal_energy_delta_wh": 20.72,
+          "net_mass_delta_g": 143,
+          "displayed_price_delta_usd": null,
+          "net_mass_delta_per_added_wh": 6.902,
+          "added_wh_per_displayed_price_delta_usd": null,
+          "regular_price_delta_usd": null,
+          "added_wh_per_regular_price_delta_usd": null,
+          "displayed_price_usd_per_added_wh": null,
+          "regular_price_usd_per_added_wh": null
+        }
+      },
+      "notes": [
+        "Manufacturer lists approximate dimensions and net mass only. Main and balance lead lengths, balance housing, dimensions and stock in the United States are unresolved.",
+        "An in-stock UK retailer lists £21.37 before shipping. This is regional procurement evidence, not a US price."
+      ],
+      "additional_evidence": {
+        "source_kind": "distributor_observation",
+        "url": "https://www.modelsport.co.uk/product/gens-ace-adventure-lipo-2s-74v-5000mah-battery-60c-xt60-1387756",
+        "observed_date": "2026-12-05",
+        "price_gbp": 21.37,
+        "stock_text": "in stock"
+      }
+    }
+  ],
+  "source_snapshot_scope": {
+    "current_raw_scope": "Selected US listing, reference 2200 US listing, 5000 Redline adverse US listing, selected-SKU EU listing, and family instructions PDF are retained locally with UTC retrieval time, byte count and SHA-256.",
+    "prior_review_snapshots": [
+      {
+        "source_url": "https://www.genstattu.com/gens-ace-2200mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-with-xt60-plug/",
+        "source_kind": "manufacturer_snapshot",
+        "accessed_at": "2026-12-03T14:13:57.638676+00:00",
+        "path": "../pi-wake-battery/gensace-2200.html",
+        "sha256": "15f823fdc34f989cbab11dea087b4721d127bfd55c5df21b7dcbc18e1dbd9b7e",
+        "bytes": 375392,
+        "git_revision": "55e472dfdfd66aecbe1772e72ec89cef14cfac4c"
+      },
+      {
+        "source_url": "https://www.genstattu.com/gens-ace-5000mah-2s-140c-7-4v-hardcase-63-shorty-redline-2-0-series-lipo-battery-with-5-0mm-bullet/",
+        "source_kind": "manufacturer_snapshot",
+        "accessed_at": "2026-12-03T14:13:58.249877+00:00",
+        "path": "../pi-wake-battery/gensace-5000.html",
+        "sha256": "7910d9b3178b5c08837bef9a7cef7c7ae64b88cd4e9b3c9df7d481a0d6e26a03",
+        "bytes": 447471,
+        "git_revision": "55e472dfdfd66aecbe1772e72ec89cef14cfac4c"
+      },
+      {
+        "source_url": "https://gensace.de/pages/lipo-battery-guide",
+        "source_kind": "manufacturer_snapshot",
+        "accessed_at": "2026-12-03T14:13:58.809686+00:00",
+        "path": "../pi-wake-battery/gensace-guide.html",
+        "sha256": "4f70020c78dd9dfde90c845a765e38df38f3fbe585b146d5354a9547b32dccbb",
+        "bytes": 922520,
+        "git_revision": "55e472dfdfd66aecbe1772e72ec89cef14cfac4c"
+      },
+      {
+        "source_url": "https://www.genstattu.com/bw/",
+        "source_kind": "manufacturer_snapshot",
+        "accessed_at": "2026-12-03T14:16:08.076157+00:00",
+        "path": "../pi-wake-battery/gensace-guide-us.html",
+        "sha256": "e9a4c7cc04b96484facf8c0836deca8e07bc9dd32614476f854aff2abb314578",
+        "bytes": 308294,
+        "git_revision": "55e472dfdfd66aecbe1772e72ec89cef14cfac4c"
+      },
+      {
+        "source_url": "https://www.genstattu.com/GA-B-TX-3000-2S1P-JST",
+        "source_kind": "manufacturer_snapshot",
+        "accessed_at": "2026-12-03T14:16:12.136338+00:00",
+        "path": "../pi-wake-battery/gensace-3000tx-us.html",
+        "sha256": "6bf8670e7edd1f0b20ae2a06827afcea6d3ebdf3319116dcea4680bded45918a",
+        "bytes": 420442,
+        "git_revision": "55e472dfdfd66aecbe1772e72ec89cef14cfac4c"
+      }
+    ],
+    "current_structured_observations_without_new_raw_snapshot": [
+      "GEA30002STXJ, GEA332S30X6GT, GEA402S60DGT, GEA40002S14NV and GEA502S60X6HGT candidate pages",
+      "The US LiPo web guide, which also has an earlier archived copy",
+      "AMR RC connector wording and UK Adventure distributor availability"
+    ],
+    "scope_note": "The remaining current facts are dated and linked structured browser observations. New raw-byte acquisition was outside the bounded capture scope for these sources. The earlier retained copies document their own source dates."
+  }
+}

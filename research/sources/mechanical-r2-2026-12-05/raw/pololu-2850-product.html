@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta content='width=device-width, initial-scale=1' name='viewport'>
+<link rel="icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_32x32-f40058cd34e1fec5906522ec0c9eb39b303192067c0e353a30796e859ce41106.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_192x192-52532413e1c353491bfa0a2dd977aacf020e8ca4104064094121739bad21c4bf.png" sizes="192x192" />
+<link rel="icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_96x96-fcf7f6d6568f76d479e5ae1822ded335e0bbd75ab7efd0de7e010bb41fd83e41.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_16x16-13632635dc6dd0e11ba9a38071e8218d26d62e71f8ebafacd9929c3136117372.png" sizes="16x16" />
+<link rel="apple-touch-icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_96x96-fcf7f6d6568f76d479e5ae1822ded335e0bbd75ab7efd0de7e010bb41fd83e41.png" />
+<link crossorigin='anonymous' href='https://a.pololu-files.com/mirror/maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css' integrity='sha256-AIodEDkC8V/bHBkfyxzolUMw57jeQ9CauwhVW6YJ9CA=' media='all' rel='stylesheet'>
+<link crossorigin='anonymous' href='https://a.pololu-files.com/mirror/cdn.jsdelivr.net/jquery.slick/1.6.0/slick.css' integrity='sha256-2RdmDD1veq0y68SwASxtC7hKE+IBoBLjNLzKS59Ghsk=' media='all' rel='stylesheet'>
+<link crossorigin='anonymous' href='https://a.pololu-files.com/mirror/cdn.jsdelivr.net/jquery.slick/1.6.0/slick-theme.css' integrity='sha256-etrwgFLGpqD4oNAFW08ZH9Bzif5ByXK2lXNHKy7LQGo=' media='all' rel='stylesheet'>
+<link rel="stylesheet" crossorigin="anonymous" href="https://a.pololu-files.com/assets/application-f9b3e22eca526f2b555f7cf74818bee08846903dd3a1b3b105601879fea92664.css" media="all" integrity="sha256-LeEmQj9oOcxCZgGl/kjK344GRbC2oakH9KvAtkaLbbw=" />
+<script crossorigin='anonymous' integrity='sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=' src='https://a.pololu-files.com/mirror/code.jquery.com/jquery-1.12.4.min.js'></script>
+<script crossorigin='anonymous' integrity='sha256-4Cr335oZDYg4Di3OwgUOyqSTri0jUm2+7Gf2kH3zp1I=' src='https://a.pololu-files.com/mirror/cdn.jsdelivr.net/jquery.slick/1.6.0/slick.min.js'></script>
+<script crossorigin='anonymous' integrity='sha256-VazP97ZCwtekAsvgPBSUwPFKdrwD3unUfSGVYrahUqU=' src='https://a.pololu-files.com/mirror/code.jquery.com/ui/1.12.1/jquery-ui.min.js'></script>
+<link crossorigin='anonymous' href='https://a.pololu-files.com/mirror/code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css' integrity='sha256-RPilbUJ5F7X6DdeTO6VFZ5vl5rO5MJnmSk4pwhWfV8A' media='all' rel='stylesheet'>
+<script class='braintree-gateway' src='https://js.braintreegateway.com/web/3.88.4/js/client.min.js'></script>
+<script class='braintree-gateway' src='https://js.braintreegateway.com/web/3.88.4/js/hosted-fields.min.js'></script>
+<script src="https://a.pololu-files.com/assets/application-e66fa754e0b8e9eae8aee5400dcc87c5ee1d32ff5bab89453abb5e6c323cf188.js" crossorigin="anonymous" integrity="sha256-cxg73x+CuJ9fbknOm5DiNGrnSQBhfh1wqgIN0YnEqoE="></script>
+<script type="importmap" data-turbo-track="reload">{
+  "integrity":
+{"https://a.pololu-files.com/assets/application_module-765f0f526c59caa9c9857c01889e68833710c17121ab6f9093f3a0a809af7bd4.js":"sha256-s+WZHcA06TsuXtPz2xeDSGgG6j+QSXvT2ghPYhJLLow=","https://a.pololu-files.com/assets/price_notification-e46ad505e4a01eb1a311cfc2e3e1bcc1fb6b1df47904cd3266d1c604e186aeef.js":"sha256-dMqQKgrJg+aoe44ZPYCTOrmXPQmzk+4dG1qmmdt6iSA=","https://a.pololu-files.com/assets/stock_notification-f27d00b99405c410cf3c23f1f151c5701276c2577449e2123ab34938e82d92d6.js":"sha256-TXG5Dvr05BAeQMNdQcyJS5Z5IQtw4aqM0HM1/m/QxoE=","https://a.pololu-files.com/assets/email_verification_send_handler-c06bf3ee7010809c6f7e62c9ae106d071a9373dce8c9e6c324c07aeacd069db2.js":"sha256-Rjuw+y6QuyfBGxpXeTICO2/PJRg4iMfzzleu7n7XUz8=","https://a.pololu-files.com/assets/payment_handler-49a20512068cb88565bc275464d6002af52baec06430fbdc9480f530a2c5b9a7.js":"sha256-PmVdEt5BorGjsZxOo7BfGw8aes3BCxnDQvw55paraHo="},
+  "imports": {
+    "application": "https://a.pololu-files.com/assets/application_module-765f0f526c59caa9c9857c01889e68833710c17121ab6f9093f3a0a809af7bd4.js",
+    "price_notification": "https://a.pololu-files.com/assets/price_notification-e46ad505e4a01eb1a311cfc2e3e1bcc1fb6b1df47904cd3266d1c604e186aeef.js",
+    "stock_notification": "https://a.pololu-files.com/assets/stock_notification-f27d00b99405c410cf3c23f1f151c5701276c2577449e2123ab34938e82d92d6.js",
+    "email_verification_send_handler": "https://a.pololu-files.com/assets/email_verification_send_handler-c06bf3ee7010809c6f7e62c9ae106d071a9373dce8c9e6c324c07aeacd069db2.js",
+    "payment_handler": "https://a.pololu-files.com/assets/payment_handler-49a20512068cb88565bc275464d6002af52baec06430fbdc9480f530a2c5b9a7.js",
+    "braintree": "https://js.braintreegateway.com/web/dropin/1.46.1/js/dropin.js"
+  }
+}</script>
+
+<script type="module">import "application"</script>
+<script>
+  if(document.domain.indexOf("pololu-files.com") == -1) {
+    $.ajax({
+    url: "https://www.googletagmanager.com/gtag/js?id=G-G4ENPJ5RV1",
+    dataType: "script"
+    });
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', "G-G4ENPJ5RV1");
+  }
+</script>
+
+<link rel="stylesheet" href="https://a.pololu-files.com/assets/print-ac5d562ac93a31ac3e5c942e261bf17032bf5da61b940dea46300fe83f1e72dc.css" media="print" />
+
+<title>Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5</title>
+
+<meta name="description" content="
+	
+		Output voltage
+		Typical max output current1
+		Input voltage range2
+	
+	
+		5 V
+		 2.5 A
+		 6 V – 38 V
+	
+
+Note 1: At 24 V in. Actual achievable maximum continuous output current is a function of input voltage and is limited by thermal dissipation.
+Note 2: Minimum input voltage is subject to dropout voltage considerations; see the dropout voltage section of product pages for more information." />
+<meta name="keywords" content="Pololu,robotics,robot electronics,robot kits,robot parts,ir beacon,servo controller,motor controller,robot sensors,robot chassis,robot gearboxes,robot tires, ball casters, tamiya parts,elenco kits" />
+<meta property="og:url" content="https://www.pololu.com/product/2850" />
+<meta property="og:title" content="Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5" />
+<meta property="og:description" content="
+	
+		Output voltage
+		Typical max output current1
+		Input voltage range2
+	
+	
+		5 V
+		 2.5 A
+		 6 V – 38 V
+	
+
+Note 1: At 24 V in. Actual achievable maximum continuous output current is a function of input voltage and is limited by thermal dissipation.
+Note 2: Minimum input voltage is subject to dropout voltage considerations; see the dropout voltage section of product pages for more information." />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="627" />
+<meta property="og:image" content="https://a.pololu-files.com/picture/0J10005.1200x627.jpg?abf111a866b2fb825705e28692fbc754" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@Pololu" />
+<meta name="twitter:title" content="Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5" />
+<meta name="twitter:description" content="
+	
+		Output voltage
+		Typical max output current1
+		Input voltage range2
+	
+	
+		5 V
+		 2.5 A
+		 6 V – 38 V
+	
+
+Note 1: At 24 V in. Actual achievable maximum continuous output current is a function of input voltage and is limited by thermal dissipation.
+Note 2: Minimum input voltage is subject to dropout voltage considerations; see the dropout voltage section of product pages for more information." />
+<meta name="twitter:image" content="https://a.pololu-files.com/picture/0J10005.1200x627.jpg?abf111a866b2fb825705e28692fbc754" />
+<script class='structured_data' type='application/ld+json'>
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Voltage Regulators and Power Supplies","item":"https://www.pololu.com/category/84/voltage-regulators-and-power-supplies"},{"@type":"ListItem","position":2,"name":"Step-Down (Buck) Voltage Regulators","item":"https://www.pololu.com/category/131/step-down-buck-voltage-regulators"},{"@type":"ListItem","position":3,"name":"D24V25Fx Step-Down Voltage Regulators","item":"https://www.pololu.com/category/274/d24v25fx-step-down-voltage-regulators"}]}
+</script>
+<script class='structured_data' type='application/ld+json'>
+{"@context":"https://schema.org","@type":"Product","image":"https://a.pololu-files.com/picture/0J10005.600x480.jpg?abf111a866b2fb825705e28692fbc754","name":"Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5","description":"\n\t\n\t\tOutput voltage\n\t\tTypical max output current1\n\t\tInput voltage range2\n\t\n\t\n\t\t5 V\n\t\t 2.5 A\n\t\t 6 V – 38 V\n\t\n\nNote 1: At 24 V in. Actual achievable maximum continuous output current is a function of input voltage and is limited by thermal dissipation.\nNote 2: Minimum input voltage is subject to dropout voltage considerations; see the dropout voltage section of product pages for more information.","sku":2850,"brand":"Pololu","offers":{"@type":"Offer","price":"25.95","priceCurrency":"USD","URL":"https://www.pololu.com/product/2850","availability":"InStock"}}
+</script>
+
+<script src="https://a.pololu-files.com/assets/syntaxhighlight-91017fb9868118fd42306075e0164112dd3d3e16331dc462f55ad4497e7fca3d.js" defer="defer"></script>
+</head>
+
+<body class='math_ignore' onload='externalLinksNewWindow(); if(document.onLoadHandler){document.onLoadHandler();}  productInit(&#39;/product/2850&#39;);'>
+
+<div id='main'>
+<h2 id="breadcrumbs"><a href="/category/84/voltage-regulators-and-power-supplies">Voltage Regulators and Power Supplies</a> &raquo; <a href="/category/131/step-down-buck-voltage-regulators">Step-Down (Buck) Voltage Regulators</a> &raquo; <a href="/category/274/d24v25fx-step-down-voltage-regulators">D24V25Fx Step-Down Voltage Regulators</a> &raquo;</h2>
+<h1 id="page_title">Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5</h1>
+<div data-url='/product/2850' id='contents'>
+<!-- CONTENTS_BEGIN /product/2850 -->
+<div data-javascript-not-loaded-message='&lt;!-- javascript_not_loaded_message --&gt;&lt;strong&gt;Warning:&lt;/strong&gt; Your browser failed to load our JavaScript files, which are required for checkout.  Please check that you are not blocking or disabling our scripts and &lt;a href=&quot;/contact&quot;&gt;contact us&lt;/a&gt; if you are still unable to proceed.' id='javascript_not_loaded_message' style='display:none;'></div>
+<div data-braintree-not-loaded-message='&lt;!-- braintree_not_loaded_message --&gt;&lt;p&gt;&lt;strong&gt;Warning:&lt;/strong&gt; Your browser failed to connect to our secure payment processor, Braintree Payments.  You will be unable to enter your credit card information at  the payment step of checkout unless this is fixed.&lt;/p&gt;
+&lt;p&gt;Some things to try:&lt;/p&gt;
+&lt;ul&gt;
+	&lt;li&gt;Check for network problems or things like script blockers that could be blocking &lt;a href=&quot;https://js.braintreegateway.com/web/3.58.0/js/client.min.js&quot;&gt;this file&lt;/a&gt;.&lt;/li&gt;
+	&lt;li&gt;Try completing checkout on a device on a different network, such as a phone with Wi-Fi disabled.&lt;/li&gt;
+	&lt;li&gt;Select the option to pay with PayPal and enter your credit card on their site. (You don&amp;#8217;t need a PayPal account.)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Please &lt;a href=&quot;/contact&quot;&gt;contact us&lt;/a&gt; if you continue to have trouble with checkout!&lt;/p&gt;' id='braintree_not_loaded_message' style='display:none;'></div>
+
+<div class='product_top'><span class='product_top_pictures'>
+<div>
+<a class="noscript-fallback" href="https://a.pololu-files.com/picture/0J10005.1200.jpg?abf111a866b2fb825705e28692fbc754"><img alt="" title="Click to zoom" id="main_picture_img" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J10005&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5 (5\u0026nbsp;V) or D24V25F3 (3.3\u0026nbsp;V).\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10005.98x98.jpg?abf111a866b2fb825705e28692fbc754&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10005.600x480.jpg?abf111a866b2fb825705e28692fbc754&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10005.1200.jpg?abf111a866b2fb825705e28692fbc754&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J10004&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5 (5\u0026nbsp;V) or D24V25F3 (3.3\u0026nbsp;V), top view.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10004.98x98.jpg?ea7d336a81243f43d22b7b647cc3264e&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10004.600x480.jpg?ea7d336a81243f43d22b7b647cc3264e&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10004.1200.jpg?ea7d336a81243f43d22b7b647cc3264e&quot;,&quot;longest_side&quot;:1202},{&quot;id&quot;:&quot;0J10003&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5 (5\u0026nbsp;V) or D24V25F3 (3.3\u0026nbsp;V), top view with dimensions.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10003.98x98.jpg?0a1aed3568c8f883cb50a5246ada2265&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10003.600x480.jpg?0a1aed3568c8f883cb50a5246ada2265&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10003.1200.jpg?0a1aed3568c8f883cb50a5246ada2265&quot;,&quot;longest_side&quot;:1071},{&quot;id&quot;:&quot;0J10002&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5 (5\u0026nbsp;V) or D24V25F3 (3.3\u0026nbsp;V) with included hardware.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10002.98x98.jpg?3998abc2e3c95a083f91160c19a3dd8c&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10002.600x480.jpg?3998abc2e3c95a083f91160c19a3dd8c&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10002.1200.jpg?3998abc2e3c95a083f91160c19a3dd8c&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J10014&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 5\u0026nbsp;V, 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5, bottom view.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10014.98x98.jpg?b78b868fb217f640f867cd4e7d563401&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10014.600x480.jpg?b78b868fb217f640f867cd4e7d563401&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10014.1200.jpg?b78b868fb217f640f867cd4e7d563401&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J5778&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5A Step-Down Voltage Regulator D24V25Fx, side view.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J5778.98x98.jpg?5e28bd83a833c11a0386edc965d4f15b&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J5778.600x480.jpg?5e28bd83a833c11a0386edc965d4f15b&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J5778.1200.jpg?5e28bd83a833c11a0386edc965d4f15b&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J10080&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5 (5\u0026nbsp;V) or D24V25F3 (3.3\u0026nbsp;V), top view with labeled pinout.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10080.98x98.jpg?b1480493bed2ee7a3e48980aaf0e485c&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10080.600x480.jpg?b1480493bed2ee7a3e48980aaf0e485c&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10080.1200.jpg?b1480493bed2ee7a3e48980aaf0e485c&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J10001&quot;,&quot;caption&quot;:&quot;\u003cp\u003eSide-by-side comparison of the 2.5\u0026nbsp;A D24V25Fx (left) and 5\u0026nbsp;A D24V50F5 (right) step-down voltage regulators.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10001.98x98.jpg?9ce5d6be636923638558abe5649c7677&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10001.600x480.jpg?9ce5d6be636923638558abe5649c7677&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10001.1200.jpg?9ce5d6be636923638558abe5649c7677&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J5792&quot;,&quot;caption&quot;:&quot;\u003cp\u003eTypical efficiency of Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J5792.98x98.jpg?092e0c03b2ac8318ac8ec16016e6b3d6&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J5792.600x480.jpg?092e0c03b2ac8318ac8ec16016e6b3d6&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J5792.1200.png?092e0c03b2ac8318ac8ec16016e6b3d6&quot;,&quot;longest_side&quot;:600},{&quot;id&quot;:&quot;0J5793&quot;,&quot;caption&quot;:&quot;\u003cp\u003eTypical dropout voltage of Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J5793.98x98.jpg?b224db8bddf9cf7718d0e14447a417c6&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J5793.600x480.jpg?b224db8bddf9cf7718d0e14447a417c6&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J5793.1200.png?b224db8bddf9cf7718d0e14447a417c6&quot;,&quot;longest_side&quot;:600}]" data-picture-id="0J10005" data-picture-longest-side="1200" data-gallery-id="main-pictures" src="https://a.pololu-files.com/picture/0J10005.600x480.jpg?abf111a866b2fb825705e28692fbc754" /></a>
+<div id='related_pictures_gallery'></div>
+</div>
+
+</span><span class='order_form_section'>
+<div class='order_form_with_price_notification'>
+<form action='/cart/add' data-product-id='2850' data-product-ui='short_order_form' enctype='multipart/form-data' method='post'>
+<fieldset class='hidden'>
+<input type="hidden" name="session_id" value="18fe24d8b00fe4fb75796469abe9aebf" />
+<input name='product[id]' type='hidden' value='2850'>
+</fieldset>
+<div>
+<div>
+<span data-product-ui='short_order_form_on_sale' style='display: none'></span>
+<span class='message_positive' data-product-ui='short_order_form_new' style='display: none'>
+<!-- product_recently_added_to_website -->New!
+</span>
+</div>
+<table class='part_number_and_stock text_left'>
+<tr>
+<td class='part_number' style='white-space: nowrap'>
+<span class='label'>Pololu item #:</span>
+<span class='value'>2850</span>
+</td>
+<td class="td_right" data-product-ui="order_form_stock"><span></span></td>
+</tr>
+<tr>
+<td style='white-space: nowrap'>
+<span class='label'>Brand:</span>
+<span class='value'><a href="/brands/pololu">Pololu</a></span>
+</td>
+<td class='td_right'>
+<a data-lightbox-link="true" data-lightbox-height="25rem" data-lightbox-width="34rem" href="/product/2850/supply-outlook">supply outlook</a>
+</td>
+</tr>
+<tr>
+<td colspan='2'>
+<div class='stock-notification-display-div'>
+<div class='stock-notification-label-and-button-div' data-available-stock='33' data-product-id='0J2850'>
+<span class='label'>
+</span>
+<button class='enable-stock-notification-button btn-small btn-link' data-logged-in='false' type='button'>
+Get stock notification
+</button>
+<a class="fa fa-question-circle" data-lightbox-link="true" data-lightbox-height="21rem" data-lightbox-width="27rem" href="/ordering/stock-notifications"></a>
+</div>
+</div>
+
+<tr>
+<td colspan='2'>
+<div class='stock-notification-form-div' style='display: none;'>
+<hr>
+<div class='spaced-row'>
+<div>
+<label>Notify me when stock is at least</label>
+<input class='stock_quantity' name='wishlist_product[notify_stock_quantity]' size='2' type='text'>
+</div>
+<button class='disable-stock-notification-button btn-small btn-link' style='display: none; margin-left: 8px;' type='button'>Cancel</button>
+</div>
+<div>
+<label>Optional: desired quantity</label>
+<input class='desired_quantity' name='wishlist_product[quantity_desired]' size='2' type='text'>
+</div>
+<div class='spaced-row'>
+<div>
+<button class='remove-stock-notification-button btn-small btn-red' type='button'>Remove</button>
+</div>
+<button class='save-stock-notification-button btn-small btn-green' type='button'>Save</button>
+</div>
+<hr>
+</div>
+
+</td>
+</tr>
+
+</td>
+</tr>
+<tr>
+<td colspan='2'>
+<span class='label'>Status:</span>
+<span class='value'>Rationed (Active)&nbsp;<a class="fa fa-question-circle" data-lightbox-link="true" data-lightbox-height="21rem" data-lightbox-width="27rem" href="/product-status-overview"></a></span>
+</td>
+</tr>
+<tr>
+<td>
+<a title="RoHS 3 compliant" data-lightbox-link="true" data-lightbox-height="17rem" data-lightbox-width="25rem" href="/compliance/rohs3-compliant"><img style="width: 76px; height: 16px; min-width: 76px;" alt="RoHS 3 compliant" src="https://a.pololu-files.com/assets/rohs3_compliant_yes-cde9d1a22538fcb174660dfa52f6fb93f93fcdfcf99e282ad9cf792ffa8f3124.png" /></a>
+</td>
+<td class='td_right'></td>
+</tr>
+</table>
+
+
+</div>
+<hr>
+<table class='pricing'>
+<tr>
+<th>
+Price break
+</th>
+<th>
+Unit price (US$)
+</th>
+</tr>
+<tr>
+<td>
+1
+</td>
+<td class=''>
+25.95
+</td>
+</tr>
+</table>
+<hr>
+
+<table class='add_to_cart'>
+<tr>
+<td class='add_to_cart'>
+<label for='product_quantity'>Quantity:</label>
+<input id='product_quantity' name='product[quantity]' size='2' type='text' value='1'>
+<br>
+<span class='allow_backorders'><!-- allow_backorders --><a href="/ordering#backorders">backorders</a> allowed</span>
+</td>
+<td class='td_right'>
+<div>
+<button alt="Add to cart" name="submit" value="add_to_cart" title="Adds Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5 to your cart." data-add-to-cart="true" data-freeze-cart="false" class="btn-medium btn-green">Add to cart</button><br/>
+<button alt="Add to list" name="submit" value="add_to_list" title="Adds Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5 to your list." class="btn-small btn-link">Add to list</button>
+</div>
+</td>
+
+</tr>
+</table>
+</form>
+<div>
+<div class='price-notification-container'>
+<div class='price-notification-display-div' style='display: flex; align-items: center;
+margin-top: 0.3em; margin-bottom: 0.3em;'>
+<span class='label price-notification-label'>
+</span>
+<span class='right-span'>
+<button class='enable-price-notification-button btn-small btn-link' data-logged-in='false' type='button'>
+Get price notification
+</button>
+<a class="fa fa-question-circle" data-lightbox-link="true" data-lightbox-height="21rem" data-lightbox-width="27rem" href="/ordering/price-change-notifications"></a>
+</span>
+</div>
+<div class='price-notification-form-div' style='display: none;'>
+<form action='https://www.pololu.com/wishlist_product/set_price_notification' enctype='multipart/form-data' method='post' style='width: 100%'>
+<input type="hidden" name="wishlist_product[id]" id="wishlist_product_id" autocomplete="off" />
+<input type="hidden" name="product_id" id="product_id" value="0J2850" autocomplete="off" />
+<input type="hidden" name="session_id" value="18fe24d8b00fe4fb75796469abe9aebf" />
+<hr>
+<div class='spaced-row'>
+<label>Notify me</label>
+<button class='disable-price-notification-button btn-small btn-link' type='button'>Cancel</button>
+</div>
+<div class='align-center indent-radio'>
+<input checked class='notify-any-price-change' id='notify-any-price-change' name='wishlist_product[price_notification]' type='radio' value='notify-any-price-change'>
+<label for='notify-any-price-change'>&nbspon any price change</label>
+</div>
+<div class='align-center indent-radio'>
+<input class='notify-any-price-drop' id='notify-any-price-drop' name='wishlist_product[price_notification]' type='radio' value='notify-any-price-drop'>
+<label for='notify-any-price-drop'>&nbspon any price drop</label>
+</div>
+<div class='align-center indent-radio'>
+<input class='notify-at-target-price' id='notify-at-target-price' name='wishlist_product[price_notification]' type='radio' value='notify-at-target-price'>
+<label for='notify-at-target-price'>&nbspat or below $</label>
+<input class='target-price' name='wishlist_product[target_price]' placeholder='price' size='3' type='text' value=''>
+<label for='notify-at-target-price'>&nbspat qty&nbsp</label>
+<input class='quantity' name='wishlist_product[target_quantity]' placeholder='qty' size='2' type='text' value=''>
+</div>
+<div class='spaced-row'>
+<div>
+</div>
+<button class='save-price-notification-button btn-small btn-green' type='submit'>Save</button>
+</div>
+</form>
+</div>
+
+</div>
+</div>
+</div>
+<script type='module'>
+import {PriceNotification} from 'price_notification'
+new PriceNotification();
+import {StockNotification} from 'stock_notification'
+new StockNotification();
+</script>
+
+</span>
+<div id='short_description'>
+<table class="active_controller_comparison">
+	<tr>
+		<th>Output voltage</th>
+		<th>Typical max output current<sup>1</sup></th>
+		<th>Input voltage range<sup>2</sup></th>
+	</tr>
+	<tr>
+		<td>5&nbsp;V</td>
+		<td> 2.5&nbsp;A</td>
+		<td> 6&nbsp;V&nbsp;&ndash;&nbsp;38&nbsp;V</td>
+	</tr>
+</table>
+<p><small>Note 1: At 24&nbsp;V in. Actual achievable maximum continuous output current is a function of input voltage and is limited by thermal dissipation.</small><br>
+<small>Note 2: Minimum input voltage is subject to dropout voltage considerations; see the dropout voltage section of product pages for more information.</small></p>
+
+</div>
+<p>Alternatives available with variations in these parameter(s):
+<a class="select_by_specification_link" data-lightbox-link="true" data-lightbox-height="20rem" data-lightbox-width="50rem" href="/catalog/select-by-specification?parameters=0J130&amp;product=2850&amp;products=2850"><span class='select_by_specification_parameter'>output voltage</span>
+<span class="select_by_specification_main_link">Select variant&#8230;</span>
+</a></p><p class='compare_link'>
+<span class="compare"><a href="/search/compare/274"><img alt="" src="https://a.pololu-files.com/assets/compare-cd658e4a1effbb8bf041401c86b9bef3949f6946b740d13b04703d381ec5594b.png" /></a><a title="Compare all products in D24V25Fx Step-Down Voltage Regulators" href="/search/compare/274">Compare all products in D24V25Fx Step-Down Voltage Regulators</a></span>.
+</p></div>
+
+<a name="tabs"></a><table class="tabs"><tr><td>&nbsp;</td><th class="selected "><span id="name">Description</span></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/2850/specs&#39;);" href="/product/2850/specs"><span id="name">Specs</span> <span id="count">(10)</span></a></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/2850/pictures&#39;);" href="/product/2850/pictures"><span id="name">Pictures</span> <span id="count">(10)</span></a></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/2850/resources&#39;);" href="/product/2850/resources"><span id="name">Resources</span> <span id="count">(3)</span></a></th><td>&nbsp;</td><th class="empty"><span id="name">FAQs</span> <span id="count">(0)</span></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/2850/blog&#39;);" href="/product/2850/blog"><span id="name">On the blog</span> <span id="count">(3)</span></a></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/2850/distributors&#39;);" href="/product/2850/distributors"><span id="name">Distributors</span> <span id="count">(63)</span></a></th><td class="last">&nbsp;</td></tr></table><div class="tab_page"><h2>Overview</h2>
+<table class="picture_with_caption right"><tr><td><a href="https://a.pololu-files.com/picture/0J10003.1200.jpg?0a1aed3568c8f883cb50a5246ada2265" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J10003&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5 (5\u0026nbsp;V) or D24V25F3 (3.3\u0026nbsp;V), top view with dimensions.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10003.98x98.jpg?0a1aed3568c8f883cb50a5246ada2265&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10003.600x480.jpg?0a1aed3568c8f883cb50a5246ada2265&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10003.1200.jpg?0a1aed3568c8f883cb50a5246ada2265&quot;,&quot;longest_side&quot;:1071}]" data-picture-id="0J10003" data-picture-longest_side="1071" src="https://a.pololu-files.com/picture/0J10003.300.jpg?0a1aed3568c8f883cb50a5246ada2265" /></a></td><p></tr></table></p>
+<p>The D24V25Fx family of step-down voltage regulators generates lower output voltages from input voltages as high as 38&nbsp;V.  They are switching regulators (also called switched-mode power supplies (SMPS) or DC-to-DC converters) with typical efficiencies between 85% and 95%, which is much more efficient than linear voltage regulators, especially when the difference between the input and output voltage is large.  The available output current is a function of the input voltage and efficiency (see the <em>Typical efficiency and output current</em> section below), but the output current can typically be as high as 2.5&nbsp;A.</p>
+<p>At light loads, the switching frequency automatically changes to maintain high efficiencies.  These regulators have a typical quiescent (no load) current draw of less than 1&nbsp;mA, and the ENABLE pin can be used to put the boards in a low-power state that reduces the quiescent current to approximately 10&nbsp;µA to 20&nbsp;µA per volt on VIN.</p>
+<p>The modules have built-in reverse-voltage protection, short-circuit protection, a thermal shutdown feature that helps prevent damage from overheating, and a soft-start feature that reduces inrush current.</p>
+<p>Several different fixed output voltages are available:</p>
+<p>Alternatives available with variations in these parameter(s):
+<a class="select_by_specification_link" data-lightbox-link="true" data-lightbox-height="20rem" data-lightbox-width="50rem" href="/catalog/select-by-specification?parameters=0J130&amp;product=2850&amp;products=2850"><span class='select_by_specification_parameter'>output voltage</span>
+<span class="select_by_specification_main_link">Select variant&#8230;</span>
+</a></p>
+<p>The different voltage versions of this regulator all look very similar, so you should consider adding your own distinguishing marks or labels if you will be working simultaneously with multiple versions.  This product page applies to all versions of the D24V25Fx family.</p>
+<p class="note">For newer step-down regulators with a similar input voltage range, output current, and size, consider the <a href="/category/192/d24v22fx-step-down-voltage-regulators">D24V22Fx family of regulators</a>.  Please note that while these D24V22Fx  regulators look very similar to the D24V25Fx family of regulators, they do not have the same pinout and are based on a different internal design, so there are fundamental differences in operation.  The D24V22Fx family also includes a 12&nbsp;V option while the D24V25Fx family does not.</p>
+<p>For higher-power applications, we carry a slightly larger, pin-compatible, 5&nbsp;V version of this regulator that has a <a href="/product/2851">typical maximum output current of 5&nbsp;A</a>.</p>
+<table class="picture_with_caption center"><tr><td style="max-width: 450px"><a href="https://a.pololu-files.com/picture/0J10001.1200.jpg?9ce5d6be636923638558abe5649c7677" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J10001&quot;,&quot;caption&quot;:&quot;\u003cp\u003eSide-by-side comparison of the 2.5\u0026nbsp;A D24V25Fx (left) and 5\u0026nbsp;A D24V50F5 (right) step-down voltage regulators.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10001.98x98.jpg?9ce5d6be636923638558abe5649c7677&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10001.600x480.jpg?9ce5d6be636923638558abe5649c7677&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10001.1200.jpg?9ce5d6be636923638558abe5649c7677&quot;,&quot;longest_side&quot;:1200}]" data-picture-id="0J10001" data-picture-longest_side="1200" src="https://a.pololu-files.com/picture/0J10001.450.jpg?9ce5d6be636923638558abe5649c7677" /></a></td><p></tr><tr><th style="max-width: 450px"><p>Side-by-side comparison of the 2.5&nbsp;A D24V25Fx (left) and 5&nbsp;A D24V50F5 (right) step-down voltage regulators.</p></th></tr></table></p>
+<p>Two even larger, higher-power, 5&nbsp;V versions of this regulator are also available: one with a <a href="/product/2865">typical maximum output current of 6&nbsp;A</a>, and the other with a <a href="/product/2866">typical maximum output current of 9&nbsp;A</a>.  The higher-power versions also have a few additional features, like a &#8220;power good&#8221; signal and the ability to lower their output voltage, and they include optional terminal blocks for easy removable connections.</p>
+<h2>Features</h2>
+<ul>
+	<li>Input voltage:
+	<ul>
+		<li>4.5&nbsp;V to 38&nbsp;V for the version that outputs 3.3&nbsp;V</li>
+		<li>[<i>output&nbsp;voltage&nbsp;+&nbsp;dropout&nbsp;voltage</i>] to 38&nbsp;V for output voltages of 5&nbsp;V and higher (see below for more information on dropout voltage)</li>
+	</ul></li>
+	<li>Fixed 3.3&nbsp;V, 5&nbsp;V, 6&nbsp;V, 7.5&nbsp;V, or 9&nbsp;V output (depending on regulator version) with 4% accuracy</li>
+	<li>Typical maximum continuous output current: 2.5&nbsp;A</li>
+	<li>Integrated reverse-voltage protection, over-current and short-circuit protection, over-temperature shutoff, and soft-start</li>
+	<li>Typical efficiency of 85% to 95%, depending on input voltage and load; the switching frequency automatically changes at light loads to maintain high efficiencies</li>
+	<li>Typical no-load quiescent current under 1&nbsp;mA; can be reduced to 10&nbsp;µA to 20&nbsp;µA per volt on VIN by disabling the board</li>
+	<li>Compact size:  0.7″&nbsp;&times;&nbsp;0.7″&nbsp;&times;&nbsp;0.35″ (17.8&nbsp;mm &times; 17.8&nbsp;mm &times; 9&nbsp;mm)</li>
+	<li>Two 0.086″ mounting holes for #2 or M2 <a href="/category/101/nuts-and-screws">screws</a></li>
+</ul>
+<h2>Using the regulator</h2>
+<h3>Connections</h3>
+<p>This buck regulator has five connection points for four different connections: enable (EN), input voltage (VIN), 2x ground (GND), and output voltage (VOUT).</p>
+<table class="picture_with_caption center"><tr><td><a href="https://a.pololu-files.com/picture/0J10080.1200.jpg?b1480493bed2ee7a3e48980aaf0e485c" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J10080&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5 (5\u0026nbsp;V) or D24V25F3 (3.3\u0026nbsp;V), top view with labeled pinout.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10080.98x98.jpg?b1480493bed2ee7a3e48980aaf0e485c&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10080.600x480.jpg?b1480493bed2ee7a3e48980aaf0e485c&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10080.1200.jpg?b1480493bed2ee7a3e48980aaf0e485c&quot;,&quot;longest_side&quot;:1200}]" data-picture-id="0J10080" data-picture-longest_side="1200" src="https://a.pololu-files.com/picture/0J10080.300.jpg?b1480493bed2ee7a3e48980aaf0e485c" /></a></td><p></tr></table></p>
+<p>The input voltage, <strong>VIN</strong>, powers the regulator.  Voltages between 4.5&nbsp;V and 38&nbsp;V can be applied to VIN, but for versions of the regulator that have an output voltage higher than 4.5&nbsp;V, the effective lower limit of VIN is VOUT plus the regulator&#8217;s dropout voltage, which varies approximately linearly with the load (see below for graphs of dropout voltages as a function of the load).</p>
+<p>The output voltage, <strong>VOUT</strong>, is fixed and depends on the regulator version: the D24V25F3 version outputs 3.3&nbsp;V, the D24V25F5 version outputs 5&nbsp;V, the D24V25F6 version outputs 6&nbsp;V, the D24V25F7 version outputs 7.5&nbsp;V, and the D24V5F9 version outputs 9&nbsp;V.</p>
+<p>The regulator is enabled by default: a 100&nbsp;k&Omega; pull-up resistor on the board connects the <strong>ENABLE</strong> pin to reverse-protected VIN.  The ENABLE pin can be driven low (under 0.6&nbsp;V) to put the board into a low-power state.  The quiescent current draw in this sleep mode is dominated by the current in the pull-up resistor from ENABLE to VIN and by the reverse-voltage protection circuit, which will draw between 10&nbsp;&micro;A and 20&nbsp;&micro;A per volt on VIN when ENABLE is held low.  If you do not need this feature, you should leave the ENABLE pin disconnected.</p>
+<table class="picture_with_caption center"><tr><td style="max-width: 301px"><a href="https://a.pololu-files.com/picture/0J10002.1200.jpg?3998abc2e3c95a083f91160c19a3dd8c" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J10002&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5\u0026nbsp;A Step-Down Voltage Regulator D24V25F5 (5\u0026nbsp;V) or D24V25F3 (3.3\u0026nbsp;V) with included hardware.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J10002.98x98.jpg?3998abc2e3c95a083f91160c19a3dd8c&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J10002.600x480.jpg?3998abc2e3c95a083f91160c19a3dd8c&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J10002.1200.jpg?3998abc2e3c95a083f91160c19a3dd8c&quot;,&quot;longest_side&quot;:1200}]" data-picture-id="0J10002" data-picture-longest_side="1200" src="https://a.pololu-files.com/picture/0J10002.301.jpg?3998abc2e3c95a083f91160c19a3dd8c" /></a></td><p></tr><tr><th style="max-width: 301px"><p>Pololu 2.5&nbsp;A Step-Down Voltage Regulator D24V25F5 (5&nbsp;V) or D24V25F3 (3.3&nbsp;V) with included hardware.</p></th></tr></table></p>
+<p>The five connection points are labeled on the top of the PCB and are arranged with a 0.1″ spacing for compatibility with solderless <a href="/category/28/solderless-breadboards">breadboards</a>, <a href="/category/19/connectors">connectors</a>, and other prototyping arrangements that use a 0.1″ grid.  Either the included 5×1 <a href="/product/965">straight male header strip</a> or the 5×1 <a href="/product/967">right angle male header strip</a> can be soldered into these holes.  For the most compact installation, you can solder wires directly to the board.</p>
+<table class="picture_with_caption center"><tr><td style="max-width: 450px"><img alt="" class="" data-gallery-pictures="[{&quot;id&quot;:&quot;0J5778&quot;,&quot;caption&quot;:&quot;\u003cp\u003ePololu 2.5A Step-Down Voltage Regulator D24V25Fx, side view.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J5778.98x98.jpg?5e28bd83a833c11a0386edc965d4f15b&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J5778.600x480.jpg?5e28bd83a833c11a0386edc965d4f15b&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J5778.1200.jpg?5e28bd83a833c11a0386edc965d4f15b&quot;,&quot;longest_side&quot;:1200}]" data-picture-id="0J5778" data-picture-longest_side="1200" src="https://a.pololu-files.com/picture/0J5778.450.jpg?5e28bd83a833c11a0386edc965d4f15b" /></td><p></tr><tr><th style="max-width: 450px"><p>Pololu 2.5A Step-Down Voltage Regulator D24V25Fx, side view.</p></th></tr></table></p>
+<p>The board has two 0.086″ mounting holes intended for #2 or M2 <a href="/category/101/nuts-and-screws">screws</a>.  The mounting holes are at opposite corners of the board and are separated by 0.53″ both horizontally and vertically.</p>
+<h3>Typical efficiency and output current</h3>
+<p>The efficiency of a voltage regulator, defined as (Power&nbsp;out)/(Power&nbsp;in), is an important measure of its performance, especially when battery life or heat are concerns.  This family of switching regulators typically has an efficiency of 85% to 95%, though the actual efficiency in a given system depends on input voltage, output voltage, and output current.  See the efficiency graph near the bottom of this page for more information.</p>
+<p>The maximum achievable output current is typically around 2.5&nbsp;A, but this depends on many factors, including the ambient temperature, air flow, heat sinking, and the input and output voltage.</p>
+<h3>Typical dropout voltage</h3>
+<p>The dropout voltage of a step-down regulator is the minimum amount by which the input voltage must exceed the regulator&#8217;s target output voltage in order to ensure the target output can be achieved.  For example, if a 5&nbsp;V regulator has a 1&nbsp;V dropout voltage, the input must be at least 6&nbsp;V to ensure the output is the full 5&nbsp;V.  Generally speaking, the dropout voltage increases as the output current increases.  See the &#8220;Details&#8221; section below for more information on the dropout voltage for this specific regulator version.</p>
+<h3>Switching frequency and behavior under light loads</h3>
+<p>The regulator generally operates at a switching frequency of around 600&nbsp;kHz, but the frequency drops when encountering a light load to improve efficiency.  This could make it harder to filter out noise on the output caused by switching.</p>
+<h2>
+Details for item #2850
+</h2>
+<p>The graphs below show the typical efficiency and dropout voltage of the 5&nbsp;V D24V25F5 regulator as a function of the output current:</p>
+<div class="left">
+<table class="picture_with_caption center"><tr><td><a href="https://a.pololu-files.com/picture/0J5792.1200.png?092e0c03b2ac8318ac8ec16016e6b3d6" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J5792&quot;,&quot;caption&quot;:&quot;\u003cp\u003eTypical efficiency of Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J5792.98x98.jpg?092e0c03b2ac8318ac8ec16016e6b3d6&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J5792.600x480.jpg?092e0c03b2ac8318ac8ec16016e6b3d6&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J5792.1200.png?092e0c03b2ac8318ac8ec16016e6b3d6&quot;,&quot;longest_side&quot;:600}]" data-picture-id="0J5792" data-picture-longest_side="600" src="https://a.pololu-files.com/picture/0J5792.450.jpg?092e0c03b2ac8318ac8ec16016e6b3d6" /></a></td><p></tr></table></p>
+</div>
+<div class="left">
+<table class="picture_with_caption center"><tr><td><a href="https://a.pololu-files.com/picture/0J5793.1200.png?b224db8bddf9cf7718d0e14447a417c6" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J5793&quot;,&quot;caption&quot;:&quot;\u003cp\u003eTypical dropout voltage of Pololu 5V, 2.5A Step-Down Voltage Regulator D24V25F5.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J5793.98x98.jpg?b224db8bddf9cf7718d0e14447a417c6&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J5793.600x480.jpg?b224db8bddf9cf7718d0e14447a417c6&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J5793.1200.png?b224db8bddf9cf7718d0e14447a417c6&quot;,&quot;longest_side&quot;:600}]" data-picture-id="0J5793" data-picture-longest_side="600" src="https://a.pololu-files.com/picture/0J5793.450.jpg?b224db8bddf9cf7718d0e14447a417c6" /></a></td><p></tr></table></p>
+</div>
+<p class="clear note_warning">During normal operation, this product can get hot enough to burn you. Take care when handling this product or other components connected to it.<br/><br/>The over-current limit of the regulator operates on a combination of current and temperature: the current threshold decreases as the regulator temperature goes up.  However, there might be an operating point at approximately 6.5V in and 4A out where the current is just under the limit and the regulator might not shut off before damage occurs.  If you are using this regulator in an application where the input voltage is near the lower limit and the load could exceed 3.5A for sustained periods (more than five seconds), consider using additional protective components such as fuses or circuit breakers.</p>
+
+
+</div>
+
+
+<div id="small_related_items"><div><h2>Related products</h2>
+<div>
+<table class='linkable_item_list'>
+<tr>
+<td class='img'>
+<a href="/product/2849"><img alt="" src="https://a.pololu-files.com/picture/0J10005.50x40.jpg?abf111a866b2fb825705e28692fbc754" /></a>
+</td>
+<td><a href="/product/2849">Pololu 3.3V, 2.5A Step-Down Voltage Regulator D24V25F3</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2852"><img alt="" src="https://a.pololu-files.com/picture/0J6088.50x40.jpg?569da6ee979ddfccb7cd9f6ad2d6c827" /></a>
+</td>
+<td><a href="/product/2852">Pololu 6V, 2.5A Step-Down Voltage Regulator D24V25F6</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2853"><img alt="" src="https://a.pololu-files.com/picture/0J6090.50x40.jpg?bd5df32abb621cbb8ada8d90ba45d325" /></a>
+</td>
+<td><a href="/product/2853">Pololu 7.5V, 2.5A Step-Down Voltage Regulator D24V25F7</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2854"><img alt="" src="https://a.pololu-files.com/picture/0J6091.50x40.jpg?e1c50c26f21ab8f9e0c9f719de5b2591" /></a>
+</td>
+<td><a href="/product/2854">Pololu 9V, 2.5A Step-Down Voltage Regulator D24V25F9</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2855"><img alt="" src="https://a.pololu-files.com/picture/0J6799.50x40.jpg?4fb61017b59a38f9ebd59ae8a9cb973b" /></a>
+</td>
+<td><a href="/product/2855">Pololu 12V, 2.2A Step-Down Voltage Regulator D24V22F12</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2851"><img alt="" src="https://a.pololu-files.com/picture/0J5851.50x40.jpg?d7ecfd2d1dd922f537ce44c02e13305b" /></a>
+</td>
+<td><a href="/product/2851">Pololu 5V, 5A Step-Down Voltage Regulator D24V50F5</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2866"><img alt="" src="https://a.pololu-files.com/picture/0J5585.50x40.jpg?644d05c330b2f470c7c637a35d6dd0be" /></a>
+</td>
+<td><a href="/product/2866">Pololu 5V, 9A Step-Down Voltage Regulator D24V90F5</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2574"><img alt="" src="https://a.pololu-files.com/picture/0J5030.50x40.jpg?765b64e665fb6878acfcb9f6c0c35344" /></a>
+</td>
+<td><a href="/product/2574">Pololu 5V Step-Up/Step-Down Voltage Regulator S18V20F5</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2565"><img alt="" src="https://a.pololu-files.com/picture/0J4880.50x40.jpg?54151f07f9d88dd19d151a75ec9041a4" /></a>
+</td>
+<td><a href="/product/2565">Pololu 5V Step-Up Voltage Regulator U3V50F5</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/1406"><img alt="" src="https://a.pololu-files.com/picture/0J2204.50x40.jpg?b3ba248216e714c82039603a96d16ed5" /></a>
+</td>
+<td><a href="/product/1406">Rocker Switch: 3-Pin, SPDT, 10A</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2809"><img alt="" src="https://a.pololu-files.com/picture/0J6790.50x40.jpg?7e4b267e642a5afbf9f2803d2b9c360b" /></a>
+</td>
+<td><a href="/product/2809">Mini Pushbutton Power Switch with Reverse Voltage Protection, SV</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2808"><img alt="" src="https://a.pololu-files.com/picture/0J6789.50x40.jpg?a4cf523daa68a0fc751c6ff85fb0ffc6" /></a>
+</td>
+<td><a href="/product/2808">Mini Pushbutton Power Switch with Reverse Voltage Protection, LV</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2596"><img alt="" src="https://a.pololu-files.com/picture/0J5492.50x40.jpg?a67eb2612201bcb0753fdec17b0de2ea" /></a>
+</td>
+<td><a href="/product/2596">TPS2113A Power Multiplexer Carrier with USB Micro-B Connector</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/965"><img alt="" src="https://a.pololu-files.com/picture/0J6370.50x40.jpg?a0299347159567689cbc426a68c01988" /></a>
+</td>
+<td><a href="/product/965">0.100&quot; (2.54 mm) Breakaway Male Header: 1×40-Pin, Straight, Black</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/1903"><img alt="" src="https://a.pololu-files.com/picture/0J1599.50x40.jpg?5b0b0d01babdfd5db42cc37c1714d097" /></a>
+</td>
+<td><a href="/product/1903">0.1&quot; (2.54mm) Crimp Connector Housing: 1x4-Pin 10-Pack</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/353"><img alt="" src="https://a.pololu-files.com/picture/0J143.50x40.jpg?359ca28d910bfd1565ebbf0688446a2b" /></a>
+</td>
+<td><a href="/product/353">1660-Point Breadboard</a></td>
+</tr>
+</table>
+</div>
+</div><div><h2>Related categories</h2>
+<div>
+<table class='linkable_item_list'>
+<tr>
+<td class='img'>
+<a href="/category/274/d24v25fx-step-down-voltage-regulators"><img alt="" src="https://a.pololu-files.com/picture/0J10005.50x40.jpg?abf111a866b2fb825705e28692fbc754" /></a>
+</td>
+<td><a href="/category/274/d24v25fx-step-down-voltage-regulators">D24V25Fx Step-Down Voltage Regulators</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/84/voltage-regulators-and-power-supplies"><img alt="" src="https://a.pololu-files.com/picture/0J4325.50x40.jpg?95726249a62ea92434bb58422cea7716" /></a>
+</td>
+<td><a href="/category/84/voltage-regulators-and-power-supplies">Voltage Regulators and Power Supplies</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/55/battery-holders"><img alt="" src="https://a.pololu-files.com/picture/0J1040.50x40.jpg?5e38db440c535ab82074b6a75e9cd342" /></a>
+</td>
+<td><a href="/category/55/battery-holders">Battery Holders</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/54/batteries"><img alt="" src="https://a.pololu-files.com/picture/0J3231.50x40.jpg?8722944d6f6a762d7d2e32c4a550577a" /></a>
+</td>
+<td><a href="/category/54/batteries">Batteries</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/65/premium-jumper-wires"><img alt="" src="https://a.pololu-files.com/picture/0J5697.50x40.jpg?a573bd77129775845a88bc5eff90addf" /></a>
+</td>
+<td><a href="/category/65/premium-jumper-wires">Premium Jumper Wires</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/71/wires-with-pre-crimped-terminals"><img alt="" src="https://a.pololu-files.com/picture/0J11614.50x40.jpg?0c44e46f7c16b54a162ac2f0a59b3c6f" /></a>
+</td>
+<td><a href="/category/71/wires-with-pre-crimped-terminals">Wires with Pre-Crimped Terminals</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/28/solderless-breadboards"><img alt="" src="https://a.pololu-files.com/picture/0J10450.50x40.jpg?5982ae89594735acb521388debe5512f" /></a>
+</td>
+<td><a href="/category/28/solderless-breadboards">Solderless Breadboards</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/14/electronics-prototyping"><img alt="" src="https://a.pololu-files.com/picture/0J143.50x40.jpg?359ca28d910bfd1565ebbf0688446a2b" /></a>
+</td>
+<td><a href="/category/14/electronics-prototyping">Electronics Prototyping</a></td>
+</tr>
+</table>
+</div>
+</div></div>
+<script>
+product_ui.update();
+</script>
+
+
+<!-- CONTENTS_END -->
+<div id='footer'>
+<p class='share'>
+<span class="image_text_link"><a href="/product/2850?print=1"><img alt="" src="https://a.pololu-files.com/assets/printer-448cebb2a5016700db2565421ada6e98f90fabe5885d8cd3cca1a3854748e146.png" /></a><a href="/product/2850?print=1">Print</a></span>
+<span class="image_text_link"><a href="/cdn-cgi/l/email-protection#5b6439343f2266332f2f2b287e681a7e691d7e691d2c2c2c752b343734372e753834367e691d2b29343f2e382f7e691d69636e6b7d3a362b60282e39313e382f"><img alt="" src="https://a.pololu-files.com/assets/email-f2957b324fa09a7d81ed64679a6b9454647ad40514cd7b1ce501aefd946f5593.png" /></a><a href="/cdn-cgi/l/email-protection#17287578736e2a7f636367643224563225513225516060603967787b787b623974787a32255167657873627463322551252f222731767a672c6462757d727463">Email a friend</a></span>
+<span class="image_text_link"><a href="/feeds"><img alt="" src="https://a.pololu-files.com/assets/feed-icon-12x12-ad0e7f1965647f9414a76a1f32fb46dc73c1b2d295201b0abb56f2b2cf88bfb2.png" /></a><a href="/feeds">Feeds</a></span>
+</p>
+<p class='links'>
+<a href="/">Home</a>
+|
+<a href="https://forum.pololu.com/">Forum</a>
+|
+<a href="/blog">Blog</a>
+|
+<a href="/support">Support</a>
+|
+<a href="/ordering">Ordering Information</a>
+|
+<a href="/list">Lists</a>
+|
+<a href="/distributors">Distributors</a>
+|
+<a href="/catalog/bigorderform">BIG Order Form</a>
+|
+<a href="/about">About</a>
+|
+<a href="/contact">Contact</a>
+</p>
+<p id='copyright'>&copy; 2001<a rel="nofollow" style="text-decoration: none; color: inherit;" href="/pot/0?from=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F2850">–</a>2026 Pololu Corporation</p>
+</div>
+</div>
+</div>
+<div id='right_col'>
+<div class='menu' data-my-quotes='1'></div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>quote.display_list()</script>
+<div class='menu' data-mini-cart='1'></div>
+<script>cart.display_mini_cart_content()</script>
+<div><h2>Related Products</h2>
+<div>
+<table class='linkable_item_list'>
+<tr>
+<td class='img'>
+<a href="/product/2849"><img alt="" src="https://a.pololu-files.com/picture/0J10005.50x40.jpg?abf111a866b2fb825705e28692fbc754" /></a>
+</td>
+<td><a href="/product/2849">Pololu 3.3V, 2.5A Step-Down Voltage Regulator D24V25F3</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2852"><img alt="" src="https://a.pololu-files.com/picture/0J6088.50x40.jpg?569da6ee979ddfccb7cd9f6ad2d6c827" /></a>
+</td>
+<td><a href="/product/2852">Pololu 6V, 2.5A Step-Down Voltage Regulator D24V25F6</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2853"><img alt="" src="https://a.pololu-files.com/picture/0J6090.50x40.jpg?bd5df32abb621cbb8ada8d90ba45d325" /></a>
+</td>
+<td><a href="/product/2853">Pololu 7.5V, 2.5A Step-Down Voltage Regulator D24V25F7</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2854"><img alt="" src="https://a.pololu-files.com/picture/0J6091.50x40.jpg?e1c50c26f21ab8f9e0c9f719de5b2591" /></a>
+</td>
+<td><a href="/product/2854">Pololu 9V, 2.5A Step-Down Voltage Regulator D24V25F9</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2855"><img alt="" src="https://a.pololu-files.com/picture/0J6799.50x40.jpg?4fb61017b59a38f9ebd59ae8a9cb973b" /></a>
+</td>
+<td><a href="/product/2855">Pololu 12V, 2.2A Step-Down Voltage Regulator D24V22F12</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2851"><img alt="" src="https://a.pololu-files.com/picture/0J5851.50x40.jpg?d7ecfd2d1dd922f537ce44c02e13305b" /></a>
+</td>
+<td><a href="/product/2851">Pololu 5V, 5A Step-Down Voltage Regulator D24V50F5</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2866"><img alt="" src="https://a.pololu-files.com/picture/0J5585.50x40.jpg?644d05c330b2f470c7c637a35d6dd0be" /></a>
+</td>
+<td><a href="/product/2866">Pololu 5V, 9A Step-Down Voltage Regulator D24V90F5</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2574"><img alt="" src="https://a.pololu-files.com/picture/0J5030.50x40.jpg?765b64e665fb6878acfcb9f6c0c35344" /></a>
+</td>
+<td><a href="/product/2574">Pololu 5V Step-Up/Step-Down Voltage Regulator S18V20F5</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2565"><img alt="" src="https://a.pololu-files.com/picture/0J4880.50x40.jpg?54151f07f9d88dd19d151a75ec9041a4" /></a>
+</td>
+<td><a href="/product/2565">Pololu 5V Step-Up Voltage Regulator U3V50F5</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/1406"><img alt="" src="https://a.pololu-files.com/picture/0J2204.50x40.jpg?b3ba248216e714c82039603a96d16ed5" /></a>
+</td>
+<td><a href="/product/1406">Rocker Switch: 3-Pin, SPDT, 10A</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2809"><img alt="" src="https://a.pololu-files.com/picture/0J6790.50x40.jpg?7e4b267e642a5afbf9f2803d2b9c360b" /></a>
+</td>
+<td><a href="/product/2809">Mini Pushbutton Power Switch with Reverse Voltage Protection, SV</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2808"><img alt="" src="https://a.pololu-files.com/picture/0J6789.50x40.jpg?a4cf523daa68a0fc751c6ff85fb0ffc6" /></a>
+</td>
+<td><a href="/product/2808">Mini Pushbutton Power Switch with Reverse Voltage Protection, LV</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2596"><img alt="" src="https://a.pololu-files.com/picture/0J5492.50x40.jpg?a67eb2612201bcb0753fdec17b0de2ea" /></a>
+</td>
+<td><a href="/product/2596">TPS2113A Power Multiplexer Carrier with USB Micro-B Connector</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/965"><img alt="" src="https://a.pololu-files.com/picture/0J6370.50x40.jpg?a0299347159567689cbc426a68c01988" /></a>
+</td>
+<td><a href="/product/965">0.100&quot; (2.54 mm) Breakaway Male Header: 1×40-Pin, Straight, Black</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/1903"><img alt="" src="https://a.pololu-files.com/picture/0J1599.50x40.jpg?5b0b0d01babdfd5db42cc37c1714d097" /></a>
+</td>
+<td><a href="/product/1903">0.1&quot; (2.54mm) Crimp Connector Housing: 1x4-Pin 10-Pack</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/353"><img alt="" src="https://a.pololu-files.com/picture/0J143.50x40.jpg?359ca28d910bfd1565ebbf0688446a2b" /></a>
+</td>
+<td><a href="/product/353">1660-Point Breadboard</a></td>
+</tr>
+</table>
+</div>
+</div><div><h2>Related Categories</h2>
+<div>
+<table class='linkable_item_list'>
+<tr>
+<td class='img'>
+<a href="/category/274/d24v25fx-step-down-voltage-regulators"><img alt="" src="https://a.pololu-files.com/picture/0J10005.50x40.jpg?abf111a866b2fb825705e28692fbc754" /></a>
+</td>
+<td><a href="/category/274/d24v25fx-step-down-voltage-regulators">D24V25Fx Step-Down Voltage Regulators</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/84/voltage-regulators-and-power-supplies"><img alt="" src="https://a.pololu-files.com/picture/0J4325.50x40.jpg?95726249a62ea92434bb58422cea7716" /></a>
+</td>
+<td><a href="/category/84/voltage-regulators-and-power-supplies">Voltage Regulators and Power Supplies</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/55/battery-holders"><img alt="" src="https://a.pololu-files.com/picture/0J1040.50x40.jpg?5e38db440c535ab82074b6a75e9cd342" /></a>
+</td>
+<td><a href="/category/55/battery-holders">Battery Holders</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/54/batteries"><img alt="" src="https://a.pololu-files.com/picture/0J3231.50x40.jpg?8722944d6f6a762d7d2e32c4a550577a" /></a>
+</td>
+<td><a href="/category/54/batteries">Batteries</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/65/premium-jumper-wires"><img alt="" src="https://a.pololu-files.com/picture/0J5697.50x40.jpg?a573bd77129775845a88bc5eff90addf" /></a>
+</td>
+<td><a href="/category/65/premium-jumper-wires">Premium Jumper Wires</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/71/wires-with-pre-crimped-terminals"><img alt="" src="https://a.pololu-files.com/picture/0J11614.50x40.jpg?0c44e46f7c16b54a162ac2f0a59b3c6f" /></a>
+</td>
+<td><a href="/category/71/wires-with-pre-crimped-terminals">Wires with Pre-Crimped Terminals</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/28/solderless-breadboards"><img alt="" src="https://a.pololu-files.com/picture/0J10450.50x40.jpg?5982ae89594735acb521388debe5512f" /></a>
+</td>
+<td><a href="/category/28/solderless-breadboards">Solderless Breadboards</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/14/electronics-prototyping"><img alt="" src="https://a.pololu-files.com/picture/0J143.50x40.jpg?359ca28d910bfd1565ebbf0688446a2b" /></a>
+</td>
+<td><a href="/category/14/electronics-prototyping">Electronics Prototyping</a></td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+
+<div id='lightbox_holder'>
+<div id='lightbox_gray_screen'></div>
+<div id='lightbox'>
+<div id='lightbox_gallery'></div>
+<div id='lightbox_content'></div>
+<div id='lightbox_right'><i class="fa fa-chevron-right" aria-hidden="true"></i></div>
+<div id='lightbox_left'><i class="fa fa-chevron-left" aria-hidden="true"></i></div>
+<div id='lightbox_close'>
+<a href='#' title='Close'><i class="fa fa-times" aria-hidden="true"></i></a>
+</div>
+<div id='lightbox_full'>
+<a href='#' title='View image'><i class="fa fa-expand" aria-hidden="true"></i></a>
+</div>
+</div>
+</div>
+
+<div id='header_small_top'>
+<!-- / this has to go first since it takes up 100% of the width and would block clicking on other parts -->
+<div id='header_center_right'>
+<span data-login-ui='login'>
+<a href="/account/login?account%5Burl%5D=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F2850">Log In</a>
+</span>
+<span data-login-ui='my_account'>
+<a title="My account" data-login-ui="my_account_link" href="/account"></a>
+</span>
+
+</div>
+<div id='header_small_left'>
+<a href="/"><img width="118" height="30" alt="Pololu Robotics &amp; Electronics" class="logo_pololu_only" src="https://a.pololu-files.com/assets/header_pololu_only-fff6349c8769e6b2e59624d6dceacac4422156c5ac8b8b23532f0e93678bb981.png" /></a>
+</div>
+<div id='header_small_right'>
+<a href="/cart"><img width="30" height="30" alt="Shopping cart" src="https://a.pololu-files.com/assets/cart-bf4bf66669c9b9288e6e972718067855ecdcdfc80622cfea29ac04b29478f873.png" /></a>
+</div>
+</div>
+<div id='header_small_bottom'>
+<div id='header_small_right'>
+(702) 262-6648<br/>
+<a href="/ordering">Same-day shipping, worldwide</a>
+</div>
+<div id='header_small_left'>
+<a id="menu_button" onclick="return false;" href="/catalog/menu"><img width="30" height="30" alt="Menu" src="https://a.pololu-files.com/assets/menu-2023bba099d8fd2a25d8e1803c5bdf0aa0a024d9d585000ff9aec2c8a436b29a.png" /></a>
+</div>
+</div>
+<div id='header_small_menu'>
+<div class='header_small_menu_columns'>
+<a href="/catalog/menu">Shop</a>
+<a href="/blog">Blog</a>
+<a href="https://forum.pololu.com/">Forum</a>
+<a href="/support">Support</a>
+</div>
+<!-- / specify local variable id to set an id for the form, mainly for use with testing -->
+<form action='/search' id='header_small_search'>
+<div class='search'><input autocomplete='off' class='search_input mini_search_input' data-autocomplete-search='true' id='header_small_search_input' name='query' placeholder='Search' type='text'><input alt='' class='search_button' src='https://a.pololu-files.com/assets/magglass-d28c6b7b9d1f35858a702b71e13b678bfdee962d795c7ad2426ed9b19ccac5e8.png' type='image' value='go'>
+</div>
+</form>
+
+<a title="My account" href="/account">My account</a>
+<a data-feedback="true" href="/feedback/new?account%5Burl%5D=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F2850">Comments or questions?</a>
+<a href="/about">About Pololu</a>
+<a href="/contact">Contact</a>
+<a href="/ordering">Ordering information</a>
+<a href="/distributors">Distributors</a>
+</div>
+<div id='gray_screen'></div>
+<script>
+menuInit();
+</script>
+
+<div id='header_holder'>
+<table id='header'>
+<tr id='header_top'>
+<td id='header_logo' rowspan='2'>
+<a href="/"><img width="219" height="69" alt="Pololu Robotics and Electronics" class="logo" style="max-width: 230px;" src="https://a.pololu-files.com/assets/header_pololu_no_padding-e37eb899d2ec2ded9153a53ad9e0e6e12861f762e2c3bafb4ca40e79a85d149e.png" /></a>
+</td>
+<td colspan='16' id='header_address'>
+<div id='header_account_links'>
+<span data-login-ui='login'>
+<a href="/account/login?account%5Burl%5D=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F2850">Log In</a>
+</span>
+<span data-login-ui='my_account'>
+<a title="My account" data-login-ui="my_account_link" href="/account"></a>
+|
+<a href="/account">My Account</a>
+|
+</span>
+<div data-login-ui='logout'>
+<form data-login-ui="logout" action="https://www.pololu.com/account/logout" accept-charset="UTF-8" method="post"><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="session_id" value="**SESSION_ID_STUB**" /><button class="btn-link" name="log-out-button">Log Out</button></form>
+</div>
+
+|
+<a href="/cart">Shopping Cart <img width="16" height="16" alt="" src="https://a.pololu-files.com/assets/cart-bf4bf66669c9b9288e6e972718067855ecdcdfc80622cfea29ac04b29478f873.png" /></a>
+<script>dynamic_user_login.init()</script>
+</div>
+<p class='phone_number'>
+US toll free: 1-877-7-POLOLU ~
+(702) 262-6648<br/>
+<a href="/ordering">Same-day shipping, worldwide</a>
+</p>
+</td>
+</tr>
+<tr id='header_links'>
+<th class='selected'>
+<a href="/">Catalog</a>
+</th>
+<td>&nbsp;</td>
+<th>
+<a href="https://forum.pololu.com/">Forum</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/blog">Blog</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/support">Support</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/ordering">Ordering</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/distributors">Distributors</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/about">About</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/contact">Contact</a>
+</th>
+<td class='last'></td>
+</tr>
+</table>
+</div>
+<div id='left_col'>
+<div class='menu' id='menu_search'>
+<div>
+<!-- / specify local variable id to set an id for the form, mainly for use with testing -->
+<form action='/search' id='sidebar_search'>
+<div class='search'><input autocomplete='off' class='search_input mini_search_input' data-autocomplete-search='true' id='sidebar_search_input' name='query' placeholder='Search' type='text'><input alt='' class='search_button' src='https://a.pololu-files.com/assets/magglass-d28c6b7b9d1f35858a702b71e13b678bfdee962d795c7ad2426ed9b19ccac5e8.png' type='image' value='go'>
+</div>
+</form>
+
+</div>
+</div>
+<div class='menu'>
+<h2><a data-feedback="true" href="">Feedback</a></h2>
+<div>
+<a class="menu_visible_link" data-feedback="true" href="">Comments or questions?</a>
+</div>
+</div>
+<div class='menu'>
+<h2><a href="/category/31/services">Services</a></h2>
+<div>
+<ul>
+<li>
+<a href="/product/749">Custom Laser Cutting</a>
+</li>
+<li>
+<a href="/product/446">SMT Stencils</a>
+</li>
+</ul>
+</div>
+</div>
+<div class='menu'>
+<h2><a href="/">Products</a></h2>
+<div>
+<!-- sidebar_categories --><h3><a href="/category/42/new-products">New Products</a></h3>
+<h3><span class="specials_category"><a href="/specials">Specials!</a></span></h3>
+<hr />
+<h3><a href="/category/2/robot-kits">Robots</a></h3>
+<ul>
+	<li><a href="/category/76/3pi-robots-and-accessories">3pi</a></li>
+	<li><a href="/category/210/balboa-robot-and-accessories">Balboa</a></li>
+	<li><a href="/category/327/collaborative-robots">Cobot</a></li>
+	<li><a href="/category/202/romi-chassis-and-accessories">Romi</a></li>
+	<li><a href="/category/129/zumo-robots-and-accessories">Zumo</a></li>
+	<li><a href="/category/3/robot-kits-with-soldering">Kits, Soldering</a></li>
+	<li><a href="/category/4/robot-kits-without-soldering">Kits, No Soldering</a></li>
+</ul>
+<h3><a href="/category/6/electronics">Electronics</a></h3>
+<ul>
+	<li><a href="/category/125/arduino-compatible">Arduino</a></li>
+	<li><a href="/category/39/cables-and-wire">Cables and Wires</a></li>
+	<li><a href="/category/13/computer-interface">Computer Interface</a></li>
+	<li><a href="/category/19/connectors">Connectors</a></li>
+	<li><a href="/category/64/development-boards-programmable-controllers">Development Boards</a></li>
+	<li><a href="/category/334/isolation">Isolation</a></li>
+	<li><a href="/category/20/leds">LEDs</a></li>
+	<li><a href="/category/9/motion-control-modules">Motor Control</a></li>
+	<li><a href="/category/321/power">Power</a></li>
+	<li><a href="/category/14/electronics-prototyping">Prototyping</a></li>
+	<li><a href="/category/150/raspberry-pi">Raspberry Pi</a></li>
+	<li><a href="/category/135/relay-modules">Relays</a></li>
+	<li><a href="/category/7/sensors">Sensors</a></li>
+	<li><a href="/category/102/maestro-usb-servo-controllers">Servo Control</a></li>
+	<li><a href="/category/136/voltage-regulators">Voltage Regulators</a></li>
+</ul>
+<h3><a href="/category/21/mechanical-components">Mechanical</a></h3>
+<ul>
+	<li><a href="/category/231/ball-casters">Ball Casters</a></li>
+	<li><a href="/category/230/brackets">Brackets</a></li>
+	<li><a href="/category/26/chassis">Chassis</a></li>
+	<li><a href="/category/25/hardware">Hardware</a></li>
+	<li><a href="/category/127/linear-actuators">Linear Actuators</a></li>
+	<li><a href="/category/22/motors-and-gearboxes">Motors</a></li>
+	<li><a href="/category/179/motor-shaft-adapters">Motor Shaft Adapters</a></li>
+	<li><a href="/category/205/servos">Servos</a></li>
+	<li><a href="/category/87/stepper-motors">Stepper Motors</a></li>
+	<li><a href="/category/61/tamiya-products">Tamiya Products</a></li>
+	<li><a href="/category/5/tools">Tools</a></li>
+	<li><a href="/category/232/tracks">Tracks</a></li>
+	<li><a href="/category/234/wheels">Wheels</a></li>
+</ul>
+<h3><a href="/category/109/shirts">Shirts</a></h3>
+<ul>
+	<li><a href="/category/237/pololu-balboa-t-shirts">Balboa T-Shirts</a></li>
+	<li><a href="/category/194/pololu-zumo-t-shirts">Zumo T-Shirts</a></li>
+	<li><a href="/category/193/pololu-circuit-logo-t-shirts">Logo T-Shirts</a></li>
+</ul>
+</div>
+</div>
+
+<div class='menu'>
+<h2>Community</h2>
+<div>
+<ul>
+<li>
+<a data-lightbox-link="true" data-lightbox-height="34rem" data-lightbox-width="36rem" href="/account/communication-preferences">Mailing list</a>
+</li>
+<li>
+<a href="/blog">Pololu Blog</a>
+</li>
+<li>
+<a href="/blog/engage-your-brain">Engage Your Brain</a>
+</li>
+<li>
+<a href="/blog/community-projects">Community Projects</a>
+</li>
+<li>
+<span class="image_text_link"><a href="/feeds"><img alt="" src="https://a.pololu-files.com/assets/feed-icon-12x12-ad0e7f1965647f9414a76a1f32fb46dc73c1b2d295201b0abb56f2b2cf88bfb2.png" /></a><a href="/feeds">Feeds</a></span>
+</li>
+<li>
+<span class="image_text_link"><a href="/cdn-cgi/l/email-protection#c9f6aba6adb0f4a1bdbdb9baecfa88ecfb8fecfb8fbebebee7b9a6a5a6a5bce7aaa6a4ecfb8fb9bba6adbcaabdecfb8ffbf1fcf9efa8a4b9f2babcaba3acaabd"><img alt="" src="https://a.pololu-files.com/assets/email-f2957b324fa09a7d81ed64679a6b9454647ad40514cd7b1ce501aefd946f5593.png" /></a><a href="/cdn-cgi/l/email-protection#a996cbc6cdd094c1ddddd9da8c9ae88c9bef8c9befdedede87d9c6c5c6c5dc87cac6c48c9befd9dbc6cddccadd8c9bef9b919c998fc8c4d992dadccbc3cccadd">Email a friend</a></span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div id='mathjax'></div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

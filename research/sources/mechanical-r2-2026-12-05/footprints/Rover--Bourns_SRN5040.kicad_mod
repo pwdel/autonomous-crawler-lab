@@ -1,0 +1,7 @@
+(footprint "Bourns_SRN5040" (version 20240108) (generator "rover_interconnect") (layer "F.Cu")
+(descr "Bourns SRN5040 series recommended layout: 4mm long lands, 1.5mm wide and spaced 1.5mm") (attr smd)
+(fp_rect (start -2.5 -2.5) (end 2.5 2.5) (stroke (width 0.10) (type default)) (fill none) (layer "F.Fab"))
+(fp_rect (start -2.9 -2.9) (end 2.9 2.9) (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd"))
+(pad "1" smd rect (at -1.5000 0.0000) (size 1.5000 4.0000) (layers "F.Cu" "F.Paste" "F.Mask"))
+(pad "2" smd rect (at 1.5000 0.0000) (size 1.5000 4.0000) (layers "F.Cu" "F.Paste" "F.Mask"))
+)

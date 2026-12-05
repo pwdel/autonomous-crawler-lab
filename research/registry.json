@@ -47154,6 +47154,78 @@
           "evidence": "results/junction-carrier/run-05/manifest.json"
         }
       ]
+    },
+    {
+      "id": "mechanical-sourcing-047",
+      "title": "Larger battery and complete mechanical sourcing",
+      "stage": "research",
+      "status": "planned",
+      "evidence_kind": "planned",
+      "created_at": "2026-12-05T16:15:25.094306Z",
+      "updated_at": "2026-12-05T16:15:25.094306Z",
+      "question": "Which larger2S pack and exact retention parts define a complete realistic mechanical revision?",
+      "outcome": "Planned; no execution or physical validation claimed.",
+      "notebook": "research/notebooks/mechanical-sourcing-047.md",
+      "software": [],
+      "parts": [],
+      "sources": [],
+      "artifacts": [],
+      "metadata_notes": "Planned stage; toolchain, exact versions and applicable parts/manuals await selection.",
+      "next_steps": "Specify hypothesis, acceptance criteria, environment and source snapshots before execution."
+    },
+    {
+      "id": "mechanical-subassemblies-048",
+      "title": "Complete source-sized removable equipment trays",
+      "stage": "layout",
+      "status": "planned",
+      "evidence_kind": "planned",
+      "created_at": "2026-12-05T16:15:27.744148Z",
+      "updated_at": "2026-12-05T16:15:27.744148Z",
+      "question": "Can every selected component be retained in source-sized and serviceable subassemblies?",
+      "outcome": "Planned; no execution or physical validation claimed.",
+      "notebook": "research/notebooks/mechanical-subassemblies-048.md",
+      "software": [],
+      "parts": [],
+      "sources": [],
+      "artifacts": [],
+      "metadata_notes": "Planned stage; toolchain, exact versions and applicable parts/manuals await selection.",
+      "next_steps": "Specify hypothesis, acceptance criteria, environment and source snapshots before execution."
+    },
+    {
+      "id": "mechanical-system-cad-049",
+      "title": "Complete integrated rover enclosure revision",
+      "stage": "design",
+      "status": "planned",
+      "evidence_kind": "planned",
+      "created_at": "2026-12-05T16:15:30.381104Z",
+      "updated_at": "2026-12-05T16:15:30.381104Z",
+      "question": "Which enclosure fits the entire populated tray assembly with cable and service clearances?",
+      "outcome": "Planned; no execution or physical validation claimed.",
+      "notebook": "research/notebooks/mechanical-system-cad-049.md",
+      "software": [],
+      "parts": [],
+      "sources": [],
+      "artifacts": [],
+      "metadata_notes": "Planned stage; toolchain, exact versions and applicable parts/manuals await selection.",
+      "next_steps": "Specify hypothesis, acceptance criteria, environment and source snapshots before execution."
+    },
+    {
+      "id": "mechanical-retention-load-050",
+      "title": "Retention and loaded-platform review",
+      "stage": "analysis",
+      "status": "planned",
+      "evidence_kind": "planned",
+      "created_at": "2026-12-05T16:15:33.037320Z",
+      "updated_at": "2026-12-05T16:15:33.037320Z",
+      "question": "Do the complete mounts and trays support the declared load and clearance cases?",
+      "outcome": "Planned; no execution or physical validation claimed.",
+      "notebook": "research/notebooks/mechanical-retention-load-050.md",
+      "software": [],
+      "parts": [],
+      "sources": [],
+      "artifacts": [],
+      "metadata_notes": "Planned stage; toolchain, exact versions and applicable parts/manuals await selection.",
+      "next_steps": "Specify hypothesis, acceptance criteria, environment and source snapshots before execution."
     }
   ],
   "edges": [
@@ -47924,6 +47996,30 @@
       "to": "junction-carrier-046-run-05",
       "relation": "informs",
       "rationale": "Retained successive execution; immutable inputs, native evidence and corrections remain separately inspectable."
+    },
+    {
+      "from": "junction-carrier-046",
+      "to": "mechanical-sourcing-047",
+      "relation": "informs",
+      "rationale": "Explicitly selected predecessor for this planned stage."
+    },
+    {
+      "from": "mechanical-sourcing-047",
+      "to": "mechanical-subassemblies-048",
+      "relation": "informs",
+      "rationale": "Explicitly selected predecessor for this planned stage."
+    },
+    {
+      "from": "mechanical-subassemblies-048",
+      "to": "mechanical-system-cad-049",
+      "relation": "informs",
+      "rationale": "Explicitly selected predecessor for this planned stage."
+    },
+    {
+      "from": "mechanical-system-cad-049",
+      "to": "mechanical-retention-load-050",
+      "relation": "informs",
+      "rationale": "Explicitly selected predecessor for this planned stage."
     }
   ]
 }

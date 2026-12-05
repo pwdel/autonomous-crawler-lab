@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "local_path_base": "repository_root",
+  "scope": "Mechanical R2 sizing selection. Desktop documentation and frozen candidate populations. Physical fit, retention, electrical qualification and ownership remain unresolved.",
+  "baseline": {
+    "source_stage": "046",
+    "source_attempt": "run-05",
+    "source_commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+    "source_repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "manifest": {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json",
+      "sha256": "ed43aef5f438a4206594cce61331a406d4f2d4dfed8fb79fa61b70a619698dbc",
+      "bytes": 2420
+    },
+    "primary_variant": "harness",
+    "populations": {
+      "harness": {
+        "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+        "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc",
+        "bytes": 642376,
+        "repository_path": "results/junction-carrier/run-05/harness/complete-bom.json",
+        "reference_count": 520
+      },
+      "carrier": {
+        "path": "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json",
+        "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e",
+        "bytes": 623045,
+        "repository_path": "results/junction-carrier/run-05/carrier/complete-bom.json",
+        "reference_count": 509,
+        "additional_quantity_units": {
+          "mm of wire stock": [
+            "W1601",
+            "W1603",
+            "W1605",
+            "W1607",
+            "W1609",
+            "W1611",
+            "W1613",
+            "W1615",
+            "W1617",
+            "W1619",
+            "W1621",
+            "W1623",
+            "W1625",
+            "W1627"
+          ],
+          "piece": [
+            "FIX046A",
+            "FIX046B",
+            "J1502",
+            "J1505",
+            "J1508",
+            "J1511",
+            "J1514",
+            "J1517",
+            "J1520",
+            "J1523",
+            "J1526",
+            "J1529",
+            "J1532",
+            "J1535",
+            "J1538",
+            "MECH15"
+          ]
+        }
+      }
+    },
+    "quantity_units": {
+      "placement_register": {
+        "path": "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv",
+        "sha256": "63284c70fc614c22e08ff8bc182073b741ab70b82f4a2c2f1f71dc6317d5af6b",
+        "bytes": 232122
+      },
+      "carrier_only_basis": "Carrier-only downstream cut tails are stock lengths in mm; the carrier board, headers, screws and spacers are pieces. Shared references use the placement register units."
+    }
+  },
+  "battery": {
+    "mpn": "GEA352S60X6GT",
+    "manufacturer_part_number": "GA-A-60C-3500-2S1P-XT60-GT",
+    "manufacturer": "Gens ace",
+    "region": "US",
+    "manufacturer_product_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+    "vendor_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+    "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+    "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+    "product_guide_url": "https://genstattu.com/bw/",
+    "observed_date": "2026-12-05",
+    "status": "preferred R2 packaging candidate; pending fit, harness and physical qualification",
+    "vendor_observation": {
+      "source_kind": "manufacturer_direct_listing",
+      "currency": "USD",
+      "displayed_price": 31.49,
+      "regular_price_if_identified": 34.99,
+      "stock_text": ">100",
+      "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+    },
+    "manufacturer_specification": {
+      "source_kind": "manufacturer_specification",
+      "capacity_mah": 3500,
+      "nominal_voltage_v": 7.4,
+      "configuration": "2S1P",
+      "advertised_discharge_c": 60,
+      "product_page_charge_rate_recommendation": null,
+      "nominal_body_lwh_mm": [
+        106,
+        35,
+        22
+      ],
+      "body_tolerance_plus_minus_lwh_mm": [
+        5,
+        2,
+        2
+      ],
+      "whole_pack_net_mass_g": 171,
+      "net_mass_tolerance_plus_minus_g": 20,
+      "main_connector": "XT60",
+      "main_factory_lead_length_mm": 120,
+      "main_factory_wire_awg": 14,
+      "balance_connector": "G-Tech-3P",
+      "balance_factory_lead_length_mm": 65,
+      "plug_geometry_mm": null,
+      "installed_plug_mating_and_release_envelope_mm": null,
+      "lead_length_tolerance_mm": null,
+      "wire_outer_diameter_mm": null,
+      "min_bend_radius_mm": null,
+      "pack_specific_temperature_cc_cv_and_termination": null
+    },
+    "calculated": {
+      "source_kind": "calculation_from_specification_and_listing",
+      "body_max_lwh_mm": [
+        111,
+        37,
+        24
+      ],
+      "whole_pack_net_mass_range_g": [
+        151,
+        191
+      ],
+      "nominal_energy_wh": 25.9,
+      "nominal_g_per_wh": 6.602,
+      "relative_to_current_2200": {
+        "nominal_energy_delta_wh": 9.62,
+        "net_mass_delta_g": 64,
+        "displayed_price_delta_usd": 6.3,
+        "net_mass_delta_per_added_wh": 6.653,
+        "added_wh_per_displayed_price_delta_usd": 1.527,
+        "regular_price_delta_usd": 7,
+        "added_wh_per_regular_price_delta_usd": 1.374,
+        "displayed_price_usd_per_added_wh": 0.655,
+        "regular_price_usd_per_added_wh": 0.728
+      }
+    },
+    "notes": [
+      "Specs separately identify power and balance plugs. The description's XT-60 balance heading conflicts with those fields.",
+      "The supplier gives body and wire length specifications. Lead exit geometry, housing drawings, lengths measured to specific plug datums, wire bend limits, complete transformed envelope and delivered pack revision remain unresolved.",
+      "The selected US product page gives no pack-specific charge limits, full CC/CV or pack protection description. Confirm actual factory plug and polarity, cell taps and G-Tech interface behavior before energized tests.",
+      "Verify the delivered SKU and manufacturer part number together, along with revision and physical interface. The conflicting reported UPCs cannot identify the pack by themselves."
+    ],
+    "additional_evidence": {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html",
+      "sha256": "6f7bdff62b51a3e0bb2d7856d2e29c9c647d76d8206bf5a1e89502ba09f6c03d",
+      "bytes": 391001,
+      "retrieved_utc": "2026-12-05T16:12:40Z",
+      "kind": "manufacturer_product_page_raw_html",
+      "stock_text": "548 on captured direct page; browser text reported >100",
+      "upc_observations": {
+        "source_kind": "manufacturer_product_page_conflicting_identifiers",
+        "observed_date": "2026-12-05",
+        "html_product_metadata_upc": "889551121804",
+        "html_specification_table_upc": "889551120500",
+        "identity_basis": "US product metadata SKU and manufacturer part number agree with the page's product SKU and Specs Part N. A universal UPC is unresolved."
+      },
+      "source_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/"
+    },
+    "regional_observations": [
+      {
+        "source_kind": "manufacturer_regional_product_listing",
+        "observed_date": "2026-12-05",
+        "region": "EU",
+        "listing_url": "https://gensace.de/products/gea352s60x6gt",
+        "listing_sku": "GEA352S60X6GT",
+        "manufacturer_part_number": null,
+        "nominal_body_lwh_mm_approximate": [
+          109,
+          34,
+          22
+        ],
+        "whole_pack_net_mass_g_approximate": 173,
+        "charge_rate_recommendation_c": [
+          1,
+          3
+        ],
+        "charge_rate_max_c": 5,
+        "application_copy": "EU description calls it a TRX LiPo for Traxxas 1:16 VXL models, while the title says XT60 and the US page names Mini Maxx.",
+        "revision_equivalence_to_selected_us_pack_confirmed": false,
+        "use_boundary": "Regional listing observation only. Use selected US geometry and mass with the US tolerances. Keep the research pack charge inhibited and leave the EU charge rates unassigned to the selected US pack.",
+        "retained_current_snapshot": {
+          "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html",
+          "source_url": "https://gensace.de/products/gea352s60x6gt",
+          "retrieved_utc": "2026-12-05T16:22:29Z",
+          "bytes": 987542,
+          "sha256": "3c6f5ac66ee109e48151c382041abb550949f4503cdb89006479eb4e47cef59d",
+          "kind": "manufacturer_product_page_raw_html"
+        }
+      }
+    ],
+    "interconnect_crosswalk_qualification": {
+      "source_basis": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "J1103": {
+        "released_mpn": "XT60-F",
+        "r2_status": "unresolved factory XT60 interface included in BT1; preserve reference and quantity without additional cost or mass"
+      },
+      "J1104": {
+        "released_mpn": "XT60-M",
+        "r2_status": "vehicle-side mate, orientation and access unverified"
+      },
+      "J1105": {
+        "released_mpn": "B3B-XH-A(LF)(SN)",
+        "r2_status": "provisional midpoint-only JST-XH adapter; G-Tech-3P contact order and mating unresolved"
+      },
+      "distributor_observation": {
+        "source_kind": "distributor_observation",
+        "observed_date": "2026-12-05",
+        "url": "https://amr-rc.com/2s-3500mah-60c-7-4v-lipo-battery-pack-with-xt60-plug-gea352s60x6gt.html",
+        "connector_wording": "male XT60 plug",
+        "consequence": "The distributor wording differs from inherited J1103. Verify actual pins or sockets, polarity, geometrical mate and balance pinout on the delivered pack."
+      }
+    },
+    "reference": "BT1",
+    "installed_count_per_vehicle": 1,
+    "decision_path": "research/sources/mechanical-r2-2026-12-05/battery-decision.md",
+    "decision_sha256": "4e1c4b94f3d2a8d58b4fa1351d785dff6fbb6970b10e4609f34f74aed7673a76",
+    "options_path": "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+    "options_sha256": "22311e89785514b84dabc58fd1e92b4c50e6b49673928c0bc6450cf467046f95",
+    "geometry_basis": "Product-page dimensions interpreted as pack-body axes for packaging. Upper bounds add stated per-axis tolerances. Wire sweeps, plug housings, finger access, padding and retention are separate.",
+    "mass_basis": "Vendor product net mass, never shipping mass or bare-cell mass. Scope of factory lead inclusion is not separately certified; weigh the delivered assembly as installed and add only vehicle-side components once.",
+    "replaces": "GEA222S60X76GT",
+    "incremental_cost_vs_2200_usd_per_wh": {
+      "displayed": 0.655,
+      "regular": 0.728
+    }
+  },
+  "battery_comparison": {
+    "mpn": "GEA222S60X76GT",
+    "manufacturer_part_number": "GA-B-60C-2200-2S1P-HardCase-76-GT",
+    "manufacturer": "Gens ace",
+    "region": "US",
+    "manufacturer_product_url": "https://www.genstattu.com/gens-ace-2200mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-with-xt60-plug/",
+    "vendor_url": "https://www.genstattu.com/gens-ace-2200mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-with-xt60-plug/",
+    "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+    "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+    "product_guide_url": "https://genstattu.com/bw/",
+    "observed_date": "2026-12-05",
+    "status": "released BT1 comparator and minimum capacity",
+    "vendor_observation": {
+      "source_kind": "manufacturer_direct_listing",
+      "currency": "USD",
+      "displayed_price": 25.19,
+      "regular_price_if_identified": 27.99,
+      "stock_text": "711",
+      "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+    },
+    "manufacturer_specification": {
+      "source_kind": "manufacturer_specification",
+      "capacity_mah": 2200,
+      "nominal_voltage_v": 7.4,
+      "configuration": "2S1P",
+      "advertised_discharge_c": 60,
+      "product_page_charge_rate_recommendation": null,
+      "nominal_body_lwh_mm": [
+        92.8,
+        31.8,
+        17.6
+      ],
+      "body_tolerance_plus_minus_lwh_mm": [
+        5,
+        2,
+        2
+      ],
+      "whole_pack_net_mass_g": 107,
+      "net_mass_tolerance_plus_minus_g": 20,
+      "main_connector": "XT60",
+      "main_factory_lead_length_mm": 80,
+      "main_factory_wire_awg": 12,
+      "balance_connector": "G-Tech-3P",
+      "balance_factory_lead_length_mm": 65,
+      "plug_geometry_mm": null,
+      "installed_plug_mating_and_release_envelope_mm": null,
+      "lead_length_tolerance_mm": null,
+      "wire_outer_diameter_mm": null,
+      "min_bend_radius_mm": null,
+      "pack_specific_temperature_cc_cv_and_termination": null
+    },
+    "calculated": {
+      "source_kind": "calculation_from_specification_and_listing",
+      "body_max_lwh_mm": [
+        97.8,
+        33.8,
+        19.6
+      ],
+      "whole_pack_net_mass_range_g": [
+        87,
+        127
+      ],
+      "nominal_energy_wh": 16.28,
+      "nominal_g_per_wh": 6.572,
+      "relative_to_current_2200": {
+        "nominal_energy_delta_wh": 0,
+        "net_mass_delta_g": 0,
+        "displayed_price_delta_usd": 0,
+        "net_mass_delta_per_added_wh": null,
+        "added_wh_per_displayed_price_delta_usd": null,
+        "regular_price_delta_usd": 0,
+        "added_wh_per_regular_price_delta_usd": null,
+        "displayed_price_usd_per_added_wh": null,
+        "regular_price_usd_per_added_wh": null
+      }
+    },
+    "notes": [
+      "Exact-MPN Specs table and discharge specification say XT60. Application copy says Deans. Inspect delivered pack and verify connector before energizing.",
+      "The US shop retail price observed for this review differs from the frozen interconnect follow-up price."
+    ],
+    "additional_evidence": {
+      "source_kind": "prior_manufacturer_direct_listing_record",
+      "path": "research/sources/interconnect-2026-12-04/core-pricing-followup.json",
+      "source_date": "2026-12-04",
+      "price_usd": 22.39
+    },
+    "retained_current_snapshot": {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html",
+      "source_url": "https://www.genstattu.com/gens-ace-2200mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-with-xt60-plug/",
+      "retrieved_utc": "2026-12-05T16:22:28Z",
+      "bytes": 376193,
+      "sha256": "a4682cced28201648a1d9c841d7c33611ce0b2de02339a5d4ecf98cb5d415be0",
+      "kind": "manufacturer_product_page_raw_html",
+      "captured_raw_page_stock": 711
+    },
+    "installed": false,
+    "comparison_role": "Released stage 046 run 05 BT1 and R2 comparison floor."
+  },
+  "adverse_battery_comparison": {
+    "mpn": "GEA402S60DGT",
+    "manufacturer_part_number": "GA-B-60C-4000-2S1P-HardCase-8-GT",
+    "manufacturer": "Gens ace",
+    "region": "US",
+    "manufacturer_product_url": "https://genstattu.com/gens-ace-4000mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-8-with-deans-plug/",
+    "vendor_url": "https://genstattu.com/gens-ace-4000mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-8-with-deans-plug/",
+    "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+    "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+    "product_guide_url": "https://genstattu.com/bw/",
+    "observed_date": "2026-12-05",
+    "status": "low-price adverse packaging comparator",
+    "vendor_observation": {
+      "source_kind": "manufacturer_direct_listing",
+      "currency": "USD",
+      "displayed_price": 33.38,
+      "regular_price_if_identified": 37.09,
+      "stock_text": ">100",
+      "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+    },
+    "manufacturer_specification": {
+      "source_kind": "manufacturer_specification",
+      "capacity_mah": 4000,
+      "nominal_voltage_v": 7.4,
+      "configuration": "2S1P",
+      "advertised_discharge_c": 60,
+      "product_page_charge_rate_recommendation": null,
+      "nominal_body_lwh_mm": [
+        138,
+        48,
+        22
+      ],
+      "body_tolerance_plus_minus_lwh_mm": [
+        5,
+        2,
+        2
+      ],
+      "whole_pack_net_mass_g": 240,
+      "net_mass_tolerance_plus_minus_g": 20,
+      "main_connector": "Deans",
+      "main_factory_lead_length_mm": 100,
+      "main_factory_wire_awg": 12,
+      "balance_connector": "G-Tech-3P",
+      "balance_factory_lead_length_mm": null,
+      "plug_geometry_mm": null,
+      "installed_plug_mating_and_release_envelope_mm": null,
+      "lead_length_tolerance_mm": null,
+      "wire_outer_diameter_mm": null,
+      "min_bend_radius_mm": null,
+      "pack_specific_temperature_cc_cv_and_termination": null
+    },
+    "calculated": {
+      "source_kind": "calculation_from_specification_and_listing",
+      "body_max_lwh_mm": [
+        143,
+        50,
+        24
+      ],
+      "whole_pack_net_mass_range_g": [
+        220,
+        260
+      ],
+      "nominal_energy_wh": 29.6,
+      "nominal_g_per_wh": 8.108,
+      "relative_to_current_2200": {
+        "nominal_energy_delta_wh": 13.32,
+        "net_mass_delta_g": 133,
+        "displayed_price_delta_usd": 8.19,
+        "net_mass_delta_per_added_wh": 9.985,
+        "added_wh_per_displayed_price_delta_usd": 1.626,
+        "regular_price_delta_usd": 9.1,
+        "added_wh_per_regular_price_delta_usd": 1.464,
+        "displayed_price_usd_per_added_wh": 0.615,
+        "regular_price_usd_per_added_wh": 0.683
+      }
+    },
+    "notes": [
+      "Balance wire length unlisted. Requires a revised vehicle-side main mate or a separately approved adapter. Adapter mass and cable envelope are unresolved."
+    ],
+    "installed": false,
+    "comparison_role": "Wider, longer and heavier 4000 mAh hardcase with a different power plug. Harness revision and new service envelopes would be required.",
+    "incremental_cost_vs_2200_usd_per_wh": {
+      "displayed": 0.615,
+      "regular": 0.683
+    }
+  },
+  "marginal_vs_released_pack": {
+    "source_kind": "calculation_from_specification_and_listing",
+    "upper_body_axis_delta_lwh_mm": [
+      13.2,
+      3.2,
+      4.4
+    ],
+    "factory_main_lead_length_delta_mm": 40,
+    "whole_pack_net_mass_delta_range_g": [
+      24,
+      104
+    ],
+    "current_to_regular_price_cross_extreme_delta_usd": [
+      3.5,
+      9.8
+    ],
+    "current_to_regular_price_cross_extreme_added_wh_per_usd": [
+      0.982,
+      2.749
+    ],
+    "historic_2200_price_vs_current_3500_sale_delta_usd": 9.1,
+    "historic_2200_price_vs_current_3500_sale_added_wh_per_usd": 1.057,
+    "legacy_whole_vehicle_comparison_kg": 1.59,
+    "whole_vehicle_nominal_pack_only_substitution_kg": 1.654,
+    "whole_vehicle_pack_only_substitution_caveat": "Arithmetic comparison. Excludes cradle, changed harness, enclosure, suspension and other updates. Legacy total is rounded and modeled.",
+    "legacy_whole_vehicle_source_path": "docs/superpowers/specs/2026-12-05-mechanical-r2-design.md"
+  },
+  "charging_boundary": {
+    "source_kind": "manufacturer_family_operations_instructions",
+    "observed_date": "2026-12-05",
+    "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+    "guide_url": "https://genstattu.com/bw/",
+    "selected_us_pack_charge_rate_exception": {
+      "sku": "GEA352S60X6GT",
+      "manufacturer_part_number": "GA-A-60C-3500-2S1P-XT60-GT",
+      "confirmed_applicable": false,
+      "observed_date": "2026-12-05",
+      "basis": "The selected US listing gives no specific charge-rate exception. The EU page publishes rates for the same SKU text, but the exact revision equivalence and applicability to the selected US pack are unconfirmed."
+    },
+    "supervised_off_model_charge_only": true,
+    "unattended_installed_solar_charging_admissible": false,
+    "research_pack_charge_default": "inhibited",
+    "standard_lipo_guide_max_cell_v": 4.2,
+    "standard_2s_calculated_max_pack_v": 8.4,
+    "generic_guide_ceiling_c": 1,
+    "generic_guide_ceiling_exceptions": "Product documentation or specified battery/charger pair may specify a different rate. Generic ceiling is not pack-specific approval.",
+    "directions_summary": "Remove the pack from the model, use a compatible LiPo charger, supervise the session in an appropriate open area, and disconnect when full.",
+    "previous_solar_model": {
+      "source_ref": "configs/pi-wake-battery/packs.json#/recharge_boundary",
+      "source_kind": "previous modeling assumption",
+      "pack_charge_current_cap_a": 0.15,
+      "upper_charge_power_w": 1.26,
+      "calculated_extra_3500_ideal_full_cap_hours": 7.635,
+      "interpretation": "Illustrative time to add the nominal increment at the old hypothetical upper power cap, with constant cap, no loads or losses. Not a charge authorization or forecast."
+    },
+    "manufacturer_requires_discharge_monitoring": true,
+    "general_family_discharge_constraints": {
+      "adhere_to_delivered_label_current_and_voltage_limits": true,
+      "adequate_cooling_required": true,
+      "max_discharge_temperature_f": 140,
+      "max_discharge_temperature_c": 60,
+      "generic_minimum_cell_voltage_under_load_v": 3.0,
+      "source_kind": "manufacturer_family_operations_instructions",
+      "source_location": "Discharging, page 1"
+    },
+    "manual_source_snapshot": {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf",
+      "source_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+      "retrieved_utc": "2026-12-05T16:22:29Z",
+      "bytes": 600911,
+      "sha256": "9a6d5ceab1fcdbf72611490cc443c6f0150c23629592ae0fd28c43005ae35cce",
+      "kind": "manufacturer_family_manual_raw_pdf"
+    },
+    "charge_enable_link": "JP201",
+    "charge_enable_link_state": "open"
+  },
+  "excluded_spares": [
+    {
+      "description": "Original donor 750 mAh 2S pack",
+      "capacity_mah": 750,
+      "configuration": "2S",
+      "replacement_catalog_mpn": "RER31100",
+      "source_parent": "MECH1",
+      "installed": false,
+      "included_in_donor_purchase": true,
+      "source": "configs/interconnect/construction.json#/factory_contents/MECH1",
+      "replacement_product_url": "https://www.redcatracing.com/products/rer31100",
+      "note": "Record as an off-vehicle donor spare. The replacement catalog number identifies the separately listed replacement. Verify the actual donor pack label."
+    }
+  ],
+  "replacements": {
+    "BT1": {
+      "mpn": "GEA352S60X6GT",
+      "description": "Gens ace 3500 mAh 7.4 V 2S1P pack with factory main and balance leads",
+      "quantity": 1,
+      "source": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+      "mass": {
+        "mpn": "GEA352S60X6GT",
+        "installed_quantity": 1,
+        "unit_mass_g": {
+          "low": 151,
+          "nominal": 171,
+          "high": 191
+        },
+        "installed_mass_g": {
+          "low": 151,
+          "nominal": 171,
+          "high": 191
+        },
+        "provenance": {
+          "source_kind": "manufacturer_specification",
+          "source": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+          "observed_date": "2026-12-05",
+          "basis": "Listed complete pack net mass 171 g ±20 g. Count factory pack and leads together pending delivered assembly weighing."
+        }
+      },
+      "cost": {
+        "low": 31.49,
+        "nominal": 31.49,
+        "high": 34.99
+      },
+      "price_basis": {
+        "source_kind": "manufacturer_direct_listing",
+        "source": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+        "observed_date": "2026-12-05",
+        "stock_observed": ">100",
+        "seller_sku": "GEA352S60X6GT",
+        "currency": "USD",
+        "source_note": "Low and nominal use the observed sale price, high uses observed regular price. One pack before tax, shipping, hazmat and any optional cable."
+      }
+    },
+    "J1103": {
+      "mpn": "factory-fitted XT60, exact part number unresolved",
+      "description": "Factory main power connector on the selected pack. Exact housing, contacts, polarity and mating require confirmation.",
+      "source": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+      "factory_connector": {
+        "series_listed": "XT60",
+        "manufacturer_part_number": null,
+        "gender": null,
+        "polarity_verified": false,
+        "mating_verified": false,
+        "previous_release_mpn": "XT60-F"
+      }
+    }
+  },
+  "hardware": {
+    "insulating_tray_stock": {
+      "mpn": "169P84WE",
+      "manufacturer": "Vector Electronics",
+      "role": "insulating tray stock candidate, not finished tray",
+      "vendor_url": "https://www.digikey.com/en/products/detail/vector-electronics/169P84WE/38869",
+      "manual_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/996/Vectorbord.pdf",
+      "source_kind": "manufacturer_catalog_via_distributor",
+      "sheet_mm": [
+        431.8,
+        215.9,
+        1.5748
+      ],
+      "hole_diameter_mm": 1.0668,
+      "hole_pitch_mm": 2.54,
+      "material": "FR4 epoxy glass, no copper",
+      "note": "Do not substitute CEM-1 169P84 or copper-clad WEC1. Perforations affect stiffness. Need drilled screw clearances, cut-edge finishing and deflection calculation.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "retained",
+      "raw_archive_file": "research/sources/mechanical-r2-2026-12-05/raw/vector-fr4-catalog.pdf",
+      "raw_archive_sha256": "115ad5dc53a32e0f07222c05443644d8197e4a9a8401978f44927698e661d87b",
+      "raw_archive_error": null,
+      "r2_use": "First sizing candidate for removable copper-free FR4 trays and flat insulating partitions. Use actual perforation and removed stock in stiffness and mass checks."
+    },
+    "tray_standoff_m3": {
+      "mpn": "970250354",
+      "manufacturer": "Wuerth Elektronik",
+      "role": "M3 threaded tray standoff candidate",
+      "manual_url": "https://www.we-online.com/components/products/datasheet/970250354.pdf",
+      "vendor_url": "https://www.digikey.com/en/models/9488585",
+      "vendor_url_status": "Verified distributor model record; direct ordering page unresolved",
+      "source_kind": "manufacturer_specification",
+      "revision": "001.003 2020-07-28",
+      "length_mm": 25,
+      "thread": "M3 female/female",
+      "thread_depth_each_mm": 10,
+      "hex_across_flats_mm": 5,
+      "note": "Distinct from M2.5 part 970250154. Screw engagement and opposing tips require stack check.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "unavailable",
+      "raw_archive_file": "research/sources/mechanical-r2-2026-12-05/raw/wurth-970250354.pdf",
+      "raw_archive_sha256": null,
+      "raw_archive_error": "HTTP Error 403: Forbidden",
+      "r2_use": "First structural tray spacer candidate. Confirm screw head seating, engagement, opposing tips and purchase source when laying out exact joints."
+    },
+    "module_standoff_m2_5": {
+      "mpn": "970250154",
+      "manufacturer": "Wuerth Elektronik",
+      "role": "M2.5 module standoff candidate",
+      "vendor_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970250154/9488583",
+      "manual_url": "https://www.we-online.com/components/products/datasheet/970250154.pdf",
+      "source_kind": "manufacturer_part_specific_drawing_online",
+      "length_mm": 25,
+      "thread": "M2.5 female/female",
+      "thread_depth_each_mm": 10,
+      "hex_across_flats_mm": 5,
+      "note": "Newer individual-part drawing specifies10mm internal thread depth; older2015family drawing gives8mm. Retain the disagreement and use8mm for conservative engagement until delivered part/supplier confirmation. Nominal25mm length andM2.5thread agree.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "unavailable",
+      "raw_archive_file": "research/sources/mechanical-r2-2026-12-05/raw/wurth-970250154.pdf",
+      "raw_archive_sha256": null,
+      "raw_archive_error": "HTTP Error 403: Forbidden",
+      "earlier_observation": {
+        "thread_depth_each_mm": 8,
+        "source": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6156/970xx0xx4.pdf",
+        "revision": "2015-01-20 family drawing"
+      },
+      "revision": "001.003, 2020-07-28",
+      "conservative_design_thread_depth_each_mm": 8,
+      "r2_use": "Separate module mounting candidate where actual hole sizes allow. Use 8 mm conservative depth and check both screw tips."
+    },
+    "screw_mounted_harness_anchor": {
+      "mpn": "TM2S6-C",
+      "manufacturer": "Panduit",
+      "role": "screw-retained harness anchor candidate",
+      "vendor_url": "https://www.digikey.com/en/products/detail/panduit-corp/TM2S6-C/1306626",
+      "manual_url": "https://media.digikey.com/pdf/Data%20Sheets/Panduit%20PDFs/Cable_Ties_Wiring_Accessories_Cat.pdf",
+      "source_kind": "distributor_specification_and_manufacturer_catalog",
+      "dimensions_mm": [
+        16,
+        10.8,
+        7
+      ],
+      "mount": "M3 or #6 screw",
+      "material": "natural Nylon 6.6, indoor",
+      "note": "Protected interior only; not adhesive-only retention. Archive exact drawing before final geometry.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "not-yet-archived; online document inspected",
+      "r2_use": "First protected-interior harness anchor candidate. Use mechanical fastening and preserve access to ties and screw heads."
+    },
+    "custom_separators": {
+      "status": "planned",
+      "design_basis": "Retain screwed structural trays and positive locating guards. Keep protected power, raw cell-sense, logic/RF and moving/service corridors segregated. Perforated FR4 is a first candidate for flat partitions. Printed locating guards are custom parts.",
+      "unresolved": [
+        "drawings and actual cut stock",
+        "printed material and process",
+        "fastener and washer schedule",
+        "retention and deflection checks"
+      ]
+    }
+  },
+  "enclosure_comparator": {
+    "box": {
+      "mpn": "1554VB2GY",
+      "manufacturer": "Hammond",
+      "role": "commercial enclosure comparator, not selected",
+      "product_url": "https://www.hammfg.com/part/1554VB2GY",
+      "vendor_url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1554VB2GY/6816976",
+      "manual_url": "https://www.hammfg.com/files/parts/pdf/1554VB2GY.pdf",
+      "revision": "2020-02-28",
+      "external_drawing_mm": [
+        240,
+        160,
+        120
+      ],
+      "section_interior_mm": [
+        230.24,
+        146.24,
+        113.3
+      ],
+      "maximum_pcb_mm": [
+        226.82,
+        145.5
+      ],
+      "shipping_mass_g": 610,
+      "source_kind": "manufacturer_specification",
+      "note": "Sections do not define an unobstructed rectangular cavity; model boss/taper/gasket/columns. Rounded part-page imperial conversion differs by 1mm; use mechanical drawing. Shipping mass is not measured installed mass.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "retained",
+      "raw_archive_file": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf",
+      "raw_archive_sha256": "912b26604ae70d3fc4b021dc60ad4e3b82ba2ef102bfeaee1036fda5c76e1986",
+      "raw_archive_error": null
+    },
+    "panel": {
+      "mpn": "1554VAPL",
+      "manufacturer": "Hammond",
+      "role": "compatible steel inner panel comparator, not selected",
+      "product_url": "https://www.hammfg.com/part/1554VAPL",
+      "vendor_url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1554VAPL/5189678",
+      "manual_url": "https://www.hammfg.com/files/parts/pdf/1554VAPL.pdf",
+      "shipping_mass_g": 380,
+      "source_kind": "manufacturer_specification",
+      "note": "Use actual panel drawing for outline/thickness/holes. Shipping mass is only a proxy. Screen lighter insulating tray stock.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "retained",
+      "raw_archive_file": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VAPL.pdf",
+      "raw_archive_sha256": "1e6ed4ba7565f12bdf9b42c70c4c1586a958668a7e29967c0233754b5816b875",
+      "raw_archive_error": null,
+      "drawing_outline_mm": [
+        226.82,
+        145.5
+      ],
+      "drawing_thickness_mm": 1.5,
+      "dimension_note": "Outline drawing retained and read. Notches and holes reduce the filled rectangle; use actual outline."
+    },
+    "selected_for_build": false
+  },
+  "mechanical_source_register": {
+    "path": "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json",
+    "sha256": "912dc6b20813f0bb3eba83bfe493dc5075c6881ffa32d222a5a53a5330cd7cc9",
+    "bytes": 12438
+  }
+}

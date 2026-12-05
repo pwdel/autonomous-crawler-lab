@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "scope": "Additional mechanical source acquisition; source inspection not a project fit run",
+  "files": [
+    {
+      "id": "esp32-v1.1-pcb.pdf",
+      "url": "https://dl.espressif.com/dl/schematics/PCB_ESP32-S3-DevKitC-1_V1.1_20220429.pdf",
+      "retrieved_at": "2026-12-05T17:11:45.616986+00:00",
+      "content_type": "application/pdf",
+      "resolved_url": "https://dl.espressif.com/dl/schematics/PCB_ESP32-S3-DevKitC-1_V1.1_20220429.pdf",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-pcb.pdf",
+      "bytes": 1278390,
+      "sha256": "3f67160841a5a730297b754befab33344c8fce5318950d688717dfc999dca562",
+      "status": "retained"
+    },
+    {
+      "id": "esp32-v1.1-outline.dxf",
+      "url": "https://dl.espressif.com/dl/schematics/esp_idf/DXF_ESP32-S3-DevKitC-1_V1.1_20220429.dxf",
+      "retrieved_at": "2026-12-05T17:11:45.617579+00:00",
+      "content_type": "image/vnd.dxf",
+      "resolved_url": "https://dl.espressif.com/dl/schematics/esp_idf/DXF_ESP32-S3-DevKitC-1_V1.1_20220429.dxf",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-outline.dxf",
+      "bytes": 743753,
+      "sha256": "02c88dea5acf89ef20c8073acd19f1c5fd1ac908fc57a5c0fd005cd021304983",
+      "status": "retained"
+    },
+    {
+      "id": "harwin-m20-610.pdf",
+      "url": "https://content.harwin.com/asset/731f475e-fe93-49c3-b8a7-8e899172a3fa/DRG-00380-Technical-Drawing-Datasheet-M20-610-pdf.pdf",
+      "retrieved_at": "2026-12-05T17:11:45.617699+00:00",
+      "content_type": "application/pdf",
+      "resolved_url": "https://content.harwin.com/asset/731f475e-fe93-49c3-b8a7-8e899172a3fa/DRG-00380-Technical-Drawing-Datasheet-M20-610-pdf.pdf",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-610.pdf",
+      "bytes": 56222,
+      "sha256": "5ee523aa0a77faa692a0ecdb3c9a639f1d66df21d93ac76a67dfeabd5fbdee88",
+      "status": "retained"
+    },
+    {
+      "id": "harwin-m20-976.pdf",
+      "url": "https://content.harwin.com/asset/d95dacd1-aa98-4f5f-9070-38c78e4db761/DRG-00457-Technical-Drawing-Datasheet-M20-976-pdf.pdf",
+      "retrieved_at": "2026-12-05T17:11:45.617784+00:00",
+      "content_type": "application/pdf",
+      "resolved_url": "https://content.harwin.com/asset/d95dacd1-aa98-4f5f-9070-38c78e4db761/DRG-00457-Technical-Drawing-Datasheet-M20-976-pdf.pdf",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-976.pdf",
+      "bytes": 49452,
+      "sha256": "16212ab5256bfe0ec8c4181a9a967ddff583c2c0cabd7fa20d2dc6d28780d048",
+      "status": "retained"
+    },
+    {
+      "id": "pololu-2850-product.html",
+      "url": "https://www.pololu.com/product/2850",
+      "retrieved_at": "2026-12-05T17:11:45.617861+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "resolved_url": "https://www.pololu.com/product/2850",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-product.html",
+      "bytes": 70397,
+      "sha256": "2375c6b3a3cd0612aa793e9c0072890a03e32db4a5632cffc2256afa44f8bfbe",
+      "status": "retained"
+    },
+    {
+      "id": "pololu-2850-specs.html",
+      "url": "https://www.pololu.com/product/2850/specs",
+      "retrieved_at": "2026-12-05T17:11:45.617935+00:00",
+      "content_type": "text/html; charset=utf-8",
+      "resolved_url": "https://www.pololu.com/product/2850/specs",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-specs.html",
+      "bytes": 55430,
+      "sha256": "25d7eb09c0e3f6d6f59c4ade2265ce895c47fa0c1de69f3636297104ec7b37c3",
+      "status": "retained"
+    },
+    {
+      "id": "injora-mb100-g2-product.html",
+      "url": "https://www.injora.com/products/injora-mb100-g2-waterproof-brushed-esc-40a-for-1-24-1-18-rc-crawler-scx24-ax24-trx4m",
+      "retrieved_at": "2026-12-05T17:11:45.867343+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "accu-m25x10-product.html",
+      "url": "https://accu-components.com/us/metric-cap-head-screws/3806-SSCF-M2-5-10-A2",
+      "retrieved_at": "2026-12-05T17:11:46.014718+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "accu-m25-nut-product.html",
+      "url": "https://accu-components.com/us/hexagon-nuts/7886-HPN-M2-5-A2",
+      "retrieved_at": "2026-12-05T17:11:46.105814+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "omron-a22e-m-dimensions.gif",
+      "url": "https://www.omron-ap.com/Images/1111_dm_227-104105.gif",
+      "retrieved_at": "2026-12-05T17:11:46.135077+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "omron-a22e-twocontact-dimensions.gif",
+      "url": "https://www.omron-ap.com/Images/1111_dm_625-104109.gif",
+      "retrieved_at": "2026-12-05T17:11:46.294589+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "prusament-petg-product.html",
+      "url": "https://prusament.com/materials/prusament-petg/",
+      "retrieved_at": "2026-12-05T17:11:46.324188+00:00",
+      "content_type": "text/html; charset=UTF-8",
+      "resolved_url": "https://prusament.com/materials/prusament-petg/",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-product.html",
+      "bytes": 118055,
+      "sha256": "c1af11c58353b9c9f476ab955b12d0245cff1dfa6062b6ac072bb8484984e02b",
+      "status": "retained"
+    },
+    {
+      "id": "prusament-petg-tds.pdf",
+      "url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2023/10/9f8d2165-tds_prusament-petg_n_en.pdf",
+      "retrieved_at": "2026-12-05T17:12:31.201645+00:00",
+      "content_type": "application/pdf",
+      "resolved_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2023/10/9f8d2165-tds_prusament-petg_n_en.pdf",
+      "status": "retained",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf",
+      "bytes": 1611898,
+      "sha256": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9"
+    },
+    {
+      "id": "samtec-ssw-series-drawing.pdf",
+      "url": "https://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf",
+      "retrieved_at": "2026-12-05T17:12:31.202260+00:00",
+      "content_type": "application/pdf",
+      "resolved_url": "https://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf",
+      "status": "retained",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/samtec-ssw-series-drawing.pdf",
+      "bytes": 491233,
+      "sha256": "890f20796637b7947c7655aabf919d055b56988a01c20338b635f2daf35b051f"
+    },
+    {
+      "id": "molex-430450400-sales.pdf",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43045/430450400_sd.pdf",
+      "retrieved_at": "2026-12-05T17:12:31.202393+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "omron-a22e-current-catalog.pdf",
+      "url": "https://assets.omron.eu/downloads/latest/datasheet/en/a22e_a22ne-p_aa22ne-pd_datasheet_en.pdf",
+      "retrieved_at": "2026-12-05T17:12:31.202485+00:00",
+      "content_type": "application/pdf",
+      "resolved_url": "https://assets.omron.eu/downloads/latest/datasheet/en/a22e_a22ne-p_aa22ne-pd_datasheet_en.pdf",
+      "status": "retained",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+      "bytes": 21892188,
+      "sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2"
+    },
+    {
+      "id": "omron-a22e-m-dimensions-correct.gif",
+      "url": "https://www.omron-ap.com/Images/1111_dm_325-104106.gif",
+      "retrieved_at": "2026-12-05T17:12:31.202571+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "pololu-2850-dimensions.jpg",
+      "url": "https://a.pololu-files.com/picture/0J10003.1200.jpg?0a1aed3568c8f883cb50a5246ada2265",
+      "retrieved_at": "2026-12-05T17:19:57.483777+00:00",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-dimensions.jpg",
+      "bytes": 115902,
+      "sha256": "320ea26be93a80a4ae22ec172906562cf010d03b332fbfff34ec68ec40f2953d",
+      "status": "retained"
+    }
+  ]
+}
