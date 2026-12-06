@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solar rover · R2 assembly review</title><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../solar/vendor/three.module.js"}}</script></head>
+<body><header><a class="brand" href="index.html"><span class="mark" aria-hidden="true">◩</span> Crawler lab</a><span class="book">Mechanical studies</span><nav aria-label="Related studies"><a href="trials/054.html">054 guide failure</a><a href="trials/053.html">053 audit failure</a><a href="trials/052.html">052 build failure</a><a href="subassemblies.html">Cassette review</a><a href="../solar/revision-cad.html">Earlier rover</a></nav></header>
+<main><div class="intro"><p class="eyebrow"><i></i> Engineering record / 055</p><h1>Solar rover assembly <em>R2</em></h1><p>Inspect the three equipment decks, removable pack and solar roof in the recorded native model. Fit and service are separate checks.</p></div>
+<section class="workspace" aria-label="Assembly review"><div class="viewer"><div class="vhead"><b>Assembly explorer</b><span id="meshstate">Awaiting data</span></div>
+<div class="scene"><div id="viewport" aria-label="3D assembly. Drag to rotate and scroll to zoom."></div><div class="axis" aria-hidden="true">Z ↑ &nbsp; X forward</div><button id="reset">Reset view</button></div>
+<div class="presets" aria-label="Inspection views"><button data-view="complete" aria-pressed="true">Assembled</button><button data-view="inside" aria-pressed="false">Inside</button><button data-view="pack" aria-pressed="false">Pack access</button><button data-view="exploded" aria-pressed="false">Exploded</button></div>
+<div class="controls"><label>Spread decks<input id="explode" type="range" min="0" max="100" value="0"></label><label>Horizontal section<input id="section" type="range" min="0" max="100" value="100"></label></div>
+<details id="visibility"><summary>Assembly visibility</summary><div id="groups"></div></details><p class="hint">Drag to orbit · Scroll to zoom · Select a solid for its dimensions. Spread and section are display controls.</p></div>
+<aside><p class="eyebrow">Recorded checks</p><label>Study case<select id="case"></select></label><h2 id="casename">Selected assembly</h2><b id="outcome">Awaiting recorded results</b><p id="scope"></p><dl id="counts"></dl><a id="casefile">Read case report</a>
+<hr><p class="eyebrow">Object inspection</p><label>Native item<select id="item"></select></label><dl id="properties"></dl><div id="partfiles" class="links"></div></aside></section>
+<p id="status" role="status">Fetching the 055 record…</p>
+<section class="ledger"><p class="eyebrow">Parts register</p><h2>Inventory and sources</h2><p>Search the released references, replacement parts and custom supports. Select a row to locate an instance in the assembly.</p>
+<label for="search">Filter by reference, description or part number</label><input id="search" type="search" placeholder="Try BT1, GEA352S60X6GT or tray"><p id="results"></p><div class="scroll"><table><thead><tr><th>Reference</th><th>Part / MPN</th><th>Installed / purchase</th><th>Disposition</th><th>Sources</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="files"><p class="eyebrow">Study files</p><h2>Geometry and evidence</h2><div class="links" id="downloads"></div><ul id="limits"></ul><p id="origin"></p></section></main>
+<footer>Mechanical R2 · Simulation evidence · Physical qualification pending · JP201 open</footer><script type="module" src="app.js"></script></body></html>

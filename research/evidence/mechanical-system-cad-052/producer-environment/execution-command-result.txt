@@ -1,0 +1,52 @@
+native-checks	Run the covering mechanical checks	2026-12-05T20:57:56.4476764Z Ran 200 tests in 191.026s
+native-checks	Run the covering mechanical checks	2026-12-05T20:57:56.4477236Z OK
+native-checks	Execute an explicitly requested registered system study	﻿2026-12-05T20:57:56.9203013Z ##[group]Run python - <<'PYSYSTEM'
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9203438Z ^[[36;1mpython - <<'PYSYSTEM'^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9203849Z ^[[36;1mimport json, subprocess^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9204658Z ^[[36;1mfrom pathlib import Path^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9205126Z ^[[36;1mprotocol = json.loads(Path('configs/mechanical-r2/protocol.json').read_text())^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9205693Z ^[[36;1mrequest = protocol.get('system_execution', {})^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9206232Z ^[[36;1msubject = subprocess.check_output(['git', 'log', '-1', '--format=%s'], text=True).strip()^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9206876Z ^[[36;1mif request.get('status') == 'frozen' and subject == request.get('execution_commit_subject'):^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9207478Z ^[[36;1m    target = Path('results/mechanical-r2') / request['run_id']^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9208091Z ^[[36;1m    subprocess.run(['python', '-m', 'experiments.mechanical_r2_system_run', str(target)], check=True)^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9208633Z ^[[36;1melse:^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9209062Z ^[[36;1m    print('No system execution requested by this exact commit; synthetic checks only.')^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9209820Z ^[[36;1mPYSYSTEM^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9235077Z shell: /usr/bin/bash -e {0}
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9235431Z env:
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9235815Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9236388Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9236877Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9237370Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9237814Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9238277Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:56.9238698Z ##[endgroup]
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:57:58.2239244Z Building registered native assembly
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1231597Z Traceback (most recent call last):
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1241703Z   File "<frozen runpy>", line 198, in _run_module_as_main
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1242475Z   File "<frozen runpy>", line 88, in _run_code
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1243394Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/experiments/mechanical_r2_system_run.py", line 157, in <module>
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1244394Z     run(Path(sys.argv[1]),*map(Path,sys.argv[2:]))
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1245230Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/experiments/mechanical_r2_system_run.py", line 125, in run
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1245909Z     result=study.build_system(design)
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1246304Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1247003Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/experiments/mechanical_r2_study.py", line 417, in build_system
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1247675Z     return nc.build_system(design)
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1248081Z            ^^^^^^^^^^^^^^^^^^^^^^^
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1248738Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/experiments/mechanical_r2_system_cad.py", line 421, in build_system
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1249431Z     shapes=native_shapes(d)
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1249803Z            ^^^^^^^^^^^^^^^^
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1250473Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/experiments/mechanical_r2_system_cad.py", line 397, in native_shapes
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1251228Z     if k not in shapes:shapes[k]=cad.native(p)
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1251608Z                                  ^^^^^^^^^^^^^
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1252250Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/experiments/mechanical_r2_cad.py", line 271, in native
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1253097Z     if len(p.solids())!=1:raise ValueError("Expected one connected solid for "+str(record.get("id")))
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1253674Z                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.1254472Z ValueError: Expected one connected solid for PCB2/PCB2-tray
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.5996350Z Traceback (most recent call last):
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.5997482Z   File "<stdin>", line 8, in <module>
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.5998269Z   File "/opt/hostedtoolcache/Python/3.11.15/x64/lib/python3.11/subprocess.py", line 571, in run
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.5999178Z     raise CalledProcessError(retcode, process.args,
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.6005721Z subprocess.CalledProcessError: Command '['python', '-m', 'experiments.mechanical_r2_system_run', 'results/mechanical-r2/052-run-01']' returned non-zero exit status 1.
+native-checks	Execute an explicitly requested registered system study	2026-12-05T20:58:04.6065276Z ##[error]Process completed with exit code 1.

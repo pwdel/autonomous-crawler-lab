@@ -1,0 +1,46 @@
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	﻿2026-12-06T01:53:54.1033407Z ##[group]Run python -B - <<'PYWORLD'
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1033838Z ^[[36;1mpython -B - <<'PYWORLD'^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1034276Z ^[[36;1mimport build123d, importlib.metadata, platform, unittest^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1034951Z ^[[36;1mexpected={'python':'3.11.15','build123d':'0.13.0','cadquery-ocp-novtk':'8.0.1.1.0','numpy':'2.4.6','scipy':'1.17.1'}^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1035815Z ^[[36;1mactual={'python':platform.python_version(),**{k:importlib.metadata.version(k) for k in expected if k!='python'}}^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1036565Z ^[[36;1mif actual!=expected:raise RuntimeError(f'Guide diagnostic runtime differs from pins: {actual}')^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1037341Z ^[[36;1msuite=unittest.defaultTestLoader.loadTestsFromName('tests.test_mechanical_r2_world_guides.WorldGuideDiagnostic')^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1038013Z ^[[36;1mresult=unittest.TextTestRunner(verbosity=2).run(suite)^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1038606Z ^[[36;1mif not result.wasSuccessful() or result.skipped or result.testsRun!=1:raise SystemExit(1)^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1039222Z ^[[36;1mPYWORLD^[[0m
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1068984Z shell: /usr/bin/bash -e {0}
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1069436Z env:
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1070151Z   OMP_NUM_THREADS: 1
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1070460Z   OPENBLAS_NUM_THREADS: 1
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1070771Z   MKL_NUM_THREADS: 1
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1071108Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1071543Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1072053Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1072533Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1072967Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1073482Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1073933Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:53:54.1074329Z ##[endgroup]
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:54:37.6290909Z Failed standalone guide retainer/158 J1515/J1515-tray InvalidResult('Invalid OCCT cut result')
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.0868917Z test_individual_original_post_constructions (tests.test_mechanical_r2_world_guides.WorldGuideDiagnostic.test_individual_original_post_constructions) ... FAIL
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1058522Z 
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1059746Z ======================================================================
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1061013Z FAIL: test_individual_original_post_constructions (tests.test_mechanical_r2_world_guides.WorldGuideDiagnostic.test_individual_original_post_constructions)
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1062106Z ----------------------------------------------------------------------
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1062815Z Traceback (most recent call last):
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1071134Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/tests/test_mechanical_r2_world_guides.py", line 99, in test_individual_original_post_constructions
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1072066Z     self.assertEqual(failures,[])
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1072501Z AssertionError: Lists differ: ['retainer/158'] != []
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1072824Z 
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1073022Z First list contains 1 additional elements.
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1073403Z First extra element 0:
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1073717Z 'retainer/158'
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1074130Z 
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1074352Z - ['retainer/158']
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1074678Z + []
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1074847Z 
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1075015Z ----------------------------------------------------------------------
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1075462Z Ran 1 test in 145.941s
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1075662Z 
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.1075778Z FAILED (failures=1)
+world-guide-diagnostic	Diagnose every standalone world-coordinate guide	2026-12-06T01:56:22.4869220Z ##[error]Process completed with exit code 1.

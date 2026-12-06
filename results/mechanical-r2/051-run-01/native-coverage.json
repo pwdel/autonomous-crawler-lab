@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "missing_stations": [],
+  "absent_references": [],
+  "required_motion": {},
+  "required_bearings": {},
+  "required_access": {},
+  "missing_regulator_interface": false,
+  "native_instance_mismatches": [],
+  "unexpected_stations": [],
+  "unknown_refs": [],
+  "identity_errors": [],
+  "misplaced": [],
+  "unresolved": [],
+  "quantities": [],
+  "ledger_difference": [],
+  "reference_count": 520,
+  "station_count": 31,
+  "statuses": {
+    "native": 460,
+    "049-integration": 47,
+    "included-child": 8,
+    "replaced": 4,
+    "distributed-solder": 1
+  }
+}

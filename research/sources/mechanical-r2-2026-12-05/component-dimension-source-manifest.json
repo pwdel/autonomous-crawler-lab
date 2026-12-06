@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scope": "Manufacturer component drawings; distributor-hosted manufacturer PDFs labeled explicitly",
+  "files": [
+    {
+      "id": "bourns-srn5040.pdf",
+      "url": "https://www.bourns.com/docs/product-datasheets/SRN5040.pdf",
+      "retrieved_at": "2026-12-05T17:24:35.301180+00:00",
+      "status": "retained",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/bourns-srn5040.pdf",
+      "bytes": 255029,
+      "sha256": "7f56bd887b5ac0f9b6af9b9e466ddee5b1773e175e641debd83fbf6722a219de"
+    },
+    {
+      "id": "coilcraft-xfl4020.pdf",
+      "url": "https://www.coilcraft.com/getmedia/50632d43-da1b-4cdb-8ab4-3029cab51df3/xfl4020.pdf",
+      "retrieved_at": "2026-12-05T17:24:35.301763+00:00",
+      "status": "retained",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xfl4020.pdf",
+      "bytes": 232753,
+      "sha256": "6dca915ac1daa47210f7708a7540221ffef4f34a88a8621c94bd50cdf48647e6"
+    },
+    {
+      "id": "ck-7000-manufacturer-via-rs.pdf",
+      "url": "https://assets.rs-online.com/v1698840112/Datasheets/c3cf0fc01fec167b6e59503708f02270.pdf",
+      "retrieved_at": "2026-12-05T17:24:35.301883+00:00",
+      "status": "retained",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/ck-7000-manufacturer-via-rs.pdf",
+      "bytes": 1368986,
+      "sha256": "769d1fb2d3346d8ca221124168589acb6ef3b0abc06a6c95cb6296bee79a8098"
+    },
+    {
+      "id": "littelfuse-451-453-manufacturer-via-mouser.pdf",
+      "url": "https://www.mouser.com/datasheet/2/240/Littelfuse_littelfuse_fuse_451_453-257909.pdf",
+      "retrieved_at": "2026-12-05T17:24:35.301970+00:00",
+      "status": "unavailable",
+      "error": "response was not PDF"
+    },
+    {
+      "id": "molex-430250400-sales.pdf",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43025/430250400_sd.pdf",
+      "retrieved_at": "2026-12-05T17:28:51.084199+00:00",
+      "status": "unavailable",
+      "error": "[Errno 60] Operation timed out"
+    },
+    {
+      "id": "molex-430200400-sales.pdf",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43020/430200400_sd.pdf",
+      "retrieved_at": "2026-12-05T17:28:51.084776+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "coilcraft-xal5000-dimensions.gif",
+      "url": "https://www.coilcraft.com/getattachment/6feccfd5-e7e4-46e3-aa0b-2222b11f7450/xal5000d.gif?lang=en-US",
+      "retrieved_at": "2026-12-05T17:28:51.084900+00:00",
+      "content_type": "image/gif",
+      "status": "retained",
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xal5000-dimensions.gif",
+      "bytes": 22506,
+      "sha256": "97b4af0cfe2a6ef61ac8b465a2e88e00f7c904d8a1b28917238a06c312c7894a"
+    },
+    {
+      "id": "molex-43020-family-sales.pdf",
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/430/43020/430200601_sd.pdf",
+      "retrieved_at": "2026-12-05T17:29:25.831544+00:00",
+      "status": "unavailable",
+      "error": "The read operation timed out"
+    }
+  ]
+}

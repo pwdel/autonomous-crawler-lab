@@ -1,0 +1,269 @@
+{
+  "status": "completed",
+  "evidence_kind": "documentation",
+  "outcome": "Completed baseline source selection and reference accounting documentation: selected one GEA352S60X6GT 3500 mAh 2S pack; retained 520 harness / 509 carrier references, quantities, units and included-parent boundaries. Dated 2026-12-05 price/specification arithmetic only; no CAD fit, load or physical qualification. Later stages 051\u2013055 refine final stock, sheet and retention.",
+  "software": [
+    {
+      "name": "Python",
+      "version": "3.15.2",
+      "role": "Documentation source-integrity and inventory verification; standard-library SVG figure generation",
+      "evidence": "research/evidence/mechanical-sourcing-047/source-record.json; inventory-tests.txt; build_figure.py; verify_record.py"
+    },
+    {
+      "name": "Node.js",
+      "version": "26.13.1",
+      "role": "Sourcing viewer/capture-tool JavaScript syntax verification only; browser capture recorded separately",
+      "evidence": "node --check web/mechanical-r2/sourcing.js; node --check tools/capture_mechanical_r2_sourcing.cjs"
+    }
+  ],
+  "parts": [
+    {
+      "name": "Gens ace GEA352S60X6GT / GA-A-60C-3500-2S1P-XT60-GT",
+      "revision": "Selected US SKU; delivered revision unresolved; source observation 2026-12-05",
+      "product_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+      "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf"
+    },
+    {
+      "name": "Vector Electronics 169P84WE (047 sourcing candidate, not final installed BOM)",
+      "revision": "Source observation 2026-12-05; drawing revision unmarked",
+      "product_url": "https://www.digikey.com/en/products/detail/vector-electronics/169P84WE/38869",
+      "manual_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/996/Vectorbord.pdf"
+    },
+    {
+      "name": "Wuerth Elektronik 970250354 (047 sourcing candidate, not final installed BOM)",
+      "revision": "001.003 2020-07-28",
+      "product_url": "https://www.digikey.com/en/models/9488585",
+      "manual_url": "https://www.we-online.com/components/products/datasheet/970250354.pdf"
+    },
+    {
+      "name": "Wuerth Elektronik 970250154 (047 sourcing candidate, not final installed BOM)",
+      "revision": "001.003, 2020-07-28",
+      "product_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970250154/9488583",
+      "manual_url": "https://www.we-online.com/components/products/datasheet/970250154.pdf"
+    },
+    {
+      "name": "Panduit TM2S6-C (047 sourcing candidate, not final installed BOM)",
+      "revision": "Source observation 2026-12-05; drawing revision unmarked",
+      "product_url": "https://www.digikey.com/en/products/detail/panduit-corp/TM2S6-C/1306626",
+      "manual_url": "https://media.digikey.com/pdf/Data%20Sheets/Panduit%20PDFs/Cable_Ties_Wiring_Accessories_Cat.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-options.json"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-decision.md"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/findings.md"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "configs/mechanical-r2/selection.json"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "configs/mechanical-r2/assemblies.json"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "experiments/mechanical_r2_inventory.py"
+    },
+    {
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+      "path": "tests/test_mechanical_r2_inventory.py"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+      "sha256": "22311e89785514b84dabc58fd1e92b4c50e6b49673928c0bc6450cf467046f95",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-decision.md",
+      "sha256": "4e1c4b94f3d2a8d58b4fa1351d785dff6fbb6970b10e4609f34f74aed7673a76",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json",
+      "sha256": "ed43aef5f438a4206594cce61331a406d4f2d4dfed8fb79fa61b70a619698dbc",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json",
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv",
+      "sha256": "63284c70fc614c22e08ff8bc182073b741ab70b82f4a2c2f1f71dc6317d5af6b",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json",
+      "sha256": "912dc6b20813f0bb3eba83bfe493dc5075c6881ffa32d222a5a53a5330cd7cc9",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/findings.md",
+      "sha256": "2865a7520c05e0ab26e0eca7c4ed0d8757ef0d342cd75c936e0c80e11a0edf36",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html",
+      "sha256": "6f7bdff62b51a3e0bb2d7856d2e29c9c647d76d8206bf5a1e89502ba09f6c03d",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html",
+      "sha256": "3c6f5ac66ee109e48151c382041abb550949f4503cdb89006479eb4e47cef59d",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html",
+      "sha256": "a4682cced28201648a1d9c841d7c33611ce0b2de02339a5d4ecf98cb5d415be0",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf",
+      "sha256": "9a6d5ceab1fcdbf72611490cc443c6f0150c23629592ae0fd28c43005ae35cce",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "configs/mechanical-r2/selection.json",
+      "sha256": "e65e5b15cde9cc340c14b61206f3526ee077e30a70ef49be94d8cb2f8e696620",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "configs/mechanical-r2/assemblies.json",
+      "sha256": "ffb955aed87ced5dfc6fb0a5916d2173f7eb72920225bcfd00e7755f56d31aa1",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "experiments/mechanical_r2_inventory.py",
+      "sha256": "16cfa8e62a99dec9053d7fa40303d5d846ccde8bbdce998c34260cc285059307",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "tests/test_mechanical_r2_inventory.py",
+      "sha256": "bc1a2446974f748d114bdc52e3cd0c236cd905e533487ffb6b6595859efa6ef7",
+      "description": "Historical retained sourcing input"
+    },
+    {
+      "path": "research/evidence/mechanical-sourcing-047/battery-comparison.svg",
+      "sha256": "ad69a2fb7886d484095409f80e4868fa95dde8fdb86c745aa0761372de6ebee0",
+      "description": "047 source-record documentation artifact; no native/physical result"
+    },
+    {
+      "path": "research/evidence/mechanical-sourcing-047/build_figure.py",
+      "sha256": "99afc7bec6b9a373db9ebaf70ecab2d6a9d19b4a58e380c147d99896e9b948d7",
+      "description": "047 source-record documentation artifact; no native/physical result"
+    },
+    {
+      "path": "research/evidence/mechanical-sourcing-047/verify_record.py",
+      "sha256": "a04e9d1eb6e5497577a477f2eaef05e6d8f1506b32c29d8ba44e1fc10dcbfa48",
+      "description": "047 source-record documentation artifact; no native/physical result"
+    },
+    {
+      "path": "research/evidence/mechanical-sourcing-047/source-record.json",
+      "sha256": "81f43c28c52bdc6fef0fbe048a5159673826d08a52b4e2536d2c98875dc4e452",
+      "description": "047 source-record documentation artifact; no native/physical result"
+    },
+    {
+      "path": "research/evidence/mechanical-sourcing-047/inventory-tests.txt",
+      "sha256": "380582d64970087b7220430c4bf7d83501368a06051f4cf433e0a417957fc8e3",
+      "description": "047 source-record documentation artifact; no native/physical result"
+    },
+    {
+      "path": "web/mechanical-r2/sourcing.html",
+      "sha256": "7e5c407c34406fe60c77e603dfed26c3f6ae654b54d3182d7467f75f6c3bf655",
+      "description": "047 source-record documentation artifact; no native/physical result"
+    },
+    {
+      "path": "web/mechanical-r2/sourcing.js",
+      "sha256": "612f4cc3aca10e6e286ed2e965f95b1c4cf4ee7a2e30537d01592c168908e5f6",
+      "description": "047 source-record documentation artifact; no native/physical result"
+    },
+    {
+      "path": "tools/capture_mechanical_r2_sourcing.cjs",
+      "sha256": "53fe5dc31817c9f79368dd1185f7f426c475c497d1ce57966e4f016e971de14d",
+      "description": "047 source-record documentation artifact; no native/physical result"
+    }
+  ],
+  "visuals": [
+    {
+      "kind": "figure",
+      "artifact": "research/evidence/mechanical-sourcing-047/battery-comparison.svg",
+      "alt": "Dated manufacturer specifications and USD listing comparison of the 2200 mAh reference, 3500 mAh selected and 4000 mAh Deans adverse packs",
+      "caption": "2026-12-05 historical sourcing documentation. Capacity mAh; calculated nominal energy Wh; listed whole-pack mass g; supplier upper body mm; dated USD sale prices. Body excludes leads, plugs, padding and service access. No CAD fit or physical measurements.",
+      "raw_artifacts": [
+        "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+        "configs/mechanical-r2/selection.json"
+      ]
+    }
+  ],
+  "metadata_notes": "Documentation closure uses retained sources pinned to 15ca65b8045374e4a72f43c596324d7aa10eab65, not new vendor observations. Actual screenshot coverage remains pending; integration owner must append capture artifacts, tool/version/time/source and visuals after committed-consumer capture, before applying this proposal. Historical sources remain unchanged. Hardware links are exact source candidates; no purchase or final installed part-fit claim.",
+  "next_steps": "Complete actual source-viewer capture and integrated validation/publication; continue later stages 051\u2013055 final stock, station, routing, fit and load work under separate records. JP201 remains open and research-pack charging inhibited."
+}

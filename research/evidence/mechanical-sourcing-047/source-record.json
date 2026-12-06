@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "stage_id": "mechanical-sourcing-047",
+  "evidence_kind": "documentation",
+  "source_observed_date": "2026-12-05",
+  "scope": "Historical source selection, baseline reference accounting and source-integrity verification only. No CAD fit, load simulation, native project execution, bench/field test, purchase or new supplier observation.",
+  "started_at": "2026-12-06T04:12:53.966667+00:00",
+  "finished_at": "2026-12-06T04:12:57.083476+00:00",
+  "source_commit": "15ca65b8045374e4a72f43c596324d7aa10eab65",
+  "baseline_release_commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+  "inputs": [
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+      "bytes": 40635,
+      "sha256": "22311e89785514b84dabc58fd1e92b4c50e6b49673928c0bc6450cf467046f95",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-decision.md",
+      "bytes": 12954,
+      "sha256": "4e1c4b94f3d2a8d58b4fa1351d785dff6fbb6970b10e4609f34f74aed7673a76",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json",
+      "bytes": 2420,
+      "sha256": "ed43aef5f438a4206594cce61331a406d4f2d4dfed8fb79fa61b70a619698dbc",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "bytes": 642376,
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json",
+      "bytes": 623045,
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv",
+      "bytes": 232122,
+      "sha256": "63284c70fc614c22e08ff8bc182073b741ab70b82f4a2c2f1f71dc6317d5af6b",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json",
+      "bytes": 12438,
+      "sha256": "912dc6b20813f0bb3eba83bfe493dc5075c6881ffa32d222a5a53a5330cd7cc9",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/findings.md",
+      "bytes": 8186,
+      "sha256": "2865a7520c05e0ab26e0eca7c4ed0d8757ef0d342cd75c936e0c80e11a0edf36",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html",
+      "bytes": 391001,
+      "sha256": "6f7bdff62b51a3e0bb2d7856d2e29c9c647d76d8206bf5a1e89502ba09f6c03d",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html",
+      "bytes": 987542,
+      "sha256": "3c6f5ac66ee109e48151c382041abb550949f4503cdb89006479eb4e47cef59d",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html",
+      "bytes": 376193,
+      "sha256": "a4682cced28201648a1d9c841d7c33611ce0b2de02339a5d4ecf98cb5d415be0",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf",
+      "bytes": 600911,
+      "sha256": "9a6d5ceab1fcdbf72611490cc443c6f0150c23629592ae0fd28c43005ae35cce",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "configs/mechanical-r2/selection.json",
+      "bytes": 33287,
+      "sha256": "e65e5b15cde9cc340c14b61206f3526ee077e30a70ef49be94d8cb2f8e696620",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "configs/mechanical-r2/assemblies.json",
+      "bytes": 18008,
+      "sha256": "ffb955aed87ced5dfc6fb0a5916d2173f7eb72920225bcfd00e7755f56d31aa1",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "experiments/mechanical_r2_inventory.py",
+      "bytes": 22958,
+      "sha256": "16cfa8e62a99dec9053d7fa40303d5d846ccde8bbdce998c34260cc285059307",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    },
+    {
+      "path": "tests/test_mechanical_r2_inventory.py",
+      "bytes": 25475,
+      "sha256": "bc1a2446974f748d114bdc52e3cd0c236cd905e533487ffb6b6595859efa6ef7",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "commit": "15ca65b8045374e4a72f43c596324d7aa10eab65"
+    }
+  ],
+  "inventory": {
+    "harness": {
+      "reference_count": 520,
+      "included_child_count": 20,
+      "membership_preserved": true,
+      "quantities_units_parents_and_assemblies_preserved": true,
+      "selected_pack": {
+        "reference": "BT1",
+        "mpn": "GEA352S60X6GT",
+        "quantity": 1
+      },
+      "factory_main_connector": {
+        "reference": "J1103",
+        "included_in": "BT1",
+        "mpn": "factory-fitted XT60, exact part number unresolved",
+        "independent_mass_or_cost_added": false
+      }
+    },
+    "carrier": {
+      "reference_count": 509,
+      "included_child_count": 20,
+      "membership_preserved": true,
+      "quantities_units_parents_and_assemblies_preserved": true,
+      "selected_pack": {
+        "reference": "BT1",
+        "mpn": "GEA352S60X6GT",
+        "quantity": 1
+      },
+      "factory_main_connector": {
+        "reference": "J1103",
+        "included_in": "BT1",
+        "mpn": "factory-fitted XT60, exact part number unresolved",
+        "independent_mass_or_cost_added": false
+      }
+    }
+  },
+  "software": {
+    "python": "3.15.2",
+    "node": "v26.13.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "figure_renderer": "Python standard-library SVG generation; no CAD renderer or plotting dependency"
+  },
+  "verification": {
+    "selection_nested_sources": "load_selection verified retained embedded source hashes and pack/charge/accounting boundaries",
+    "inventory_test_command": [
+      "/opt/homebrew/opt/python@3.15/bin/python3.15",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_mechanical_r2_inventory.py",
+      "-v"
+    ],
+    "inventory_tests_exit_code": 0,
+    "inventory_test_count": 32,
+    "test_output": "research/evidence/mechanical-sourcing-047/inventory-tests.txt",
+    "deterministic": true,
+    "seed": "inapplicable; deterministic source accounting"
+  },
+  "screenshot": {
+    "status": "pending",
+    "reason": "Integration owner must commit consumer and capture actual browser view using isolated headless Chromium. Capture provenance belongs to later consumer HEAD, not historical source observations."
+  },
+  "charging": {
+    "JP201": "open",
+    "research_pack_charge_default": "inhibited"
+  },
+  "limitations": [
+    "Listed body bounds exclude plugs, lead sweeps, insulation, padding and service access.",
+    "Whole-pack net mass is a listed specification, not delivered weighing.",
+    "047 mechanical stock/standoff/anchor candidates are not the final installed BOM; later051\u2013055 refine stock, sheet and retention.",
+    "Native runtime probes are preparation, not physical component fit.",
+    "US/EU revision equivalence, UPC conflict, factory connector mating and delivered tolerances remain unresolved."
+  ]
+}

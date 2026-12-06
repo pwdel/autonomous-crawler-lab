@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "status": "preliminary source observations",
+  "units": "mm,g",
+  "items": [
+    {
+      "mpn": "GEA222S60X76GT",
+      "manufacturer": "Gens ace",
+      "role": "retained one shared pack",
+      "product_url": "https://www.genstattu.com/gens-ace-2200mah-2s-60c-7-4v-hardcase-g-tech-lipo-battery-pack-with-xt60-plug/",
+      "nominal_body_mm": [
+        92.8,
+        31.8,
+        17.6
+      ],
+      "plus_minus_mm": [
+        5,
+        2,
+        2
+      ],
+      "upper_body_mm": [
+        97.8,
+        33.8,
+        19.6
+      ],
+      "main_lead_mm": 80,
+      "balance_lead_mm": 65,
+      "main_wire_awg": 12,
+      "nominal_mass_g": 107,
+      "mass_tolerance_g": 20,
+      "source_kind": "manufacturer_specification",
+      "note": "Body excludes connectors and lead sweep. Product specification says XT60/G-Tech despite stale Deans application text. Delivered connector orientation and exact pack revision require verification. Prior guide prohibits unattended installed charging.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "not-yet-archived; online document inspected"
+    },
+    {
+      "mpn": "HV1030-2R7106-R",
+      "manufacturer": "Eaton",
+      "role": "retained eight-cell reserve bank",
+      "product_url": "https://www.eaton.com/gb/en-gb/skuPage.HV1030-2R7106-R.html",
+      "manual_url": "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-hv-supercapacitors-cylindrical-cells-data-sheet.pdf",
+      "source_kind": "manufacturer_specification",
+      "diameter_max_mm": 10.5,
+      "height_max_mm": 31.5,
+      "lead_pitch_mm": 5,
+      "lead_pitch_tolerance_mm": 0.5,
+      "typical_mass_each_g": 3.2,
+      "note": "Vent, trimmed leads, busbars, insulation and holder clearances are additional.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "unavailable",
+      "raw_archive_file": "raw/eaton-hv-supercapacitors.pdf",
+      "raw_archive_sha256": null,
+      "raw_archive_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "mpn": "1554VB2GY",
+      "manufacturer": "Hammond",
+      "role": "commercial enclosure comparator, not selected",
+      "product_url": "https://www.hammfg.com/part/1554VB2GY",
+      "vendor_url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1554VB2GY/6816976",
+      "manual_url": "https://www.hammfg.com/files/parts/pdf/1554VB2GY.pdf",
+      "revision": "2020-02-28",
+      "external_drawing_mm": [
+        240,
+        160,
+        120
+      ],
+      "section_interior_mm": [
+        230.24,
+        146.24,
+        113.3
+      ],
+      "maximum_pcb_mm": [
+        226.82,
+        145.5
+      ],
+      "shipping_mass_g": 610,
+      "source_kind": "manufacturer_specification",
+      "note": "Sections do not define an unobstructed rectangular cavity; model boss/taper/gasket/columns. Rounded part-page imperial conversion differs by 1mm; use mechanical drawing. Shipping mass is not measured installed mass.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "retained",
+      "raw_archive_file": "raw/hammond-1554VB2GY.pdf",
+      "raw_archive_sha256": "912b26604ae70d3fc4b021dc60ad4e3b82ba2ef102bfeaee1036fda5c76e1986",
+      "raw_archive_error": null
+    },
+    {
+      "mpn": "1554VAPL",
+      "manufacturer": "Hammond",
+      "role": "compatible steel inner panel comparator, not selected",
+      "product_url": "https://www.hammfg.com/part/1554VAPL",
+      "vendor_url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1554VAPL/5189678",
+      "manual_url": "https://www.hammfg.com/files/parts/pdf/1554VAPL.pdf",
+      "shipping_mass_g": 380,
+      "source_kind": "manufacturer_specification",
+      "note": "Use actual panel drawing for outline/thickness/holes. Shipping mass is only a proxy. Screen lighter insulating tray stock.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "retained",
+      "raw_archive_file": "raw/hammond-1554VAPL.pdf",
+      "raw_archive_sha256": "1e6ed4ba7565f12bdf9b42c70c4c1586a958668a7e29967c0233754b5816b875",
+      "raw_archive_error": null,
+      "drawing_outline_mm": [
+        226.82,
+        145.5
+      ],
+      "drawing_thickness_mm": 1.5,
+      "dimension_note": "Outline drawing retained and read. Notches and holes reduce the filled rectangle; use actual outline."
+    },
+    {
+      "mpn": "970250354",
+      "manufacturer": "Wuerth Elektronik",
+      "role": "M3 threaded tray standoff candidate",
+      "manual_url": "https://www.we-online.com/components/products/datasheet/970250354.pdf",
+      "vendor_url": "https://www.digikey.com/en/models/9488585",
+      "vendor_url_status": "Verified distributor model record; direct ordering page unresolved",
+      "source_kind": "manufacturer_specification",
+      "revision": "001.003 2020-07-28",
+      "length_mm": 25,
+      "thread": "M3 female/female",
+      "thread_depth_each_mm": 10,
+      "hex_across_flats_mm": 5,
+      "note": "Distinct from M2.5 part 970250154. Screw engagement and opposing tips require stack check.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "unavailable",
+      "raw_archive_file": "raw/wurth-970250354.pdf",
+      "raw_archive_sha256": null,
+      "raw_archive_error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "mpn": "970250154",
+      "manufacturer": "Wuerth Elektronik",
+      "role": "M2.5 module standoff candidate",
+      "vendor_url": "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970250154/9488583",
+      "manual_url": "https://www.we-online.com/components/products/datasheet/970250154.pdf",
+      "source_kind": "manufacturer_part_specific_drawing_online",
+      "length_mm": 25,
+      "thread": "M2.5 female/female",
+      "thread_depth_each_mm": 10,
+      "hex_across_flats_mm": 5,
+      "note": "Newer individual-part drawing specifies10mm internal thread depth; older2015family drawing gives8mm. Retain the disagreement and use8mm for conservative engagement until delivered part/supplier confirmation. Nominal25mm length andM2.5thread agree.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "unavailable",
+      "raw_archive_file": "raw/wurth-970250154.pdf",
+      "raw_archive_sha256": null,
+      "raw_archive_error": "HTTP Error 403: Forbidden",
+      "earlier_observation": {
+        "thread_depth_each_mm": 8,
+        "source": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6156/970xx0xx4.pdf",
+        "revision": "2015-01-20 family drawing"
+      },
+      "revision": "001.003, 2020-07-28",
+      "conservative_design_thread_depth_each_mm": 8
+    },
+    {
+      "mpn": "TM2S6-C",
+      "manufacturer": "Panduit",
+      "role": "screw-retained harness anchor candidate",
+      "vendor_url": "https://www.digikey.com/en/products/detail/panduit-corp/TM2S6-C/1306626",
+      "manual_url": "https://media.digikey.com/pdf/Data%20Sheets/Panduit%20PDFs/Cable_Ties_Wiring_Accessories_Cat.pdf",
+      "source_kind": "distributor_specification_and_manufacturer_catalog",
+      "dimensions_mm": [
+        16,
+        10.8,
+        7
+      ],
+      "mount": "M3 or #6 screw",
+      "material": "natural Nylon 6.6, indoor",
+      "note": "Protected interior only; not adhesive-only retention. Archive exact drawing before final geometry.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "not-yet-archived; online document inspected"
+    },
+    {
+      "mpn": "169P84WE",
+      "manufacturer": "Vector Electronics",
+      "role": "insulating tray stock candidate, not finished tray",
+      "vendor_url": "https://www.digikey.com/en/products/detail/vector-electronics/169P84WE/38869",
+      "manual_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/996/Vectorbord.pdf",
+      "source_kind": "manufacturer_catalog_via_distributor",
+      "sheet_mm": [
+        431.8,
+        215.9,
+        1.5748
+      ],
+      "hole_diameter_mm": 1.0668,
+      "hole_pitch_mm": 2.54,
+      "material": "FR4 epoxy glass, no copper",
+      "note": "Do not substitute CEM-1 169P84 or copper-clad WEC1. Perforations affect stiffness. Need drilled screw clearances, cut-edge finishing and deflection calculation.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "retained",
+      "raw_archive_file": "raw/vector-fr4-catalog.pdf",
+      "raw_archive_sha256": "115ad5dc53a32e0f07222c05443644d8197e4a9a8401978f44927698e661d87b",
+      "raw_archive_error": null
+    },
+    {
+      "mpn": "GPS-18037",
+      "manufacturer": "SparkFun",
+      "role": "retained GNSS board",
+      "product_url": "https://www.sparkfun.com/sparkfun-gnss-receiver-breakout-max-m10s-qwiic.html",
+      "manual_url": "https://docs.sparkfun.com/SparkFun_u-blox_MAX-M10S/hardware_overview/",
+      "source_kind": "manufacturer_specification",
+      "approx_overall_with_sma_mm": [
+        44.196,
+        30.48
+      ],
+      "note": "Approximate 1.74in x1.20in including SMA; obtain native hardware drawing for exact mounting and envelope.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "not-yet-archived; online document inspected",
+      "native_board_xy_mm": [
+        38.1,
+        30.48
+      ],
+      "mounting_hole_diameter_mm": 3.302,
+      "mounting_xy_source": "sparkfun-native-mechanical-evidence.json",
+      "native_cad_archive": "raw/sparkfun-max-m10s-board-v10.zip"
+    },
+    {
+      "mpn": "ESP32-S3-DevKitC-1-N8R8",
+      "manufacturer": "Espressif",
+      "role": "retained primary controller",
+      "product_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "manual_url": "https://dl.espressif.com/dl/DXF_ESP32-S3-DevKitC-1_V1_20210312CB.pdf",
+      "source_kind": "manufacturer_specification_historical_drawing",
+      "pcb_mm": [
+        62.74,
+        25.4
+      ],
+      "note": "Historical v1 drawing; electrical population requires v1.1. Verify dimensional equivalence against current design. Headers, socket stack and antenna keepout additional.",
+      "observed_date": "2026-12-05",
+      "selection_status": "candidate-not-final-installed-BOM",
+      "raw_archive_status": "retained",
+      "raw_archive_file": "raw/espressif-devkitc1-v1-dimensions.pdf",
+      "raw_archive_sha256": "5cae10183739d8221ad51a12332585b94b3079ad3fe2231a48c07aa1f51eeef3",
+      "raw_archive_error": null
+    },
+    {
+      "mpn": "5657",
+      "manufacturer": "Raspberry Pi; Adafruit stock code",
+      "role": "retained Camera Module3 Standard",
+      "product_url": "https://www.adafruit.com/product/5657",
+      "manual_url": "https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-008153-DS-1-camera-module-3-standard-mechanical-drawing.pdf",
+      "observed_date": "2026-12-05",
+      "source_kind": "manufacturer_mechanical_drawing",
+      "drawing_id": "RP-008153-DS-1",
+      "pcb_xy_mm": [
+        25,
+        23.862
+      ],
+      "pcb_thickness_mm": 1.12,
+      "drawing_total_depth_mm": 11.3,
+      "mounting_hole_diameter_mm": 2.2,
+      "mounting_centers_bottom_left_origin_mm": [
+        [
+          2,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          2,
+          14.5
+        ],
+        [
+          23,
+          14.5
+        ]
+      ],
+      "mounting_note": "Four corner mount holes; central circular lens feature is not a fifth mounting hole. Confirm screw-head clearance and lens/connector access separately. Nominal product descriptions round height/width; use the larger applicable envelope if tolerances are unavailable.",
+      "raw_archive_status": "retained",
+      "raw_archive_file": "raw/rpi-camera3-standard.pdf",
+      "raw_archive_sha256": "bde27f5ab38dd46aa05713bbb17c6e8acc4cb1d48ff9109df511256f6fbc66ac",
+      "selection_status": "retained electrical population; placement not executed"
+    }
+  ]
+}

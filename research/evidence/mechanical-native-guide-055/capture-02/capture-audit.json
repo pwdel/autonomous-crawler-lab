@@ -1,0 +1,80 @@
+{
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "9a201ffc6656488a14799d8f009293577619c237",
+    "path": "web/mechanical-r2/trials/055.html"
+  },
+  "started_at": "2026-12-06T08:41:33.349Z",
+  "mode": "Actual interrupted-execution record replay; no final native case packet and no new native execution",
+  "isolation": "Fresh temporary profile; Chromium sandbox enabled; local-server network only; no user browser/profile access",
+  "status": "passed",
+  "finished_at": "2026-12-06T08:41:35.338Z",
+  "capture_script": {
+    "path": "tools/capture_mechanical_r2_interruption.cjs",
+    "sha256": "2c2f031a2bc4b01ea63780cf48b7b60ac6f7a076ee9e8823d9d9fbecb7f21d64"
+  },
+  "tools": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "os_release": "25.6.0",
+    "node": "26.13.1",
+    "playwright": "1.65.2",
+    "browser": "149.0.7827.55"
+  },
+  "native_execution": {
+    "stage_id": "mechanical-native-guide-055",
+    "source_commit": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35",
+    "started_at": "2026-12-06T06:57:09Z",
+    "finished_at": "2026-12-06T08:27:21Z",
+    "status": "interrupted"
+  },
+  "captures": [
+    {
+      "path": "native-study-interruption-desktop.png",
+      "sha256": "94b3d40f39c39d876a8caf0f5eab7887d37bd9acb54614ad70fa1b3efb2ff89c",
+      "captured_at": "2026-12-06T08:41:35.294Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1240
+      },
+      "description": "Actual replay of the interrupted 055 execution record; no final native packet exists"
+    },
+    {
+      "path": "native-study-interruption-mobile.png",
+      "sha256": "d5c8cec7bcc2eaef00a5415713c266b63de9e1f74821b6a130be8b0a469c7462",
+      "captured_at": "2026-12-06T08:41:35.338Z",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "description": "Actual retained interruption record at 390x844"
+    }
+  ],
+  "served_committed_bytes": [
+    {
+      "path": "web/mechanical-r2/trials/055.html",
+      "sha256": "11e8c5ae3d35be302ef01c75f6b43eff0455a5f6af79db17a1285b1519a5dd32"
+    },
+    {
+      "path": "research/evidence/mechanical-native-guide-055/native-study-interruption.svg",
+      "sha256": "ffc81c82a004fef9321fdb3505c00be3724c8c5f85e1882e455114154b420a4f"
+    },
+    {
+      "path": "research/evidence/mechanical-native-guide-055/interruption-summary.json",
+      "sha256": "6a76cf226071e2b8002f679df03ac58bec32b0f5ad6a4638ef14cdeedc92b895"
+    },
+    {
+      "path": "research/evidence/mechanical-native-guide-055/producer-environment/raw-job-log.txt",
+      "sha256": "ed50f56cd00858d41b0d40e94e864d9ce52571d97902c6d7d1cde20fde00e8b2"
+    }
+  ],
+  "controls": {
+    "execution_log_disclosure": true
+  },
+  "mobile": {
+    "width": 390,
+    "document": 390
+  },
+  "page_errors": [],
+  "bad_responses": []
+}

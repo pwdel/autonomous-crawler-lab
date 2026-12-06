@@ -1,0 +1,1037 @@
+{
+  "audit_scope": "Post-download byte verification and independent GLB binary/scene audit, not another CAD execution",
+  "audited_at": "2026-12-05T17:44:36.168742+00:00",
+  "python": "3.11.15",
+  "auditor_source": "pcb/export_glb.py",
+  "auditor_sha256": "7213804efdcc6d8772d985f50358c6638248802731125ca201025a460c66d9e2",
+  "source_commit": "c152c4bd59ba59077ee8074d4962029718c9b552",
+  "original_manifest_sha256": "15dc69249cf515b5fd24bb5da72d5a30d482cb9909b162d712427ded9e12a3d8",
+  "verified_output_files": 283,
+  "verified_input_files": 138,
+  "glb_count": 31,
+  "station_reports": {
+    "ESC": {
+      "self_contained": true,
+      "mesh_count": 13,
+      "node_count": 14,
+      "material_count": 4,
+      "primitive_count": 134,
+      "triangle_count": 2332,
+      "position_vertex_count": 2556,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.028999999493360514
+        ],
+        "max_m": [
+          0.03600000178813934,
+          0.03000000037997961,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.04500000178813934,
+          0.030000000379979613,
+          0.03799999970942736
+        ],
+        "center_m": [
+          0.01350000089406967,
+          0.015000000189989803,
+          -0.009999999638646838
+        ]
+      },
+      "sha256": "29eb56ad2c1fa79d7f72d360e35a669fab7aedf374106727d7f090c7d98e696e"
+    },
+    "GNSS": {
+      "self_contained": true,
+      "mesh_count": 15,
+      "node_count": 16,
+      "material_count": 5,
+      "primitive_count": 154,
+      "triangle_count": 4948,
+      "position_vertex_count": 5152,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.0324800017774105
+        ],
+        "max_m": [
+          0.04709999969601631,
+          0.014999999888241296,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.05609999969601631,
+          0.014999999888241296,
+          0.0344800017774105
+        ],
+        "center_m": [
+          0.019049999848008155,
+          0.007499999944120648,
+          -0.015240000888705248
+        ]
+      },
+      "sha256": "a379552b4a036fec433e65d93b4fc43e7a08056bc1d7a7f3bfbe972e62f2fe81"
+    },
+    "J1103": {
+      "self_contained": true,
+      "mesh_count": 8,
+      "node_count": 9,
+      "material_count": 3,
+      "primitive_count": 104,
+      "triangle_count": 2272,
+      "position_vertex_count": 2436,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.026000000864267344
+        ],
+        "max_m": [
+          0.0470000017285347,
+          0.018500000186264513,
+          0.009000000216066837
+        ],
+        "size_m": [
+          0.0560000017285347,
+          0.018500000186264517,
+          0.03500000108033418
+        ],
+        "center_m": [
+          0.019000000864267348,
+          0.009250000093132255,
+          -0.008500000324100254
+        ]
+      },
+      "sha256": "075c2a2827fb19755d4074edf500fe0ea732f90dd39b9cb7d04b9b2d1431a283"
+    },
+    "J1500": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "266ec7ced5032a5c8a32035f872fd3aad2268c83459ed92bae62d6c6b366d725"
+    },
+    "J1503": {
+      "self_contained": true,
+      "mesh_count": 12,
+      "node_count": 13,
+      "material_count": 4,
+      "primitive_count": 128,
+      "triangle_count": 2320,
+      "position_vertex_count": 2532,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "15c7a510d6d72cbb634fd11befdf2d66de673de48a8afa0d74fe241723e3cacb"
+    },
+    "J1506": {
+      "self_contained": true,
+      "mesh_count": 12,
+      "node_count": 13,
+      "material_count": 4,
+      "primitive_count": 128,
+      "triangle_count": 2320,
+      "position_vertex_count": 2532,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "7f5b3992a01d3c0ca00bd5e5725c62588d5ece1d3a19de2e7653815fa7b97199"
+    },
+    "J1509": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "125fab975cbe12aaa5c8a7f67faab8c5dd05ea59f2e438b34fae8ef43e2776cd"
+    },
+    "J1512": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "e5f960cfcb4107e263050b7a6042b11992bf6c523e502124456b771ec57683a9"
+    },
+    "J1515": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "903fd866dbbdaaf3b75a3568136d657074fac14e3fbee7e2cd287f6d6b2ee597"
+    },
+    "J1518": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "c39505bf9c2ca9b6d463218c52896302af29e3354f07eae580fe9465a5da48dc"
+    },
+    "J1521": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "63f153e5fca9917b52fb17cf2788a44fd964a95c8ee0008ff90ef96726eb3793"
+    },
+    "J1524": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "f6abfbf7d6cab9ba36c12a24317726fd1f1aa05320b1bee95b986249c2421ddd"
+    },
+    "J1527": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "492554fe901ccc245c7aabb82a1cbb645a69d91bbee93ef368301efc3c7c9ae7"
+    },
+    "J1530": {
+      "self_contained": true,
+      "mesh_count": 16,
+      "node_count": 17,
+      "material_count": 4,
+      "primitive_count": 152,
+      "triangle_count": 2368,
+      "position_vertex_count": 2628,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "4e6746e964010cbe5e8dc893f194e6ff4de131640e1d88768530406adee080be"
+    },
+    "J1533": {
+      "self_contained": true,
+      "mesh_count": 12,
+      "node_count": 13,
+      "material_count": 4,
+      "primitive_count": 128,
+      "triangle_count": 2320,
+      "position_vertex_count": 2532,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "d4f7f4930bc22347cb28a7250fe93db4dc77037224732023b888c01622532006"
+    },
+    "J1536": {
+      "self_contained": true,
+      "mesh_count": 12,
+      "node_count": 13,
+      "material_count": 4,
+      "primitive_count": 128,
+      "triangle_count": 2320,
+      "position_vertex_count": 2532,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "52ae682939edfaf3b9e1dbe6c68fe816db92ec93c30ec64b70b0eb59c919895d"
+    },
+    "J1539": {
+      "self_contained": true,
+      "mesh_count": 12,
+      "node_count": 13,
+      "material_count": 4,
+      "primitive_count": 128,
+      "triangle_count": 2320,
+      "position_vertex_count": 2532,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.021000000044703482
+        ],
+        "max_m": [
+          0.048999998331069945,
+          0.020500000186264515,
+          0.009000000216066839
+        ],
+        "size_m": [
+          0.057999998331069946,
+          0.02050000018626452,
+          0.03000000026077032
+        ],
+        "center_m": [
+          0.019999999165534972,
+          0.010250000093132256,
+          -0.005999999914318321
+        ]
+      },
+      "sha256": "e680d84e1db7bf967b2b0879981cbe2b591f8738053de620c61da52660bf16ea"
+    },
+    "PCB1": {
+      "self_contained": true,
+      "mesh_count": 70,
+      "node_count": 71,
+      "material_count": 4,
+      "primitive_count": 470,
+      "triangle_count": 11556,
+      "position_vertex_count": 12318,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.05500000002980231
+        ],
+        "max_m": [
+          0.06699999755620956,
+          0.02200000010430813,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.07599999755620956,
+          0.02200000010430813,
+          0.05700000002980231
+        ],
+        "center_m": [
+          0.028999998778104778,
+          0.011000000052154065,
+          -0.026500000014901152
+        ]
+      },
+      "sha256": "0eda08d771a23d4a3661b39944bae1a75b8b96f02817b2fc624e63858c3ab97d"
+    },
+    "PCB10": {
+      "self_contained": true,
+      "mesh_count": 22,
+      "node_count": 23,
+      "material_count": 5,
+      "primitive_count": 174,
+      "triangle_count": 6624,
+      "position_vertex_count": 6856,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.02799999932944774
+        ],
+        "max_m": [
+          0.04100000074505806,
+          0.027000000432133672,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.05000000074505806,
+          0.027000000432133672,
+          0.029999999329447743
+        ],
+        "center_m": [
+          0.01600000037252903,
+          0.013500000216066836,
+          -0.01299999966472387
+        ]
+      },
+      "sha256": "2b6208c290127cb6e1df9d356c4585f3bd6bb10eb4306c96b784acbef8a6de2a"
+    },
+    "PCB11": {
+      "self_contained": true,
+      "mesh_count": 115,
+      "node_count": 116,
+      "material_count": 6,
+      "primitive_count": 822,
+      "triangle_count": 31212,
+      "position_vertex_count": 32312,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.05599999833106993
+        ],
+        "max_m": [
+          0.07700000292062759,
+          0.03450000018626452,
+          0.00900000021606684
+        ],
+        "size_m": [
+          0.0860000029206276,
+          0.03450000018626452,
+          0.06499999854713677
+        ],
+        "center_m": [
+          0.03400000146031379,
+          0.01725000009313226,
+          -0.023499999057501546
+        ]
+      },
+      "sha256": "2a8ba1d0568660e946f995fff7da99a257ed060587eece6e077c5830e374623b"
+    },
+    "PCB2": {
+      "self_contained": true,
+      "mesh_count": 64,
+      "node_count": 65,
+      "material_count": 5,
+      "primitive_count": 441,
+      "triangle_count": 12216,
+      "position_vertex_count": 12904,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.05400000172853468
+        ],
+        "max_m": [
+          0.06100000029802322,
+          0.03000000037997961,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.07000000029802322,
+          0.03000000037997961,
+          0.056000001728534685
+        ],
+        "center_m": [
+          0.02600000014901161,
+          0.015000000189989805,
+          -0.02600000086426734
+        ]
+      },
+      "sha256": "178211e99b114ef757783a8866815b0d154a06e9393bd30ef8bceb25ae8fdb2f"
+    },
+    "PCB3": {
+      "self_contained": true,
+      "mesh_count": 68,
+      "node_count": 69,
+      "material_count": 4,
+      "primitive_count": 462,
+      "triangle_count": 12660,
+      "position_vertex_count": 13390,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.06500000166893004
+        ],
+        "max_m": [
+          0.06500000095367431,
+          0.016000000052154063,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.07400000095367432,
+          0.016000000052154063,
+          0.06700000166893004
+        ],
+        "center_m": [
+          0.028000000476837154,
+          0.008000000026077031,
+          -0.03150000083446502
+        ]
+      },
+      "sha256": "b447c1c0915dafaf1601ed193fda1b2de1024ef9c47b230b950f304b16507dae"
+    },
+    "PCB4": {
+      "self_contained": true,
+      "mesh_count": 63,
+      "node_count": 64,
+      "material_count": 4,
+      "primitive_count": 432,
+      "triangle_count": 11340,
+      "position_vertex_count": 12028,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.05400000172853468
+        ],
+        "max_m": [
+          0.06500000095367431,
+          0.014000000189989809,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.07400000095367432,
+          0.014000000189989809,
+          0.056000001728534685
+        ],
+        "center_m": [
+          0.028000000476837154,
+          0.0070000000949949044,
+          -0.02600000086426734
+        ]
+      },
+      "sha256": "a5cd4e00be305e640c6eed062cf0099037b7bc3e3012b5f3010dd78d8b4705e4"
+    },
+    "PCB5": {
+      "self_contained": true,
+      "mesh_count": 167,
+      "node_count": 168,
+      "material_count": 4,
+      "primitive_count": 1056,
+      "triangle_count": 21408,
+      "position_vertex_count": 23218,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.08300000089406966
+        ],
+        "max_m": [
+          0.0950000021457672,
+          0.016000000052154066,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.10400000214576721,
+          0.016000000052154066,
+          0.08500000089406966
+        ],
+        "center_m": [
+          0.0430000010728836,
+          0.008000000026077033,
+          -0.04050000044703483
+        ]
+      },
+      "sha256": "e15c94397cc79fee5bb2f43255b0b3184260fb6dbb7ddf1838d4534a17f82c5f"
+    },
+    "PCB6": {
+      "self_contained": true,
+      "mesh_count": 148,
+      "node_count": 149,
+      "material_count": 4,
+      "primitive_count": 899,
+      "triangle_count": 30420,
+      "position_vertex_count": 31774,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.10100000011920926
+        ],
+        "max_m": [
+          0.08700000083446502,
+          0.024500000238418577,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.09600000083446503,
+          0.024500000238418577,
+          0.10300000011920926
+        ],
+        "center_m": [
+          0.039000000417232505,
+          0.012250000119209289,
+          -0.04950000005960463
+        ]
+      },
+      "sha256": "99fcd8a39d07b945d579ee120bef0b90af9c025eedf3a5882bcc4f601dcd0684"
+    },
+    "PCB7": {
+      "self_contained": true,
+      "mesh_count": 20,
+      "node_count": 21,
+      "material_count": 4,
+      "primitive_count": 174,
+      "triangle_count": 5784,
+      "position_vertex_count": 6028,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.03099999982118606
+        ],
+        "max_m": [
+          0.039999998718500136,
+          0.014000000189989804,
+          0.0020000000000000005
+        ],
+        "size_m": [
+          0.04899999871850014,
+          0.014000000189989804,
+          0.03299999982118606
+        ],
+        "center_m": [
+          0.015499999359250068,
+          0.007000000094994902,
+          -0.01449999991059303
+        ]
+      },
+      "sha256": "699179e43ad679ffdd075c9327694304160cb01a8c85fca885b40bc917cda5cd"
+    },
+    "PCB8": {
+      "self_contained": true,
+      "mesh_count": 73,
+      "node_count": 74,
+      "material_count": 7,
+      "primitive_count": 628,
+      "triangle_count": 26804,
+      "position_vertex_count": 27598,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -1.9984014923017573e-18,
+          -0.06300000172853468
+        ],
+        "max_m": [
+          0.10500000005960464,
+          0.04800000018626452,
+          0.009000000759959229
+        ],
+        "size_m": [
+          0.11400000005960464,
+          0.04800000018626452,
+          0.0720000024884939
+        ],
+        "center_m": [
+          0.048000000029802314,
+          0.02400000009313226,
+          -0.027000000484287724
+        ]
+      },
+      "sha256": "a59e2354d70a7e6ba2ae539be97809ba14a2ebf588940e360e973191103ae2ad"
+    },
+    "PCB9": {
+      "self_contained": true,
+      "mesh_count": 152,
+      "node_count": 153,
+      "material_count": 5,
+      "primitive_count": 1087,
+      "triangle_count": 22176,
+      "position_vertex_count": 23868,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009000000000000001,
+          -4.440892098500626e-19,
+          -0.04249999971687793
+        ],
+        "max_m": [
+          0.07399999684095382,
+          0.039989999582767485,
+          0.017
+        ],
+        "size_m": [
+          0.08299999684095383,
+          0.039989999582767485,
+          0.05949999971687793
+        ],
+        "center_m": [
+          0.032499998420476905,
+          0.019994999791383743,
+          -0.012749999858438964
+        ]
+      },
+      "sha256": "950935ba955f50b87221c0a00264ac5424e31bb926dc13b74fb5faf69d305d03"
+    },
+    "battery": {
+      "self_contained": true,
+      "mesh_count": 21,
+      "node_count": 22,
+      "material_count": 4,
+      "primitive_count": 220,
+      "triangle_count": 3748,
+      "position_vertex_count": 4100,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.009999999776482582,
+          0.0,
+          -0.05600000172853468
+        ],
+        "max_m": [
+          0.13099999725818634,
+          0.036500000186264515,
+          0.009000000000000006
+        ],
+        "size_m": [
+          0.14099999703466892,
+          0.036500000186264515,
+          0.06500000172853468
+        ],
+        "center_m": [
+          0.06049999874085188,
+          0.018250000093132258,
+          -0.023500000864267335
+        ]
+      },
+      "sha256": "60e26c84e2dee1f6e84aceb52434e42bb1cd4d8322581df20d3e8883ddaa3742"
+    },
+    "pv-switch": {
+      "self_contained": true,
+      "mesh_count": 14,
+      "node_count": 15,
+      "material_count": 2,
+      "primitive_count": 86,
+      "triangle_count": 2024,
+      "position_vertex_count": 2162,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.016,
+          -0.015439999999999999,
+          -0.012500000372529026
+        ],
+        "max_m": [
+          0.01600000151991844,
+          0.017559999755918976,
+          0.012499999999999997
+        ],
+        "size_m": [
+          0.03200000151991844,
+          0.032999999755918975,
+          0.025000000372529023
+        ],
+        "center_m": [
+          7.599592205531636e-10,
+          0.0010599998779594888,
+          -1.862645142292063e-10
+        ]
+      },
+      "sha256": "883fe44afe114518d671976c96648e585185f334207870fef1af93dcf016234b"
+    },
+    "stop": {
+      "self_contained": true,
+      "mesh_count": 7,
+      "node_count": 8,
+      "material_count": 2,
+      "primitive_count": 45,
+      "triangle_count": 1086,
+      "position_vertex_count": 1158,
+      "geometry_bounds_verified_from_binary": true,
+      "world_bounds": {
+        "min_m": [
+          -0.03,
+          -0.05349999999999999,
+          -0.02250000178813934
+        ],
+        "max_m": [
+          0.029999998658895494,
+          0.03480000016093254,
+          0.022499999999999996
+        ],
+        "size_m": [
+          0.05999999865889549,
+          0.08830000016093253,
+          0.045000001788139336
+        ],
+        "center_m": [
+          -6.705522526129215e-10,
+          -0.009349999919533725,
+          -8.940696724635266e-10
+        ]
+      },
+      "sha256": "984231e8da8219dd1a02cd8ea31dae54da49947478611107dbe2b3d27871128f"
+    }
+  }
+}

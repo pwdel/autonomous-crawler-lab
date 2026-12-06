@@ -1,0 +1,82 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T04:52:57.551455+00:00",
+  "artifact": {
+    "id": 15970877071,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3MDg3NzA3MQ==",
+    "name": "mechanical-r2-query-frame-b2c829beb5ae9a18c413d323fa08b8145766bbca",
+    "size_in_bytes": 1721447,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15970877071",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15970877071/zip",
+    "expired": false,
+    "digest": "sha256:f252bc6f9364e05928d9fa1cef10f9cb380c4a9b1a60043e5170bccd702d943f",
+    "created_at": "2026-12-06T04:42:16Z",
+    "updated_at": "2026-12-06T04:42:16Z",
+    "expires_at": "2026-12-20T04:42:15Z",
+    "workflow_run": {
+      "id": 47609042586,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "b2c829beb5ae9a18c413d323fa08b8145766bbca"
+    }
+  },
+  "archive_sha256": "f252bc6f9364e05928d9fa1cef10f9cb380c4a9b1a60043e5170bccd702d943f",
+  "files": [
+    {
+      "archive_path": "bound-query-diagnostic.json",
+      "bytes": 863970,
+      "sha256": "432dda24efd11748c2b1eb3426192af259a942aec733e3074b76e64a83459d72",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/bound-query-diagnostic.json"
+    },
+    {
+      "archive_path": "os-release.txt",
+      "bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/os-release.txt"
+    },
+    {
+      "archive_path": "jacket-join-query-diagnostic.json",
+      "bytes": 57146497,
+      "sha256": "bb8e9ff45373dec7915b5c4e5ed1e03390a7b85c83e1089e7bbc89a72b1b4b2a",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/jacket-join-query-diagnostic.json"
+    },
+    {
+      "archive_path": "probe-scope.txt",
+      "bytes": 196,
+      "sha256": "5fea22ba9e79ebe376208dead8c7a0982b02f8298242a43a56f5d98fc919772c",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/probe-scope.txt"
+    },
+    {
+      "archive_path": "probe-state-diagnostic.json",
+      "bytes": 33688323,
+      "sha256": "44e02409ed37b45b3bf77f25a74e15b1c30ba69900e8b74551481d8ec3e4c213",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/probe-state-diagnostic.json"
+    },
+    {
+      "archive_path": "python-version.txt",
+      "bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/python-version.txt"
+    },
+    {
+      "archive_path": "requirements-lock.txt",
+      "bytes": 1064,
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/requirements-lock.txt"
+    },
+    {
+      "archive_path": "source-commit.txt",
+      "bytes": 41,
+      "sha256": "b40dfefbbe176754d0302453e46135f46b611ae55167a7bb19d9dff8b482d047",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/source-commit.txt"
+    },
+    {
+      "archive_path": "uname.txt",
+      "bytes": 126,
+      "sha256": "cd49e7f605578d218b0b44efc0dee70a681f636a91297b5d4667131f9a23b35b",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/uname.txt"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

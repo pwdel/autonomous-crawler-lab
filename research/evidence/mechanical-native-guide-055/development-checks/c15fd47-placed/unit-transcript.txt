@@ -1,0 +1,95 @@
+placed-source-components	Verify all placed source components	﻿2026-12-06T03:19:35.7522445Z ##[group]Run python -B - <<'PYWORLD'
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7522856Z ^[[36;1mpython -B - <<'PYWORLD'^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7523180Z ^[[36;1mimport build123d, importlib.metadata, platform, unittest^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7523691Z ^[[36;1mexpected={'python':'3.11.15','build123d':'0.13.0','cadquery-ocp-novtk':'8.0.1.1.0','numpy':'2.4.6','scipy':'1.17.1'}^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7524351Z ^[[36;1mactual={'python':platform.python_version(),**{k:importlib.metadata.version(k) for k in expected if k!='python'}}^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7524984Z ^[[36;1mif actual!=expected:raise RuntimeError(f'Guide diagnostic runtime differs from pins: {actual}')^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7525744Z ^[[36;1msuite=unittest.defaultTestLoader.loadTestsFromNames(['tests.test_mechanical_r2_world_guides.PlacedSources','tests.test_mechanical_r2_world_guides.WorldJacketSources'])^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7526530Z ^[[36;1mresult=unittest.TextTestRunner(verbosity=2).run(suite)^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7526961Z ^[[36;1mif not result.wasSuccessful() or result.skipped or result.testsRun!=3:raise SystemExit(1)^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7527489Z ^[[36;1mPYWORLD^[[0m
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7557781Z shell: /usr/bin/bash -e {0}
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7558076Z env:
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7558380Z   OMP_NUM_THREADS: 1
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7558641Z   OPENBLAS_NUM_THREADS: 1
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7558892Z   MKL_NUM_THREADS: 1
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7559122Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7559367Z   MECHANICAL_R2_FROZEN_055_REQUIRED: 1
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7559843Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7560232Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7560611Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7560990Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7561337Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7561707Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+placed-source-components	Verify all placed source components	2026-12-06T03:19:35.7562007Z ##[endgroup]
+placed-source-components	Verify all placed source components	2026-12-06T03:19:46.9236460Z Standalone placed parent J1500/J1500-tray 7.171028343000003 0
+placed-source-components	Verify all placed source components	2026-12-06T03:19:59.9883408Z Standalone placed parent J1503/J1503-tray 13.064626059999995 0
+placed-source-components	Verify all placed source components	2026-12-06T03:20:13.2875594Z Standalone placed parent J1506/J1506-tray 13.299137649999992 0
+placed-source-components	Verify all placed source components	2026-12-06T03:20:16.3473265Z Standalone placed parent J1509/J1509-tray 3.0597662299999797 0
+placed-source-components	Verify all placed source components	2026-12-06T03:20:33.6953887Z Standalone placed parent J1512/J1512-tray 17.348068912000002 0
+placed-source-components	Verify all placed source components	2026-12-06T03:20:54.4838661Z Standalone placed parent J1515/J1515-tray 20.78830312399998 0
+placed-source-components	Verify all placed source components	2026-12-06T03:21:25.8044983Z Standalone placed parent J1518/J1518-tray 31.320600681000002 0
+placed-source-components	Verify all placed source components	2026-12-06T03:21:32.1726668Z Standalone placed parent J1521/J1521-tray 6.368142621000004 0
+placed-source-components	Verify all placed source components	2026-12-06T03:21:51.6361714Z Standalone placed parent J1524/J1524-tray 19.463426338999994 0
+placed-source-components	Verify all placed source components	2026-12-06T03:22:18.5230539Z Standalone placed parent J1527/J1527-tray 26.88689465799999 0
+placed-source-components	Verify all placed source components	2026-12-06T03:22:25.6879171Z Standalone placed parent J1530/J1530-tray 7.1648539000000255 0
+placed-source-components	Verify all placed source components	2026-12-06T03:22:28.1700153Z Standalone placed parent J1533/J1533-tray 2.481990418999999 0
+placed-source-components	Verify all placed source components	2026-12-06T03:27:41.9341107Z Standalone placed parent frame/deck-0 313.76398804400003 0
+placed-source-components	Verify all placed source components	2026-12-06T03:34:35.9897659Z Standalone placed parent frame/deck-1 414.0557293730001 1
+placed-source-components	Verify all placed source components	2026-12-06T03:43:38.0567731Z Standalone placed parent frame/deck-2 542.066862551 0
+placed-source-components	Verify all placed source components	2026-12-06T03:43:38.0833006Z test_all_separate_printed_parents (tests.test_mechanical_r2_world_guides.PlacedSources.test_all_separate_printed_parents) ... FAIL
+placed-source-components	Verify all placed source components	2026-12-06T03:43:38.1132465Z test_installed_wire_at_each_bond_site (tests.test_mechanical_r2_world_guides.WorldJacketSources.test_installed_wire_at_each_bond_site)
+placed-source-components	Verify all placed source components	2026-12-06T03:46:45.9658185Z One complete source wire at a time, with its own annular probes. ... FAIL
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0401378Z test_narrow_displaced_and_short_wire_rejected (tests.test_mechanical_r2_world_guides.WorldJacketSources.test_narrow_displaced_and_short_wire_rejected) ... ok
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0402002Z 
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0402994Z ======================================================================
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0403518Z FAIL: test_all_separate_printed_parents (tests.test_mechanical_r2_world_guides.PlacedSources.test_all_separate_printed_parents)
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0404044Z ----------------------------------------------------------------------
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0404429Z Traceback (most recent call last):
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0413109Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/tests/test_mechanical_r2_world_guides.py", line 278, in test_all_separate_printed_parents
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0413938Z     self.assertFalse(failures,sorted(failures))
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0415418Z AssertionError: {'frame/deck-1': ['ValueError("Parent frame/deck-1, member retainer/494, datum [0, 0, 71]: Failed native placement: {\'datum_mm\': [0, 0, 71], \'requested_translation\': True, \'shared_topology\': True, \'exact_inverse\': True, \'residual\': {\'volume_mm3\': 0.0, \'centre_mm\': 1.1368683772161603e-13, \'bounds_mm\': 0.11881138411598613, \'inertia_mm5\': 4.306548776286766e-08}, \'limits\': {\'volume_mm3\': 1e-07, \'centre_mm\': 1e-06, \'bounds_mm\': 1e-06, \'inertia_mm5\': 6.414306947675996e-05}, \'valid\': True, \'pass\': False, \'input_unchanged\': True}")']} is not false : ['frame/deck-1']
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0416787Z 
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0416913Z ======================================================================
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0417464Z FAIL: test_installed_wire_at_each_bond_site (tests.test_mechanical_r2_world_guides.WorldJacketSources.test_installed_wire_at_each_bond_site)
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0418053Z One complete source wire at a time, with its own annular probes.
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0418416Z ----------------------------------------------------------------------
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0418745Z Traceback (most recent call last):
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0419363Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/tests/test_mechanical_r2_world_guides.py", line 327, in test_installed_wire_at_each_bond_site
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0420144Z     self.assertEqual(bad,[])
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0420538Z AssertionError: Lists differ: ['harness/cut-144', 'harness/cut-145', 'ha[397 chars]102'] != []
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0420807Z 
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0420944Z First list contains 23 additional elements.
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0421229Z First extra element 0:
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0421458Z 'harness/cut-144'
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0421598Z 
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0421682Z + []
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0421907Z - ['harness/cut-144',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0422192Z -  'harness/cut-145',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0422453Z -  'harness/cut-023',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0422669Z -  'harness/cut-061',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0422900Z -  'harness/cut-100',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0423132Z -  'harness/cut-052',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0423343Z -  'harness/cut-051',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0423584Z -  'harness/cut-027',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0423801Z -  'harness/cut-113',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0424020Z -  'harness/cut-029',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0424270Z -  'harness/cut-072',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0424511Z -  'harness/servo/0',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0424754Z -  'harness/cut-016',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0424971Z -  'harness/cut-019',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0425189Z -  'harness/cut-153',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0425434Z -  'harness/cut-098',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0425653Z -  'harness/cut-077',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0425888Z -  'harness/pigtail/return',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0426128Z -  'harness/cut-068',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0426332Z -  'harness/cut-122',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0426841Z -  'harness/cut-071',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0427092Z -  'harness/cut-081',
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0427317Z -  'harness/cut-102']
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0427427Z 
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0427589Z ----------------------------------------------------------------------
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0427894Z Ran 3 tests in 1626.494s
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0428087Z 
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.0428170Z FAILED (failures=2)
+placed-source-components	Verify all placed source components	2026-12-06T03:46:46.5152682Z ##[error]Process completed with exit code 1.

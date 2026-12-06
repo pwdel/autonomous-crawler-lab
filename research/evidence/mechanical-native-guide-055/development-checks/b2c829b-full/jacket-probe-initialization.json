@@ -1,0 +1,547 @@
+{
+  "radii_mm": [
+    17.416,
+    175.525,
+    5155.256
+  ],
+  "results": [
+    {
+      "construction": [
+        {
+          "field_changes": [],
+          "final": {
+            "binary_sha256": "4850c48fef7b49c6c1803683fafe25b5ab390dc2584b12fc1b1cd1158d1f5c17",
+            "raw_fields_sha256": "806026720c74d814afe1a670f94eafd3a4120ea78f023fa6c1ea135d884233da"
+          },
+          "initial": {
+            "binary_sha256": "4850c48fef7b49c6c1803683fafe25b5ab390dc2584b12fc1b1cd1158d1f5c17",
+            "raw_fields_sha256": "806026720c74d814afe1a670f94eafd3a4120ea78f023fa6c1ea135d884233da"
+          },
+          "inner_probe": false
+        },
+        {
+          "field_changes": [
+            {
+              "after": false,
+              "before": true,
+              "field": "flags.Free",
+              "path": "root"
+            }
+          ],
+          "final": {
+            "binary_sha256": "5a343d1a80216fd4f48fdd089bf2363b8462825c1d8a7677848f4935789009f6",
+            "raw_fields_sha256": "91e94e0c9b0715917677fbeaf7cd3282418f87924110df72ddcb78a3e20a5a1d"
+          },
+          "initial": {
+            "binary_sha256": "ef5b753854e7003ff49f9296e2466b03a42a352b7b153a3f464f451d53d88f32",
+            "raw_fields_sha256": "806026720c74d814afe1a670f94eafd3a4120ea78f023fa6c1ea135d884233da"
+          },
+          "inner_probe": true
+        },
+        {
+          "field_changes": [],
+          "final": {
+            "binary_sha256": "814e6d48d0f0d859889bd379d365e87a9e21a6ad64a6ae98ce7c1a9c9e7b6562",
+            "raw_fields_sha256": "6112875df6de187d257f1a76bbd72c84f39537495147da62dcb2711bb749cc45"
+          },
+          "initial": {
+            "binary_sha256": "814e6d48d0f0d859889bd379d365e87a9e21a6ad64a6ae98ce7c1a9c9e7b6562",
+            "raw_fields_sha256": "6112875df6de187d257f1a76bbd72c84f39537495147da62dcb2711bb749cc45"
+          },
+          "inner_probe": false
+        }
+      ],
+      "queries": [
+        {
+          "after": [
+            {
+              "binary_sha256": "4850c48fef7b49c6c1803683fafe25b5ab390dc2584b12fc1b1cd1158d1f5c17",
+              "raw_fields_sha256": "806026720c74d814afe1a670f94eafd3a4120ea78f023fa6c1ea135d884233da"
+            },
+            {
+              "binary_sha256": "5fd1f69915bd08063494fa8e39ab46a2282d776c4960d27f412788fb0880e892",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "4850c48fef7b49c6c1803683fafe25b5ab390dc2584b12fc1b1cd1158d1f5c17",
+              "raw_fields_sha256": "806026720c74d814afe1a670f94eafd3a4120ea78f023fa6c1ea135d884233da"
+            },
+            {
+              "binary_sha256": "5fd1f69915bd08063494fa8e39ab46a2282d776c4960d27f412788fb0880e892",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "common",
+          "probe_free": true,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        },
+        {
+          "after": [
+            {
+              "binary_sha256": "5a343d1a80216fd4f48fdd089bf2363b8462825c1d8a7677848f4935789009f6",
+              "raw_fields_sha256": "91e94e0c9b0715917677fbeaf7cd3282418f87924110df72ddcb78a3e20a5a1d"
+            },
+            {
+              "binary_sha256": "5fd1f69915bd08063494fa8e39ab46a2282d776c4960d27f412788fb0880e892",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "5a343d1a80216fd4f48fdd089bf2363b8462825c1d8a7677848f4935789009f6",
+              "raw_fields_sha256": "91e94e0c9b0715917677fbeaf7cd3282418f87924110df72ddcb78a3e20a5a1d"
+            },
+            {
+              "binary_sha256": "5fd1f69915bd08063494fa8e39ab46a2282d776c4960d27f412788fb0880e892",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "common",
+          "probe_free": false,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        },
+        {
+          "after": [
+            {
+              "binary_sha256": "814e6d48d0f0d859889bd379d365e87a9e21a6ad64a6ae98ce7c1a9c9e7b6562",
+              "raw_fields_sha256": "6112875df6de187d257f1a76bbd72c84f39537495147da62dcb2711bb749cc45"
+            },
+            {
+              "binary_sha256": "5fd1f69915bd08063494fa8e39ab46a2282d776c4960d27f412788fb0880e892",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "814e6d48d0f0d859889bd379d365e87a9e21a6ad64a6ae98ce7c1a9c9e7b6562",
+              "raw_fields_sha256": "6112875df6de187d257f1a76bbd72c84f39537495147da62dcb2711bb749cc45"
+            },
+            {
+              "binary_sha256": "5fd1f69915bd08063494fa8e39ab46a2282d776c4960d27f412788fb0880e892",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "cut",
+          "probe_free": true,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        }
+      ],
+      "radius_mm": 17.416,
+      "result": {
+        "direct_agrees": true,
+        "direct_cut_mm3": 0.0,
+        "direct_diagnostic_errors": [],
+        "errors": [],
+        "expected_mm3": 0.30936833656225515,
+        "inner_common_mm3": 2.284973956416928,
+        "length_mm": 1.25,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "missing_mm3": 5.062616992290714e-14,
+        "outer_common_mm3": 2.594342292979132,
+        "ownership": {
+          "child_count": 1,
+          "children_unchanged": true,
+          "sectors": [
+            {
+              "inner_common_mm3": 2.284973956416928,
+              "inner_mm3": 2.284973956416933,
+              "missing_mm3": 5.062616992290714e-14,
+              "outer_common_mm3": 2.594342292979132,
+              "outer_mm3": 2.594342292979188,
+              "source_index": 0,
+              "start_mm": 18.14,
+              "stop_mm": 19.39
+            }
+          ],
+          "source_sections": 1,
+          "source_unchanged": true
+        },
+        "pass": true,
+        "thickness_mm": 0.050000000000000044,
+        "volume_tolerance_mm3": 1e-07
+      },
+      "source_after": {
+        "binary_sha256": "20bbc6c3713d57227eec4530d2d5a8d5718086e16420b35f36736f23bbe8ac04",
+        "raw_fields_sha256": "dced95003ebce4333c97089faa2d72f238fc17eda60014b556ca111634b1e045"
+      },
+      "source_before": {
+        "binary_sha256": "20bbc6c3713d57227eec4530d2d5a8d5718086e16420b35f36736f23bbe8ac04",
+        "raw_fields_sha256": "dced95003ebce4333c97089faa2d72f238fc17eda60014b556ca111634b1e045"
+      },
+      "source_unchanged": true
+    },
+    {
+      "construction": [
+        {
+          "field_changes": [],
+          "final": {
+            "binary_sha256": "de413796239b69f9f6167abaffd64c5aa9d9bc7a60e80558d04a1846b8f1173f",
+            "raw_fields_sha256": "b762d77123aa3dcaa1c4078cdecfba839c155c737745fc1754da5852d81fcf14"
+          },
+          "initial": {
+            "binary_sha256": "de413796239b69f9f6167abaffd64c5aa9d9bc7a60e80558d04a1846b8f1173f",
+            "raw_fields_sha256": "b762d77123aa3dcaa1c4078cdecfba839c155c737745fc1754da5852d81fcf14"
+          },
+          "inner_probe": false
+        },
+        {
+          "field_changes": [
+            {
+              "after": false,
+              "before": true,
+              "field": "flags.Free",
+              "path": "root"
+            }
+          ],
+          "final": {
+            "binary_sha256": "07254790d381e9800f8747e642135071b88f8ced4b818503c6cd8e8a7542cebc",
+            "raw_fields_sha256": "118af3767305437f43a6bf8cec63c5112fc966fd111d6637c90061004ff42c78"
+          },
+          "initial": {
+            "binary_sha256": "08a6eac36d83220be0a721315bd085fbdcdf33215d7982ff5d288105a7bc0893",
+            "raw_fields_sha256": "b762d77123aa3dcaa1c4078cdecfba839c155c737745fc1754da5852d81fcf14"
+          },
+          "inner_probe": true
+        },
+        {
+          "field_changes": [],
+          "final": {
+            "binary_sha256": "e94920a9adfb9c26307253dc63d261f345a1430c31f05f09fd4a10c58277d949",
+            "raw_fields_sha256": "856a189dd986c732dd259012390bdef56ad6d79cd5961b3093021fced75ba66e"
+          },
+          "initial": {
+            "binary_sha256": "e94920a9adfb9c26307253dc63d261f345a1430c31f05f09fd4a10c58277d949",
+            "raw_fields_sha256": "856a189dd986c732dd259012390bdef56ad6d79cd5961b3093021fced75ba66e"
+          },
+          "inner_probe": false
+        }
+      ],
+      "queries": [
+        {
+          "after": [
+            {
+              "binary_sha256": "de413796239b69f9f6167abaffd64c5aa9d9bc7a60e80558d04a1846b8f1173f",
+              "raw_fields_sha256": "b762d77123aa3dcaa1c4078cdecfba839c155c737745fc1754da5852d81fcf14"
+            },
+            {
+              "binary_sha256": "89baaaf79d125c93c60c63150ebe4fe6b116656d953ad1a3a4114c1ff7df505b",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "de413796239b69f9f6167abaffd64c5aa9d9bc7a60e80558d04a1846b8f1173f",
+              "raw_fields_sha256": "b762d77123aa3dcaa1c4078cdecfba839c155c737745fc1754da5852d81fcf14"
+            },
+            {
+              "binary_sha256": "89baaaf79d125c93c60c63150ebe4fe6b116656d953ad1a3a4114c1ff7df505b",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "common",
+          "probe_free": true,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        },
+        {
+          "after": [
+            {
+              "binary_sha256": "07254790d381e9800f8747e642135071b88f8ced4b818503c6cd8e8a7542cebc",
+              "raw_fields_sha256": "118af3767305437f43a6bf8cec63c5112fc966fd111d6637c90061004ff42c78"
+            },
+            {
+              "binary_sha256": "89baaaf79d125c93c60c63150ebe4fe6b116656d953ad1a3a4114c1ff7df505b",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "07254790d381e9800f8747e642135071b88f8ced4b818503c6cd8e8a7542cebc",
+              "raw_fields_sha256": "118af3767305437f43a6bf8cec63c5112fc966fd111d6637c90061004ff42c78"
+            },
+            {
+              "binary_sha256": "89baaaf79d125c93c60c63150ebe4fe6b116656d953ad1a3a4114c1ff7df505b",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "common",
+          "probe_free": false,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        },
+        {
+          "after": [
+            {
+              "binary_sha256": "e94920a9adfb9c26307253dc63d261f345a1430c31f05f09fd4a10c58277d949",
+              "raw_fields_sha256": "856a189dd986c732dd259012390bdef56ad6d79cd5961b3093021fced75ba66e"
+            },
+            {
+              "binary_sha256": "89baaaf79d125c93c60c63150ebe4fe6b116656d953ad1a3a4114c1ff7df505b",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "e94920a9adfb9c26307253dc63d261f345a1430c31f05f09fd4a10c58277d949",
+              "raw_fields_sha256": "856a189dd986c732dd259012390bdef56ad6d79cd5961b3093021fced75ba66e"
+            },
+            {
+              "binary_sha256": "89baaaf79d125c93c60c63150ebe4fe6b116656d953ad1a3a4114c1ff7df505b",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "cut",
+          "probe_free": true,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        }
+      ],
+      "radius_mm": 175.525,
+      "result": {
+        "direct_agrees": true,
+        "direct_cut_mm3": 0.0,
+        "direct_diagnostic_errors": [],
+        "errors": [],
+        "expected_mm3": 0.30936833656225515,
+        "inner_common_mm3": 2.284973956416973,
+        "length_mm": 1.25,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "missing_mm3": 4.884981308350689e-14,
+        "outer_common_mm3": 2.5943422929791793,
+        "ownership": {
+          "child_count": 1,
+          "children_unchanged": true,
+          "sectors": [
+            {
+              "inner_common_mm3": 2.284973956416973,
+              "inner_mm3": 2.284973956416933,
+              "missing_mm3": 4.884981308350689e-14,
+              "outer_common_mm3": 2.5943422929791793,
+              "outer_mm3": 2.594342292979188,
+              "source_index": 0,
+              "start_mm": 18.14,
+              "stop_mm": 19.39
+            }
+          ],
+          "source_sections": 1,
+          "source_unchanged": true
+        },
+        "pass": true,
+        "thickness_mm": 0.050000000000000044,
+        "volume_tolerance_mm3": 1e-07
+      },
+      "source_after": {
+        "binary_sha256": "f56437628b88416b1a45d5e7f0e6184375b0a27ec7f6fe53f678bf37b8376239",
+        "raw_fields_sha256": "dced95003ebce4333c97089faa2d72f238fc17eda60014b556ca111634b1e045"
+      },
+      "source_before": {
+        "binary_sha256": "f56437628b88416b1a45d5e7f0e6184375b0a27ec7f6fe53f678bf37b8376239",
+        "raw_fields_sha256": "dced95003ebce4333c97089faa2d72f238fc17eda60014b556ca111634b1e045"
+      },
+      "source_unchanged": true
+    },
+    {
+      "construction": [
+        {
+          "field_changes": [],
+          "final": {
+            "binary_sha256": "9d0ed89eaf1281f31a4bfa45572c948fb300365b7bae820a202e68dfce7e6232",
+            "raw_fields_sha256": "e620bb4eadb2a36d8c39d923affac95c46fab87c3c7ef9d9719a4bb08f2e2dbe"
+          },
+          "initial": {
+            "binary_sha256": "9d0ed89eaf1281f31a4bfa45572c948fb300365b7bae820a202e68dfce7e6232",
+            "raw_fields_sha256": "e620bb4eadb2a36d8c39d923affac95c46fab87c3c7ef9d9719a4bb08f2e2dbe"
+          },
+          "inner_probe": false
+        },
+        {
+          "field_changes": [
+            {
+              "after": false,
+              "before": true,
+              "field": "flags.Free",
+              "path": "root"
+            }
+          ],
+          "final": {
+            "binary_sha256": "6d319281016d70d1bf6ff2499a8bf683558af495773df3d24c6f90deb2d4b1ea",
+            "raw_fields_sha256": "172b4682326eabbcab0d0c8362dcc95c1270a20f5ea1ec009ec2065fd2f8873c"
+          },
+          "initial": {
+            "binary_sha256": "9cc6b99ac5af3ae3735817b060dd8d0e8727fe41f95286ddb8d0961b65aa0d13",
+            "raw_fields_sha256": "e620bb4eadb2a36d8c39d923affac95c46fab87c3c7ef9d9719a4bb08f2e2dbe"
+          },
+          "inner_probe": true
+        },
+        {
+          "field_changes": [],
+          "final": {
+            "binary_sha256": "081633ec84d2e187ee53b4ae51d0cd0b1d0db63c9430bbbbc71ea73d97a9e6c5",
+            "raw_fields_sha256": "2c3f6b0efe87cffd5c4b609e9dfd52aea1a4dda1ba7639b8840255b81f986f90"
+          },
+          "initial": {
+            "binary_sha256": "081633ec84d2e187ee53b4ae51d0cd0b1d0db63c9430bbbbc71ea73d97a9e6c5",
+            "raw_fields_sha256": "2c3f6b0efe87cffd5c4b609e9dfd52aea1a4dda1ba7639b8840255b81f986f90"
+          },
+          "inner_probe": false
+        }
+      ],
+      "queries": [
+        {
+          "after": [
+            {
+              "binary_sha256": "9d0ed89eaf1281f31a4bfa45572c948fb300365b7bae820a202e68dfce7e6232",
+              "raw_fields_sha256": "e620bb4eadb2a36d8c39d923affac95c46fab87c3c7ef9d9719a4bb08f2e2dbe"
+            },
+            {
+              "binary_sha256": "d12a92dc78b3446ec7242f12778ad40300eaa08d47c533166189d5a613c282be",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "9d0ed89eaf1281f31a4bfa45572c948fb300365b7bae820a202e68dfce7e6232",
+              "raw_fields_sha256": "e620bb4eadb2a36d8c39d923affac95c46fab87c3c7ef9d9719a4bb08f2e2dbe"
+            },
+            {
+              "binary_sha256": "d12a92dc78b3446ec7242f12778ad40300eaa08d47c533166189d5a613c282be",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "common",
+          "probe_free": true,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        },
+        {
+          "after": [
+            {
+              "binary_sha256": "6d319281016d70d1bf6ff2499a8bf683558af495773df3d24c6f90deb2d4b1ea",
+              "raw_fields_sha256": "172b4682326eabbcab0d0c8362dcc95c1270a20f5ea1ec009ec2065fd2f8873c"
+            },
+            {
+              "binary_sha256": "d12a92dc78b3446ec7242f12778ad40300eaa08d47c533166189d5a613c282be",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "6d319281016d70d1bf6ff2499a8bf683558af495773df3d24c6f90deb2d4b1ea",
+              "raw_fields_sha256": "172b4682326eabbcab0d0c8362dcc95c1270a20f5ea1ec009ec2065fd2f8873c"
+            },
+            {
+              "binary_sha256": "d12a92dc78b3446ec7242f12778ad40300eaa08d47c533166189d5a613c282be",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "common",
+          "probe_free": false,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        },
+        {
+          "after": [
+            {
+              "binary_sha256": "081633ec84d2e187ee53b4ae51d0cd0b1d0db63c9430bbbbc71ea73d97a9e6c5",
+              "raw_fields_sha256": "2c3f6b0efe87cffd5c4b609e9dfd52aea1a4dda1ba7639b8840255b81f986f90"
+            },
+            {
+              "binary_sha256": "d12a92dc78b3446ec7242f12778ad40300eaa08d47c533166189d5a613c282be",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "before": [
+            {
+              "binary_sha256": "081633ec84d2e187ee53b4ae51d0cd0b1d0db63c9430bbbbc71ea73d97a9e6c5",
+              "raw_fields_sha256": "2c3f6b0efe87cffd5c4b609e9dfd52aea1a4dda1ba7639b8840255b81f986f90"
+            },
+            {
+              "binary_sha256": "d12a92dc78b3446ec7242f12778ad40300eaa08d47c533166189d5a613c282be",
+              "raw_fields_sha256": "b33c1859100af20bd0bac5e0542d1329d0ad876f8b3d87086a5a1eb52a91cdbc"
+            }
+          ],
+          "operation": "cut",
+          "probe_free": true,
+          "raw_field_change_counts": [
+            0,
+            0
+          ],
+          "unchanged": true
+        }
+      ],
+      "radius_mm": 5155.256,
+      "result": {
+        "direct_agrees": true,
+        "direct_cut_mm3": 0.0,
+        "direct_diagnostic_errors": [],
+        "errors": [],
+        "expected_mm3": 0.30936833656225515,
+        "inner_common_mm3": 2.2849739564176774,
+        "length_mm": 1.25,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "missing_mm3": 0.0,
+        "outer_common_mm3": 2.5943422929799738,
+        "ownership": {
+          "child_count": 1,
+          "children_unchanged": true,
+          "sectors": [
+            {
+              "inner_common_mm3": 2.2849739564176774,
+              "inner_mm3": 2.284973956416933,
+              "missing_mm3": 0.0,
+              "outer_common_mm3": 2.5943422929799738,
+              "outer_mm3": 2.594342292979188,
+              "source_index": 0,
+              "start_mm": 18.14,
+              "stop_mm": 19.39
+            }
+          ],
+          "source_sections": 1,
+          "source_unchanged": true
+        },
+        "pass": true,
+        "thickness_mm": 0.050000000000000044,
+        "volume_tolerance_mm3": 1e-07
+      },
+      "source_after": {
+        "binary_sha256": "1d957b8781f2611416db886bd13099dc873440dd010eb01621118b1cebba06fb",
+        "raw_fields_sha256": "dced95003ebce4333c97089faa2d72f238fc17eda60014b556ca111634b1e045"
+      },
+      "source_before": {
+        "binary_sha256": "1d957b8781f2611416db886bd13099dc873440dd010eb01621118b1cebba06fb",
+        "raw_fields_sha256": "dced95003ebce4333c97089faa2d72f238fc17eda60014b556ca111634b1e045"
+      },
+      "source_unchanged": true
+    }
+  ],
+  "scope": "Only three existing curved native fixtures; owned inner root Free initialized before exact state baselines."
+}

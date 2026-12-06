@@ -1,0 +1,64 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T01:18:17.035215+00:00",
+  "artifact": {
+    "id": 15962843338,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk2Mjg0MzMzOA==",
+    "name": "mechanical-r2-frozen-audit-3ed41c0cd6b51ce884f2a157d956cf1eae9a7c52",
+    "size_in_bytes": 8637,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15962843338",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15962843338/zip",
+    "expired": false,
+    "digest": "sha256:f604f7f9419d01936a7c01f950d8a58e63f2a2c4f4249720937ff75627de57a2",
+    "created_at": "2026-12-06T01:12:46Z",
+    "updated_at": "2026-12-06T01:12:46Z",
+    "expires_at": "2026-12-20T01:12:46Z",
+    "workflow_run": {
+      "id": 47591818722,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "3ed41c0cd6b51ce884f2a157d956cf1eae9a7c52"
+    }
+  },
+  "archive_sha256": "f604f7f9419d01936a7c01f950d8a58e63f2a2c4f4249720937ff75627de57a2",
+  "files": [
+    {
+      "archive_path": "frozen-bore-diagnostic.json",
+      "bytes": 62136,
+      "sha256": "65d0cfaa795a6cc4614e6e52e47d13e88ef1001837ad3371b80b119abd0b690b",
+      "retained_path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/frozen-bore-diagnostic.json"
+    },
+    {
+      "archive_path": "probe-scope.txt",
+      "bytes": 106,
+      "sha256": "bc5ed6a590a3ae349784d4f90631fbcae039bb3f776a70c26870d5163d2ee07b",
+      "retained_path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/probe-scope.txt"
+    },
+    {
+      "archive_path": "os-release.txt",
+      "bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "retained_path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/os-release.txt"
+    },
+    {
+      "archive_path": "python-version.txt",
+      "bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0",
+      "retained_path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/python-version.txt"
+    },
+    {
+      "archive_path": "source-commit.txt",
+      "bytes": 41,
+      "sha256": "77c20f004cdb34013a44445715de93b092045e3d9b48be87699714fb1ad95433",
+      "retained_path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/source-commit.txt"
+    },
+    {
+      "archive_path": "uname.txt",
+      "bytes": 128,
+      "sha256": "2e3874d566314a9c6b249bda8a5df93d09581a9ac65fd37a60a6328e3f86a1e1",
+      "retained_path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/uname.txt"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

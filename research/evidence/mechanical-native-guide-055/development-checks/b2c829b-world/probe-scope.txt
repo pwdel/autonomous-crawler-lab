@@ -1,0 +1,1 @@
+Standalone source-derived guides only; compare native construction origins and cached versus fresh cutters. No complete assembly, project FEM, registered case or export.

@@ -1,0 +1,76 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T07:00:49.165359+00:00",
+  "artifact": {
+    "id": 15974023751,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3NDAyMzc1MQ==",
+    "name": "mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-core",
+    "size_in_bytes": 42442,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15974023751",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15974023751/zip",
+    "expired": false,
+    "digest": "sha256:b2d3e0ceea9045861f710459a2b6ea49b2d210402b56572e83a16fd9f1254be6",
+    "created_at": "2026-12-06T06:29:20Z",
+    "updated_at": "2026-12-06T06:29:20Z",
+    "expires_at": "2026-12-20T06:29:19Z",
+    "workflow_run": {
+      "id": 47616985741,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35"
+    }
+  },
+  "archive_sha256": "b2d3e0ceea9045861f710459a2b6ea49b2d210402b56572e83a16fd9f1254be6",
+  "files": [
+    {
+      "archive_path": "core-unittest.json",
+      "bytes": 131078,
+      "sha256": "b06e28302eaeaf27719ecb77913d78be262876315891b5ab6678d2696d2f191d",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/core/core-unittest.json"
+    },
+    {
+      "archive_path": "core-unittest.log",
+      "bytes": 74970,
+      "sha256": "c9a62e3bed67e8ee49b23ba23f8ddaa28b51b46dbb90d1244cbb88a7ecab4bc8",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/core/core-unittest.log"
+    },
+    {
+      "archive_path": "frozen-bore-diagnostic.json",
+      "bytes": 63064,
+      "sha256": "cd623a461bc36d69a723fdb90ab035059a35daed59fd45764ab9125a4e0d42d1",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/core/frozen-bore-diagnostic.json"
+    },
+    {
+      "archive_path": "jacket-owning-child.json",
+      "bytes": 1597,
+      "sha256": "651c85705fafbc651d56a18c48314b38b1f386698381dd3fcccd744ed6362c58",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/core/jacket-owning-child.json"
+    },
+    {
+      "archive_path": "jacket-probe-initialization.json",
+      "bytes": 21638,
+      "sha256": "cc660a28eee126bd849b047b83eadf10d1cead67c98bf45d19e5f5a172e9d58c",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/core/jacket-probe-initialization.json"
+    },
+    {
+      "archive_path": "native-bounds-regression.json",
+      "bytes": 6899,
+      "sha256": "c440e04b3ed4c68cc126cc22b136bdb8b53df19dfd1ff9cce6876a590e169a69",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/core/native-bounds-regression.json"
+    },
+    {
+      "archive_path": "synthetic-toolchain-probe.step",
+      "bytes": 15430,
+      "sha256": "b6762db85c0d2791b2109be7a3c2bfce391fa37f31fa1cc13642d03267c4a05a",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/core/synthetic-toolchain-probe.step"
+    },
+    {
+      "archive_path": "toolchain-check.json",
+      "bytes": 220,
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/core/toolchain-check.json"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

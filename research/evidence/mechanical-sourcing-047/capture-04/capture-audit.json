@@ -1,0 +1,140 @@
+{
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "4e8ea7cada1948bdb45dbc7817c173f33a060e12",
+    "path": "web/mechanical-r2/sourcing.html"
+  },
+  "started_at": "2026-12-06T04:25:44.629Z",
+  "mode": "historical-source-record-replay",
+  "context": "Actual browser appearance and controls of dated 2026-12-05 manufacturer/source documentation; no native CAD, solver, bench test, purchase or live supplier lookup.",
+  "isolation": "Fresh temporary Chromium profile; sandbox enabled; 127.0.0.1 server origin only; no user browser/profile access",
+  "status": "passed",
+  "finished_at": "2026-12-06T04:25:45.641Z",
+  "capture_script": {
+    "path": "tools/capture_mechanical_r2_sourcing.cjs",
+    "sha256": "53fe5dc31817c9f79368dd1185f7f426c475c497d1ce57966e4f016e971de14d"
+  },
+  "tools": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "os_release": "25.6.0",
+    "node": "26.13.1",
+    "playwright": "1.65.2",
+    "browser": "149.0.7827.55"
+  },
+  "captures": [
+    {
+      "path": "sourcing-reference-desktop.png",
+      "sha256": "63e5b3221345fbc7c4274da01772d084be8d0ceb4dcf7300ac3f68008dd212ed",
+      "captured_at": "2026-12-06T04:25:45.300Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/sourcing.html",
+      "viewport": {
+        "width": 1440,
+        "height": 1240
+      },
+      "description": "Actual historical sourcing record viewer: selected 3500 mAh versus 2200 mAh reference, desktop"
+    },
+    {
+      "path": "sourcing-adverse-desktop.png",
+      "sha256": "d52b98e7ee4e8f5878b5e4f7dd312c5668cbf1e6e8d64188852169e14f9546f6",
+      "captured_at": "2026-12-06T04:25:45.399Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/sourcing.html",
+      "viewport": {
+        "width": 1440,
+        "height": 1240
+      },
+      "description": "Actual source record: separate 4000 mAh Deans adverse comparator; not selected"
+    },
+    {
+      "path": "sourcing-reference-mobile.png",
+      "sha256": "2e30243c3540b66948d0304ecb5705bb9a39f912f7a64e99465b6e61ccf79d04",
+      "captured_at": "2026-12-06T04:25:45.641Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/sourcing.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "description": "Actual historical source record viewer at 390 × 844; tables scroll inside their containers"
+    }
+  ],
+  "controls": [
+    {
+      "control": "reference-comparison",
+      "value": "GEA222S60X76GT",
+      "displayed": "Selected minus GEA222S60X76GT: +9.62 Wh; +64 g nominal; +6.3 USD dated displayed price."
+    },
+    {
+      "control": "adverse-comparison",
+      "value": "GEA402S60DGT",
+      "displayed": "GEA402S60DGT\n\nGA-B-60C-4000-2S1P-HardCase-8-GT\n\n4000 mAh\n29.6 Wh nominal\n240 g\nlisted whole-pack net mass\n\nlow-price adverse packaging comparator\n\nObserved 2026-12-05 · USD 33.38 displayed\n\nManufacturer / vendor · Family manual"
+    },
+    {
+      "control": "inventory-search",
+      "value": "BT1",
+      "displayed": "BT1\tGEA352S60X6GT\t1 piece\tshared-pack\t—"
+    },
+    {
+      "control": "included-connector",
+      "value": "J1103",
+      "displayed": "J1103\tfactory-fitted XT60, exact part number unresolved\t1 piece\tshared-pack\tBT1"
+    },
+    {
+      "control": "included-children-only",
+      "displayed_count": 20
+    }
+  ],
+  "mobile": {
+    "width": 390,
+    "document": 390
+  },
+  "served_committed_bytes": [
+    {
+      "path": "web/mechanical-r2/sourcing.html",
+      "sha256": "fd951cce00af8bebb922aea4f3041b00565362363bc60e93609d8c2e78946ba2",
+      "bytes": 7027
+    },
+    {
+      "path": "research/evidence/mechanical-sourcing-047/battery-comparison.svg",
+      "sha256": "ad69a2fb7886d484095409f80e4868fa95dde8fdb86c745aa0761372de6ebee0",
+      "bytes": 3700
+    },
+    {
+      "path": "web/mechanical-r2/sourcing.js",
+      "sha256": "612f4cc3aca10e6e286ed2e965f95b1c4cf4ee7a2e30537d01592c168908e5f6",
+      "bytes": 8932
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+      "sha256": "22311e89785514b84dabc58fd1e92b4c50e6b49673928c0bc6450cf467046f95",
+      "bytes": 40635
+    },
+    {
+      "path": "research/evidence/mechanical-sourcing-047/source-record.json",
+      "sha256": "81f43c28c52bdc6fef0fbe048a5159673826d08a52b4e2536d2c98875dc4e452",
+      "bytes": 8702
+    },
+    {
+      "path": "configs/mechanical-r2/selection.json",
+      "sha256": "e65e5b15cde9cc340c14b61206f3526ee077e30a70ef49be94d8cb2f8e696620",
+      "bytes": 33287
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc",
+      "bytes": 642376
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json",
+      "sha256": "912dc6b20813f0bb3eba83bfe493dc5075c6881ffa32d222a5a53a5330cd7cc9",
+      "bytes": 12438
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv",
+      "sha256": "63284c70fc614c22e08ff8bc182073b741ab70b82f4a2c2f1f71dc6317d5af6b",
+      "bytes": 232122
+    }
+  ],
+  "page_errors": [],
+  "bad_responses": [],
+  "blocked_requests": []
+}

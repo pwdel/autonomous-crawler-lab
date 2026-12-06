@@ -1,0 +1,64 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T03:09:59.075040+00:00",
+  "artifact": {
+    "id": 15967312768,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk2NzMxMjc2OA==",
+    "name": "mechanical-r2-frozen-audit-d93b382024ebbc746f69177403f84c719e689d93",
+    "size_in_bytes": 8726,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15967312768",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15967312768/zip",
+    "expired": false,
+    "digest": "sha256:884aeb59ba519fcc950306dbb98e47592fe35b85b8b01bf6023992cd47d6359e",
+    "created_at": "2026-12-06T03:06:09Z",
+    "updated_at": "2026-12-06T03:06:09Z",
+    "expires_at": "2026-12-20T03:06:08Z",
+    "workflow_run": {
+      "id": 47601436253,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "d93b382024ebbc746f69177403f84c719e689d93"
+    }
+  },
+  "archive_sha256": "884aeb59ba519fcc950306dbb98e47592fe35b85b8b01bf6023992cd47d6359e",
+  "files": [
+    {
+      "archive_path": "frozen-bore-diagnostic.json",
+      "bytes": 63064,
+      "sha256": "cd623a461bc36d69a723fdb90ab035059a35daed59fd45764ab9125a4e0d42d1",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/frozen-bore-diagnostic.json"
+    },
+    {
+      "archive_path": "os-release.txt",
+      "bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/os-release.txt"
+    },
+    {
+      "archive_path": "probe-scope.txt",
+      "bytes": 106,
+      "sha256": "bc5ed6a590a3ae349784d4f90631fbcae039bb3f776a70c26870d5163d2ee07b",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/probe-scope.txt"
+    },
+    {
+      "archive_path": "python-version.txt",
+      "bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/python-version.txt"
+    },
+    {
+      "archive_path": "source-commit.txt",
+      "bytes": 41,
+      "sha256": "670e353dde95f5b35a518ee67e1d18710713771b7206c10e0024ebe196e0ea01",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/source-commit.txt"
+    },
+    {
+      "archive_path": "uname.txt",
+      "bytes": 128,
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/uname.txt"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

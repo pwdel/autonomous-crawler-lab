@@ -1,0 +1,958 @@
+[
+  {
+    "radius": 17.416,
+    "split": false,
+    "baseline": {
+      "volume_mm3": 0.5358300429962866,
+      "valid": true,
+      "centre_mm": [
+        238.68909918552555,
+        109.30382488869769,
+        120.91051824672864
+      ],
+      "bounds_mm": [
+        [
+          237.63694330248708,
+          108.21823835233168,
+          119.82771404745822
+        ],
+        [
+          239.76279750016585,
+          110.38876884583097,
+          121.99309706718374
+        ]
+      ],
+      "tolerances_mm": {
+        "vertices": [
+          1.0000000000000002e-07,
+          1.0000000000000002e-07,
+          1e-07,
+          1e-07
+        ],
+        "edges": [
+          1.0000000000000002e-07,
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07
+        ],
+        "faces": [
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07
+        ]
+      },
+      "flags": [
+        "1100000",
+        "0101100",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101101",
+        "0101101",
+        "0101101",
+        "0101101"
+      ]
+    },
+    "canonical_initial_equal": true,
+    "raw_initial_equal": true,
+    "original_sha256": "05262217799aed0bb83379a0aea3a8b05d32edede1eb98106c9b21c6cb9a6d2c",
+    "phases": [
+      {
+        "phase": "serialize and baseline only",
+        "changed": false
+      },
+      {
+        "phase": "validity",
+        "changed": false,
+        "result": true
+      },
+      {
+        "phase": "checked_volume",
+        "changed": false,
+        "result": 0.53583004299626
+      },
+      {
+        "phase": "0 outer common",
+        "changed": false
+      },
+      {
+        "phase": "0 outer volume",
+        "changed": false,
+        "result": 0.0
+      },
+      {
+        "phase": "0 inner common",
+        "changed": false
+      },
+      {
+        "phase": "0 inner volume",
+        "changed": false,
+        "result": 0.0
+      },
+      {
+        "phase": "0 direct cut",
+        "changed": true,
+        "sha256": "44cc7d1505b1eb2165b5c91e90267e6f2a500fd9b14ed29f42d3881c929452aa",
+        "bytes": 3042,
+        "normalized_equal": true,
+        "changes": {
+          "flags": [
+            "0100000",
+            "0101100",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101101",
+            "0101101",
+            "0101101",
+            "0101101"
+          ]
+        },
+        "byte_changes": 1
+      },
+      {
+        "phase": "0 direct volume",
+        "changed": false,
+        "result": {
+          "error": "ValueError('Invalid native volume operand or result')"
+        }
+      }
+    ],
+    "copied_nested": {
+      "pass": false,
+      "errors": [],
+      "missing_mm3": 0.5358300429962748,
+      "expected_mm3": 0.5358300429962747,
+      "outer_common_mm3": 0.0,
+      "inner_common_mm3": 0.0,
+      "length_mm": 1.25,
+      "thickness_mm": 0.07999999999999996,
+      "volume_tolerance_mm3": 1e-07,
+      "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+      "direct_cut_mm3": 0.53583004299626,
+      "direct_diagnostic_errors": [],
+      "direct_agrees": true,
+      "installed_volume_mm3": 0.5358300429962601
+    },
+    "reference_after_copy_equal": true,
+    "separate_probes": {
+      "radial_outer": 0.0,
+      "radial_inner": 0.0,
+      "axial": 0.5358300429962373
+    },
+    "canonical_membership": {
+      "infinity_out": true,
+      "axis_inside": false,
+      "hole_hits": 0,
+      "annular_hits": 4,
+      "exterior_hits": 0
+    },
+    "filled_minus_hole": {
+      "membership": {
+        "infinity_out": true,
+        "axis_inside": false,
+        "hole_hits": 0,
+        "annular_hits": 4,
+        "exterior_hits": 0
+      },
+      "nested": {
+        "pass": false,
+        "errors": [],
+        "missing_mm3": 0.5358300429962748,
+        "expected_mm3": 0.5358300429962747,
+        "outer_common_mm3": 0.0,
+        "inner_common_mm3": 0.0,
+        "length_mm": 1.25,
+        "thickness_mm": 0.07999999999999996,
+        "volume_tolerance_mm3": 1e-07,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "direct_cut_mm3": 0.53583004299626,
+        "direct_diagnostic_errors": [],
+        "direct_agrees": true,
+        "installed_volume_mm3": 0.5358300429962319
+      },
+      "negatives": {
+        "shift": false,
+        "short": false,
+        "move": false,
+        "thin": false,
+        "slit": false
+      }
+    },
+    "filled_minus_extended_hole": {
+      "membership": {
+        "infinity_out": true,
+        "axis_inside": false,
+        "hole_hits": 0,
+        "annular_hits": 4,
+        "exterior_hits": 0
+      },
+      "nested": {
+        "pass": false,
+        "errors": [],
+        "missing_mm3": 0.5358300429962748,
+        "expected_mm3": 0.5358300429962747,
+        "outer_common_mm3": 0.0,
+        "inner_common_mm3": 0.0,
+        "length_mm": 1.25,
+        "thickness_mm": 0.07999999999999996,
+        "volume_tolerance_mm3": 1e-07,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "direct_cut_mm3": 0.53583004299626,
+        "direct_diagnostic_errors": [],
+        "direct_agrees": true,
+        "installed_volume_mm3": 0.5358300430045109
+      },
+      "negatives": {
+        "shift": false,
+        "short": false,
+        "move": false,
+        "thin": false,
+        "slit": false
+      }
+    }
+  },
+  {
+    "radius": 175.525,
+    "split": false,
+    "baseline": {
+      "volume_mm3": 0.5358300429963476,
+      "valid": true,
+      "centre_mm": [
+        235.9830259528825,
+        107.4587140083116,
+        129.11086206190595
+      ],
+      "bounds_mm": [
+        [
+          234.94565959247512,
+          106.3691331685912,
+          128.12259093399004
+        ],
+        [
+          237.02015621492126,
+          108.54872852206692,
+          130.09496864969563
+        ]
+      ],
+      "tolerances_mm": {
+        "vertices": [
+          1.0000000000000002e-07,
+          1.0000000000000002e-07,
+          1e-07,
+          1e-07
+        ],
+        "edges": [
+          1.0000000000000002e-07,
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07
+        ],
+        "faces": [
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07
+        ]
+      },
+      "flags": [
+        "1100000",
+        "0101100",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101101",
+        "0101101",
+        "0101101",
+        "0101101"
+      ]
+    },
+    "canonical_initial_equal": true,
+    "raw_initial_equal": true,
+    "original_sha256": "2045abf793b4e9313bbb9566db768ab19fe1e6b16dfc109ec3b28f37663ee7fc",
+    "phases": [
+      {
+        "phase": "serialize and baseline only",
+        "changed": false
+      },
+      {
+        "phase": "validity",
+        "changed": false,
+        "result": true
+      },
+      {
+        "phase": "checked_volume",
+        "changed": false,
+        "result": 0.5358300429963657
+      },
+      {
+        "phase": "0 outer common",
+        "changed": false
+      },
+      {
+        "phase": "0 outer volume",
+        "changed": false,
+        "result": 0.0
+      },
+      {
+        "phase": "0 inner common",
+        "changed": false
+      },
+      {
+        "phase": "0 inner volume",
+        "changed": false,
+        "result": 0.0
+      },
+      {
+        "phase": "0 direct cut",
+        "changed": true,
+        "sha256": "b79ff342d73cb5004ac8e41a1cb04920458139e643c1ddc47d7c49b907941176",
+        "bytes": 3042,
+        "normalized_equal": true,
+        "changes": {
+          "flags": [
+            "0100000",
+            "0101100",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101101",
+            "0101101",
+            "0101101",
+            "0101101"
+          ]
+        },
+        "byte_changes": 1
+      },
+      {
+        "phase": "0 direct volume",
+        "changed": false,
+        "result": {
+          "error": "ValueError('Invalid native volume operand or result')"
+        }
+      }
+    ],
+    "copied_nested": {
+      "pass": false,
+      "errors": [],
+      "missing_mm3": 0.5358300429962748,
+      "expected_mm3": 0.5358300429962747,
+      "outer_common_mm3": 0.0,
+      "inner_common_mm3": 0.0,
+      "length_mm": 1.25,
+      "thickness_mm": 0.07999999999999996,
+      "volume_tolerance_mm3": 1e-07,
+      "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+      "direct_cut_mm3": null,
+      "direct_diagnostic_errors": [
+        "Invalid native volume operand or result"
+      ],
+      "direct_agrees": false,
+      "installed_volume_mm3": 0.5358300429963617
+    },
+    "reference_after_copy_equal": true,
+    "separate_probes": {
+      "radial_outer": 0.0,
+      "radial_inner": 0.0,
+      "axial": 0.5358300429963216
+    },
+    "canonical_membership": {
+      "infinity_out": true,
+      "axis_inside": false,
+      "hole_hits": 0,
+      "annular_hits": 4,
+      "exterior_hits": 0
+    },
+    "filled_minus_hole": {
+      "membership": {
+        "infinity_out": true,
+        "axis_inside": false,
+        "hole_hits": 0,
+        "annular_hits": 4,
+        "exterior_hits": 0
+      },
+      "nested": {
+        "pass": false,
+        "errors": [],
+        "missing_mm3": 0.5358300429962748,
+        "expected_mm3": 0.5358300429962747,
+        "outer_common_mm3": 0.0,
+        "inner_common_mm3": 0.0,
+        "length_mm": 1.25,
+        "thickness_mm": 0.07999999999999996,
+        "volume_tolerance_mm3": 1e-07,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "direct_cut_mm3": null,
+        "direct_diagnostic_errors": [
+          "Invalid native volume operand or result"
+        ],
+        "direct_agrees": false,
+        "installed_volume_mm3": 0.5358300429963407
+      },
+      "negatives": {
+        "shift": false,
+        "short": false,
+        "move": false,
+        "thin": false,
+        "slit": false
+      }
+    },
+    "filled_minus_extended_hole": {
+      "membership": {
+        "infinity_out": true,
+        "axis_inside": false,
+        "hole_hits": 0,
+        "annular_hits": 4,
+        "exterior_hits": 0
+      },
+      "nested": {
+        "pass": false,
+        "errors": [],
+        "missing_mm3": 0.5358300429962748,
+        "expected_mm3": 0.5358300429962747,
+        "outer_common_mm3": 0.0,
+        "inner_common_mm3": 0.0,
+        "length_mm": 1.25,
+        "thickness_mm": 0.07999999999999996,
+        "volume_tolerance_mm3": 1e-07,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "direct_cut_mm3": 0.5358300429963657,
+        "direct_diagnostic_errors": [],
+        "direct_agrees": true,
+        "installed_volume_mm3": 0.5358300430115759
+      },
+      "negatives": {
+        "shift": false,
+        "short": false,
+        "move": false,
+        "thin": false,
+        "slit": false
+      }
+    }
+  },
+  {
+    "radius": 5155.256,
+    "split": false,
+    "baseline": {
+      "volume_mm3": 0.5358300429961618,
+      "valid": true,
+      "centre_mm": [
+        235.9545614410097,
+        107.04553965496532,
+        129.98465162171883
+      ],
+      "bounds_mm": [
+        [
+          234.91989336910405,
+          105.95682543332283,
+          128.9584649529046
+        ],
+        [
+          236.98922922535252,
+          108.13427809988215,
+          131.01071952099835
+        ]
+      ],
+      "tolerances_mm": {
+        "vertices": [
+          1.0000000000000002e-07,
+          1.0000000000000002e-07,
+          1e-07,
+          1e-07
+        ],
+        "edges": [
+          1.0000000000000002e-07,
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07
+        ],
+        "faces": [
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07
+        ]
+      },
+      "flags": [
+        "1100000",
+        "0101100",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101101",
+        "0101101",
+        "0101101",
+        "0101101"
+      ]
+    },
+    "canonical_initial_equal": true,
+    "raw_initial_equal": true,
+    "original_sha256": "4f43ac580bdee75b884f5edd67f6c1f372ac8498be40a6cb4d0c73f7d0386996",
+    "phases": [
+      {
+        "phase": "serialize and baseline only",
+        "changed": false
+      },
+      {
+        "phase": "validity",
+        "changed": false,
+        "result": true
+      },
+      {
+        "phase": "checked_volume",
+        "changed": false,
+        "result": 0.5358300429963707
+      },
+      {
+        "phase": "0 outer common",
+        "changed": false
+      },
+      {
+        "phase": "0 outer volume",
+        "changed": false,
+        "result": {
+          "error": "ValueError('Invalid native volume operand or result')"
+        }
+      },
+      {
+        "phase": "0 inner common",
+        "changed": false
+      },
+      {
+        "phase": "0 inner volume",
+        "changed": false,
+        "result": {
+          "error": "ValueError('Invalid native volume operand or result')"
+        }
+      },
+      {
+        "phase": "0 direct cut",
+        "changed": true,
+        "sha256": "784cfb9abec6fc5bbe91dd1c1c39c8ce6b25dfeecda1ef1ebcd696f296a74e9c",
+        "bytes": 3042,
+        "normalized_equal": true,
+        "changes": {
+          "flags": [
+            "0100000",
+            "0101100",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101100",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101000",
+            "0101101",
+            "0101101",
+            "0101101",
+            "0101101"
+          ]
+        },
+        "byte_changes": 1
+      },
+      {
+        "phase": "0 direct volume",
+        "changed": false,
+        "result": {
+          "error": "ValueError('Invalid native volume operand or result')"
+        }
+      }
+    ],
+    "copied_nested": {
+      "pass": false,
+      "errors": [
+        {
+          "reason": "Invalid native volume operand or result",
+          "start_mm": 18.14,
+          "stop_mm": 19.39,
+          "outer": 3.130172335975463,
+          "inner": 2.594342292979188,
+          "outer_common": null,
+          "inner_common": null
+        }
+      ],
+      "missing_mm3": null,
+      "expected_mm3": 0.5358300429962747,
+      "outer_common_mm3": 0.0,
+      "inner_common_mm3": 0.0,
+      "length_mm": 1.25,
+      "thickness_mm": 0.07999999999999996,
+      "volume_tolerance_mm3": 1e-07,
+      "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+      "direct_cut_mm3": null,
+      "direct_diagnostic_errors": [
+        "Invalid native volume operand or result"
+      ],
+      "direct_agrees": false,
+      "installed_volume_mm3": 0.5358300429963718
+    },
+    "reference_after_copy_equal": true,
+    "separate_probes": {
+      "radial_outer": 0.0,
+      "radial_inner": 0.0,
+      "axial": 0.535830042996364
+    },
+    "canonical_membership": {
+      "infinity_out": true,
+      "axis_inside": false,
+      "hole_hits": 0,
+      "annular_hits": 4,
+      "exterior_hits": 0
+    },
+    "filled_minus_hole": {
+      "membership": {
+        "infinity_out": true,
+        "axis_inside": false,
+        "hole_hits": 0,
+        "annular_hits": 4,
+        "exterior_hits": 0
+      },
+      "nested": {
+        "pass": false,
+        "errors": [
+          {
+            "reason": "Invalid native volume operand or result",
+            "start_mm": 18.14,
+            "stop_mm": 19.39,
+            "outer": 3.130172335975463,
+            "inner": 2.594342292979188,
+            "outer_common": null,
+            "inner_common": null
+          }
+        ],
+        "missing_mm3": null,
+        "expected_mm3": 0.5358300429962747,
+        "outer_common_mm3": 0.0,
+        "inner_common_mm3": 0.0,
+        "length_mm": 1.25,
+        "thickness_mm": 0.07999999999999996,
+        "volume_tolerance_mm3": 1e-07,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "direct_cut_mm3": null,
+        "direct_diagnostic_errors": [
+          "Invalid native volume operand or result"
+        ],
+        "direct_agrees": false,
+        "installed_volume_mm3": 0.535830042996364
+      },
+      "negatives": {
+        "shift": false,
+        "short": false,
+        "move": false,
+        "thin": false,
+        "slit": false
+      }
+    },
+    "filled_minus_extended_hole": {
+      "membership": {
+        "infinity_out": true,
+        "axis_inside": false,
+        "hole_hits": 0,
+        "annular_hits": 4,
+        "exterior_hits": 0
+      },
+      "nested": {
+        "pass": false,
+        "errors": [
+          {
+            "reason": "Invalid native volume operand or result",
+            "start_mm": 18.14,
+            "stop_mm": 19.39,
+            "outer": 3.130172335975463,
+            "inner": 2.594342292979188,
+            "outer_common": null,
+            "inner_common": null
+          }
+        ],
+        "missing_mm3": null,
+        "expected_mm3": 0.5358300429962747,
+        "outer_common_mm3": 0.0,
+        "inner_common_mm3": 0.0,
+        "length_mm": 1.25,
+        "thickness_mm": 0.07999999999999996,
+        "volume_tolerance_mm3": 1e-07,
+        "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+        "direct_cut_mm3": null,
+        "direct_diagnostic_errors": [
+          "Invalid native volume operand or result"
+        ],
+        "direct_agrees": false,
+        "installed_volume_mm3": 0.5358300430061573
+      },
+      "negatives": {
+        "shift": false,
+        "short": false,
+        "move": false,
+        "thin": false,
+        "slit": false
+      }
+    }
+  },
+  {
+    "radius": 0,
+    "split": true,
+    "baseline": {
+      "volume_mm3": 0.5358300429962732,
+      "valid": true,
+      "centre_mm": [
+        20.00668757917411,
+        20.100074401427012,
+        -0.008025915283761014
+      ],
+      "bounds_mm": [
+        [
+          19.100617350501103,
+          19.4516269822769,
+          -0.8928000999999999
+        ],
+        [
+          20.89280010000001,
+          20.75719814029266,
+          0.9053526528288178
+        ]
+      ],
+      "tolerances_mm": {
+        "vertices": [
+          1.0000000000000002e-07,
+          1.000000055388892e-07,
+          1e-07,
+          1.0000000000000002e-07,
+          1.0000000558189902e-07,
+          1e-07
+        ],
+        "edges": [
+          1.0000000000000002e-07,
+          1e-07,
+          1.000000055388892e-07,
+          1e-07,
+          1.0000000000000002e-07,
+          1e-07,
+          1e-07,
+          1.0000000547087672e-07,
+          1e-07,
+          1e-07
+        ],
+        "faces": [
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07,
+          1e-07
+        ]
+      },
+      "flags": [
+        "0100000",
+        "0101100",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101100",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101000",
+        "0101101",
+        "0101101",
+        "0101101",
+        "0101101",
+        "0101101",
+        "0101101"
+      ]
+    },
+    "canonical_initial_equal": true,
+    "raw_initial_equal": false,
+    "original_sha256": "9e4ab2846e6206097634c7a79acf3d5d3cf8827bc57936c69d86d00b98cc9e49",
+    "phases": [
+      {
+        "phase": "serialize and baseline only",
+        "changed": false
+      },
+      {
+        "phase": "validity",
+        "changed": false,
+        "result": true
+      },
+      {
+        "phase": "checked_volume",
+        "changed": false,
+        "result": 0.5358300429962746
+      },
+      {
+        "phase": "0 outer common",
+        "changed": false
+      },
+      {
+        "phase": "0 outer volume",
+        "changed": false,
+        "result": 0.0
+      },
+      {
+        "phase": "0 inner common",
+        "changed": false
+      },
+      {
+        "phase": "0 inner volume",
+        "changed": false,
+        "result": 0.0
+      },
+      {
+        "phase": "0 direct cut",
+        "changed": false
+      },
+      {
+        "phase": "0 direct volume",
+        "changed": false,
+        "result": {
+          "error": "ValueError('Invalid native volume operand or result')"
+        }
+      },
+      {
+        "phase": "1 outer common",
+        "changed": false
+      },
+      {
+        "phase": "1 outer volume",
+        "changed": false,
+        "result": 0.31078142493783734
+      },
+      {
+        "phase": "1 inner common",
+        "changed": false
+      },
+      {
+        "phase": "1 inner volume",
+        "changed": false,
+        "result": 0.0
+      },
+      {
+        "phase": "1 direct cut",
+        "changed": false
+      },
+      {
+        "phase": "1 direct volume",
+        "changed": false,
+        "result": {
+          "error": "ValueError('Invalid native volume operand or result')"
+        }
+      }
+    ],
+    "copied_nested": {
+      "pass": false,
+      "errors": [],
+      "missing_mm3": 0.2250486180584379,
+      "expected_mm3": 0.5358300429962747,
+      "outer_common_mm3": 0.31078142493783734,
+      "inner_common_mm3": 0.0,
+      "length_mm": 1.25,
+      "thickness_mm": 0.07999999999999996,
+      "volume_tolerance_mm3": 1e-07,
+      "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+      "direct_cut_mm3": null,
+      "direct_diagnostic_errors": [
+        "Invalid native volume operand or result",
+        "Invalid native volume operand or result"
+      ],
+      "direct_agrees": false,
+      "installed_volume_mm3": 0.5358300429962746
+    },
+    "reference_after_copy_equal": true
+  }
+]

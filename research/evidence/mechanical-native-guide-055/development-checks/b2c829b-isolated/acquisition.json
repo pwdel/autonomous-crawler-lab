@@ -1,0 +1,70 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T04:52:02.385794+00:00",
+  "artifact": {
+    "id": 15970802964,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3MDgwMjk2NA==",
+    "name": "mechanical-r2-isolated-probe-b2c829beb5ae9a18c413d323fa08b8145766bbca",
+    "size_in_bytes": 4129,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15970802964",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15970802964/zip",
+    "expired": false,
+    "digest": "sha256:348b599a7ea39e6bb40c6b4e207a07861300e212948b72bab13aa85af49a346f",
+    "created_at": "2026-12-06T04:45:52Z",
+    "updated_at": "2026-12-06T04:45:52Z",
+    "expires_at": "2026-12-20T04:45:50Z",
+    "workflow_run": {
+      "id": 47609042586,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "b2c829beb5ae9a18c413d323fa08b8145766bbca"
+    }
+  },
+  "archive_sha256": "348b599a7ea39e6bb40c6b4e207a07861300e212948b72bab13aa85af49a346f",
+  "files": [
+    {
+      "archive_path": "os-release.txt",
+      "bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/os-release.txt"
+    },
+    {
+      "archive_path": "python-version.txt",
+      "bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/python-version.txt"
+    },
+    {
+      "archive_path": "probe-scope.txt",
+      "bytes": 105,
+      "sha256": "e55f3d16c43f908a4841df61cc40479000a02bc3d3afe52764387e5493a83fd7",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/probe-scope.txt"
+    },
+    {
+      "archive_path": "quick-native.json",
+      "bytes": 17400,
+      "sha256": "9ad1dfcacd8c6964d51341a2b69bee8068e08fd05302cd124aefa67f348d4b77",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/quick-native.json"
+    },
+    {
+      "archive_path": "requirements-lock.txt",
+      "bytes": 1064,
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/requirements-lock.txt"
+    },
+    {
+      "archive_path": "source-commit.txt",
+      "bytes": 41,
+      "sha256": "b40dfefbbe176754d0302453e46135f46b611ae55167a7bb19d9dff8b482d047",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/source-commit.txt"
+    },
+    {
+      "archive_path": "uname.txt",
+      "bytes": 128,
+      "sha256": "1ed78e830d9d8705c00b51e767b064da44fe2aa3c1c920e834436bb5c3db1179",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/uname.txt"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

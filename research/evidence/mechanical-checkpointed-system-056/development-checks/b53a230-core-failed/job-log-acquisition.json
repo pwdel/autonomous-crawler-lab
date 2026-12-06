@@ -1,0 +1,8 @@
+{
+  "workflow_run": 47631045609,
+  "job_id": 146023717114,
+  "source_commit": "b53a23088187b44f728bef055f027eb5a1eb51af",
+  "bytes": 170268,
+  "sha256": "97e2878bc75ee8ef757925788c25ff570a27a9bf2db075730cd8c4372e6fe5ce",
+  "scope": "Actual source-derived core fixture job;352methods, one test-contract failure, no registered project execution"
+}

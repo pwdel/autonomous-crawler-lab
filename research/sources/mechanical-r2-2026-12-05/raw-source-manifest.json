@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "purpose": "Source evidence only; no CAD run",
+  "files": [
+    {
+      "file": "raw/hammond-1554VB2GY.pdf",
+      "requested_url": "https://www.hammfg.com/files/parts/pdf/1554VB2GY.pdf",
+      "retrieved_at": "2026-12-05T15:40:54.460507+00:00",
+      "final_url": "https://www.hammfg.com/files/parts/pdf/1554VB2GY.pdf",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "status": "retained",
+      "bytes": 691280,
+      "sha256": "912b26604ae70d3fc4b021dc60ad4e3b82ba2ef102bfeaee1036fda5c76e1986"
+    },
+    {
+      "file": "raw/hammond-1554VAPL.pdf",
+      "requested_url": "https://www.hammfg.com/files/parts/pdf/1554VAPL.pdf",
+      "retrieved_at": "2026-12-05T15:40:54.461004+00:00",
+      "final_url": "https://www.hammfg.com/files/parts/pdf/1554VAPL.pdf",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "status": "retained",
+      "bytes": 79175,
+      "sha256": "1e6ed4ba7565f12bdf9b42c70c4c1586a958668a7e29967c0233754b5816b875"
+    },
+    {
+      "file": "raw/wurth-970250354.pdf",
+      "requested_url": "https://www.we-online.com/components/products/datasheet/970250354.pdf",
+      "retrieved_at": "2026-12-05T15:40:54.461115+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "file": "raw/wurth-970250154.pdf",
+      "requested_url": "https://www.we-online.com/components/products/datasheet/970250154.pdf",
+      "retrieved_at": "2026-12-05T15:40:54.580535+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "file": "raw/eaton-hv-supercapacitors.pdf",
+      "requested_url": "https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-hv-supercapacitors-cylindrical-cells-data-sheet.pdf",
+      "retrieved_at": "2026-12-05T15:40:54.612365+00:00",
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "file": "raw/rpi-camera3-standard.pdf",
+      "requested_url": "https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-008153-DS-1-camera-module-3-standard-mechanical-drawing.pdf",
+      "retrieved_at": "2026-12-05T15:40:54.616752+00:00",
+      "final_url": "https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-008153-DS-1-camera-module-3-standard-mechanical-drawing.pdf",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "status": "retained",
+      "bytes": 949985,
+      "sha256": "bde27f5ab38dd46aa05713bbb17c6e8acc4cb1d48ff9109df511256f6fbc66ac"
+    },
+    {
+      "file": "raw/sparkfun-max-m10s-board-v10.zip",
+      "requested_url": "https://cdn.sparkfun.com/assets/c/5/9/6/8/SparkFun_u-blox_GNSS_MAX-M10S_Board_Files_v10.zip",
+      "retrieved_at": "2026-12-05T15:40:54.647339+00:00",
+      "final_url": "https://cdn.sparkfun.com/assets/c/5/9/6/8/SparkFun_u-blox_GNSS_MAX-M10S_Board_Files_v10.zip",
+      "content_type": "application/zip",
+      "http_status": 200,
+      "status": "retained",
+      "bytes": 254330,
+      "sha256": "a2330e5eaa0945a5bfe16160c63b43e876352cc9355e43339d73bfdc1f57306d"
+    },
+    {
+      "file": "raw/sparkfun-max-m10s-board-dimensions.png",
+      "requested_url": "https://cdn.sparkfun.com/assets/e/8/8/9/8/SparkFun_u-blox_MAX-M10S_Board_Dimensions.png",
+      "retrieved_at": "2026-12-05T15:40:54.732569+00:00",
+      "final_url": "https://cdn.sparkfun.com/assets/e/8/8/9/8/SparkFun_u-blox_MAX-M10S_Board_Dimensions.png",
+      "content_type": "image/png",
+      "http_status": 200,
+      "status": "retained",
+      "bytes": 54933,
+      "sha256": "b741e4da55c205a83a9871a2390fa6dadd3eed5ef5669f216fabdc717d5bf1d1"
+    },
+    {
+      "file": "raw/vector-fr4-catalog.pdf",
+      "requested_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/996/Vectorbord.pdf",
+      "retrieved_at": "2026-12-05T15:40:54.741616+00:00",
+      "final_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/996/Vectorbord.pdf",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "status": "retained",
+      "bytes": 1538970,
+      "sha256": "115ad5dc53a32e0f07222c05443644d8197e4a9a8401978f44927698e661d87b"
+    },
+    {
+      "file": "raw/espressif-devkitc1-v1-dimensions.pdf",
+      "requested_url": "https://dl.espressif.com/dl/DXF_ESP32-S3-DevKitC-1_V1_20210312CB.pdf",
+      "retrieved_at": "2026-12-05T15:40:54.850574+00:00",
+      "final_url": "https://dl.espressif.com/dl/DXF_ESP32-S3-DevKitC-1_V1_20210312CB.pdf",
+      "content_type": "application/pdf",
+      "http_status": 200,
+      "status": "retained",
+      "bytes": 251632,
+      "sha256": "5cae10183739d8221ad51a12332585b94b3079ad3fe2231a48c07aa1f51eeef3"
+    }
+  ]
+}

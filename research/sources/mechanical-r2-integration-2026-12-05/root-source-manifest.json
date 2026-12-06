@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-10-02875-revA.pdf",
+      "url": "https://www.ocean-components.kr/datasheet/16-10-02875.pdf",
+      "source_kind": "manufacturer_drawing_supplier_mirror",
+      "retrieved_at": "2026-12-05T19:30:38Z",
+      "retrieved_at_basis": "Retrieving agent reported downloaded-file birth time13:30:38\u22120600",
+      "retrieval_method": "curl -sLf --max-time12",
+      "archived_at": "2026-12-05T19:36:51.140680+00:00",
+      "sha256": "4e93a18764e61b384b76e21b62eec5bd629e88b4976531b74ff34c0667040194",
+      "bytes": 247964
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page1.png",
+      "source_path": "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-10-02875-revA.pdf",
+      "method": "pdftoppm first-page render for visual source inspection, not an experiment screenshot",
+      "sha256": "36d25d670830f98c4f4f64f7be6deef3deef5695f832abe82d2dae5fc5587668",
+      "bytes": 110967
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/alpha-3053.png",
+      "sha256": "25f18d67c9f7981bb387b77a06af40a44d5c8530790080c51b2e10ae08f18db8",
+      "bytes": 238839,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/easycomposites-pultrusions.png",
+      "sha256": "570a4dde474c367cc0ede058099f7799c2f48073ddebf18eaf766ebe98b25d38",
+      "bytes": 466308,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page1.png",
+      "sha256": "f5e47ee1bac00b14b2080c97c7ad24e2077527034135f6641c2683b473fcfef7",
+      "bytes": 350192,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page2.png",
+      "sha256": "b5c08f86057dbbbab95a8cc6ec36c73d8aa6e96aa0c014efdc0fa820f7bd99a7",
+      "bytes": 456733,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-14.png",
+      "sha256": "cd119aeaecc4a68036eea3c2354eedd6a59c436a104f4cb74b681864de25292b",
+      "bytes": 390846,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-page23.png",
+      "sha256": "0ecff3e460bdef06f86f9043a55db65f19d40ff4dbcf830bd8742843e8e75f1a",
+      "bytes": 503660,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page4.png",
+      "sha256": "e9cc77d15934156950c6dee6d6797fe04c2cdbba15640d7edab9d6ad7dcd1248",
+      "bytes": 63201,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page5.png",
+      "sha256": "bd38f8ec7201edbd382653e3cce5bcba663b863e8b06f4538ebb4c8666f6738a",
+      "bytes": 41982,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page2.png",
+      "sha256": "2d71e6362a2ccf6e3b0b961353f60c7a4d5422d559dee6d316bbddefd11ad9aa",
+      "bytes": 224563,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-54-00060-page1.png",
+      "sha256": "80d9828fe0264ded05f9e8e87a0dd36a8d16e80cd514ef4e93138fa22d36daf9",
+      "bytes": 220067,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "method": "pdftoppm rendering for source inspection; not an experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/alpha-3053.pdf",
+      "sha256": "a434a0fbbbbd96df37c7feae07d35874e4cd86ec87feda7434f9769e8e18d537",
+      "bytes": 104826,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "url": "https://media.digikey.com/pdf/Data%20Sheets/Alpha%20Wire%20PDFs/3053_Spec.pdf",
+      "source_kind": "manufacturer_document",
+      "retrieval_method": "curl; some documents copied from bounded integration agent temporary artifacts"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/easycomposites-pultrusions.pdf",
+      "sha256": "d8f0272ba3babca19eb0a342048111f59d373c7654f0c67ba162313eb729fa5b",
+      "bytes": 142154,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "url": "https://media.easycomposites.co.uk/datasheets/EC-TDS-Carbon-Fibre-Pultrusions.pdf",
+      "source_kind": "manufacturer_document",
+      "retrieval_method": "curl; some documents copied from bounded integration agent temporary artifacts"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-6116-drawing.pdf",
+      "sha256": "092937bfc9d9ec99f46f89fb6eb234bba2e9df7bc988509857bfb1a7e142efd8",
+      "bytes": 185659,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7153/6116018154727100.pdf",
+      "source_kind": "manufacturer_document",
+      "retrieval_method": "curl; some documents copied from bounded integration agent temporary artifacts"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pin-catalog.pdf",
+      "sha256": "5ad66d275f130650f22fd86a6afb956497788cb4ce24207a80cfb3ee22e8e9f7",
+      "bytes": 35148618,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "url": "https://www.mill-max.com/sites/default/files/external/catalog/2020-01/202-246_3.pdf",
+      "source_kind": "manufacturer_document",
+      "retrieval_method": "curl; some documents copied from bounded integration agent temporary artifacts"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pins-catalog-page23.pdf",
+      "sha256": "a3b7fc78d4bfdf7c6ee8b3b8e288c1a94e101d52c8c2753fcd36f43f57d8b47a",
+      "bytes": 732124,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "source_path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pin-catalog.pdf",
+      "method": "pdfseparate selected PDFpage23, printedpage220; unmodified page extraction"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/rpi-camera-cables-pcn36.pdf",
+      "sha256": "b036e74dff1b2328a365e074620af38b0503e988fae27e24d93779daba311dc6",
+      "bytes": 100185,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "url": "https://pip-assets.raspberrypi.com/categories/1267-pcn/documents/RP-009201-PC-1-15%20to%2022%20pin%20camera%20cables%20Rev%202.pdf",
+      "source_kind": "manufacturer_document",
+      "retrieval_method": "curl; some documents copied from bounded integration agent temporary artifacts"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-54-00060-revA2.pdf",
+      "sha256": "660ca24ef2a009203e7551a00bc009af53bab87fd5cdd829463912295a2ad48e",
+      "bytes": 330564,
+      "archived_by_root_at": "2026-12-05T20:21:11.187443+00:00",
+      "url": "https://www.ic-components.pl/files/69/54-00060.pdf",
+      "source_kind": "manufacturer_document",
+      "retrieval_method": "curl; some documents copied from bounded integration agent temporary artifacts"
+    }
+  ],
+  "failed_attempts": [
+    {
+      "url": "https://www.hammfg.com/files/parts/stp/1554VB2GY.zip",
+      "attempted_at": "2026-12-05T19:29:45.294527+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://hammfg.com/files/parts/stp/1554VB2GY.zip",
+      "attempted_at": "2026-12-05T19:31:50.932247+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.hammondmfg.com/files/parts/stp/1554VB2GY.zip",
+      "attempted_at": "2026-12-05T19:31:50.932503+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://accu-components.com/us/api/product-datasheet?id=3819",
+      "attempted_at": "2026-12-05T19:31:50.932511+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://accu-components.com/us/api/product-datasheet?id=7888",
+      "attempted_at": "2026-12-05T19:31:50.932517+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.adafruit.com/product/5820",
+      "error": "HTTP Error 403: Forbidden",
+      "attempted_at": "2026-12-05T19:32:49.998727+00:00"
+    },
+    {
+      "url": "https://www.siretta.com/products/antennas/pigtail-smam-smaf-blkhd-rg174/",
+      "error": "HTTP Error 403: Forbidden",
+      "attempted_at": "2026-12-05T19:32:50.005433+00:00"
+    },
+    {
+      "url": "https://www.ocean-components.kr/datasheet/16-10-02875.pdf",
+      "error": "HTTP Error 403: Forbidden",
+      "attempted_at": "2026-12-05T19:32:50.005453+00:00"
+    },
+    {
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/430/43045/430450001-AS-000.pdf",
+      "attempted_at": "2026-12-05T20:21:11.187443+00:00",
+      "error": "curl failed; no raw PDF retained"
+    },
+    {
+      "url": "https://multimedia.3m.com/mws/media/2365743O/3m-scotch-weld-epoxy-adhesive-dp420-black.pdf?fn=3M-Scotch-Weld-Epoxy-Adhesive-DP420-Black.pdf",
+      "attempted_at": "2026-12-05T20:21:11.187443+00:00",
+      "error": "curl failed; no raw PDF retained"
+    }
+  ]
+}

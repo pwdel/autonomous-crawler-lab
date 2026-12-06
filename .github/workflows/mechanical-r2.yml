@@ -1,0 +1,595 @@
+name: Validate mechanical R2 CAD
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/mechanical-r2.yml'
+      - 'experiments/mechanical_r2*.py'
+      - 'tests/test_mechanical_r2*.py'
+      - 'configs/mechanical-r2/**'
+permissions:
+  contents: read
+env:
+  SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+  EVIDENCE_SUFFIX: ${{ github.event.pull_request.head.sha || github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+  NATIVE_PYTHON: '3.11.15'
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  native-corpus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - &checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ env.SOURCE_SHA }}
+          persist-credentials: false
+      - &setup-python
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: ${{ env.NATIVE_PYTHON }}
+      - &install-native
+        name: Install the pinned native CAD tools
+        run: python -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt
+      - &record-context
+        name: Verify the source and record the native toolchain context
+        run: |
+          python - <<'PY'
+          from hashlib import sha256
+          from importlib.metadata import version
+          import json
+          import os
+          import platform
+          from pathlib import Path
+          import subprocess
+
+          source = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
+          if source != os.environ['SOURCE_SHA']:
+              raise SystemExit('Checkout does not match the exact requested source SHA')
+          if platform.python_version() != os.environ['NATIVE_PYTHON']:
+              raise SystemExit('Python does not match the native pin')
+          lock = Path('configs/mechanical-r2/cad-requirements-lock.txt').read_bytes()
+          pins = dict(line.split('==', 1) for line in lock.decode().splitlines() if line)
+          # The aggregate compares the committed lock against installed versions
+          # reported by native jobs. It does not need CAD packages itself.
+          if os.environ.get('COMPARE_LOCK_ONLY') != '1':
+              installed = {name: version(name) for name in pins}
+              if installed != pins:
+                  raise SystemExit(f'Installed native tools differ from the lock: {installed}')
+
+          context = dict(
+              source_sha=source,
+              run_id=os.environ['GITHUB_RUN_ID'],
+              run_attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+              python=platform.python_version(),
+              lock_sha256=sha256(lock).hexdigest(),
+              pins=pins,
+              threads={name: os.environ[name] for name in
+                       ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS')},
+          )
+          with open(os.environ['GITHUB_ENV'], 'a') as env:
+              env.write('NATIVE_CONTEXT=' + json.dumps(context, sort_keys=True) + '\n')
+          PY
+      - name: Discover the full native unittest corpus and partition it by module
+        env:
+          MECHANICAL_R2_REQUIRE_NATIVE: '1'
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          import unittest
+
+          def test_ids(suite):
+              for test in suite:
+                  if isinstance(test, unittest.TestSuite):
+                      yield from test_ids(test)
+                  else:
+                      yield test.id()
+
+          loader = unittest.TestLoader()
+          ids = list(test_ids(loader.discover('tests', pattern='test_mechanical_r2*.py')))
+          if loader.errors:
+              raise SystemExit('\n'.join(loader.errors))
+          if not ids or len(ids) != len(set(ids)):
+              raise SystemExit('Native discovery produced zero tests or duplicate IDs')
+
+          modules = {
+              'test_mechanical_r2_world_guides': 'world-guides',
+              'test_mechanical_r2_query_frames': 'query-frames',
+              'test_mechanical_r2_isolated_guides': 'isolated-guides-topology',
+              'test_mechanical_r2_isolated_topology': 'isolated-guides-topology',
+          }
+          shards = {name: [] for name in ('core', *sorted(set(modules.values())))}
+          for test_id in ids:
+              module = test_id.rsplit('.', 2)[0]
+              shards[modules.get(module, 'core')].append(test_id)
+          if not all(shards.values()) or sum(map(len, shards.values())) != len(ids):
+              raise SystemExit('Native shards must be nonempty and exhaust discovery')
+          record = dict(context=json.loads(os.environ['NATIVE_CONTEXT']),
+                        count=len(ids), all_ids=ids, shards=shards)
+          target = Path('.tools/mechanical-r2-corpus')
+          target.mkdir(parents=True, exist_ok=True)
+          (target / 'native-corpus.json').write_text(json.dumps(record, indent=2) + '\n')
+          print(f'Discovered {len(ids)} tests:', {name: len(ids) for name, ids in shards.items()})
+          PY
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: mechanical-r2-corpus-${{ env.EVIDENCE_SUFFIX }}
+          path: .tools/mechanical-r2-corpus/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+
+  native-shards:
+    needs: native-corpus
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [core, world-guides, query-frames, isolated-guides-topology]
+    env:
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - *checkout
+      - *setup-python
+      - *install-native
+      - *record-context
+      - &download-corpus
+        id: download-corpus
+        uses: actions/download-artifact@v8.0.2
+        with:
+          name: mechanical-r2-corpus-${{ env.EVIDENCE_SUFFIX }}
+          path: .tools/mechanical-r2-corpus/
+      - name: Run the covering tests for this shard
+        timeout-minutes: 105
+        shell: bash
+        env:
+          MECHANICAL_R2_REQUIRE_NATIVE: '1'
+        run: |
+          mkdir -p .tools/mechanical-r2-runner
+          python -u - <<'PY' 2>&1 | tee ".tools/mechanical-r2-runner/$SHARD-unittest.log"
+          import json
+          import os
+          from pathlib import Path
+          import sys
+          import time
+          import unittest
+
+          class TrackingResult(unittest.TextTestResult):
+              def __init__(self, *args, **kwargs):
+                  super().__init__(*args, **kwargs)
+                  self.started_ids = []
+                  self.success_ids = []
+
+              def startTest(self, test):
+                  super().startTest(test)
+                  self.started_ids.append(test.id())
+
+              def addSuccess(self, test):
+                  super().addSuccess(test)
+                  self.success_ids.append(test.id())
+
+          shard = os.environ['SHARD']
+          context = json.loads(os.environ['NATIVE_CONTEXT'])
+          corpus = json.loads(Path('.tools/mechanical-r2-corpus/native-corpus.json').read_text())
+          if corpus['context'] != context:
+              raise SystemExit('Corpus belongs to a different source, attempt or toolchain')
+          selected = corpus['shards'][shard]
+          if not selected or len(selected) != len(set(selected)):
+              raise SystemExit('Shard has zero tests or duplicate IDs')
+          record = dict(context=context, shard=shard, all_ids=corpus['all_ids'],
+                        selected_ids=selected, result=None)
+          target = Path('.tools/mechanical-r2-runner') / f'{shard}-unittest.json'
+          target.write_text(json.dumps(record, indent=2) + '\n')
+
+          # Discovery uses tests/ as the top-level directory. Keep its names
+          # and order when reconstructing these suites.
+          sys.path.insert(0, str(Path('tests').resolve()))
+          loader = unittest.TestLoader()
+          suite = loader.loadTestsFromNames(selected)
+          if loader.errors or suite.countTestCases() != len(selected):
+              raise SystemExit(f'Could not load the exact selected tests: {loader.errors}')
+          started = time.monotonic()
+          result = unittest.TextTestRunner(verbosity=2, resultclass=TrackingResult).run(suite)
+          record['result'] = dict(
+              tests_run=result.testsRun,
+              started_ids=result.started_ids,
+              success_ids=result.success_ids,
+              errors=[[test.id(), detail] for test, detail in result.errors],
+              failures=[[test.id(), detail] for test, detail in result.failures],
+              skipped=[[test.id(), detail] for test, detail in result.skipped],
+              expected_failures=[[test.id(), detail] for test, detail in result.expectedFailures],
+              unexpected_successes=[test.id() for test in result.unexpectedSuccesses],
+              was_successful=result.wasSuccessful(),
+              elapsed_seconds=time.monotonic() - started,
+          )
+          target.write_text(json.dumps(record, indent=2) + '\n')
+          if not result.wasSuccessful() or result.testsRun != len(selected) or (
+                  result.started_ids != selected or result.success_ids != selected):
+              raise SystemExit('Shard did not pass every selected test exactly once')
+          PY
+      - name: Verify native STEP round trip using synthetic geometry
+        if: ${{ matrix.shard == 'core' && !cancelled() }}
+        run: |
+          python - <<'PY'
+          import build123d as b
+          import importlib.metadata
+          import json
+          from pathlib import Path
+          target = Path('.tools/mechanical-r2-runner')
+          shape = b.Box(10, 20, 30)
+          assert shape.is_valid
+          assert abs(shape.volume - 6000) < 1e-8
+          b.export_step(shape, target / 'synthetic-toolchain-probe.step')
+          loaded = b.import_step(target / 'synthetic-toolchain-probe.step')
+          assert loaded.is_valid
+          assert abs(loaded.volume - 6000) < 1e-6
+          result = {
+              'scope': 'Synthetic CAD toolchain check; not a rover fit result',
+              'tools': {name: importlib.metadata.version(name)
+                        for name in ['build123d', 'cadquery-ocp-novtk']},
+              'expected_volume_mm3': 6000,
+              'round_trip_volume_mm3': loaded.volume,
+          }
+          (target / 'toolchain-check.json').write_text(json.dumps(result, indent=2) + '\n')
+          print(json.dumps(result))
+          PY
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: mechanical-r2-unit-${{ env.EVIDENCE_SUFFIX }}-${{ matrix.shard }}
+          path: .tools/mechanical-r2-runner/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+
+  native-checks:
+    needs: [native-corpus, native-shards]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      COMPARE_LOCK_ONLY: '1'
+    outputs:
+      verified: ${{ steps.verify.outputs.verified }}
+      requested: ${{ steps.marker.outputs.requested }}
+    steps:
+      - *checkout
+      - *setup-python
+      - *record-context
+      - *download-corpus
+      - id: download-shards
+        uses: actions/download-artifact@v8.0.2
+        if: ${{ !cancelled() }}
+        with:
+          pattern: mechanical-r2-unit-${{ env.EVIDENCE_SUFFIX }}-*
+          path: .tools/mechanical-r2-unit-input/
+      - name: Verify the exact disjoint native corpus and passing results
+        id: verify
+        if: ${{ !cancelled() }}
+        env:
+          CORPUS_JOB_RESULT: ${{ needs.native-corpus.result }}
+          SHARD_JOB_RESULT: ${{ needs.native-shards.result }}
+          CORPUS_DOWNLOAD_RESULT: ${{ steps.download-corpus.outcome }}
+          SHARD_DOWNLOAD_RESULT: ${{ steps.download-shards.outcome }}
+        run: |
+          python - <<'PY'
+          from hashlib import sha256
+          import json
+          import os
+          from pathlib import Path
+          from shutil import copyfile
+
+          def require(condition, message):
+              if not condition:
+                  raise ValueError(message)
+
+          target = Path('.tools/mechanical-r2-aggregate')
+          target.mkdir(parents=True, exist_ok=True)
+          report = dict(status='FAIL')
+          try:
+              context = json.loads(os.environ['NATIVE_CONTEXT'])
+              report['context'] = context
+              corpus_path = Path('.tools/mechanical-r2-corpus/native-corpus.json')
+              raw_corpus = corpus_path.read_bytes()
+              corpus = json.loads(raw_corpus)
+              names = ('core', 'world-guides', 'query-frames', 'isolated-guides-topology')
+              require(corpus['context'] == context, 'Corpus source, attempt or pins mismatch')
+              require(set(corpus['shards']) == set(names), 'Corpus shard names mismatch')
+              all_ids = corpus['all_ids']
+              require(type(corpus['count']) is int and all_ids and
+                      corpus['count'] == len(all_ids) == len(set(all_ids)),
+                      'Invalid discovered corpus count or duplicate IDs')
+              prefix = 'mechanical-r2-unit-' + os.environ['EVIDENCE_SUFFIX'] + '-'
+              evidence = Path('.tools/mechanical-r2-unit-input')
+              require({entry.name for entry in evidence.glob('*')} ==
+                      {prefix + name for name in names}, 'Missing or unexpected shard artifacts')
+
+              seen = set()
+              report['shard_counts'] = {}
+              for name in names:
+                  folder = evidence / (prefix + name)
+                  record = json.loads((folder / f'{name}-unittest.json').read_text())
+                  selected = record['selected_ids']
+                  require(record['shard'] == name and record['context'] == context,
+                          f'{name}: shard name, source, attempt or pins mismatch')
+                  require(record['all_ids'] == all_ids, f'{name}: discovered corpus mismatch')
+                  require(selected and selected == corpus['shards'][name],
+                          f'{name}: selected IDs differ from the partition')
+                  require(len(selected) == len(set(selected)) and not seen.intersection(selected),
+                          f'{name}: duplicate selected test IDs')
+                  result = record['result']
+                  require(result is not None, f'{name}: unittest was interrupted')
+                  require(result['was_successful'] is True and type(result['tests_run']) is int
+                          and result['tests_run'] == len(selected)
+                          and result['started_ids'] == result['success_ids'] == selected
+                          and all(result[field] == [] for field in ('errors', 'failures', 'skipped',
+                                  'expected_failures', 'unexpected_successes')),
+                          f'{name}: every selected test must run and succeed exactly once')
+                  require((folder / f'{name}-unittest.log').stat().st_size > 0,
+                          f'{name}: missing raw unittest log')
+                  seen.update(selected)
+                  report['shard_counts'][name] = result['tests_run']
+
+              require(seen == set(all_ids), 'Shard union differs from the full discovered corpus')
+              require(os.environ['CORPUS_DOWNLOAD_RESULT'] == os.environ['SHARD_DOWNLOAD_RESULT'] == 'success',
+                      'All current-attempt artifact downloads must succeed')
+              require(os.environ['CORPUS_JOB_RESULT'] == os.environ['SHARD_JOB_RESULT'] == 'success',
+                      'Discovery and all native shard jobs must succeed')
+              core = evidence / (prefix + 'core')
+              for filename in ('toolchain-check.json', 'synthetic-toolchain-probe.step'):
+                  copyfile(core / filename, target / filename)
+              report.update(status='PASS', count=len(all_ids),
+                            corpus_sha256=sha256(raw_corpus).hexdigest())
+          except (OSError, ValueError, TypeError, KeyError) as error:
+              report['error'] = str(error)
+              raise
+          finally:
+              (target / 'native-checks.json').write_text(json.dumps(report, indent=2) + '\n')
+              print(json.dumps(report, indent=2))
+
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write('verified=true\n')
+          PY
+      - name: Check the exact registered execution marker
+        id: marker
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          import subprocess
+
+          protocol = json.loads(Path('configs/mechanical-r2/protocol.json').read_text())
+          subject = subprocess.check_output(['git', 'log', '-1', '--format=%s'], text=True).strip()
+          requested = any(
+              request.get('status') == 'frozen' and subject == request.get('execution_commit_subject')
+              for request in (protocol.get('subassembly_execution', {}),
+                              protocol.get('system_execution', {}))
+          )
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write(f'requested={str(requested).lower()}\n')
+          PY
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: mechanical-r2-aggregate-${{ env.EVIDENCE_SUFFIX }}
+          path: .tools/mechanical-r2-aggregate/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+
+  registered-execution:
+    needs: native-checks
+    if: >-
+      ${{ needs.native-checks.outputs.verified == 'true' &&
+          needs.native-checks.outputs.requested == 'true' &&
+          github.repository == 'pwdel/autonomous-crawler-lab' &&
+          (github.event_name == 'workflow_dispatch' ||
+           github.event.pull_request.head.repo.full_name == 'pwdel/autonomous-crawler-lab') }}
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    # Includes setup, the declared 240-minute system step, and artifact upload.
+    timeout-minutes: 270
+    steps:
+      - *checkout
+      - *setup-python
+      - *install-native
+      - *record-context
+      - name: Record the execution environment
+        run: |
+          mkdir -p .tools/mechanical-r2-runner
+          git rev-parse HEAD > .tools/mechanical-r2-runner/source-commit.txt
+          cat /etc/os-release > .tools/mechanical-r2-runner/os-release.txt
+          uname -a > .tools/mechanical-r2-runner/uname.txt
+          python --version > .tools/mechanical-r2-runner/python-version.txt
+          python -m pip freeze > .tools/mechanical-r2-runner/requirements-lock.txt
+      - uses: actions/download-artifact@v8.0.2
+        with:
+          name: mechanical-r2-aggregate-${{ env.EVIDENCE_SUFFIX }}
+          path: .tools/mechanical-r2-runner/
+      - name: Validate aggregate evidence and refuse a registered execution retry
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          context = json.loads(os.environ['NATIVE_CONTEXT'])
+          aggregate = json.loads(Path('.tools/mechanical-r2-runner/native-checks.json').read_text())
+          if aggregate['status'] != 'PASS' or aggregate['context'] != context:
+              raise SystemExit('Registered execution requires matching aggregate PASS evidence')
+          if context['run_attempt'] != '1':
+              raise SystemExit('Refusing registered execution on a workflow retry')
+          PY
+      - name: Verify the exact committed registered request before reservation
+        env:
+          SOURCE_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+        run: |
+          python - <<'PY'
+          from hashlib import sha256
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import subprocess
+
+          from experiments import mechanical_r2_subassembly_run as subassembly
+          from experiments import mechanical_r2_system_run as system
+
+          repo = 'pwdel/autonomous-crawler-lab'
+          if os.environ['GITHUB_REPOSITORY'] != repo or os.environ['SOURCE_REPOSITORY'] != repo:
+              raise SystemExit('Registered execution requires this repository and its own source')
+          context = json.loads(os.environ['NATIVE_CONTEXT'])
+          source = context['source_sha']
+          head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
+          if not re.fullmatch(r'[0-9a-f]{40}', source) or head != source or source != os.environ['SOURCE_SHA']:
+              raise SystemExit('Registered execution source SHA does not match the exact checkout')
+
+          root = Path.cwd()
+          protocol_path = root / 'configs/mechanical-r2/protocol.json'
+          protocol = json.loads(protocol_path.read_text())
+          subject = subprocess.check_output(['git', 'log', '-1', '--format=%s'], text=True).strip()
+          requests = [
+              (key, protocol.get(key, {}), runner)
+              for key, runner in (('subassembly_execution', subassembly), ('system_execution', system))
+          ]
+          matches = [(key, request, runner) for key, request, runner in requests
+                     if request.get('status') == 'frozen' and subject == request.get('execution_commit_subject')]
+          if len(matches) != 1:
+              raise SystemExit('Exactly one committed frozen execution request must match the marker')
+
+          key, request, runner = matches[0]
+          stage_id, run_id = request['stage_id'], request['run_id']
+          for value in (stage_id, run_id):
+              if not isinstance(value, str) or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', value):
+                  raise SystemExit('Registered stage and run IDs must be lowercase slugs')
+
+          config, snapshot, *_ = runner.preflight(root, protocol_path)
+          if config != request or snapshot['commit'] != source:
+              raise SystemExit('Committed preflight does not match the requested producer')
+          names = ['build123d', 'cadquery-ocp-novtk']
+          if key == 'system_execution':
+              names += ['numpy', 'scipy']
+          tools = dict(python=context['python'], **{name: context['pins'][name] for name in names})
+          if config['expected_tools'] != tools:
+              raise SystemExit('Frozen tool pins differ from the verified native environment')
+          runner.require_fresh_output(root / 'results/mechanical-r2' / run_id)
+          if key == 'system_execution':
+              runner.require_fresh_output(root / '.tools/mechanical-r2-runner' / f'{run_id}-start.json')
+              if request.get('checkpoints', False):
+                  from experiments.mechanical_r2_checkpoints import checkpoint_path, require_fresh_checkpoint
+                  require_fresh_checkpoint(checkpoint_path(root, run_id))
+
+          record = dict(
+              status='PREFLIGHT_PASS', repository=repo, source_sha=source,
+              workflow_run_id=context['run_id'], workflow_run_attempt=context['run_attempt'],
+              execution=key, stage_id=stage_id, run_id=run_id,
+              protocol_sha256=sha256(protocol_path.read_bytes()).hexdigest(),
+              ref=f'refs/tags/research-execution/{stage_id}/{run_id}',
+          )
+          (root / '.tools/mechanical-r2-runner/execution-reservation.json').write_text(
+              json.dumps(record, indent=2) + '\n')
+          PY
+      - name: Atomically reserve the registered stage and run
+        id: reservation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          from http.client import HTTPException, HTTPSConnection
+          import json
+          import os
+          from pathlib import Path
+
+          target = Path('.tools/mechanical-r2-runner/execution-reservation.json')
+          record = json.loads(target.read_text())
+          repo = 'pwdel/autonomous-crawler-lab'
+          if (record['status'] != 'PREFLIGHT_PASS' or record['repository'] != repo
+                  or os.environ['GITHUB_REPOSITORY'] != repo
+                  or record['source_sha'] != os.environ['SOURCE_SHA']
+                  or record['workflow_run_id'] != os.environ['GITHUB_RUN_ID']
+                  or record['workflow_run_attempt'] != '1' or os.environ['GITHUB_RUN_ATTEMPT'] != '1'):
+              raise SystemExit('Fresh committed preflight evidence must match this exact producer and attempt')
+
+          body = json.dumps(dict(ref=record['ref'], sha=record['source_sha']))
+          token = os.environ['GH_TOKEN']
+          connection = HTTPSConnection('api.github.com', timeout=20)
+          record['status'] = 'REFUSED'
+          try:
+              # Create is the atomic exclusion point. Even a same-SHA existing ref fails.
+              connection.request('POST', f'/repos/{repo}/git/refs', body=body, headers={
+                  'Accept': 'application/vnd.github+json',
+                  'Authorization': f'Bearer {token}',
+                  'Content-Type': 'application/json',
+                  'User-Agent': 'mechanical-r2-registered-execution',
+                  'X-GitHub-Api-Version': '2026-03-10',
+              })
+              response = connection.getresponse()
+              record['http_status'] = response.status
+              record['github_request_id'] = response.getheader('X-GitHub-Request-Id')
+              if response.status != 201:
+                  raise SystemExit(f'GitHub refused execution reservation (HTTP {response.status})')
+              created = json.loads(response.read())
+              commit = created['object']
+              if (created['ref'] != record['ref'] or commit['type'] != 'commit'
+                      or commit['sha'] != record['source_sha']):
+                  raise SystemExit('GitHub did not confirm the exact requested ref and producer SHA')
+              record['status'] = 'RESERVED'
+          except (HTTPException, OSError, ValueError, TypeError, KeyError) as error:
+              record['error_type'] = type(error).__name__
+              raise SystemExit('GitHub reservation did not return a usable confirmation') from None
+          finally:
+              connection.close()
+              target.write_text(json.dumps(record, indent=2) + '\n')
+
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write('reserved=true\n')
+          PY
+      - name: Execute an explicitly requested registered subassembly study
+        if: ${{ steps.reservation.outputs.reserved == 'true' }}
+        run: |
+          python - <<'PYRUN'
+          import json, subprocess
+          from pathlib import Path
+          protocol = json.loads(Path('configs/mechanical-r2/protocol.json').read_text())
+          request = protocol.get('subassembly_execution', {})
+          subject = subprocess.check_output(['git', 'log', '-1', '--format=%s'], text=True).strip()
+          if request.get('status') == 'frozen' and subject == request.get('execution_commit_subject'):
+              target = Path('results/mechanical-r2') / request['run_id']
+              subprocess.run(['python', '-m', 'experiments.mechanical_r2_subassembly_run', str(target)], check=True)
+          else:
+              print('No project execution requested by this exact commit; synthetic checks only.')
+          PYRUN
+      - name: Execute an explicitly requested registered system study
+        if: ${{ steps.reservation.outputs.reserved == 'true' }}
+        timeout-minutes: 240
+        run: |
+          python - <<'PYSYSTEM'
+          import json, subprocess
+          from pathlib import Path
+          protocol = json.loads(Path('configs/mechanical-r2/protocol.json').read_text())
+          request = protocol.get('system_execution', {})
+          subject = subprocess.check_output(['git', 'log', '-1', '--format=%s'], text=True).strip()
+          if request.get('status') == 'frozen' and subject == request.get('execution_commit_subject'):
+              target = Path('results/mechanical-r2') / request['run_id']
+              subprocess.run(['python', '-m', 'experiments.mechanical_r2_system_run', str(target)], check=True)
+          else:
+              print('No system execution requested by this exact commit; synthetic checks only.')
+          PYSYSTEM
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: ${{ steps.reservation.outputs.reserved == 'true' && format('mechanical-r2-toolchain-{0}', env.SOURCE_SHA) || format('mechanical-r2-refused-{0}', env.EVIDENCE_SUFFIX) }}
+          path: |
+            .tools/mechanical-r2-runner/
+            results/mechanical-r2/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14

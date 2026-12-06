@@ -1,0 +1,31 @@
+test_missing_tree_cannot_be_built (test_mechanical_r2_world_guides.FrameContract.test_missing_tree_cannot_be_built) ... ok
+test_actual_parent_rejects_omitted_posts (test_mechanical_r2_world_guides.FusionOmissionRegression.test_actual_parent_rejects_omitted_posts) ... ok
+test_all_separate_printed_parents (test_mechanical_r2_world_guides.PlacedSources.test_all_separate_printed_parents) ... Standalone placed parent J1500/J1500-tray 9.493983905000007 0
+Standalone placed parent J1503/J1503-tray 17.679951004000003 0
+Standalone placed parent J1506/J1506-tray 18.065201046000013 0
+Standalone placed parent J1509/J1509-tray 3.8899082610000164 0
+Standalone placed parent J1512/J1512-tray 22.718075811000006 0
+Standalone placed parent J1515/J1515-tray 28.208604615000013 0
+Standalone placed parent J1518/J1518-tray 42.506261653999985 0
+Standalone placed parent J1521/J1521-tray 8.477367235999992 0
+Standalone placed parent J1524/J1524-tray 26.01686913399999 0
+Standalone placed parent J1527/J1527-tray 36.392098780000026 0
+Standalone placed parent J1530/J1530-tray 9.482450260999997 0
+Standalone placed parent J1533/J1533-tray 3.234395130999985 0
+Standalone placed parent frame/deck-0 388.603960035 0
+Standalone placed parent frame/deck-1 576.7502607849999 0
+Standalone placed parent frame/deck-2 689.667813305 0
+ok
+test_band_uses_parent_datum (test_mechanical_r2_world_guides.PlacementRegression.test_band_uses_parent_datum) ... ok
+test_critical_guide (test_mechanical_r2_world_guides.PlacementRegression.test_critical_guide) ... ok
+test_inverse_and_membership_require_same_unmodified_payload (test_mechanical_r2_world_guides.PlacementRegression.test_inverse_and_membership_require_same_unmodified_payload) ... ok
+test_individual_original_post_constructions (test_mechanical_r2_world_guides.WorldGuideDiagnostic.test_individual_original_post_constructions) ... Failed standalone guide retainer/158 J1515/J1515-tray InvalidResult('Invalid OCCT cut result')
+ok
+test_installed_wire_at_each_bond_site (test_mechanical_r2_world_guides.WorldJacketSources.test_installed_wire_at_each_bond_site)
+One complete source wire at a time, with its own annular probes. ... ok
+test_narrow_displaced_and_short_wire_rejected (test_mechanical_r2_world_guides.WorldJacketSources.test_narrow_displaced_and_short_wire_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2167.998s
+
+OK

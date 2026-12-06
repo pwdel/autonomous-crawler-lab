@@ -1,0 +1,70 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T07:00:49.035746+00:00",
+  "artifact": {
+    "id": 15974644988,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3NDY0NDk4OA==",
+    "name": "mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-world-guides",
+    "size_in_bytes": 126264,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15974644988",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15974644988/zip",
+    "expired": false,
+    "digest": "sha256:6257a81d88bb76d3d725de410625dc599fa77059fc9bbb8533664b3234e3e969",
+    "created_at": "2026-12-06T06:54:42Z",
+    "updated_at": "2026-12-06T06:54:42Z",
+    "expires_at": "2026-12-20T06:54:41Z",
+    "workflow_run": {
+      "id": 47616985741,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35"
+    }
+  },
+  "archive_sha256": "6257a81d88bb76d3d725de410625dc599fa77059fc9bbb8533664b3234e3e969",
+  "files": [
+    {
+      "archive_path": "fusion-omission.json",
+      "bytes": 393,
+      "sha256": "6cfdf00de0a782e1290d29fa2cdf7e7e513838761e450c61975583b757f5f74b",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/world-guides/fusion-omission.json"
+    },
+    {
+      "archive_path": "placed-guides.json",
+      "bytes": 1316495,
+      "sha256": "b1a23636f8114b0a146eb3cf773a14a39fa24afbad3a9994327f47023a8e99e3",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/world-guides/placed-guides.json"
+    },
+    {
+      "archive_path": "placed-regression.json",
+      "bytes": 15348,
+      "sha256": "c2f5abc2efc7c37c6cd5b5eabeb3e2f7122a2b4b212f0e963f13a701494ff0ae",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/world-guides/placed-regression.json"
+    },
+    {
+      "archive_path": "world-guide-diagnostic.json",
+      "bytes": 31825,
+      "sha256": "caac4fb01e1c88b501234c1dce49987692d8e50e928538163955cb4e8a9ce71a",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/world-guides/world-guide-diagnostic.json"
+    },
+    {
+      "archive_path": "world-guides-unittest.json",
+      "bytes": 39006,
+      "sha256": "ae1eeee433f51fd95847ea022e8f74771bbf974db4990e6c98b1a21ed2af3c4a",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/world-guides/world-guides-unittest.json"
+    },
+    {
+      "archive_path": "world-guides-unittest.log",
+      "bytes": 2392,
+      "sha256": "21b0f96f5a6c056178404595434ede82c940245fa28ee1658f22c9e0ea3815d1",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/world-guides/world-guides-unittest.log"
+    },
+    {
+      "archive_path": "world-jackets.json",
+      "bytes": 876465,
+      "sha256": "e52ca7d09e87e4bd13127287f224f709bdffe0ded310a2a2766857e9e23e6108",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/world-guides/world-jackets.json"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

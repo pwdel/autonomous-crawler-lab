@@ -1,0 +1,76 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T09:46:37.100427+00:00",
+  "artifact": {
+    "id": 15980599224,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk4MDU5OTIyNA==",
+    "name": "mechanical-r2-unit-1c4966685a2913ac614ad62cf74088ef09061a83-47633739307-1-core",
+    "size_in_bytes": 59699,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15980599224",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15980599224/zip",
+    "expired": false,
+    "digest": "sha256:410ffcfc4c791b6176bdb6f0c5d43ed225652ba4c892944056cc66ef55f985d0",
+    "created_at": "2026-12-06T09:45:25Z",
+    "updated_at": "2026-12-06T09:45:25Z",
+    "expires_at": "2026-12-20T09:45:24Z",
+    "workflow_run": {
+      "id": 47633739307,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "1c4966685a2913ac614ad62cf74088ef09061a83"
+    }
+  },
+  "archive_sha256": "410ffcfc4c791b6176bdb6f0c5d43ed225652ba4c892944056cc66ef55f985d0",
+  "files": [
+    {
+      "archive_path": "core-unittest.json",
+      "bytes": 144868,
+      "sha256": "34ec8ad29ef93b0f619e9fb9b35a936c7c571fd2c810b2ceb3f3d591f3078c7f",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/core-unittest.json"
+    },
+    {
+      "archive_path": "frozen-bore-diagnostic.json",
+      "bytes": 63064,
+      "sha256": "cd623a461bc36d69a723fdb90ab035059a35daed59fd45764ab9125a4e0d42d1",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/frozen-bore-diagnostic.json"
+    },
+    {
+      "archive_path": "core-unittest.log",
+      "bytes": 80525,
+      "sha256": "b46b9651534e8e5e7ac28863aaf53fddfa14fa6a663871dd9c3c4b4c7300d7ab",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/core-unittest.log"
+    },
+    {
+      "archive_path": "jacket-owning-child.json",
+      "bytes": 1597,
+      "sha256": "651c85705fafbc651d56a18c48314b38b1f386698381dd3fcccd744ed6362c58",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/jacket-owning-child.json"
+    },
+    {
+      "archive_path": "jacket-probe-initialization.json",
+      "bytes": 21638,
+      "sha256": "cc660a28eee126bd849b047b83eadf10d1cead67c98bf45d19e5f5a172e9d58c",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/jacket-probe-initialization.json"
+    },
+    {
+      "archive_path": "synthetic-toolchain-probe.step",
+      "bytes": 15430,
+      "sha256": "2686b5776da8d8102e663ccad45a3390252eb34a6bc471aed216afd1108b965e",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/synthetic-toolchain-probe.step"
+    },
+    {
+      "archive_path": "native-bounds-regression.json",
+      "bytes": 6899,
+      "sha256": "c440e04b3ed4c68cc126cc22b136bdb8b53df19dfd1ff9cce6876a590e169a69",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/native-bounds-regression.json"
+    },
+    {
+      "archive_path": "toolchain-check.json",
+      "bytes": 220,
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/toolchain-check.json"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

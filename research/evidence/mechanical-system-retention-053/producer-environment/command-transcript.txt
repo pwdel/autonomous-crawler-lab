@@ -1,0 +1,1026 @@
+native-checks	Set up job	﻿2026-12-06T00:14:14.4748143Z Current runner version: '2.338.2'
+native-checks	Set up job	2026-12-06T00:14:14.4767345Z ##[group]Runner Image Provisioner
+native-checks	Set up job	2026-12-06T00:14:14.4768093Z Hosted Compute Agent
+native-checks	Set up job	2026-12-06T00:14:14.4768560Z Version: 20261111.635
+native-checks	Set up job	2026-12-06T00:14:14.4769003Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+native-checks	Set up job	2026-12-06T00:14:14.4769503Z Build Date: 2026-11-11T01:49:01Z
+native-checks	Set up job	2026-12-06T00:14:14.4770005Z Worker ID: {27a19c6e-3677-4da1-802f-8de820849a26}
+native-checks	Set up job	2026-12-06T00:14:14.4770519Z Region: us-west-2
+native-checks	Set up job	2026-12-06T00:14:14.4770910Z Cloud: AWS
+native-checks	Set up job	2026-12-06T00:14:14.4771293Z ##[endgroup]
+native-checks	Set up job	2026-12-06T00:14:14.4772475Z ##[group]Operating System
+native-checks	Set up job	2026-12-06T00:14:14.4772982Z Ubuntu
+native-checks	Set up job	2026-12-06T00:14:14.4773346Z 24.04.5
+native-checks	Set up job	2026-12-06T00:14:14.4773713Z LTS
+native-checks	Set up job	2026-12-06T00:14:14.4774080Z ##[endgroup]
+native-checks	Set up job	2026-12-06T00:14:14.4774457Z ##[group]Runner Image
+native-checks	Set up job	2026-12-06T00:14:14.4774906Z Image: ubuntu-24.04
+native-checks	Set up job	2026-12-06T00:14:14.4775318Z Version: 20261129.29.1
+native-checks	Set up job	2026-12-06T00:14:14.4776041Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+native-checks	Set up job	2026-12-06T00:14:14.4777353Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+native-checks	Set up job	2026-12-06T00:14:14.4778046Z ##[endgroup]
+native-checks	Set up job	2026-12-06T00:14:14.4778825Z ##[group]GITHUB_TOKEN Permissions
+native-checks	Set up job	2026-12-06T00:14:14.4780492Z Contents: read
+native-checks	Set up job	2026-12-06T00:14:14.4780909Z Metadata: read
+native-checks	Set up job	2026-12-06T00:14:14.4781492Z ##[endgroup]
+native-checks	Set up job	2026-12-06T00:14:14.4783314Z Secret source: Actions
+native-checks	Set up job	2026-12-06T00:14:14.4783950Z Cache mode: write
+native-checks	Set up job	2026-12-06T00:14:14.4784480Z Prepare workflow directory
+native-checks	Set up job	2026-12-06T00:14:14.5055439Z Prepare all required actions
+native-checks	Set up job	2026-12-06T00:14:14.5092679Z Getting action download info
+native-checks	Set up job	2026-12-06T00:14:14.8468234Z Download action repository 'actions/checkout@v7.0.1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+native-checks	Set up job	2026-12-06T00:14:16.6916336Z Download action repository 'actions/setup-python@v7.1.0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+native-checks	Set up job	2026-12-06T00:14:16.8162355Z Download action repository 'actions/upload-artifact@v7.0.2' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+native-checks	Set up job	2026-12-06T00:14:17.0960195Z Complete job name: native-checks
+native-checks	Run actions/checkout@v7.0.1	﻿2026-12-06T00:14:17.1571744Z ##[group]Run actions/checkout@v7.0.1
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1572797Z with:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1573107Z   ref: 0d11830067916be61166e331cf806c9af8e5182d
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1573486Z   repository: pwdel/autonomous-crawler-lab
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1575720Z   token: ***
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1575979Z   ssh-strict: true
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1576268Z   ssh-user: git
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1576703Z   persist-credentials: true
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1577006Z   clean: true
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1577280Z   sparse-checkout-cone-mode: true
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1577570Z   fetch-depth: 1
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1577856Z   fetch-tags: false
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1578129Z   show-progress: true
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1578400Z   lfs: false
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1578676Z   submodules: false
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1578958Z   set-safe-directory: true
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1579453Z   allow-unsafe-pr-checkout: false
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1579909Z env:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1580182Z   OMP_NUM_THREADS: 1
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1580482Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1580841Z   MKL_NUM_THREADS: 1
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:17.1581218Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.3591080Z Syncing repository: pwdel/autonomous-crawler-lab
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.3592801Z ##[group]Getting Git version info
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.3593368Z Working directory is '/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab'
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.3594084Z [command]/usr/bin/git version
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5070672Z git version 2.56.1
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5085251Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5094933Z Temporarily overriding HOME='/home/runner/work/_temp/8b419a8d-0090-463c-b997-2b48a4f635b6' before making global git config changes
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5095899Z Adding repository directory to the temporary git global config as a safe directory
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5099491Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5477502Z Deleting the contents of '/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab'
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5480150Z ##[group]Determining repository object format
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5481407Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5482251Z ##[group]Initializing the repository
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5486190Z [command]/usr/bin/git init /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5624940Z hint: Using 'master' as the name for the initial branch. This default branch name
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5625839Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5626338Z hint: to use in all of your new repositories, which will suppress this warning,
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5626714Z hint: call:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5626963Z hint:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5627325Z hint: 	git config --global init.defaultBranch <name>
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5627661Z hint:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5628001Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5646181Z hint: 'development'. The just-created branch can be renamed via this command:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5646720Z hint:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5647009Z hint: 	git branch -m <name>
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5647317Z hint:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5647659Z hint: Disable this message with "git config set advice.defaultBranchName false"
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5648243Z Initialized empty Git repository in /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5655025Z [command]/usr/bin/git remote add origin https://github.com/pwdel/autonomous-crawler-lab
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5701986Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5703120Z ##[group]Disabling automatic garbage collection
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5705387Z [command]/usr/bin/git config --local gc.auto 0
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5730119Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5730642Z ##[group]Setting up auth
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5730962Z Removing SSH command configuration
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5734873Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.5766150Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8438043Z Removing HTTP extra header
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8443847Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8477572Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8628127Z Removing includeIf entries pointing to credentials config files
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8646224Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8660901Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8812881Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8841660Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path /home/runner/work/_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8864742Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8886782Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8909557Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8930510Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8931482Z ##[group]Fetching the repository
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:20.8936178Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 0d11830067916be61166e331cf806c9af8e5182d
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3729603Z From https://github.com/pwdel/autonomous-crawler-lab
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3730455Z  * branch            0d11830067916be61166e331cf806c9af8e5182d -> FETCH_HEAD
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3738693Z [command]/usr/bin/git rev-parse --verify --quiet 0d11830067916be61166e331cf806c9af8e5182d^{object}
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3761103Z 0d11830067916be61166e331cf806c9af8e5182d
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3772321Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3772961Z ##[group]Determining the checkout info
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3773677Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3775806Z [command]/usr/bin/git sparse-checkout disable
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3847258Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3871523Z ##[group]Checking out the ref
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:47.3875174Z [command]/usr/bin/git checkout --progress --force 0d11830067916be61166e331cf806c9af8e5182d
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.5631757Z Updating files:  20% (1476/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.6004339Z Updating files:  21% (1530/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.6233160Z Updating files:  22% (1603/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.6631726Z Updating files:  23% (1675/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.7361707Z Updating files:  24% (1748/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.7595870Z Updating files:  25% (1821/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.7881243Z Updating files:  26% (1894/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.8119309Z Updating files:  27% (1967/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.8349635Z Updating files:  28% (2039/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.8541084Z Updating files:  29% (2112/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.8746521Z Updating files:  30% (2185/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.8949376Z Updating files:  31% (2258/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.9092988Z Updating files:  32% (2331/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.9277672Z Updating files:  33% (2404/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.9376832Z Updating files:  34% (2476/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:48.9465723Z Updating files:  35% (2549/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:49.1395360Z Updating files:  36% (2622/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:49.3505136Z Updating files:  37% (2695/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:49.3999446Z Updating files:  38% (2768/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:49.5770122Z Updating files:  38% (2783/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:49.8034705Z Updating files:  39% (2840/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:50.0297916Z Updating files:  40% (2913/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:50.2562552Z Updating files:  41% (2986/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:50.3954056Z Updating files:  42% (3059/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:50.4826771Z Updating files:  42% (3103/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:50.7058166Z Updating files:  43% (3132/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:50.9727978Z Updating files:  44% (3205/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.0996952Z Updating files:  45% (3277/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.1189282Z Updating files:  46% (3350/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.1601080Z Updating files:  47% (3423/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.2052894Z Updating files:  48% (3496/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.2397541Z Updating files:  49% (3569/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.2542779Z Updating files:  50% (3641/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.3035634Z Updating files:  51% (3714/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.3494647Z Updating files:  52% (3787/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.3634216Z Updating files:  53% (3860/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.3965233Z Updating files:  54% (3933/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.3997284Z Updating files:  54% (4004/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.6923799Z Updating files:  55% (4006/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.8619235Z Updating files:  56% (4078/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:51.9990064Z Updating files:  57% (4151/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.0850497Z Updating files:  58% (4224/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.0891544Z Updating files:  59% (4297/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.0939860Z Updating files:  60% (4370/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.0999405Z Updating files:  61% (4443/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.1025324Z Updating files:  62% (4515/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.1096120Z Updating files:  63% (4588/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.1116496Z Updating files:  64% (4661/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.1137153Z Updating files:  65% (4734/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.1406675Z Updating files:  66% (4807/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.1958256Z Updating files:  67% (4879/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.2503862Z Updating files:  68% (4952/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.3244177Z Updating files:  69% (5025/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.3840120Z Updating files:  70% (5098/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.3955116Z Updating files:  71% (5171/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.4416916Z Updating files:  71% (5186/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.4936759Z Updating files:  72% (5244/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.5227058Z Updating files:  73% (5316/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.5442405Z Updating files:  74% (5389/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.6617949Z Updating files:  75% (5462/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.6755645Z Updating files:  76% (5535/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.6895427Z Updating files:  77% (5608/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.7973989Z Updating files:  78% (5680/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.8868568Z Updating files:  79% (5753/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:52.9385379Z Updating files:  80% (5826/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.0060730Z Updating files:  81% (5899/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.0908353Z Updating files:  82% (5972/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.1748959Z Updating files:  83% (6045/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.1850105Z Updating files:  84% (6117/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.1961951Z Updating files:  85% (6190/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.2063080Z Updating files:  86% (6263/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.2169383Z Updating files:  87% (6336/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.2275439Z Updating files:  88% (6409/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.2386718Z Updating files:  89% (6481/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.3170699Z Updating files:  90% (6554/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.3603282Z Updating files:  91% (6627/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.3772772Z Updating files:  92% (6700/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.4199120Z Updating files:  93% (6773/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.4491158Z Updating files:  93% (6808/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.4931641Z Updating files:  94% (6846/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.5097174Z Updating files:  95% (6918/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.5393421Z Updating files:  96% (6991/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.5758983Z Updating files:  97% (7064/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.5788995Z Updating files:  98% (7137/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.5953236Z Updating files:  99% (7210/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.5953875Z Updating files: 100% (7282/7282)
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.5955069Z Updating files: 100% (7282/7282), done.
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6119130Z Note: switching to '0d11830067916be61166e331cf806c9af8e5182d'.
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6119819Z 
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6120494Z You are in 'detached HEAD' state. You can look around, make experimental
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6121308Z changes and commit them, and you can discard any commits you make in this
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6121721Z state without impacting any branches by switching back to a branch.
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6121935Z 
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6122345Z If you want to create a new branch to retain commits you create, you may
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6122793Z do so (now or later) by using -c with the switch command. Example:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6123041Z 
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6123145Z   git switch -c <new-branch-name>
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6123310Z 
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6123421Z Or undo this operation with:
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6123605Z 
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6123719Z   git switch -
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6123830Z 
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6124037Z Turn off this advice by setting config variable advice.detachedHead to false
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6124285Z 
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6124497Z HEAD is now at 0d11830 Execute registered integrated retention study 053 run 01
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6253074Z ##[endgroup]
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6290142Z [command]/usr/bin/git log -1 --format=%H
+native-checks	Run actions/checkout@v7.0.1	2026-12-06T00:14:53.6312254Z 0d11830067916be61166e331cf806c9af8e5182d
+native-checks	Run actions/setup-python@v7.1.0	﻿2026-12-06T00:14:53.6565583Z ##[group]Run actions/setup-python@v7.1.0
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6565869Z with:
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6566174Z   python-version: 3.11.15
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6566436Z   check-latest: false
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6568406Z   token: ***
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6568722Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6569061Z   update-environment: true
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6569294Z   allow-prereleases: false
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6569551Z   freethreaded: false
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6569779Z env:
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6569978Z   OMP_NUM_THREADS: 1
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6570233Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6570439Z   MKL_NUM_THREADS: 1
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.6570687Z ##[endgroup]
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.7522413Z ##[group]Installed versions
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:53.7849748Z Version 3.11.15 was not found in the local cache
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:54.5550053Z Version 3.11.15 is available for downloading
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:54.5550826Z Download from "https://github.com/actions/python-versions/releases/download/3.11.15-27649667267/python-3.11.15-linux-24.04-x64.tar.gz"
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:55.2589384Z Extract downloaded archive
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:55.2701437Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/59736237-4368-4eb5-8673-69225e60b01a -f /home/runner/work/_temp/6493900e-cce4-461a-b4cf-5dee930b9a7b
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:56.9076234Z Execute installation script
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:56.9156081Z Check if Python hostedtoolcache folder exist...
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:56.9156726Z Create Python 3.11.15 folder
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:56.9164751Z Copy Python binaries to hostedtoolcache folder
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:57.2381885Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:14:57.2408421Z Upgrading pip...
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.7691993Z Collecting pip
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.8119987Z Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.8238787Z Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.8675144Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 47.9 MB/s eta 0:00:00
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.8675574Z 
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.9035449Z Installing collected packages: pip
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.9036213Z   Attempting uninstall: pip
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.9045228Z Found existing installation: pip 24.0
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.9255578Z Uninstalling pip-24.0:
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:00.9291601Z Successfully uninstalled pip-24.0
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:01.4897122Z Successfully installed pip-26.3
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:01.5643377Z Create complete file
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:01.5670804Z Successfully set up CPython (3.11.15)
+native-checks	Run actions/setup-python@v7.1.0	2026-12-06T00:15:01.5672452Z ##[endgroup]
+native-checks	Install the pinned native CAD tools	﻿2026-12-06T00:15:01.5800116Z ##[group]Run python -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:01.5800713Z ^[[36;1mpython -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt^[[0m
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1843866Z shell: /usr/bin/bash -e {0}
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1844242Z env:
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1844538Z   OMP_NUM_THREADS: 1
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1844791Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1845056Z   MKL_NUM_THREADS: 1
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1845373Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1845780Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1846140Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1846553Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1846891Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1847683Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.1847988Z ##[endgroup]
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:02.9802335Z Collecting anytree==2.13.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 1))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.1061793Z   Downloading anytree-2.13.0-py3-none-any.whl.metadata (8.0 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.1240486Z Collecting asttokens==3.0.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 2))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.1568699Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.1862163Z Collecting bd_materials==0.2.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 3))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.2191770Z   Downloading bd_materials-0.2.6-py3-none-any.whl.metadata (33 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.2511458Z Collecting build123d==0.13.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 4))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.2839644Z   Downloading build123d-0.13.0-py3-none-any.whl.metadata (14 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.3208781Z Collecting cadquery-ocp-novtk==8.0.1.1.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 5))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.3559571Z   Downloading cadquery_ocp_novtk-8.0.1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (886 bytes)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.3765662Z Collecting cadquery-ocp-proxy==8.0.1.1.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 6))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.4110946Z   Downloading cadquery_ocp_proxy-8.0.1.1.0-py3-none-any.whl.metadata (4.7 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.4301215Z Collecting certifi==2026.11.20 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 7))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.4620865Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.5611903Z Collecting charset-normalizer==3.5.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 8))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.5963964Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.6238712Z Collecting cloudpickle==3.1.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 9))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.6557802Z   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.6938397Z Collecting dataclasses-json==0.6.7 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 10))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.7258999Z   Downloading dataclasses_json-0.6.7-py3-none-any.whl.metadata (25 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.7468580Z Collecting Deprecated==1.3.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 11))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.7800999Z   Downloading deprecated-1.3.1-py2.py3-none-any.whl.metadata (5.9 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.7966316Z Collecting executing==2.3.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 12))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.8290871Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.8940739Z Collecting ezdxf==1.4.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 13))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:03.9307467Z   Downloading ezdxf-1.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (10 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.0188055Z Collecting fonttools==4.69.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 14))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.0506554Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.1105407Z Collecting idna==3.21 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 15))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.1421159Z   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.1688464Z Collecting ipython==9.19.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 16))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.2005634Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.2331952Z Collecting ipython_pygments_lexers==1.2.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 17))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.2663388Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.2834898Z Collecting jedi==0.20.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 18))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.3152846Z   Downloading jedi-0.20.1-py2.py3-none-any.whl.metadata (23 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.3363925Z Collecting joblib==1.6.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 19))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.3684851Z   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.3919681Z Collecting lib3mf==2.5.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 20))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.4248478Z   Downloading lib3mf-2.5.0-py3-none-manylinux2014_x86_64.whl.metadata (6.2 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.4484388Z Collecting marshmallow==3.26.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 21))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.4821619Z   Downloading marshmallow-3.26.2-py3-none-any.whl.metadata (7.3 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.4970699Z Collecting matplotlib-inline==0.2.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 22))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.5291466Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.5495789Z Collecting mpmath==1.3.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 23))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.5812557Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.6036682Z Collecting mypy_extensions==1.2.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 24))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.6362722Z   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.6654190Z Collecting narwhals==2.30.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 25))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.6978057Z   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.8224808Z Collecting numpy==2.4.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 26))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.8548622Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.8851926Z Collecting ocp_gordon==0.3.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 27))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.9171766Z   Downloading ocp_gordon-0.3.1-py3-none-any.whl.metadata (5.2 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.9327000Z Collecting ocpsvg==0.7.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 28))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.9644610Z   Downloading ocpsvg-0.7.0-py3-none-any.whl.metadata (918 bytes)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:04.9804581Z Collecting packaging==26.4 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 29))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.0125121Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.0692724Z Collecting parso==0.8.7 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 30))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.1009768Z   Downloading parso-0.8.7-py2.py3-none-any.whl.metadata (8.2 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.1359638Z Collecting pexpect==4.9.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 31))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.1684708Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.5158540Z Collecting pillow==13.0.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 32))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.5490245Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.7174991Z Collecting platformdirs==4.14.9 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 33))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:05.7494536Z   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.0199294Z Collecting prompt_toolkit==3.0.53 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 34))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.0517785Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.1969678Z Collecting psutil==7.2.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 35))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.2291359Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.4250075Z Collecting ptyprocess==0.7.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 36))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.4569629Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.5009352Z Collecting pure_eval==0.2.4 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 37))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.5330789Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.5814736Z Collecting pygltflib==1.16.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 38))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.6133047Z   Downloading pygltflib-1.16.5-py3-none-any.whl.metadata (33 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.6837699Z Collecting Pygments==2.21.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 39))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.7162653Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.7819479Z Collecting pyparsing==3.3.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 40))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.8143147Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.8870491Z Collecting requests==2.34.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 41))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:06.9190525Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.0328446Z Collecting scikit-learn==1.9.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 42))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.0647565Z   Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.1863280Z Collecting scipy==1.17.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 43))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.2181882Z   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.2891671Z Collecting stack-data==0.6.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 44))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.3207768Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.3718065Z Collecting svgelements==1.9.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 45))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.4037038Z   Downloading svgelements-1.9.6-py2.py3-none-any.whl.metadata (44 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.4254050Z Collecting svgpathtools==1.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 46))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.4574064Z   Downloading svgpathtools-1.8.0-py2.py3-none-any.whl.metadata (22 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.4848798Z Collecting svgwrite==1.4.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 47))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.5165624Z   Downloading svgwrite-1.4.3-py3-none-any.whl.metadata (8.8 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.5329533Z Collecting sympy==1.14.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 48))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.5650595Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.5822394Z Collecting threadpoolctl==3.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 49))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.6139946Z   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.6329037Z Collecting threejs-materials==1.2.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 50))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.6645423Z   Downloading threejs_materials-1.2.5-py3-none-any.whl.metadata (56 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.6850312Z Collecting traitlets==5.16.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 51))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.7165134Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.7323600Z Collecting trianglesolver==1.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 52))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.7639141Z   Downloading trianglesolver-1.2-py3-none-any.whl.metadata (1.7 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.7779625Z Collecting typing-inspect==0.9.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 53))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.8104468Z   Downloading typing_inspect-0.9.0-py3-none-any.whl.metadata (1.5 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.8366345Z Collecting typing_extensions==4.16.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 54))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.8685378Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.8877317Z Collecting urllib3==2.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 55))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.9246268Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:07.9750338Z Collecting wcwidth==0.9.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 56))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.0080787Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.0244580Z Collecting webcolors==24.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 57))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.0562336Z   Downloading webcolors-24.8.0-py3-none-any.whl.metadata (2.6 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.2692441Z Collecting wrapt==2.5.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 58))
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.3025012Z   Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.3841645Z Downloading anytree-2.13.0-py3-none-any.whl (45 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.4193434Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.4541885Z Downloading bd_materials-0.2.6-py3-none-any.whl (79 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:08.5019099Z Downloading threejs_materials-1.2.5-py3-none-any.whl (89.8 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.5988817Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.8/89.8 MB 84.5 MB/s  0:00:01
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.6310310Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.7017344Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 243.3 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.7336586Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.7662835Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 223.7 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.7987580Z Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.8324396Z Downloading pygltflib-1.16.5-py3-none-any.whl (27 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.8658460Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.8991027Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.9328604Z Downloading idna-3.21-py3-none-any.whl (69 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:09.9681953Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:10.0022514Z Downloading webcolors-24.8.0-py3-none-any.whl (15 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:10.0366246Z Downloading build123d-0.13.0-py3-none-any.whl (387 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:10.0748485Z Downloading cadquery_ocp_novtk-8.0.1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl (66.6 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:10.9912307Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.6/66.6 MB 72.6 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.0249192Z Downloading ezdxf-1.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.0 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.1029209Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 61.8 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.1357934Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.1818092Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 149.1 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.2144059Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.2276877Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 102.4 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.2609174Z Downloading ocp_gordon-0.3.1-py3-none-any.whl (52 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.2945681Z Downloading cadquery_ocp_proxy-8.0.1.1.0-py3-none-any.whl (3.2 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.3278790Z Downloading ocpsvg-0.7.0-py3-none-any.whl (20 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.3617502Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.3962638Z Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.5208035Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 75.8 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.5636297Z Downloading svgelements-1.9.6-py2.py3-none-any.whl (137 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.6008670Z Downloading svgpathtools-1.8.0-py2.py3-none-any.whl (70 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.6348775Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.6703448Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.7043917Z Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.7445545Z Downloading dataclasses_json-0.6.7-py3-none-any.whl (28 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.7803218Z Downloading marshmallow-3.26.2-py3-none-any.whl (50 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.8140998Z Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.8482433Z Downloading deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.8824134Z Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (240 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.9185717Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.9518658Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:11.9855844Z Downloading jedi-0.20.1-py2.py3-none-any.whl (4.9 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.0247620Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 124.7 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.0572771Z Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.0905622Z Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.1285884Z Downloading lib3mf-2.5.0-py3-none-manylinux2014_x86_64.whl (1.6 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.1363207Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 231.6 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.1684631Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.2020860Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.2063309Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 115.9 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.2394727Z Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.2728304Z Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.3081386Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.3415577Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.3756446Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.4100854Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.4454707Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.4793098Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.4852943Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 231.7 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.5187604Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.5523968Z Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.7730609Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 162.8 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.8062595Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.8400907Z Downloading svgwrite-1.4.3-py3-none-any.whl (67 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.8737306Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.8969150Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 283.9 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.9293374Z Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.9633142Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:12.9970257Z Downloading trianglesolver-1.2-py3-none-any.whl (5.4 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:13.0303419Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:13.0349961Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 199.4 MB/s  0:00:00
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:13.5226933Z Installing collected packages: trianglesolver, svgelements, pure_eval, ptyprocess, mpmath, lib3mf, wrapt, webcolors, wcwidth, urllib3, typing_extensions, traitlets, threadpoolctl, sympy, svgwrite, pyparsing, Pygments, psutil, platformdirs, pillow, pexpect, parso, packaging, numpy, narwhals, mypy_extensions, idna, fonttools, executing, cloudpickle, charset-normalizer, certifi, cadquery-ocp-proxy, asttokens, anytree, typing-inspect, stack-data, scipy, requests, prompt_toolkit, ocpsvg, matplotlib-inline, marshmallow, joblib, jedi, ipython_pygments_lexers, ezdxf, Deprecated, cadquery-ocp-novtk, svgpathtools, scikit-learn, ocp_gordon, ipython, dataclasses-json, pygltflib, threejs-materials, bd_materials, build123d
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:27.7889207Z 
+native-checks	Install the pinned native CAD tools	2026-12-06T00:15:27.7910248Z Successfully installed Deprecated-1.3.1 Pygments-2.21.0 anytree-2.13.0 asttokens-3.0.2 bd_materials-0.2.6 build123d-0.13.0 cadquery-ocp-novtk-8.0.1.1.0 cadquery-ocp-proxy-8.0.1.1.0 certifi-2026.11.20 charset-normalizer-3.5.3 cloudpickle-3.1.3 dataclasses-json-0.6.7 executing-2.3.0 ezdxf-1.4.5 fonttools-4.69.1 idna-3.21 ipython-9.19.1 ipython_pygments_lexers-1.2.0 jedi-0.20.1 joblib-1.6.0 lib3mf-2.5.0 marshmallow-3.26.2 matplotlib-inline-0.2.2 mpmath-1.3.0 mypy_extensions-1.2.0 narwhals-2.30.0 numpy-2.4.6 ocp_gordon-0.3.1 ocpsvg-0.7.0 packaging-26.4 parso-0.8.7 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.9 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure_eval-0.2.4 pygltflib-1.16.5 pyparsing-3.3.3 requests-2.34.2 scikit-learn-1.9.1 scipy-1.17.1 stack-data-0.6.3 svgelements-1.9.6 svgpathtools-1.8.0 svgwrite-1.4.3 sympy-1.14.0 threadpoolctl-3.8.0 threejs-materials-1.2.5 traitlets-5.16.1 trianglesolver-1.2 typing-inspect-0.9.0 typing_extensions-4.16.0 urllib3-2.8.0 wcwidth-0.9.6 webcolors-24.8.0 wrapt-2.5.2
+native-checks	Record the execution environment	﻿2026-12-06T00:15:27.9436456Z ##[group]Run mkdir -p .tools/mechanical-r2-runner
+native-checks	Record the execution environment	2026-12-06T00:15:27.9436863Z ^[[36;1mmkdir -p .tools/mechanical-r2-runner^[[0m
+native-checks	Record the execution environment	2026-12-06T00:15:27.9437238Z ^[[36;1mgit rev-parse HEAD > .tools/mechanical-r2-runner/source-commit.txt^[[0m
+native-checks	Record the execution environment	2026-12-06T00:15:27.9437691Z ^[[36;1mcat /etc/os-release > .tools/mechanical-r2-runner/os-release.txt^[[0m
+native-checks	Record the execution environment	2026-12-06T00:15:27.9438060Z ^[[36;1muname -a > .tools/mechanical-r2-runner/uname.txt^[[0m
+native-checks	Record the execution environment	2026-12-06T00:15:27.9438432Z ^[[36;1mpython --version > .tools/mechanical-r2-runner/python-version.txt^[[0m
+native-checks	Record the execution environment	2026-12-06T00:15:27.9438854Z ^[[36;1mpython -m pip freeze > .tools/mechanical-r2-runner/requirements-lock.txt^[[0m
+native-checks	Record the execution environment	2026-12-06T00:15:27.9468611Z shell: /usr/bin/bash -e {0}
+native-checks	Record the execution environment	2026-12-06T00:15:27.9468916Z env:
+native-checks	Record the execution environment	2026-12-06T00:15:27.9469174Z   OMP_NUM_THREADS: 1
+native-checks	Record the execution environment	2026-12-06T00:15:27.9469406Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Record the execution environment	2026-12-06T00:15:27.9469643Z   MKL_NUM_THREADS: 1
+native-checks	Record the execution environment	2026-12-06T00:15:27.9469940Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Record the execution environment	2026-12-06T00:15:27.9470316Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Record the execution environment	2026-12-06T00:15:27.9470800Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Record the execution environment	2026-12-06T00:15:27.9471143Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Record the execution environment	2026-12-06T00:15:27.9471495Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Record the execution environment	2026-12-06T00:15:27.9471831Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Record the execution environment	2026-12-06T00:15:27.9472261Z ##[endgroup]
+native-checks	Verify native STEP round trip using synthetic geometry	﻿2026-12-06T00:15:28.1279657Z ##[group]Run python - <<'PY'
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1280035Z ^[[36;1mpython - <<'PY'^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1280263Z ^[[36;1mimport build123d as b^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1280560Z ^[[36;1mimport importlib.metadata^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1280905Z ^[[36;1mimport json^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1281138Z ^[[36;1mfrom pathlib import Path^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1281461Z ^[[36;1mtarget = Path('.tools/mechanical-r2-runner')^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1281756Z ^[[36;1mshape = b.Box(10, 20, 30)^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1282457Z ^[[36;1massert shape.is_valid^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1282886Z ^[[36;1massert abs(shape.volume - 6000) < 1e-8^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1283258Z ^[[36;1mb.export_step(shape, target / 'synthetic-toolchain-probe.step')^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1283682Z ^[[36;1mloaded = b.import_step(target / 'synthetic-toolchain-probe.step')^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1284041Z ^[[36;1massert loaded.is_valid^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1284336Z ^[[36;1massert abs(loaded.volume - 6000) < 1e-6^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1284637Z ^[[36;1mresult = {^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1285030Z ^[[36;1m    'scope': 'Synthetic CAD toolchain check; not a rover fit result',^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1285445Z ^[[36;1m    'tools': {name: importlib.metadata.version(name)^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1285802Z ^[[36;1m              for name in ['build123d', 'cadquery-ocp-novtk']},^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1286134Z ^[[36;1m    'expected_volume_mm3': 6000,^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1286421Z ^[[36;1m    'round_trip_volume_mm3': loaded.volume,^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1286695Z ^[[36;1m}^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1287030Z ^[[36;1m(target / 'toolchain-check.json').write_text(json.dumps(result, indent=2) + '\n')^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1287386Z ^[[36;1mprint(json.dumps(result))^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1287691Z ^[[36;1mPY^[[0m
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1319027Z shell: /usr/bin/bash -e {0}
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1319332Z env:
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1319564Z   OMP_NUM_THREADS: 1
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1319804Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1320046Z   MKL_NUM_THREADS: 1
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1320353Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1320751Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1321156Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1321523Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1321871Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1322478Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:28.1322789Z ##[endgroup]
+native-checks	Verify native STEP round trip using synthetic geometry	2026-12-06T00:15:32.5284001Z {"scope": "Synthetic CAD toolchain check; not a rover fit result", "tools": {"build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0"}, "expected_volume_mm3": 6000, "round_trip_volume_mm3": 6000.0}
+native-checks	Run the covering mechanical checks	﻿2026-12-06T00:15:33.0563420Z ##[group]Run python -m unittest discover -s tests -p 'test_mechanical_r2*.py' -v
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0563922Z ^[[36;1mpython -m unittest discover -s tests -p 'test_mechanical_r2*.py' -v^[[0m
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0594130Z shell: /usr/bin/bash -e {0}
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0594434Z env:
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0594718Z   OMP_NUM_THREADS: 1
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0594945Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0595169Z   MKL_NUM_THREADS: 1
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0595526Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0595915Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0596298Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0596645Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0596970Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0597348Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0597663Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.0598000Z ##[endgroup]
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.3073197Z test_component_and_termination_bores_follow_placement (test_mechanical_r2_cad.BoardFixtures.test_component_and_termination_bores_follow_placement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.3083035Z test_custom_polygon_and_hash_extent (test_mechanical_r2_cad.BoardFixtures.test_custom_polygon_and_hash_extent) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.3093193Z test_junction_retains_each_contact (test_mechanical_r2_cad.CrosswalkFixtures.test_junction_retains_each_contact) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.3094135Z test_unknown_reference_is_reported (test_mechanical_r2_cad.CrosswalkFixtures.test_unknown_reference_is_reported) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.3094855Z test_cap_lands_use_both_original_drill_positions (test_mechanical_r2_cad.FinishingTests.test_cap_lands_use_both_original_drill_positions) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:33.3095732Z test_slot_retains_smallest_nut_and_accepts_largest_only_after_finishing (test_mechanical_r2_cad.FinishingTests.test_slot_retains_smallest_nut_and_accepts_largest_only_after_finishing) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:35.2030163Z test_native_projection_has_frame_axes_and_ear (test_mechanical_r2_cad.FittedPod.test_native_projection_has_frame_axes_and_ear) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:35.2033837Z test_smaller_head_adjusts_pocket_and_backing (test_mechanical_r2_cad.FittedPod.test_smaller_head_adjusts_pocket_and_backing) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8759070Z test_undersize_body_requires_refit (test_mechanical_r2_cad.FittedPod.test_undersize_body_requires_refit) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8761913Z test_molex_front_heights_are_separate_from_fitted_stock (test_mechanical_r2_cad.HousingSections.test_molex_front_heights_are_separate_from_fitted_stock) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8763661Z test_raw_and_protected_lands_separated (test_mechanical_r2_cad.InsulationTests.test_raw_and_protected_lands_separated) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8764645Z test_solder_tail_under_wire_land (test_mechanical_r2_cad.InsulationTests.test_solder_tail_under_wire_land) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8765548Z test_battery_tolerance_resizes_pocket (test_mechanical_r2_cad.Layout.test_battery_tolerance_resizes_pocket) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8766524Z test_missing_required_station_or_reference_fails (test_mechanical_r2_cad.Layout.test_missing_required_station_or_reference_fails) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8767588Z test_rotated_pad_outside_courtyard_controls_size (test_mechanical_r2_cad.Layout.test_rotated_pad_outside_courtyard_controls_size) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8768500Z test_shelf_grows_and_keeps_each_land_inside (test_mechanical_r2_cad.Layout.test_shelf_grows_and_keeps_each_land_inside) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.8769457Z test_wire_terminations_preserve_both_ends_and_multiplicity (test_mechanical_r2_cad.Layout.test_wire_terminations_preserve_both_ends_and_multiplicity) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.9082787Z test_export_preserves_native_frame_and_instances (test_mechanical_r2_cad.MeshEncoding.test_export_preserves_native_frame_and_instances) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:42.9083992Z test_gzip_is_stable_without_timestamp_or_filename (test_mechanical_r2_cad.MeshEncoding.test_gzip_is_stable_without_timestamp_or_filename) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:43.0726419Z test_axes_pass_through_board_and_tray (test_mechanical_r2_cad.Native.test_axes_pass_through_board_and_tray) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:43.6853996Z test_battery_travel_detects_obstacle (test_mechanical_r2_cad.Native.test_battery_travel_detects_obstacle) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:43.6909997Z test_drilled_volume (test_mechanical_r2_cad.Native.test_drilled_volume) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:43.7153898Z test_export_and_import (test_mechanical_r2_cad.Native.test_export_and_import) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:43.7274555Z test_region_exempts_only_allowed_overlap (test_mechanical_r2_cad.Native.test_region_exempts_only_allowed_overlap) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:15:48.4207206Z test_gap_and_deleted_keeper_fail_capture (test_mechanical_r2_cad.NativeCaptureAndMotion.test_gap_and_deleted_keeper_fail_capture) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:16:20.5545600Z test_pack_and_cell_sensors_cannot_escape_but_removal_is_possible (test_mechanical_r2_cad.NativeCaptureAndMotion.test_pack_and_cell_sensors_cannot_escape_but_removal_is_possible) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:16:21.3909423Z test_regulator_and_esc_nominal_seats (test_mechanical_r2_cad.NativeCaptureAndMotion.test_regulator_and_esc_nominal_seats) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:33.0496579Z test_staged_motion_fails_on_intermediate_blocker (test_mechanical_r2_cad.NativeCaptureAndMotion.test_staged_motion_fails_on_intermediate_blocker) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:45.9036602Z test_cell_lips_fully_retain_eight_bodies (test_mechanical_r2_cad.RetentionFixtures.test_cell_lips_fully_retain_eight_bodies) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:46.0962261Z test_junction_can_lift_after_removing_clip (test_mechanical_r2_cad.RetentionFixtures.test_junction_can_lift_after_removing_clip) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:53.8377457Z test_mated_header_shield_keeps_all_terminals (test_mechanical_r2_cad.RetentionFixtures.test_mated_header_shield_keeps_all_terminals) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:53.8380004Z test_mated_exit_datums (test_mechanical_r2_cad.RetentionMetadata.test_mated_exit_datums) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:53.8381267Z test_missing_all_bores_rejected (test_mechanical_r2_cad.RetentionMetadata.test_missing_all_bores_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:53.8383420Z test_regulator_has_five_terminal_lands_on_host (test_mechanical_r2_cad.RetentionMetadata.test_regulator_has_five_terminal_lands_on_host) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:53.8565346Z test_service_lists_include_actual_required_movements (test_mechanical_r2_cad.RetentionMetadata.test_service_lists_include_actual_required_movements) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:53.8566567Z test_installed_static_moving_and_virtual_bounds (test_mechanical_r2_cad.ServiceEnvelope.test_installed_static_moving_and_virtual_bounds) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:53.9772744Z test_attachment_paths_terminate_in_real_parts (test_mechanical_r2_exterior.Exterior.test_attachment_paths_terminate_in_real_parts) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:54.1953427Z test_bonded_mast_sources_and_stock (test_mechanical_r2_exterior.Exterior.test_bonded_mast_sources_and_stock) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:54.4012984Z test_fixed_console_solar_return (test_mechanical_r2_exterior.Exterior.test_fixed_console_solar_return) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:54.5112342Z test_lengths_and_datum (test_mechanical_r2_exterior.Exterior.test_lengths_and_datum) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:54.7105843Z test_preserve_ribbon_and_real_clearance_during_lift (test_mechanical_r2_exterior.Exterior.test_preserve_ribbon_and_real_clearance_during_lift) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:54.9129055Z test_pv_factory_internal_is_material_not_just_allowance (test_mechanical_r2_exterior.Exterior.test_pv_factory_internal_is_material_not_just_allowance) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.0214651Z test_source_panel_and_single_camera (test_mechanical_r2_exterior.Exterior.test_source_panel_and_single_camera) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.2250216Z test_stationary_receiver_release (test_mechanical_r2_exterior.Exterior.test_stationary_receiver_release) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.3346265Z test_suspension_and_service (test_mechanical_r2_exterior.Exterior.test_suspension_and_service) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5313715Z test_width_reservation_uses_local_tray_relief (test_mechanical_r2_exterior.Exterior.test_width_reservation_uses_local_tray_relief) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5511286Z test_fold_rejects_remote_block (test_mechanical_r2_exterior.Fixture.test_fold_rejects_remote_block) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5869019Z test_ribbon_keeps_volume_during_draw (test_mechanical_r2_exterior.Fixture.test_ribbon_keeps_volume_during_draw) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5917327Z test_ribbon_sweep_volume_and_width (test_mechanical_r2_exterior.Fixture.test_ribbon_sweep_volume_and_width) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5919496Z test_applies_manufacturing_expansion_on_each_face (test_mechanical_r2_geometry.BoundsTests.test_applies_manufacturing_expansion_on_each_face) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5924377Z test_rejects_invalid_origins_sizes_and_tolerances (test_mechanical_r2_geometry.BoundsTests.test_rejects_invalid_origins_sizes_and_tolerances) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5925530Z test_rounds_expanded_faces_outward_to_preserve_interference (test_mechanical_r2_geometry.BoundsTests.test_rounds_expanded_faces_outward_to_preserve_interference) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5926691Z test_containment_is_asymmetric_and_checks_both_walls (test_mechanical_r2_geometry.FitTests.test_containment_is_asymmetric_and_checks_both_walls) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5927669Z test_margin_must_hold_at_each_wall_without_rounding (test_mechanical_r2_geometry.FitTests.test_margin_must_hold_at_each_wall_without_rounding) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5929285Z test_positive_intersection_reports_symmetric_cubic_mm (test_mechanical_r2_geometry.FitTests.test_positive_intersection_reports_symmetric_cubic_mm) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5930291Z test_rejects_an_overlap_volume_outside_the_float_range (test_mechanical_r2_geometry.FitTests.test_rejects_an_overlap_volume_outside_the_float_range) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5931207Z test_rejects_negative_or_nonfinite_containment_margin (test_mechanical_r2_geometry.FitTests.test_rejects_negative_or_nonfinite_containment_margin) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5932228Z test_rejects_nonpositive_or_nonfinite_bounds (test_mechanical_r2_geometry.FitTests.test_rejects_nonpositive_or_nonfinite_bounds) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5933159Z test_rejects_wall_margin_deficit_below_a_rounding_step (test_mechanical_r2_geometry.FitTests.test_rejects_wall_margin_deficit_below_a_rounding_step) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5933917Z test_separate_boxes_do_not_overlap (test_mechanical_r2_geometry.FitTests.test_separate_boxes_do_not_overlap) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5934634Z test_touching_faces_edges_and_corners_have_zero_overlap (test_mechanical_r2_geometry.FitTests.test_touching_faces_edges_and_corners_have_zero_overlap) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5935649Z test_axis_aligned_segments_keep_exact_budget_after_cancellation (test_mechanical_r2_geometry.RouteBudgetTests.test_axis_aligned_segments_keep_exact_budget_after_cancellation) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5936676Z test_closed_service_loop_has_positive_length (test_mechanical_r2_geometry.RouteBudgetTests.test_closed_service_loop_has_positive_length) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5937535Z test_rejects_malformed_points_and_budget (test_mechanical_r2_geometry.RouteBudgetTests.test_rejects_malformed_points_and_budget) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5938549Z test_rejects_routes_without_a_nonzero_segment_between_each_point (test_mechanical_r2_geometry.RouteBudgetTests.test_rejects_routes_without_a_nonzero_segment_between_each_point) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5939642Z test_slightly_diagonal_segment_cannot_pass_an_axis_aligned_budget (test_mechanical_r2_geometry.RouteBudgetTests.test_slightly_diagonal_segment_cannot_pass_an_axis_aligned_budget) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5940566Z test_small_slack_is_charged_to_an_exactly_used_budget (test_mechanical_r2_geometry.RouteBudgetTests.test_small_slack_is_charged_to_an_exactly_used_budget) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5941470Z test_sums_3d_euclidean_segments_and_slack_in_mm (test_mechanical_r2_geometry.RouteBudgetTests.test_sums_3d_euclidean_segments_and_slack_in_mm) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5942625Z test_too_short_cable_fails_without_rounding (test_mechanical_r2_geometry.RouteBudgetTests.test_too_short_cable_fails_without_rounding) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5943524Z test_accepts_a_positive_thread_bottom_gap_below_a_rounding_step (test_mechanical_r2_geometry.ScrewStackTests.test_accepts_a_positive_thread_bottom_gap_below_a_rounding_step) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5944720Z test_exact_positive_tip_gap_and_engagement_limits_pass (test_mechanical_r2_geometry.ScrewStackTests.test_exact_positive_tip_gap_and_engagement_limits_pass) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5945635Z test_insufficient_engagement_on_either_end_fails (test_mechanical_r2_geometry.ScrewStackTests.test_insufficient_engagement_on_either_end_fails) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5946561Z test_opposing_tip_contact_and_interpenetration_fail (test_mechanical_r2_geometry.ScrewStackTests.test_opposing_tip_contact_and_interpenetration_fail) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5947390Z test_reaching_or_exceeding_blind_thread_depth_fails (test_mechanical_r2_geometry.ScrewStackTests.test_reaching_or_exceeding_blind_thread_depth_fails) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5948401Z test_rejects_malformed_or_impossible_stack_dimensions (test_mechanical_r2_geometry.ScrewStackTests.test_rejects_malformed_or_impossible_stack_dimensions) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5949294Z test_reports_engagement_deficit_below_a_rounding_step (test_mechanical_r2_geometry.ScrewStackTests.test_reports_engagement_deficit_below_a_rounding_step) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5950362Z test_reports_opposing_tip_gap_deficit_below_a_rounding_step (test_mechanical_r2_geometry.ScrewStackTests.test_reports_opposing_tip_gap_deficit_below_a_rounding_step) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5951341Z test_screw_that_does_not_reach_spacer_has_zero_engagement (test_mechanical_r2_geometry.ScrewStackTests.test_screw_that_does_not_reach_spacer_has_zero_engagement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5952474Z test_subtracts_asymmetric_stack_thicknesses_from_screw_lengths (test_mechanical_r2_geometry.ScrewStackTests.test_subtracts_asymmetric_stack_thicknesses_from_screw_lengths) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5953485Z test_bore_has_centerline_endpoints_and_tangent_in_print_datum (test_mechanical_r2_guide_population.GuidePopulation.test_bore_has_centerline_endpoints_and_tangent_in_print_datum) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5954357Z test_guide_is_dimensioned_relative_to_printed_parent (test_mechanical_r2_guide_population.GuidePopulation.test_guide_is_dimensioned_relative_to_printed_parent) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5955116Z test_missing_misplaced_or_duplicate_guide (test_mechanical_r2_guide_population.GuidePopulation.test_missing_misplaced_or_duplicate_guide) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5955868Z test_missing_seat_and_misassociated_tack (test_mechanical_r2_guide_population.GuidePopulation.test_missing_seat_and_misassociated_tack) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5956605Z test_native_parent_must_have_all_features (test_mechanical_r2_guide_population.GuidePopulation.test_native_parent_must_have_all_features) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:55.5957428Z test_sourced_sites_determine_kit_and_member_population (test_mechanical_r2_guide_population.GuidePopulation.test_sourced_sites_determine_kit_and_member_population) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.1870823Z test_all_guide_stock_members_and_features_present (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_all_guide_stock_members_and_features_present) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.5487844Z test_erasing_tack_purchase_and_all_candidate_records_still_fails (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_erasing_tack_purchase_and_all_candidate_records_still_fails) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.5494089Z test_print_feature_links_to_exact_wire_and_arc (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_print_feature_links_to_exact_wire_and_arc) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.7549905Z test_sourced_bore_extent_and_membership (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_sourced_bore_extent_and_membership) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.7551577Z test_accepts_a_shared_family_source_explicitly_verified_for_the_new_part (test_mechanical_r2_inventory.InventoryTests.test_accepts_a_shared_family_source_explicitly_verified_for_the_new_part) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.7553131Z test_accounting_checks_the_installed_mass_of_each_matching_endpoint (test_mechanical_r2_inventory.InventoryTests.test_accounting_checks_the_installed_mass_of_each_matching_endpoint) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.7554011Z test_can_explicitly_clear_the_previous_product_source (test_mechanical_r2_inventory.InventoryTests.test_can_explicitly_clear_the_previous_product_source) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.8053150Z test_canonical_local_paths_resolve_from_repository_root (test_mechanical_r2_inventory.InventoryTests.test_canonical_local_paths_resolve_from_repository_root) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.8054184Z test_copies_unmodified_fields_and_replacement_fields_deeply (test_mechanical_r2_inventory.InventoryTests.test_copies_unmodified_fields_and_replacement_fields_deeply) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:56.9041368Z test_load_selection_verifies_all_six_declared_baseline_files (test_mechanical_r2_inventory.InventoryTests.test_load_selection_verifies_all_six_declared_baseline_files) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:57.0842337Z test_preflight_rejects_an_additional_installed_battery (test_mechanical_r2_inventory.InventoryTests.test_preflight_rejects_an_additional_installed_battery) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:57.7396295Z test_preflight_rejects_charge_and_pack_accounting_drift (test_mechanical_r2_inventory.InventoryTests.test_preflight_rejects_charge_and_pack_accounting_drift) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:57.8711352Z test_preflight_rejects_manufacturer_evidence_reported_as_measurement (test_mechanical_r2_inventory.InventoryTests.test_preflight_rejects_manufacturer_evidence_reported_as_measurement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.1078723Z test_preflight_rejects_parallel_mass_with_conflicting_values (test_mechanical_r2_inventory.InventoryTests.test_preflight_rejects_parallel_mass_with_conflicting_values) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.2194250Z test_preflight_requires_both_population_roles_and_off_vehicle_comparators (test_mechanical_r2_inventory.InventoryTests.test_preflight_requires_both_population_roles_and_off_vehicle_comparators) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.4721395Z test_preflight_verifies_nested_source_hashes (test_mechanical_r2_inventory.InventoryTests.test_preflight_verifies_nested_source_hashes) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.5195542Z test_refuses_wrong_baseline_digest (test_mechanical_r2_inventory.InventoryTests.test_refuses_wrong_baseline_digest) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.5196905Z test_rejects_a_cycle_of_included_children (test_mechanical_r2_inventory.InventoryTests.test_rejects_a_cycle_of_included_children) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.5198497Z test_rejects_copying_old_sourced_mass_without_an_embedded_mpn (test_mechanical_r2_inventory.InventoryTests.test_rejects_copying_old_sourced_mass_without_an_embedded_mpn) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.5199626Z test_rejects_deleting_a_part_number (test_mechanical_r2_inventory.InventoryTests.test_rejects_deleting_a_part_number) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.5200889Z test_rejects_deleting_a_reference_with_null_replacement (test_mechanical_r2_inventory.InventoryTests.test_rejects_deleting_a_reference_with_null_replacement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.5202331Z test_rejects_duplicate_baseline_reference (test_mechanical_r2_inventory.InventoryTests.test_rejects_duplicate_baseline_reference) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.5203647Z test_rejects_edits_to_reference_quantity_units_and_included_parent (test_mechanical_r2_inventory.InventoryTests.test_rejects_edits_to_reference_quantity_units_and_included_parent) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6615004Z test_rejects_missing_and_stale_sources_for_each_frozen_pack_population (test_mechanical_r2_inventory.InventoryTests.test_rejects_missing_and_stale_sources_for_each_frozen_pack_population) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6616073Z test_rejects_missing_included_parent (test_mechanical_r2_inventory.InventoryTests.test_rejects_missing_included_parent) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6617580Z test_rejects_missing_malformed_nonfinite_and_negative_quantities (test_mechanical_r2_inventory.InventoryTests.test_rejects_missing_malformed_nonfinite_and_negative_quantities) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6618488Z test_rejects_outdated_attribution_even_when_the_source_url_changes (test_mechanical_r2_inventory.InventoryTests.test_rejects_outdated_attribution_even_when_the_source_url_changes) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6619301Z test_rejects_unknown_replacement_reference (test_mechanical_r2_inventory.InventoryTests.test_rejects_unknown_replacement_reference) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6620213Z test_rejects_unreplaced_mass_price_and_price_provenance_on_mpn_change (test_mechanical_r2_inventory.InventoryTests.test_rejects_unreplaced_mass_price_and_price_provenance_on_mpn_change) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6621300Z test_replaces_an_unresolved_source_when_evidence_is_supplied_later (test_mechanical_r2_inventory.InventoryTests.test_replaces_an_unresolved_source_when_evidence_is_supplied_later) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6622484Z test_replaces_exactly_one_pack_without_removing_other_references (test_mechanical_r2_inventory.InventoryTests.test_replaces_exactly_one_pack_without_removing_other_references) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6623438Z test_reports_explicitly_cleared_mass_and_cost_when_mpn_changes (test_mechanical_r2_inventory.InventoryTests.test_reports_explicitly_cleared_mass_and_cost_when_mpn_changes) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.6626405Z test_retains_included_child_and_parent_mass_boundary (test_mechanical_r2_inventory.InventoryTests.test_retains_included_child_and_parent_mass_boundary) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.7112842Z test_selection_carries_exact_manufacturer_evidence_and_charge_boundary (test_mechanical_r2_inventory.InventoryTests.test_selection_carries_exact_manufacturer_evidence_and_charge_boundary) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.7910051Z test_source_populations_reconcile_to_one_pack_with_every_reference (test_mechanical_r2_inventory.InventoryTests.test_source_populations_reconcile_to_one_pack_with_every_reference) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:58.9335850Z test_validates_edited_accounting_before_reconciling (test_mechanical_r2_inventory.InventoryTests.test_validates_edited_accounting_before_reconciling) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:59.1904788Z test_clip_keeps_sample_interval_and_thin_obstruction (test_mechanical_r2_isolated_guides.ClippedTravel.test_clip_keeps_sample_interval_and_thin_obstruction) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:17:59.1906606Z test_clip_window_contains_every_translated_bound_with_pad (test_mechanical_r2_isolated_guides.ClippedTravel.test_clip_window_contains_every_translated_bound_with_pad) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:19:16.5783939Z Isolated guide parent frame/deck-1 146 76.91529195800001 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:20:30.8727021Z Isolated guide parent frame/deck-2 114 74.28692317899998 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:22.0914439Z Isolated guide parent frame/deck-0 88 51.213801015 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:25.0640782Z Isolated guide parent J1512/J1512-tray 18 2.9712074450000046 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:33.4382858Z Isolated guide parent J1518/J1518-tray 17 8.372198031999972 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:37.6395097Z Isolated guide parent J1524/J1524-tray 17 4.199758428000052 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:43.7484680Z Isolated guide parent J1515/J1515-tray 14 6.107193389000031 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:51.0904138Z Isolated guide parent J1527/J1527-tray 12 7.3402713230000245 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:52.7127978Z Isolated guide parent J1500/J1500-tray 8 1.621490768000001 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:56.0440118Z Isolated guide parent J1503/J1503-tray 8 3.3301313690000143 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:21:59.5474473Z Isolated guide parent J1506/J1506-tray 7 3.5022624630000223 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:01.5995927Z Isolated guide parent J1530/J1530-tray 6 2.0513215830000036 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:03.6689576Z Isolated guide parent J1521/J1521-tray 4 2.068404811999983 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:04.7353173Z Isolated guide parent J1509/J1509-tray 3 1.0657255699999837 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:05.3789209Z Isolated guide parent J1533/J1533-tray 3 0.6428792269999803 s True
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:05.3880631Z test_bored_parent_fixtures (test_mechanical_r2_isolated_guides.IsolatedGuides.test_bored_parent_fixtures) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:05.3882504Z test_signed_gauge_relative_to_parent_datum (test_mechanical_r2_isolated_guides.IsolatedGuides.test_signed_gauge_relative_to_parent_datum) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.5333687Z test_critical_parts_at_synthetic_origin (test_mechanical_r2_isolated_guides.QuickNativeProbes.test_critical_parts_at_synthetic_origin) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.5335028Z test_boolean_module_in_source_closure (test_mechanical_r2_isolated_guides.StaticWindows.test_boolean_module_in_source_closure) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.5336373Z test_complete_target_box_including_all_boundaries (test_mechanical_r2_isolated_guides.StaticWindows.test_complete_target_box_including_all_boundaries) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.5337386Z test_default_profiled_native_query_enabled (test_mechanical_r2_isolated_guides.StaticWindows.test_default_profiled_native_query_enabled) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.5338351Z test_impossible_measurements_fail_closed (test_mechanical_r2_isolated_guides.StaticWindows.test_impossible_measurements_fail_closed) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.5351743Z test_invalid_result_rejected_and_auxiliary_window_falls_back (test_mechanical_r2_isolated_guides.StaticWindows.test_invalid_result_rejected_and_auxiliary_window_falls_back) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.5363929Z test_invalid_volume_cannot_establish_region_or_travel_clearance (test_mechanical_r2_isolated_guides.StaticWindows.test_invalid_volume_cannot_establish_region_or_travel_clearance) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.5392398Z test_mutation_guard_detects_vertex_tolerance_change (test_mechanical_r2_isolated_guides.StaticWindows.test_mutation_guard_detects_vertex_tolerance_change) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.7652615Z test_static_contact_and_reimport (test_mechanical_r2_isolated_guides.StaticWindows.test_static_contact_and_reimport) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:22:58.7653847Z test_fixture_family_tracks_all_labels_and_dimensions (test_mechanical_r2_isolated_topology.Topology.test_fixture_family_tracks_all_labels_and_dimensions) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:09.8879017Z test_isolated_primitive_topology (test_mechanical_r2_isolated_topology.Topology.test_isolated_primitive_topology) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:09.8879799Z test_local_y_axis_feature (test_mechanical_r2_isolated_topology.Topology.test_local_y_axis_feature) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:09.8883644Z test_arc_closest_point_at_ends_and_middle (test_mechanical_r2_ligaments.Ligament.test_arc_closest_point_at_ends_and_middle) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:14.0634143Z test_each_source_branch_has_a_neck_to_each_eye (test_mechanical_r2_ligaments.Ligament.test_each_source_branch_has_a_neck_to_each_eye) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:14.0704630Z test_hairline_and_severed_post_fail (test_mechanical_r2_ligaments.Ligament.test_hairline_and_severed_post_fail) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:14.0742492Z test_joint_crossing_only_on_a_line_is_not_a_core (test_mechanical_r2_ligaments.Ligament.test_joint_crossing_only_on_a_line_is_not_a_core) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:14.1498887Z test_root_may_use_another_site_within_the_same_connected_core (test_mechanical_r2_ligaments.Ligament.test_root_may_use_another_site_within_the_same_connected_core) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:14.1603543Z test_roots_need_actual_material_beneath_them (test_mechanical_r2_ligaments.Ligament.test_roots_need_actual_material_beneath_them) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:14.1625460Z test_wide_core_reaches_eye (test_mechanical_r2_ligaments.Ligament.test_wide_core_reaches_eye) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.0358497Z test_all_individual_source_sleeves (test_mechanical_r2_ligaments.SleeveCertificate.test_all_individual_source_sleeves) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.0367470Z test_large_radius_feature_and_thin_slot (test_mechanical_r2_ligaments.SleeveCertificate.test_large_radius_feature_and_thin_slot) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.0855631Z test_missing_or_oversized_local_bore_fails (test_mechanical_r2_ligaments.SleeveCertificate.test_missing_or_oversized_local_bore_fails) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.0856767Z test_undersized_stock_fails (test_mechanical_r2_ligaments.SleeveCertificate.test_undersized_stock_fails) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.0952652Z test_synthetic_load_transfer_has_correct_sign_and_origin (test_mechanical_r2_loads.LoadDirection.test_synthetic_load_transfer_has_correct_sign_and_origin) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.0954333Z test_transfer_includes_force_lever_and_free_couple (test_mechanical_r2_loads.LoadDirection.test_transfer_includes_force_lever_and_free_couple) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.0957278Z test_conditional_result_requires_a_verified_material_path (test_mechanical_r2_loads.LoadRecord.test_conditional_result_requires_a_verified_material_path) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.0961750Z test_coverage_requires_exact_members (test_mechanical_r2_loads.LoadRecord.test_coverage_requires_exact_members) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.6336382Z test_covers_each_revised_source_site (test_mechanical_r2_loads.LoadRecord.test_covers_each_revised_source_site) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.6337210Z test_exterior_point_matters_at_root (test_mechanical_r2_loads.LoadRecord.test_exterior_point_matters_at_root) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.6338204Z test_manifested_loads_include_parent_accounting_and_keep_scenario (test_mechanical_r2_loads.LoadRecord.test_manifested_loads_include_parent_accounting_and_keep_scenario) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.6339474Z test_nonfinite_or_incomplete_reactions_fail (test_mechanical_r2_loads.LoadRecord.test_nonfinite_or_incomplete_reactions_fail) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.6340739Z test_source_axis_sign_and_terminal_link (test_mechanical_r2_loads.LoadRecord.test_source_axis_sign_and_terminal_link) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:15.6341622Z test_synthetic_unavailable_is_explicit (test_mechanical_r2_loads.LoadRecord.test_synthetic_unavailable_is_explicit) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:16.1688023Z test_all_materials_fit_blanks_and_nominal_parts (test_mechanical_r2_material_plan.Stock.test_all_materials_fit_blanks_and_nominal_parts) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:16.2397997Z test_lap_tin_envelope_has_continuity_and_resin_cover (test_mechanical_r2_material_plan.Stock.test_lap_tin_envelope_has_continuity_and_resin_cover) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:16.2536624Z test_overlapping_or_missized_stock_fails (test_mechanical_r2_material_plan.Stock.test_overlapping_or_missized_stock_fails) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:16.3880186Z test_sensor_cap_nested_in_socket_recess_without_overlap (test_mechanical_r2_material_plan.Stock.test_sensor_cap_nested_in_socket_recess_without_overlap) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:16.3881247Z test_sensor_joint_stops_on_the_removable_cap (test_mechanical_r2_material_plan.Stock.test_sensor_joint_stops_on_the_removable_cap) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:16.3882468Z test_three_small_inserts_use_oversized_workholding_coupons (test_mechanical_r2_material_plan.Stock.test_three_small_inserts_use_oversized_workholding_coupons) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:17.1548758Z test_bad_included_parent (test_mechanical_r2_retention.Closure.test_bad_included_parent) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:17.1549671Z test_current_source_separate_from_inherited (test_mechanical_r2_retention.Closure.test_current_source_separate_from_inherited) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:17.9795609Z test_custom_row_alone_and_together_with_shape (test_mechanical_r2_retention.Closure.test_custom_row_alone_and_together_with_shape) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:18.3969365Z test_two_ribbon_guides_required_independently (test_mechanical_r2_retention.Closure.test_two_ribbon_guides_required_independently) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:18.6314843Z test_wrong_custom_quantity (test_mechanical_r2_retention.Closure.test_wrong_custom_quantity) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:18.6316070Z test_drill_parallel_to_y_has_datum_relative_xz_axis (test_mechanical_r2_retention.DrawingDatums.test_drill_parallel_to_y_has_datum_relative_xz_axis) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:18.6317177Z test_each_supplied_datum_is_visible_on_both_drawings (test_mechanical_r2_retention.DrawingDatums.test_each_supplied_datum_is_visible_on_both_drawings) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:19.2452993Z test_free_regulator_nut_and_unfinished_donor_are_not_fictitious_raw_print_pockets (test_mechanical_r2_retention.DrawingDatums.test_free_regulator_nut_and_unfinished_donor_are_not_fictitious_raw_print_pockets) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:19.3765375Z test_j1402_blocks_original_shaft_at_fixture_origin (test_mechanical_r2_retention.DriverFixture.test_j1402_blocks_original_shaft_at_fixture_origin) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:19.9190468Z test_tool_access_recomputed_from_remaining_solids (test_mechanical_r2_retention.DriverFixture.test_tool_access_recomputed_from_remaining_solids) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:20.2175556Z test_both_ends_of_raw_barrier_are_rooted_beyond_slot (test_mechanical_r2_retention.Geometry.test_both_ends_of_raw_barrier_are_rooted_beyond_slot) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:20.2177477Z test_comparison_has_independent_provenance (test_mechanical_r2_retention.Geometry.test_comparison_has_independent_provenance) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:20.2561369Z test_driver_can_enter_but_head_hits_high_obstruction (test_mechanical_r2_retention.Geometry.test_driver_can_enter_but_head_hits_high_obstruction) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:20.2563783Z test_esp_axis_shift_avoids_j1402_on_full_head_radius (test_mechanical_r2_retention.Geometry.test_esp_axis_shift_avoids_j1402_on_full_head_radius) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:20.2565165Z test_feature_schedule_reports_relative_axis_and_hex_af (test_mechanical_r2_retention.Geometry.test_feature_schedule_reports_relative_axis_and_hex_af) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:20.2566235Z test_new_stage (test_mechanical_r2_retention.Geometry.test_new_stage) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:20.2994126Z test_raw_barrier_solid_guard_rejects_unsupported_slot (test_mechanical_r2_retention.Geometry.test_raw_barrier_solid_guard_rejects_unsupported_slot) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:20.3192558Z test_raw_tolerance_verdict_responds_to_both_actual_dimensions (test_mechanical_r2_retention.Geometry.test_raw_tolerance_verdict_responds_to_both_actual_dimensions) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:21.1315653Z test_physical_reference_must_agree_with_independent_row_membership (test_mechanical_r2_retention.IdentityContracts.test_physical_reference_must_agree_with_independent_row_membership) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:21.4297166Z test_prior_population_snapshot_hash (test_mechanical_r2_retention.IdentityContracts.test_prior_population_snapshot_hash) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:22.3851135Z test_stock_coverage_rejects_unit_and_part_mapping_mismatch (test_mechanical_r2_retention.IdentityContracts.test_stock_coverage_rejects_unit_and_part_mapping_mismatch) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:23.0020594Z test_all_cut_materials_have_independent_stock_and_geometry (test_mechanical_r2_retention.ProductReporting.test_all_cut_materials_have_independent_stock_and_geometry) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:23.7207761Z test_missing_stock_fails_even_after_candidate_erasure (test_mechanical_r2_retention.ProductReporting.test_missing_stock_fails_even_after_candidate_erasure) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:23.7208921Z test_outer_envelope_includes_external_ears_and_hardware (test_mechanical_r2_retention.ProductReporting.test_outer_envelope_includes_external_ears_and_hardware) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:25.1808625Z test_source_derived_individual_changed_parts_at_fixture_origin (test_mechanical_r2_retention.ProductReporting.test_source_derived_individual_changed_parts_at_fixture_origin) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:25.2973951Z test_servo_tab_extends_from_body_to_final_hole_with_full_ring (test_mechanical_r2_retention.ServoStrip.test_servo_tab_extends_from_body_to_final_hole_with_full_ring) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:25.3343724Z test_severed_servo_strip_negative_and_repaired_volume (test_mechanical_r2_retention.ServoStrip.test_severed_servo_strip_negative_and_repaired_volume) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:25.9730663Z test_installed_solder_deposit_budget_and_exact_spool (test_mechanical_r2_retention.SolderStock.test_installed_solder_deposit_budget_and_exact_spool) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:26.6486346Z test_wrong_alloy_or_spool_procurement_fails (test_mechanical_r2_retention.SolderStock.test_wrong_alloy_or_spool_procurement_fails) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:26.7032468Z test_lateral_dogleg_avoids_console_after_undocking (test_mechanical_r2_retention.StagedRemoval.test_lateral_dogleg_avoids_console_after_undocking) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:26.7033855Z test_pi_and_endpoint_report_three_actual_axes (test_mechanical_r2_retention.StagedRemoval.test_pi_and_endpoint_report_three_actual_axes) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:26.8098964Z test_all_removable_branch_ends_have_docks (test_mechanical_r2_routing.Branches.test_all_removable_branch_ends_have_docks) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:26.8100103Z test_provenance_matches_frozen_route_coordinates (test_mechanical_r2_routing.Branches.test_provenance_matches_frozen_route_coordinates) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:26.8101125Z test_receiver_group_complete (test_mechanical_r2_routing.Branches.test_receiver_group_complete) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:26.9187033Z test_sensor_replacement_uses_local_short_piece (test_mechanical_r2_routing.Branches.test_sensor_replacement_uses_local_short_piece) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:26.9189003Z test_servo_tail_alignment (test_mechanical_r2_routing.Branches.test_servo_tail_alignment) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:27.5755051Z test_supplementary_pair_deletion_fails_independent_coverage (test_mechanical_r2_routing.Branches.test_supplementary_pair_deletion_fails_independent_coverage) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:27.5757359Z test_dock_replaces_terminal_and_recalculates_cut (test_mechanical_r2_routing.DockTests.test_dock_replaces_terminal_and_recalculates_cut) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:27.5758859Z test_factory_lead_deducts_docked_insertion (test_mechanical_r2_routing.DockTests.test_factory_lead_deducts_docked_insertion) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:27.5760448Z test_guide_packing_uses_actual_occupied_cross_section (test_mechanical_r2_routing.DockTests.test_guide_packing_uses_actual_occupied_cross_section) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:27.8543420Z test_terminal_ledger_accounts_both_finished_sides (test_mechanical_r2_routing.DockTests.test_terminal_ledger_accounts_both_finished_sides) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:27.8612414Z test_line_torus_sleeve_roundtrip_properties (test_mechanical_r2_routing.Native.test_line_torus_sleeve_roundtrip_properties) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:27.8687592Z test_synthetic_advanced_pose_interference (test_mechanical_r2_routing.Native.test_synthetic_advanced_pose_interference) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.5206718Z test_receiver_is_one_included_assembly (test_mechanical_r2_routing.RetainedAssembly.test_receiver_is_one_included_assembly) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.5208174Z test_release_soldered_pi_assembly_as_a_unit (test_mechanical_r2_routing.RetainedAssembly.test_release_soldered_pi_assembly_as_a_unit) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.5209453Z test_both_deletions_fail_and_endpoint_multiplicity (test_mechanical_r2_routing.RoutingTests.test_both_deletions_fail_and_endpoint_multiplicity) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.5211155Z test_bundle_cannot_be_smaller_than_two_conductors_side_by_side (test_mechanical_r2_routing.RoutingTests.test_bundle_cannot_be_smaller_than_two_conductors_side_by_side) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.5212868Z test_cut_and_stock (test_mechanical_r2_routing.RoutingTests.test_cut_and_stock) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.6273367Z test_design_fixtures (test_mechanical_r2_routing.RoutingTests.test_design_fixtures) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.6274277Z test_donor_boundary_is_not_terminal_reach (test_mechanical_r2_routing.RoutingTests.test_donor_boundary_is_not_terminal_reach) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.6274873Z test_invalid_geometry (test_mechanical_r2_routing.RoutingTests.test_invalid_geometry) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.6275473Z test_mass_is_per_length_of_replacement (test_mechanical_r2_routing.RoutingTests.test_mass_is_per_length_of_replacement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.6276086Z test_native_api_exists (test_mechanical_r2_routing.RoutingTests.test_native_api_exists) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.6276671Z test_pack_stage_preserves_both_fixed_lengths (test_mechanical_r2_routing.RoutingTests.test_pack_stage_preserves_both_fixed_lengths) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.6824536Z test_pack_tangency_bend_and_exact_length_during_unplug (test_mechanical_r2_routing.RoutingTests.test_pack_tangency_bend_and_exact_length_during_unplug) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:28.6825419Z test_quarter_circle_length_radius_tangent (test_mechanical_r2_routing.RoutingTests.test_quarter_circle_length_radius_tangent) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:29.2556751Z test_real_schedule_coverage_and_purchases (test_mechanical_r2_routing.RoutingTests.test_real_schedule_coverage_and_purchases) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:29.2558117Z test_rejects_bend_inside_free_exit (test_mechanical_r2_routing.RoutingTests.test_rejects_bend_inside_free_exit) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:29.2559177Z test_repeated_pin_does_not_collapse_positions (test_mechanical_r2_routing.RoutingTests.test_repeated_pin_does_not_collapse_positions) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:29.2560080Z test_shape_budget_and_negative_controls (test_mechanical_r2_routing.RoutingTests.test_shape_budget_and_negative_controls) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:29.2560958Z test_sleeve_uses_exact_path_segment (test_mechanical_r2_routing.RoutingTests.test_sleeve_uses_exact_path_segment) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:29.2561762Z test_torus_segment_centroid_and_volume (test_mechanical_r2_routing.RoutingTests.test_torus_segment_centroid_and_volume) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:30.1131205Z test_band_identity_excludes_geometric_and_topological_changes (test_mechanical_r2_routing_support.CurvedShellFixtures.test_band_identity_excludes_geometric_and_topological_changes) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:30.1132973Z test_band_phase_trace (test_mechanical_r2_routing_support.CurvedShellFixtures.test_band_phase_trace)
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:46.4615790Z Source-derived topology fixtures at synthetic origin. Primitive solids only. No installed fit or service evaluation. 1744 part IDs; 288 unique constructions; 0 failed
+native-checks	Run the covering mechanical checks	2026-12-06T00:23:46.4625487Z Band phase trace {"radius": 17.416, "split": false, "baseline": {"volume_mm3": 0.5358300429962866, "valid": true, "centre_mm": [238.68909918552555, 109.30382488869769, 120.91051824672864], "bounds_mm": [[237.63694330248708, 108.21823835233168, 119.82771404745822], [239.76279750016585, 110.38876884583097, 121.99309706718374]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "05262217799aed0bb83379a0aea3a8b05d32edede1eb98106c9b21c6cb9a6d2c", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.53583004299626}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": true, "sha256": "44cc7d1505b1eb2165b5c91e90267e6f2a500fd9b14ed29f42d3881c929452aa", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.5358300429962373}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:02.0710679Z Band phase trace {"radius": 175.525, "split": false, "baseline": {"volume_mm3": 0.5358300429963476, "valid": true, "centre_mm": [235.9830259528825, 107.4587140083116, 129.11086206190595], "bounds_mm": [[234.94565959247512, 106.3691331685912, 128.12259093399004], [237.02015621492126, 108.54872852206692, 130.09496864969563]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "2045abf793b4e9313bbb9566db768ab19fe1e6b16dfc109ec3b28f37663ee7fc", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429963657}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": true, "sha256": "b79ff342d73cb5004ac8e41a1cb04920458139e643c1ddc47d7c49b907941176", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.5358300429963216}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.5358300429963657, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:15.8854545Z Band phase trace {"radius": 5155.256, "split": false, "baseline": {"volume_mm3": 0.5358300429961618, "valid": true, "centre_mm": [235.9545614410097, 107.04553965496532, 129.98465162171883], "bounds_mm": [[234.91989336910405, 105.95682543332283, 128.9584649529046], [236.98922922535252, 108.13427809988215, 131.01071952099835]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "4f43ac580bdee75b884f5edd67f6c1f372ac8498be40a6cb4d0c73f7d0386996", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429963707}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "0 direct cut", "changed": true, "sha256": "784cfb9abec6fc5bbe91dd1c1c39c8ce6b25dfeecda1ef1ebcd696f296a74e9c", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.535830042996364}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:16.1414538Z Diagnostics for object state and coincident surface operations. ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:16.1420683Z Band phase trace {"radius": 0, "split": true, "baseline": {"volume_mm3": 0.5358300429962732, "valid": true, "centre_mm": [20.00668757917411, 20.100074401427012, -0.008025915283761014], "bounds_mm": [[19.100617350501103, 19.4516269822769, -0.8928000999999999], [20.89280010000001, 20.75719814029266, 0.9053526528288178]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.000000055388892e-07, 1e-07, 1.0000000000000002e-07, 1.0000000558189902e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1.000000055388892e-07, 1e-07, 1.0000000000000002e-07, 1e-07, 1e-07, 1.0000000547087672e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": false, "original_sha256": "9e4ab2846e6206097634c7a79acf3d5d3cf8827bc57936c69d86d00b98cc9e49", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429962746}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": false}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "1 outer common", "changed": false}, {"phase": "1 outer volume", "changed": false, "result": 0.31078142493783734}, {"phase": "1 inner common", "changed": false}, {"phase": "1 inner volume", "changed": false, "result": 0.0}, {"phase": "1 direct cut", "changed": false}, {"phase": "1 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.2250486180584379, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.31078142493783734, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result", "Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true}
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:40.1491423Z Isolated band certificate {"counts": {"1": 575, "2": 28}, "max_error": {"volume_mm3": 2.319255898441952e-13, "area_mm2": 5.094591415399918e-12, "centre_mm": 1.0252028626881633e-11}, "failures": []}
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:40.1528895Z test_canonical_identity_on_all_isolated_source_bands (test_mechanical_r2_routing_support.CurvedShellFixtures.test_canonical_identity_on_all_isolated_source_bands) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:45.4051852Z Curved retention diagnostic {"radius": 17.416, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "original_equal": true, "flags_equal": true, "installed_sha256": "99e898db32c57d81ac6ecaabd94181ef5575b8bec13f5428a5d6e67fabba1b34", "reference_sha256": "99e898db32c57d81ac6ecaabd94181ef5575b8bec13f5428a5d6e67fabba1b34", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [238.6890991855255, 109.30382488869779, 120.91051824672859]}, "installed": {"volume_mm3": 0.53583004299626, "area_mm2": 14.253079143700589, "centre_mm": [238.6890991855254, 109.30382488869769, 120.91051824672856]}, "reference": {"volume_mm3": 0.53583004299626, "area_mm2": 14.253079143700589, "centre_mm": [238.6890991855254, 109.30382488869769, 120.91051824672856]}, "residual": {"volume_mm3": 1.4654943925052066e-14, "area_mm2": 3.304023721284466e-13, "centre_mm": 1.3406493525361332e-13}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 5.062616992290714e-14, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.594342292979132, "inner_common_mm3": 2.284973956416928, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:50.8717929Z Curved retention diagnostic {"radius": 175.525, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "original_equal": true, "flags_equal": true, "installed_sha256": "6d1b502597a4ec2cbed944cc7da35859825d616b5e0f12ee5f7043d6403786b8", "reference_sha256": "6d1b502597a4ec2cbed944cc7da35859825d616b5e0f12ee5f7043d6403786b8", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [235.9830259528826, 107.45871400831159, 129.1108620619058]}, "installed": {"volume_mm3": 0.5358300429963657, "area_mm2": 14.253079143701175, "centre_mm": [235.98302595288254, 107.45871400831159, 129.11086206190583]}, "reference": {"volume_mm3": 0.5358300429963657, "area_mm2": 14.253079143701175, "centre_mm": [235.98302595288254, 107.45871400831159, 129.11086206190583]}, "residual": {"volume_mm3": 9.103828801926284e-14, "area_mm2": 2.5579538487363607e-13, "centre_mm": 6.355287432313019e-14}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 4.884981308350689e-14, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.5943422929791793, "inner_common_mm3": 2.284973956416973, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.0855310Z Curved retention diagnostic {"radius": 5155.256, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "original_equal": true, "flags_equal": true, "installed_sha256": "942c5ba20161313e6f944894b9ca535a656586934492973cfe5aa06c79965b78", "reference_sha256": "942c5ba20161313e6f944894b9ca535a656586934492973cfe5aa06c79965b78", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [235.9545614410097, 107.04553965496507, 129.98465162172033]}, "installed": {"volume_mm3": 0.5358300429963707, "area_mm2": 14.253079143704099, "centre_mm": [235.95456144100953, 107.04553965496505, 129.98465162171956]}, "reference": {"volume_mm3": 0.5358300429963707, "area_mm2": 14.253079143704099, "centre_mm": [235.95456144100953, 107.04553965496505, 129.98465162171956]}, "residual": {"volume_mm3": 9.603429163007604e-14, "area_mm2": 3.1796787425264483e-12, "centre_mm": 7.862340790792958e-13}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 0.0, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.5943422929799738, "inner_common_mm3": 2.2849739564176774, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4414388Z test_nested_filled_sweeps_cover_curved_annulus (test_mechanical_r2_routing_support.CurvedShellFixtures.test_nested_filled_sweeps_cover_curved_annulus) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4471187Z test_raw_tolerance_below_native_serialization_floor (test_mechanical_r2_routing_support.CurvedShellFixtures.test_raw_tolerance_below_native_serialization_floor) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4472605Z test_nonpositive_and_nonfinite_rejected (test_mechanical_r2_routing_support.ElasticFixtures.test_nonpositive_and_nonfinite_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4595978Z test_post_mesh_and_couple_refinement (test_mechanical_r2_routing_support.ElasticFixtures.test_post_mesh_and_couple_refinement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4633799Z test_reaction_export_conserves_force_and_moment (test_mechanical_r2_routing_support.ElasticFixtures.test_reaction_export_conserves_force_and_moment) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4692952Z test_refinement_gates_change_in_support_and_proof (test_mechanical_r2_routing_support.ElasticFixtures.test_refinement_gates_change_in_support_and_proof) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4800266Z test_reject_zero_sparse_solve (test_mechanical_r2_routing_support.ElasticFixtures.test_reject_zero_sparse_solve) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4811441Z test_rolling_restraint_cannot_replace_bond (test_mechanical_r2_routing_support.ElasticFixtures.test_rolling_restraint_cannot_replace_bond) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4894155Z test_spatial_curve_matches_independent_complementary_energy (test_mechanical_r2_routing_support.ElasticFixtures.test_spatial_curve_matches_independent_complementary_energy) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4963027Z test_split_refined_and_reactions_reported (test_mechanical_r2_routing_support.ElasticFixtures.test_split_refined_and_reactions_reported) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.4999204Z test_static_balance_and_straight_beam_analytic_peak (test_mechanical_r2_routing_support.ElasticFixtures.test_static_balance_and_straight_beam_analytic_peak) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.5022203Z test_unbored_receiver_is_considered (test_mechanical_r2_routing_support.ElasticFixtures.test_unbored_receiver_is_considered) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.5512410Z test_actual_band_and_jacket_must_cover_bond_length (test_mechanical_r2_routing_support.EngagementFixtures.test_actual_band_and_jacket_must_cover_bond_length) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.6564680Z test_reject_detached_slit_and_short_engagement (test_mechanical_r2_routing_support.EngagementFixtures.test_reject_detached_slit_and_short_engagement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.6664687Z test_unbored_receiver_collision_and_remote_bearing (test_mechanical_r2_routing_support.EngagementFixtures.test_unbored_receiver_collision_and_remote_bearing) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.6665876Z test_common_volumes_must_be_consistent (test_mechanical_r2_routing_support.NestedMeasureFixtures.test_common_volumes_must_be_consistent) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:56.6666684Z test_interval_retains_parent_radius_and_axis (test_mechanical_r2_routing_support.NestedMeasureFixtures.test_interval_retains_parent_radius_and_axis) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.3403446Z test_curved_beam_solver_straight_reference (test_mechanical_r2_routing_support.Retention053.test_curved_beam_solver_straight_reference) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.3413466Z test_floor_split_retains_both_main_leads (test_mechanical_r2_routing_support.Retention053.test_floor_split_retains_both_main_leads) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.3414537Z test_intermediate_spans_and_single_procurement (test_mechanical_r2_routing_support.Retention053.test_intermediate_spans_and_single_procurement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.5194214Z test_missing_support_is_not_a_valid_span (test_mechanical_r2_routing_support.Retention053.test_missing_support_is_not_a_valid_span) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.5195680Z test_receiver_corner_clearance (test_mechanical_r2_routing_support.Retention053.test_receiver_corner_clearance) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.5203827Z test_unrelated_apertures_are_distinct_from_tacked_eyes (test_mechanical_r2_routing_support.Retention053.test_unrelated_apertures_are_distinct_from_tacked_eyes) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.5277336Z test_boring_through_a_root_rejects_both_disconnected_pieces (test_mechanical_r2_routing_support.RetentionNative053.test_boring_through_a_root_rejects_both_disconnected_pieces) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.5299747Z test_disconnected_extension_is_rejected (test_mechanical_r2_routing_support.RetentionNative053.test_disconnected_extension_is_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:24:57.5377180Z test_loaded_jacket_hits_neighbor_despite_nominal_gap (test_mechanical_r2_routing_support.RetentionNative053.test_loaded_jacket_hits_neighbor_despite_nominal_gap) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.3351382Z test_root_features_on_synthetic_planar_plates (test_mechanical_r2_routing_support.RetentionNative053.test_root_features_on_synthetic_planar_plates) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.3689844Z test_synthetic_cast_captures_wire_and_contacts_root (test_mechanical_r2_routing_support.RetentionNative053.test_synthetic_cast_captures_wire_and_contacts_root) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.3691367Z test_required_motion_and_bearing_not_optional (test_mechanical_r2_subassembly_run.ActualCoverage.test_required_motion_and_bearing_not_optional) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.3693516Z test_runtime_checks_built_instance_names (test_mechanical_r2_subassembly_run.ActualCoverage.test_runtime_checks_built_instance_names) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.3694916Z test_runtime_does_not_trust_saved_summary_or_ledger (test_mechanical_r2_subassembly_run.ActualCoverage.test_runtime_does_not_trust_saved_summary_or_ledger) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.3696010Z test_runtime_requires_exact_instance_quantity_and_ledger (test_mechanical_r2_subassembly_run.ActualCoverage.test_runtime_requires_exact_instance_quantity_and_ledger) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.3822932Z test_committed_freeze_and_input_digest (test_mechanical_r2_subassembly_run.Freeze.test_committed_freeze_and_input_digest) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.3976534Z test_committed_wrong_digest_is_rejected (test_mechanical_r2_subassembly_run.Freeze.test_committed_wrong_digest_is_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.4046680Z test_draft_is_rejected_before_native_import (test_mechanical_r2_subassembly_run.Freeze.test_draft_is_rejected_before_native_import) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.4144985Z test_edited_source_is_rejected (test_mechanical_r2_subassembly_run.Freeze.test_edited_source_is_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.5270358Z test_body_clearance_and_wall_allowance (test_mechanical_r2_system.Frame.test_body_clearance_and_wall_allowance) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.6521659Z test_frame_alone_fails_exterior_and_harness_coverage (test_mechanical_r2_system.Frame.test_frame_alone_fails_exterior_and_harness_coverage) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:58.7610046Z test_inverted_lower_deck_for_pack_exchange (test_mechanical_r2_system.Frame.test_inverted_lower_deck_for_pack_exchange) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.2264740Z test_one_selected_battery_and_independent_orphan_detection (test_mechanical_r2_system.Frame.test_one_selected_battery_and_independent_orphan_detection) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.3503930Z test_preserves_all_31_cassettes (test_mechanical_r2_system.Frame.test_preserves_all_31_cassettes) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.4558918Z test_station_attachment_engagement (test_mechanical_r2_system.Frame.test_station_attachment_engagement) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.6206376Z test_deleting_candidate_expectations_too_does_not_erase_original (test_mechanical_r2_system.IndependentPopulation.test_deleting_candidate_expectations_too_does_not_erase_original) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.6390796Z test_bounded_pair_allows_only_its_own_volume (test_mechanical_r2_system.Native.test_bounded_pair_allows_only_its_own_volume) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.6758506Z test_independent_step_identity_and_interference_recheck (test_mechanical_r2_system.Native.test_independent_step_identity_and_interference_recheck) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.6767743Z test_mass_tensor_uses_true_solid_centre (test_mechanical_r2_system.Native.test_mass_tensor_uses_true_solid_centre) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.6945820Z test_motion_detects_mid_travel_barrier (test_mechanical_r2_system.Native.test_motion_detects_mid_travel_barrier) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:28:59.8113527Z test_support_and_seating_from_native_solids (test_mechanical_r2_system.Native.test_support_and_seating_from_native_solids) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.2553510Z test_cut_quantity_is_separate_from_sheet_purchase (test_mechanical_r2_system.NewSheetStock.test_cut_quantity_is_separate_from_sheet_purchase) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.3781057Z test_opening_tolerance_and_unfinished_pockets (test_mechanical_r2_system.PairChecks.test_opening_tolerance_and_unfinished_pockets) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.3794022Z test_sweep_line_matches_exhaustive (test_mechanical_r2_system.PairChecks.test_sweep_line_matches_exhaustive) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.3797088Z test_drawings_dimension_projected_axes (test_mechanical_r2_system.ServiceExports.test_drawings_dimension_projected_axes) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.3844907Z Exporting installed native geometry
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.4101274Z Matching STEP reimported solids and rechecking all candidate pairs
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.4314702Z test_export_fresh_root_and_reimport_on_artificial_parts (test_mechanical_r2_system.ServiceExports.test_export_fresh_root_and_reimport_on_artificial_parts) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.4316600Z test_field_files_partition_every_native_key (test_mechanical_r2_system.ServiceExports.test_field_files_partition_every_native_key) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.5345500Z test_driver_and_moving_wire_assignment (test_mechanical_r2_system_docking.Dock.test_driver_and_moving_wire_assignment) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.6412546Z test_independent_field_service_population (test_mechanical_r2_system_docking.Dock.test_independent_field_service_population) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:00.7470332Z test_native_depth_uses_geometry_and_rejects_eccentricity (test_mechanical_r2_system_docking.Dock.test_native_depth_uses_geometry_and_rejects_eccentricity) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.1690813Z test_plates_have_positive_attachment_and_both_contact_sides (test_mechanical_r2_system_docking.Dock.test_plates_have_positive_attachment_and_both_contact_sides) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.2758072Z test_provisional_pin_does_not_silently_qualify (test_mechanical_r2_system_docking.Dock.test_provisional_pin_does_not_silently_qualify) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.3833499Z test_solder_rows_become_stationary_terminals (test_mechanical_r2_system_docking.Dock.test_solder_rows_become_stationary_terminals) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.4055399Z test_duplicate_inputs_rejected (test_mechanical_r2_system_run.Freeze.test_duplicate_inputs_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.4203329Z test_edited_source_rejected (test_mechanical_r2_system_run.Freeze.test_edited_source_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.4204323Z test_existing_output_rejected_before_preflight (test_mechanical_r2_system_run.Freeze.test_existing_output_rejected_before_preflight) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.5305442Z test_mismatched_stage_or_case_rejected (test_mechanical_r2_system_run.Freeze.test_mismatched_stage_or_case_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.5854149Z test_terminal_stage_cannot_execute (test_mechanical_r2_system_run.Freeze.test_terminal_stage_cannot_execute) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.6022319Z test_unfrozen_rejected (test_mechanical_r2_system_run.Freeze.test_unfrozen_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.6577890Z test_unlisted_design_dependency_rejected (test_mechanical_r2_system_run.Freeze.test_unlisted_design_dependency_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.7073304Z test_valid_committed_freeze (test_mechanical_r2_system_run.Freeze.test_valid_committed_freeze) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.7916155Z test_new_execution_modules_cannot_be_omitted (test_mechanical_r2_system_run.NewSourceClosure.test_new_execution_modules_cannot_be_omitted) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.8467371Z test_declared_case_omission_is_rejected (test_mechanical_r2_system_run.Orchestration.test_declared_case_omission_is_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.9017632Z test_duplicate_descriptor_dependencies_rejected (test_mechanical_r2_system_run.Orchestration.test_duplicate_descriptor_dependencies_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.9526746Z test_existing_start_is_never_overwritten (test_mechanical_r2_system_run.Orchestration.test_existing_start_is_never_overwritten) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.9695333Z test_omitted_registry_does_not_accept_dirty_planned_state (test_mechanical_r2_system_run.Orchestration.test_omitted_registry_does_not_accept_dirty_planned_state) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:01.9805220Z test_wrong_cwd_rejected_before_start (test_mechanical_r2_system_run.Orchestration.test_wrong_cwd_rejected_before_start) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:02.0830608Z test_build_and_partial_export_failures_are_retained (test_mechanical_r2_system_run.Pipeline.test_build_and_partial_export_failures_are_retained) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:02.5530152Z test_case_mismatches_and_missing_case_file_preserve_failure (test_mechanical_r2_system_run.Pipeline.test_case_mismatches_and_missing_case_file_preserve_failure) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:02.6028917Z test_competing_output_created_after_preflight_is_preserved (test_mechanical_r2_system_run.Pipeline.test_competing_output_created_after_preflight_is_preserved) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:02.7042200Z test_coverage_failures_block_next_phase_and_keep_audit (test_mechanical_r2_system_run.Pipeline.test_coverage_failures_block_next_phase_and_keep_audit) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:02.7553264Z test_exact_frozen_input_call_order_negative_outcomes_and_output_digests (test_mechanical_r2_system_run.Pipeline.test_exact_frozen_input_call_order_negative_outcomes_and_output_digests) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:02.8262954Z test_missing_mandatory_module_and_wrong_committed_digest (test_mechanical_r2_system_run.Pipeline.test_missing_mandatory_module_and_wrong_committed_digest) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.4504124Z test_missing_or_changed_persisted_descriptor_copies_are_rejected (test_mechanical_r2_system_run.Pipeline.test_missing_or_changed_persisted_descriptor_copies_are_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.6554584Z test_shared_design_mutation_is_rejected (test_mechanical_r2_system_run.Pipeline.test_shared_design_mutation_is_rejected) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.7054358Z test_tool_mismatch_blocks_start_and_build (test_mechanical_r2_system_run.Pipeline.test_tool_mismatch_blocks_start_and_build) ... ok
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.7054991Z 
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.7055252Z ----------------------------------------------------------------------
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.7055936Z Ran 312 tests in 810.402s
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.7056086Z 
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.7056188Z OK
+native-checks	Run the covering mechanical checks	2026-12-06T00:29:03.7056709Z {"stage_id": "mechanical-system-cad-052", "source_commit": "d76a8a28197cafd8bb491906cd4234ae7eb7caae", "selected_static_pass": false, "wired_service_pass": true}
+native-checks	Execute an explicitly requested registered subassembly study	﻿2026-12-06T00:29:04.8788772Z ##[group]Run python - <<'PYRUN'
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8789124Z ^[[36;1mpython - <<'PYRUN'^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8789406Z ^[[36;1mimport json, subprocess^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8789681Z ^[[36;1mfrom pathlib import Path^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8790124Z ^[[36;1mprotocol = json.loads(Path('configs/mechanical-r2/protocol.json').read_text())^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8790560Z ^[[36;1mrequest = protocol.get('subassembly_execution', {})^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8790988Z ^[[36;1msubject = subprocess.check_output(['git', 'log', '-1', '--format=%s'], text=True).strip()^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8791500Z ^[[36;1mif request.get('status') == 'frozen' and subject == request.get('execution_commit_subject'):^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8791957Z ^[[36;1m    target = Path('results/mechanical-r2') / request['run_id']^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8792983Z ^[[36;1m    subprocess.run(['python', '-m', 'experiments.mechanical_r2_subassembly_run', str(target)], check=True)^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8793457Z ^[[36;1melse:^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8793795Z ^[[36;1m    print('No project execution requested by this exact commit; synthetic checks only.')^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8794402Z ^[[36;1mPYRUN^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8823654Z shell: /usr/bin/bash -e {0}
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8823986Z env:
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8824264Z   OMP_NUM_THREADS: 1
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8824518Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8824758Z   MKL_NUM_THREADS: 1
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8825053Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8825431Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8826161Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8826521Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8826868Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8827222Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.8827518Z ##[endgroup]
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-06T00:29:04.9079141Z No project execution requested by this exact commit; synthetic checks only.
+native-checks	Execute an explicitly requested registered system study	﻿2026-12-06T00:29:04.9149310Z ##[group]Run python - <<'PYSYSTEM'
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9149685Z ^[[36;1mpython - <<'PYSYSTEM'^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9149940Z ^[[36;1mimport json, subprocess^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9150219Z ^[[36;1mfrom pathlib import Path^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9150579Z ^[[36;1mprotocol = json.loads(Path('configs/mechanical-r2/protocol.json').read_text())^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9151009Z ^[[36;1mrequest = protocol.get('system_execution', {})^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9151416Z ^[[36;1msubject = subprocess.check_output(['git', 'log', '-1', '--format=%s'], text=True).strip()^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9151909Z ^[[36;1mif request.get('status') == 'frozen' and subject == request.get('execution_commit_subject'):^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9152526Z ^[[36;1m    target = Path('results/mechanical-r2') / request['run_id']^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9152985Z ^[[36;1m    subprocess.run(['python', '-m', 'experiments.mechanical_r2_system_run', str(target)], check=True)^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9153411Z ^[[36;1melse:^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9153792Z ^[[36;1m    print('No system execution requested by this exact commit; synthetic checks only.')^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9154211Z ^[[36;1mPYSYSTEM^[[0m
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9182578Z shell: /usr/bin/bash -e {0}
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9182911Z env:
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9183158Z   OMP_NUM_THREADS: 1
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9183391Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9183754Z   MKL_NUM_THREADS: 1
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9184023Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9184408Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9184797Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9185158Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9185488Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9185822Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:04.9186117Z ##[endgroup]
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6415892Z Traceback (most recent call last):
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6422779Z   File "<frozen runpy>", line 198, in _run_module_as_main
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6423172Z   File "<frozen runpy>", line 88, in _run_code
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6423747Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/experiments/mechanical_r2_system_run.py", line 182, in <module>
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6424219Z     run(Path(sys.argv[1]),*map(Path,sys.argv[2:]))
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6424674Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/experiments/mechanical_r2_system_run.py", line 145, in run
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6425217Z     if not audits['descriptor']['pass']:raise RuntimeError('Independent descriptor coverage failed')
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6425583Z                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6425860Z RuntimeError: Independent descriptor coverage failed
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6977215Z Traceback (most recent call last):
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6977799Z   File "<stdin>", line 8, in <module>
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6978737Z   File "/opt/hostedtoolcache/Python/3.11.15/x64/lib/python3.11/subprocess.py", line 571, in run
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6979144Z     raise CalledProcessError(retcode, process.args,
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.6979680Z subprocess.CalledProcessError: Command '['python', '-m', 'experiments.mechanical_r2_system_run', 'results/mechanical-r2/053-run-01']' returned non-zero exit status 1.
+native-checks	Execute an explicitly requested registered system study	2026-12-06T00:29:06.7040366Z ##[error]Process completed with exit code 1.
+native-checks	Run actions/upload-artifact@v7.0.2	﻿2026-12-06T00:29:06.7118139Z ##[group]Run actions/upload-artifact@v7.0.2
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7118378Z with:
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7118618Z   name: mechanical-r2-toolchain-0d11830067916be61166e331cf806c9af8e5182d
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7118962Z   path: .tools/mechanical-r2-runner/
+native-checks	Run actions/upload-artifact@v7.0.2	results/mechanical-r2/
+native-checks	Run actions/upload-artifact@v7.0.2	
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7119225Z   if-no-files-found: error
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7119404Z   retention-days: 14
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7119573Z   compression-level: 6
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7119738Z   overwrite: false
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7119921Z   include-hidden-files: false
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7120100Z   archive: true
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7120249Z env:
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7120394Z   OMP_NUM_THREADS: 1
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7120556Z   OPENBLAS_NUM_THREADS: 1
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7120724Z   MKL_NUM_THREADS: 1
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7120926Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7121250Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7121562Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7121883Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7122419Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7122710Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.7122950Z ##[endgroup]
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.9117693Z Multiple search paths detected. Calculating the least common ancestor of all paths
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.9118602Z The least common ancestor is /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab. This will be the root directory of the artifact
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.9119256Z With the provided path, there will be 603 files uploaded
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.9119693Z Artifact name is valid!
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:06.9119879Z Root directory input is valid!
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:07.3938596Z Uploading artifact: mechanical-r2-toolchain-0d11830067916be61166e331cf806c9af8e5182d.zip
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:07.3965150Z Beginning upload of artifact content to blob storage
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:09.4462818Z Uploaded bytes 8388608
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:10.4347095Z Uploaded bytes 16777216
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:10.6578747Z Uploaded bytes 22789719
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:10.7490790Z Finished uploading artifact content to blob storage!
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:10.7498906Z SHA256 digest of uploaded artifact is 07f5f0df342a992453cf52ec8898842870159f4832ec87bc1da59e2c77ce6ab8
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:10.7500275Z Finalizing artifact upload
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:11.4302571Z Artifact mechanical-r2-toolchain-0d11830067916be61166e331cf806c9af8e5182d successfully finalized. Artifact ID 15960879276
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:11.4303781Z Artifact mechanical-r2-toolchain-0d11830067916be61166e331cf806c9af8e5182d has been successfully uploaded! Final size is 22789719 bytes. Artifact ID is 15960879276
+native-checks	Run actions/upload-artifact@v7.0.2	2026-12-06T00:29:11.4307222Z Artifact download URL: https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47586662499/artifacts/15960879276
+native-checks	Post Run actions/checkout@v7.0.1	﻿2026-12-06T00:29:11.4486720Z Post job cleanup.
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5203612Z [command]/usr/bin/git version
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5236371Z git version 2.56.1
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5261208Z Temporarily overriding HOME='/home/runner/work/_temp/414018c9-6999-48f7-803a-82aaf55e5630' before making global git config changes
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5262415Z Adding repository directory to the temporary git global config as a safe directory
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5265181Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5292448Z Removing SSH command configuration
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5297124Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5324523Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5514526Z Removing HTTP extra header
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5518862Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5559037Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5730182Z Removing includeIf entries pointing to credentials config files
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5736430Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5757603Z includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5758390Z includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5758956Z includeif.gitdir:/github/workspace/.git.path
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5759323Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5771372Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5796364Z /home/runner/work/_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5807069Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-286e7e1d\-f6c4\-4d3c\-ae8c\-f280b98679da\.config
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5851145Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5875322Z /home/runner/work/_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5884641Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-286e7e1d\-f6c4\-4d3c\-ae8c\-f280b98679da\.config
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5914075Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5932146Z /github/runner_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5939297Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-286e7e1d\-f6c4\-4d3c\-ae8c\-f280b98679da\.config
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5965347Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5984630Z /github/runner_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.5989233Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-286e7e1d\-f6c4\-4d3c\-ae8c\-f280b98679da\.config
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.6032727Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+native-checks	Post Run actions/checkout@v7.0.1	2026-12-06T00:29:11.6191291Z Removing credentials config '/home/runner/work/_temp/git-credentials-286e7e1d-f6c4-4d3c-ae8c-f280b98679da.config'
+native-checks	Complete job	﻿2026-12-06T00:29:11.6313693Z Cleaning up orphan processes

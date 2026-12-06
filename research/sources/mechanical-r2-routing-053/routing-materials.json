@@ -1,0 +1,51 @@
+{
+  "observation_date": "2026-12-05",
+  "resin": {
+    "mpn": "301/8OZ",
+    "manufacturer": "Meridian Adhesives / Epoxy Technology",
+    "manual": "https://products.meridianadhesives.com/storage/downloads/bjmbyotbrbkyg8dpbwqlggzjq4v5i0tw/301.pdf",
+    "local_file": "routing-epotek-301.pdf",
+    "sha256": "e435b02ab4ea0af4112c7067397e32449a8d98e9f67984a7cd5f32d7cac7253d",
+    "inspection": "Rendered first page of the two-page August 2024 revision XIV TDS and verified visually.",
+    "ratio_mass": [
+      20,
+      5
+    ],
+    "density_components_g_cm3": [
+      1.15,
+      0.87
+    ],
+    "maximum_mixed_g": 25,
+    "recommended_cure": "65°C for 2 h",
+    "alternate_cure": "23°C for 24 h, properties may differ",
+    "storage_modulus_psi": 436249,
+    "resistivity_min_ohm_cm": 10000000000000,
+    "scope": "Typical data. Storage modulus and lap shear do not establish adhesion or fatigue on insulated wire and PETG. Coupon and installed proof required. Material alternatives, shelf life and production cure must be qualified."
+  },
+  "kit": {
+    "source": "https://www.hisco.com/Product/301-8OZ-17997",
+    "supplier_item": "301-8OZ-17997",
+    "manufacturer_number": "301/8OZ",
+    "kit_oz": 8,
+    "price_usd": 93.22,
+    "scope": "Web product observation. Verify packaging mass, availability, shipping and taxes."
+  },
+  "petg": {
+    "manual": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf",
+    "density_g_cm3": 1.27,
+    "flexural_modulus_gpa": [
+      1.7,
+      1.6
+    ],
+    "reported_uncertainty_gpa": 0.1,
+    "analysis_modulus_mpa": 1400,
+    "scope": "Nominal printed coupon values. Post assembly stiffness after apertures, support removal and anisotropic printing requires proof."
+  },
+  "copper": {
+    "url": "https://alloys.copper.org/alloy/C11000",
+    "alloy": "C11000 reference",
+    "E_ksi": 17000,
+    "G_ksi": 6400,
+    "scope": "Reference bulk material. No claim of verified alloy, temper or assembled rigidity of tinned wire. Proposal uses lower effective rigidity than the independent straight-strand sums."
+  }
+}

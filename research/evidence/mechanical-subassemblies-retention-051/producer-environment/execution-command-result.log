@@ -1,0 +1,25 @@
+native-checks	Run the covering mechanical checks	2026-12-05T18:59:31.9606640Z Ran 106 tests in 172.692s
+native-checks	Run the covering mechanical checks	2026-12-05T18:59:31.9606997Z OK
+native-checks	Execute an explicitly requested registered subassembly study	﻿2026-12-05T18:59:32.5034257Z ##[group]Run python - <<'PYRUN'
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5034630Z ^[[36;1mpython - <<'PYRUN'^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5034882Z ^[[36;1mimport json, subprocess^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5035148Z ^[[36;1mfrom pathlib import Path^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5035563Z ^[[36;1mprotocol = json.loads(Path('configs/mechanical-r2/protocol.json').read_text())^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5036070Z ^[[36;1mrequest = protocol.get('subassembly_execution', {})^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5036589Z ^[[36;1msubject = subprocess.check_output(['git', 'log', '-1', '--format=%s'], text=True).strip()^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5037234Z ^[[36;1mif request.get('status') == 'frozen' and subject == request.get('execution_commit_subject'):^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5037792Z ^[[36;1m    target = Path('results/mechanical-r2') / request['run_id']^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5038376Z ^[[36;1m    subprocess.run(['python', '-m', 'experiments.mechanical_r2_subassembly_run', str(target)], check=True)^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5038872Z ^[[36;1melse:^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5039428Z ^[[36;1m    print('No project execution requested by this exact commit; synthetic checks only.')^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5039919Z ^[[36;1mPYRUN^[[0m
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5085666Z shell: /usr/bin/bash -e {0}
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5085961Z env:
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5086241Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5086707Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5087152Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5087549Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5087954Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5088344Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T18:59:32.5088670Z ##[endgroup]
+native-checks	Execute an explicitly requested registered subassembly study	2026-12-05T19:01:55.8343160Z {"stage_id": "mechanical-subassemblies-retention-051", "source_commit": "856e82429ca4d898054d16ff6342e30bb44756a9", "stations": 31, "station_screen_pass": true}

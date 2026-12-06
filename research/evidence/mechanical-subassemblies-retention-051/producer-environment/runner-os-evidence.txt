@@ -1,0 +1,11 @@
+native-checks	Set up job	2026-12-05T18:55:17.7161858Z ##[group]Operating System
+native-checks	Set up job	2026-12-05T18:55:17.7162568Z Ubuntu
+native-checks	Set up job	2026-12-05T18:55:17.7163180Z 24.04.5
+native-checks	Set up job	2026-12-05T18:55:17.7163800Z LTS
+native-checks	Set up job	2026-12-05T18:55:17.7164349Z ##[endgroup]
+native-checks	Set up job	2026-12-05T18:55:17.7164989Z ##[group]Runner Image
+native-checks	Set up job	2026-12-05T18:55:17.7165689Z Image: ubuntu-24.04
+native-checks	Set up job	2026-12-05T18:55:17.7166326Z Version: 20261129.29.1
+native-checks	Set up job	2026-12-05T18:55:17.7167511Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+native-checks	Set up job	2026-12-05T18:55:17.7169556Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+native-checks	Set up job	2026-12-05T18:55:17.7170715Z ##[endgroup]

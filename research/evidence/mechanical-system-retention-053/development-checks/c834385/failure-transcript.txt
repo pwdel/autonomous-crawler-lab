@@ -1,0 +1,8 @@
+native-checks	Run the covering mechanical checks	2026-12-05T21:28:34.1620185Z test_isolated_primitive_topology (test_mechanical_r2_isolated_topology.Topology.test_isolated_primitive_topology) ... FAIL
+native-checks	Run the covering mechanical checks	2026-12-05T21:28:44.0470637Z FAIL: test_isolated_primitive_topology (test_mechanical_r2_isolated_topology.Topology.test_isolated_primitive_topology)
+native-checks	Run the covering mechanical checks	2026-12-05T21:28:44.0479175Z   File "/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/tests/test_mechanical_r2_isolated_topology.py", line 67, in test_isolated_primitive_topology
+native-checks	Run the covering mechanical checks	2026-12-05T21:28:44.0481597Z {'sha256': '41cc66699ff60eb6a72e0726933d4d00dee7879ea2c5524735022c6ec69042b0', 'source_ids': ['dock/PCB10-strip'], 'error': 'Expected one connected solid for fixture dock/PCB10-strip', 'pass': False}
+native-checks	Run the covering mechanical checks	2026-12-05T21:28:44.0482558Z - [{'error': 'Expected one connected solid for fixture dock/PCB10-strip',
+native-checks	Run the covering mechanical checks	2026-12-05T21:28:44.0483562Z -   'source_ids': ['dock/PCB10-strip']}]
+native-checks	Run the covering mechanical checks	2026-12-05T21:28:44.0484171Z Ran 220 tests in 160.815s
+native-checks	Run the covering mechanical checks	2026-12-05T21:28:44.0484646Z FAILED (failures=1)

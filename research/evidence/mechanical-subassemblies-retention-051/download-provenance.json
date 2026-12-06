@@ -1,0 +1,10 @@
+{
+  "downloaded_at": "2026-12-05T19:05:21.910606+00:00",
+  "workflow_run": 47556533302,
+  "artifact_id": 15948720637,
+  "archive_bytes": 22674476,
+  "archive_sha256": "ae77e36a9c040c1c95b69621097c9263db3bf21adffc48106f977be4bbb1d9c3",
+  "selection": "Extracted only051-run-01; duplicated048files not re-extracted",
+  "source_commit": "856e82429ca4d898054d16ff6342e30bb44756a9",
+  "original_manifest_sha256": "6c40f42351cedbc3da78d274152929ec960faa768339b9c0ff03be5056ca7660"
+}

@@ -1,0 +1,620 @@
+isolated-native-probe	Set up job	﻿2026-12-05T23:53:41.8170789Z Current runner version: '2.338.2'
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8187299Z ##[group]Runner Image Provisioner
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8187932Z Hosted Compute Agent
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8188401Z Version: 20261111.635
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8188839Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8189356Z Build Date: 2026-11-11T01:49:01Z
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8189859Z Worker ID: {afa14a9b-06eb-460e-aad4-f8b0bb7dbb19}
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8190408Z Region: us-west-2
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8190804Z Cloud: AWS
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8191170Z ##[endgroup]
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8192083Z ##[group]Operating System
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8192787Z Ubuntu
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8193215Z 24.04.5
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8193594Z LTS
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8193947Z ##[endgroup]
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8194312Z ##[group]Runner Image
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8194763Z Image: ubuntu-24.04
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8195151Z Version: 20261129.29.1
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8195878Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8197097Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8197798Z ##[endgroup]
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8198560Z ##[group]GITHUB_TOKEN Permissions
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8200247Z Contents: read
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8200712Z Metadata: read
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8201224Z ##[endgroup]
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8203036Z Secret source: Actions
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8203748Z Cache mode: write
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8204266Z Prepare workflow directory
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8464372Z Prepare all required actions
+isolated-native-probe	Set up job	2026-12-05T23:53:41.8499658Z Getting action download info
+isolated-native-probe	Set up job	2026-12-05T23:53:42.2086132Z Download action repository 'actions/checkout@v7.0.1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+isolated-native-probe	Set up job	2026-12-05T23:53:43.1587183Z Download action repository 'actions/setup-python@v7.1.0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+isolated-native-probe	Set up job	2026-12-05T23:53:43.3196927Z Download action repository 'actions/upload-artifact@v7.0.2' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+isolated-native-probe	Set up job	2026-12-05T23:53:43.5961013Z Complete job name: isolated-native-probe
+isolated-native-probe	Run actions/checkout@v7.0.1	﻿2026-12-05T23:53:43.6660508Z ##[group]Run actions/checkout@v7.0.1
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6661654Z with:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6662700Z   ref: 952a210401b84a0f2fa1e9808a2ef27101221792
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6663796Z   repository: pwdel/autonomous-crawler-lab
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6669963Z   token: ***
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6670734Z   ssh-strict: true
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6671458Z   ssh-user: git
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6672279Z   persist-credentials: true
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6673259Z   clean: true
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6674037Z   sparse-checkout-cone-mode: true
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6674921Z   fetch-depth: 1
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6675648Z   fetch-tags: false
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6676419Z   show-progress: true
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6677155Z   lfs: false
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6677843Z   submodules: false
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6678667Z   set-safe-directory: true
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6679519Z   allow-unsafe-pr-checkout: false
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6680604Z env:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6681269Z   OMP_NUM_THREADS: 1
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6682049Z   OPENBLAS_NUM_THREADS: 1
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6683099Z   MKL_NUM_THREADS: 1
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6683874Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:43.6684748Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.2468901Z Syncing repository: pwdel/autonomous-crawler-lab
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.2470274Z ##[group]Getting Git version info
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.2470767Z Working directory is '/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab'
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.2471370Z [command]/usr/bin/git version
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4249981Z git version 2.56.1
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4262408Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4270496Z Temporarily overriding HOME='/home/runner/work/_temp/67493c29-dccd-4b78-b3bd-c6f723fa44d5' before making global git config changes
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4271640Z Adding repository directory to the temporary git global config as a safe directory
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4275449Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4325013Z Deleting the contents of '/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab'
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4327241Z ##[group]Determining repository object format
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4328496Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4329098Z ##[group]Initializing the repository
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.4332047Z [command]/usr/bin/git init /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5157045Z hint: Using 'master' as the name for the initial branch. This default branch name
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5157776Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5158257Z hint: to use in all of your new repositories, which will suppress this warning,
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5158708Z hint: call:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5158954Z hint:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5159292Z hint: 	git config --global init.defaultBranch <name>
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5159629Z hint:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5160007Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5160470Z hint: 'development'. The just-created branch can be renamed via this command:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5160842Z hint:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5161097Z hint: 	git branch -m <name>
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5161393Z hint:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5161746Z hint: Disable this message with "git config set advice.defaultBranchName false"
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5168050Z Initialized empty Git repository in /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5175086Z [command]/usr/bin/git remote add origin https://github.com/pwdel/autonomous-crawler-lab
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5233463Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5234178Z ##[group]Disabling automatic garbage collection
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5236188Z [command]/usr/bin/git config --local gc.auto 0
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5258576Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5259262Z ##[group]Setting up auth
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5259729Z Removing SSH command configuration
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5263047Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.5291446Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.7677802Z Removing HTTP extra header
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.7683365Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.7703229Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.7846965Z Removing includeIf entries pointing to credentials config files
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.7850689Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.7874977Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.8021473Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.8051391Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path /home/runner/work/_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.8068381Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.8089236Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.8111605Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.8132345Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.8133182Z ##[group]Fetching the repository
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:53:46.8137920Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 952a210401b84a0f2fa1e9808a2ef27101221792
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4613312Z From https://github.com/pwdel/autonomous-crawler-lab
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4613879Z  * branch            952a210401b84a0f2fa1e9808a2ef27101221792 -> FETCH_HEAD
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4620455Z [command]/usr/bin/git rev-parse --verify --quiet 952a210401b84a0f2fa1e9808a2ef27101221792^{object}
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4642337Z 952a210401b84a0f2fa1e9808a2ef27101221792
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4646395Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4647088Z ##[group]Determining the checkout info
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4647847Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4648971Z [command]/usr/bin/git sparse-checkout disable
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4722943Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4745384Z ##[group]Checking out the ref
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:18.4747025Z [command]/usr/bin/git checkout --progress --force 952a210401b84a0f2fa1e9808a2ef27101221792
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.5000328Z Updating files:  19% (1445/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.6031151Z Updating files:  20% (1450/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.6390749Z Updating files:  21% (1522/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.6567332Z Updating files:  22% (1595/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.7359402Z Updating files:  23% (1667/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.7679372Z Updating files:  24% (1740/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.7867130Z Updating files:  25% (1812/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.8123702Z Updating files:  26% (1884/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.8358004Z Updating files:  27% (1957/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.8555073Z Updating files:  28% (2029/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.8722237Z Updating files:  29% (2102/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.8893613Z Updating files:  30% (2174/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.9042143Z Updating files:  31% (2247/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.9228628Z Updating files:  32% (2319/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.9400450Z Updating files:  33% (2392/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:19.9461903Z Updating files:  34% (2464/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:20.0118561Z Updating files:  35% (2537/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:20.2034923Z Updating files:  36% (2609/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:20.4223892Z Updating files:  37% (2682/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:20.4854204Z Updating files:  38% (2754/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:20.6441656Z Updating files:  38% (2773/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:20.8729661Z Updating files:  39% (2826/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:21.0954393Z Updating files:  40% (2899/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:21.3183205Z Updating files:  41% (2971/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:21.4868113Z Updating files:  42% (3044/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:21.5384544Z Updating files:  42% (3097/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:21.8021490Z Updating files:  43% (3116/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.0298087Z Updating files:  44% (3189/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.0948054Z Updating files:  45% (3261/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.1038462Z Updating files:  46% (3334/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.1583447Z Updating files:  47% (3406/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.1959584Z Updating files:  48% (3479/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.2347259Z Updating files:  49% (3551/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.2429770Z Updating files:  50% (3623/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.2964797Z Updating files:  51% (3696/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.3338266Z Updating files:  52% (3768/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.3488372Z Updating files:  53% (3841/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.4116174Z Updating files:  54% (3913/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.5926626Z Updating files:  55% (3986/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.6937034Z Updating files:  55% (4012/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.8557227Z Updating files:  56% (4058/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:22.9842194Z Updating files:  57% (4131/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0326698Z Updating files:  58% (4203/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0368085Z Updating files:  59% (4276/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0456503Z Updating files:  60% (4348/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0472669Z Updating files:  61% (4421/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0498679Z Updating files:  62% (4493/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0568855Z Updating files:  63% (4565/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0589960Z Updating files:  64% (4638/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0620425Z Updating files:  65% (4710/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.0955359Z Updating files:  66% (4783/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.1485068Z Updating files:  67% (4855/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.2019796Z Updating files:  68% (4928/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.2716992Z Updating files:  69% (5000/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.3266039Z Updating files:  70% (5073/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.3815064Z Updating files:  71% (5145/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.4298840Z Updating files:  72% (5218/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.4536397Z Updating files:  73% (5290/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.4742139Z Updating files:  74% (5363/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.5093063Z Updating files:  75% (5435/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.5871030Z Updating files:  75% (5444/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.6019791Z Updating files:  76% (5507/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.6156069Z Updating files:  77% (5580/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.7196086Z Updating files:  78% (5652/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.8020813Z Updating files:  79% (5725/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.8506932Z Updating files:  80% (5797/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.9134303Z Updating files:  81% (5870/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:23.9919921Z Updating files:  82% (5942/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.0696433Z Updating files:  83% (6015/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.0793693Z Updating files:  84% (6087/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.0898889Z Updating files:  85% (6160/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.0993426Z Updating files:  86% (6232/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.1096091Z Updating files:  87% (6305/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.1199905Z Updating files:  88% (6377/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.1305633Z Updating files:  89% (6449/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.2049035Z Updating files:  90% (6522/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.2465983Z Updating files:  91% (6594/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.2628569Z Updating files:  92% (6667/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.3331560Z Updating files:  93% (6739/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.3762258Z Updating files:  94% (6812/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.3922240Z Updating files:  95% (6884/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4218017Z Updating files:  96% (6957/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4576088Z Updating files:  97% (7029/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4605886Z Updating files:  98% (7102/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4768396Z Updating files:  99% (7174/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4768849Z Updating files: 100% (7246/7246)
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4769101Z Updating files: 100% (7246/7246), done.
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4903270Z Note: switching to '952a210401b84a0f2fa1e9808a2ef27101221792'.
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4903529Z 
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4903712Z You are in 'detached HEAD' state. You can look around, make experimental
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4904226Z changes and commit them, and you can discard any commits you make in this
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4904613Z state without impacting any branches by switching back to a branch.
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4904847Z 
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4905013Z If you want to create a new branch to retain commits you create, you may
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4905397Z do so (now or later) by using -c with the switch command. Example:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4905618Z 
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4905747Z   git switch -c <new-branch-name>
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4905948Z 
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4906129Z Or undo this operation with:
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4906302Z 
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4906436Z   git switch -
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4906596Z 
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4906855Z Turn off this advice by setting config variable advice.detachedHead to false
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4907231Z 
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.4907529Z HEAD is now at 952a210 Verify resin geometry by exact native identity and independent properties
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.5028901Z ##[endgroup]
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.5072817Z [command]/usr/bin/git log -1 --format=%H
+isolated-native-probe	Run actions/checkout@v7.0.1	2026-12-05T23:54:24.5093216Z 952a210401b84a0f2fa1e9808a2ef27101221792
+isolated-native-probe	Run actions/setup-python@v7.1.0	﻿2026-12-05T23:54:24.5375977Z ##[group]Run actions/setup-python@v7.1.0
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5376346Z with:
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5376574Z   python-version: 3.11.15
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5376831Z   check-latest: false
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5378625Z   token: ***
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5378919Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5379252Z   update-environment: true
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5379496Z   allow-prereleases: false
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5379739Z   freethreaded: false
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5379931Z env:
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5380173Z   OMP_NUM_THREADS: 1
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5380389Z   OPENBLAS_NUM_THREADS: 1
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5380620Z   MKL_NUM_THREADS: 1
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5380860Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.5381083Z ##[endgroup]
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.6268275Z ##[group]Installed versions
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:24.7407376Z Version 3.11.15 was not found in the local cache
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:25.4621679Z Version 3.11.15 is available for downloading
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:25.4622400Z Download from "https://github.com/actions/python-versions/releases/download/3.11.15-27649667267/python-3.11.15-linux-24.04-x64.tar.gz"
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:26.7483407Z Extract downloaded archive
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:26.7588225Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/46994e2c-ed51-4a8d-8b7b-a7e45f64db18 -f /home/runner/work/_temp/c33ff2b6-1f29-47b3-a7d2-76d3abc17a94
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:28.4173275Z Execute installation script
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:28.4255917Z Check if Python hostedtoolcache folder exist...
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:28.4256315Z Create Python 3.11.15 folder
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:28.4266534Z Copy Python binaries to hostedtoolcache folder
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:28.6512683Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:28.6538238Z Upgrading pip...
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:32.8005089Z Collecting pip
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:32.8448258Z Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:32.9447807Z Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.1607295Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 9.2 MB/s eta 0:00:00
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.1607805Z 
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.2033779Z Installing collected packages: pip
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.2034370Z Attempting uninstall: pip
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.2045230Z Found existing installation: pip 24.0
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.2258096Z Uninstalling pip-24.0:
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.2297070Z Successfully uninstalled pip-24.0
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.7942808Z Successfully installed pip-26.3
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.8552159Z Create complete file
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.8579741Z Successfully set up CPython (3.11.15)
+isolated-native-probe	Run actions/setup-python@v7.1.0	2026-12-05T23:54:33.8580955Z ##[endgroup]
+isolated-native-probe	Install the pinned native CAD tools	﻿2026-12-05T23:54:33.8724040Z ##[group]Run python -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:33.8724573Z ^[[36;1mpython -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt^[[0m
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3788725Z shell: /usr/bin/bash -e {0}
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3789057Z env:
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3789292Z   OMP_NUM_THREADS: 1
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3789568Z   OPENBLAS_NUM_THREADS: 1
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3789800Z   MKL_NUM_THREADS: 1
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3790014Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3790331Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3790712Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3791126Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3791453Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3791806Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3792166Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:34.3792714Z ##[endgroup]
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.1737804Z Collecting anytree==2.13.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 1))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.2981562Z   Downloading anytree-2.13.0-py3-none-any.whl.metadata (8.0 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.3167517Z Collecting asttokens==3.0.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 2))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.3488445Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.3662820Z Collecting bd_materials==0.2.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 3))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.4010611Z   Downloading bd_materials-0.2.6-py3-none-any.whl.metadata (33 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.4323779Z Collecting build123d==0.13.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 4))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.4664967Z   Downloading build123d-0.13.0-py3-none-any.whl.metadata (14 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.5021740Z Collecting cadquery-ocp-novtk==8.0.1.1.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 5))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.5357671Z   Downloading cadquery_ocp_novtk-8.0.1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (886 bytes)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.5516621Z Collecting cadquery-ocp-proxy==8.0.1.1.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 6))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.5848336Z   Downloading cadquery_ocp_proxy-8.0.1.1.0-py3-none-any.whl.metadata (4.7 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.6040560Z Collecting certifi==2026.11.20 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 7))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.6362112Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.7365502Z Collecting charset-normalizer==3.5.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 8))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.7685379Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.7941354Z Collecting cloudpickle==3.1.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 9))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.8280360Z   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.8475325Z Collecting dataclasses-json==0.6.7 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 10))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.8791901Z   Downloading dataclasses_json-0.6.7-py3-none-any.whl.metadata (25 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.8982166Z Collecting Deprecated==1.3.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 11))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.9300695Z   Downloading deprecated-1.3.1-py2.py3-none-any.whl.metadata (5.9 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.9449301Z Collecting executing==2.3.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 12))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:35.9772317Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.0393818Z Collecting ezdxf==1.4.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 13))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.0731203Z   Downloading ezdxf-1.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (10 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.1647910Z Collecting fonttools==4.69.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 14))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.1987418Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.2594407Z Collecting idna==3.21 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 15))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.2920785Z   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.3165417Z Collecting ipython==9.19.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 16))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.3492967Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.3766091Z Collecting ipython_pygments_lexers==1.2.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 17))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.4094156Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.4246104Z Collecting jedi==0.20.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 18))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.4570416Z   Downloading jedi-0.20.1-py2.py3-none-any.whl.metadata (23 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.4779316Z Collecting joblib==1.6.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 19))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.5094502Z   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.5277170Z Collecting lib3mf==2.5.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 20))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.5613254Z   Downloading lib3mf-2.5.0-py3-none-manylinux2014_x86_64.whl.metadata (6.2 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.5839343Z Collecting marshmallow==3.26.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 21))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.6153411Z   Downloading marshmallow-3.26.2-py3-none-any.whl.metadata (7.3 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.6304075Z Collecting matplotlib-inline==0.2.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 22))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.6621589Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.6777336Z Collecting mpmath==1.3.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 23))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.7099317Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.7236092Z Collecting mypy_extensions==1.2.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 24))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.7553976Z   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.7805554Z Collecting narwhals==2.30.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 25))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.8133744Z   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.9337480Z Collecting numpy==2.4.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 26))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.9663238Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:36.9835583Z Collecting ocp_gordon==0.3.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 27))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.0179548Z   Downloading ocp_gordon-0.3.1-py3-none-any.whl.metadata (5.2 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.0386859Z Collecting ocpsvg==0.7.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 28))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.0734737Z   Downloading ocpsvg-0.7.0-py3-none-any.whl.metadata (918 bytes)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.0887885Z Collecting packaging==26.4 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 29))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.1213373Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.1380138Z Collecting parso==0.8.7 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 30))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.1696322Z   Downloading parso-0.8.7-py2.py3-none-any.whl.metadata (8.2 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.1839898Z Collecting pexpect==4.9.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 31))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.2154866Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.3307196Z Collecting pillow==13.0.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 32))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.3725534Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.3921041Z Collecting platformdirs==4.14.9 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 33))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.4238195Z   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.4456718Z Collecting prompt_toolkit==3.0.53 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 34))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.4769364Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.5220645Z Collecting psutil==7.2.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 35))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.5535568Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.5701320Z Collecting ptyprocess==0.7.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 36))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.6015411Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.6172822Z Collecting pure_eval==0.2.4 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 37))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.6493479Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.6645612Z Collecting pygltflib==1.16.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 38))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.6985430Z   Downloading pygltflib-1.16.5-py3-none-any.whl.metadata (33 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.7188422Z Collecting Pygments==2.21.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 39))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.7516916Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.7751235Z Collecting pyparsing==3.3.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 40))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.8063970Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.8254682Z Collecting requests==2.34.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 41))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.8594823Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.9126948Z Collecting scikit-learn==1.9.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 42))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:37.9450035Z   Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.0229442Z Collecting scipy==1.17.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 43))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.0549332Z   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.0798558Z Collecting stack-data==0.6.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 44))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.1157336Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.1358191Z Collecting svgelements==1.9.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 45))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.1676443Z   Downloading svgelements-1.9.6-py2.py3-none-any.whl.metadata (44 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.1898287Z Collecting svgpathtools==1.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 46))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.2223122Z   Downloading svgpathtools-1.8.0-py2.py3-none-any.whl.metadata (22 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.2410211Z Collecting svgwrite==1.4.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 47))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.2750913Z   Downloading svgwrite-1.4.3-py3-none-any.whl.metadata (8.8 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.2912051Z Collecting sympy==1.14.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 48))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.3232835Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.3374249Z Collecting threadpoolctl==3.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 49))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.3690467Z   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.3876002Z Collecting threejs-materials==1.2.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 50))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.4215745Z   Downloading threejs_materials-1.2.5-py3-none-any.whl.metadata (56 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.4420193Z Collecting traitlets==5.16.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 51))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.4746011Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.4938569Z Collecting trianglesolver==1.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 52))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.5259130Z   Downloading trianglesolver-1.2-py3-none-any.whl.metadata (1.7 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.5400907Z Collecting typing-inspect==0.9.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 53))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.5718962Z   Downloading typing_inspect-0.9.0-py3-none-any.whl.metadata (1.5 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.5883897Z Collecting typing_extensions==4.16.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 54))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.6202364Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.6384668Z Collecting urllib3==2.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 55))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.6707729Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.7136508Z Collecting wcwidth==0.9.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 56))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.7457727Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.7630957Z Collecting webcolors==24.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 57))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:38.7966845Z   Downloading webcolors-24.8.0-py3-none-any.whl.metadata (2.6 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:39.0012988Z Collecting wrapt==2.5.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 58))
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:39.0347340Z   Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:39.1093267Z Downloading anytree-2.13.0-py3-none-any.whl (45 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:39.1442312Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:39.1799233Z Downloading bd_materials-0.2.6-py3-none-any.whl (79 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:39.2189277Z Downloading threejs_materials-1.2.5-py3-none-any.whl (89.8 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:39.9805387Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.8/89.8 MB 123.5 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.0124787Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.2098428Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 86.0 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.2423675Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.2650507Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 327.1 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.2974844Z Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.3324489Z Downloading pygltflib-1.16.5-py3-none-any.whl (27 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.3653832Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.3989057Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.4327619Z Downloading idna-3.21-py3-none-any.whl (69 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.4672830Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.5027189Z Downloading webcolors-24.8.0-py3-none-any.whl (15 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.5430422Z Downloading build123d-0.13.0-py3-none-any.whl (387 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:40.5813188Z Downloading cadquery_ocp_novtk-8.0.1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl (66.6 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.4456765Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.6/66.6 MB 76.9 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.4844770Z Downloading ezdxf-1.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.0 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.5150716Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 163.7 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.5481308Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.5968651Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 145.8 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.6289649Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.6429937Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 57.1 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.6759983Z Downloading ocp_gordon-0.3.1-py3-none-any.whl (52 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.7109920Z Downloading cadquery_ocp_proxy-8.0.1.1.0-py3-none-any.whl (3.2 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.7472359Z Downloading ocpsvg-0.7.0-py3-none-any.whl (20 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.7805439Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.8152628Z Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.8687068Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 178.6 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.9014346Z Downloading svgelements-1.9.6-py2.py3-none-any.whl (137 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.9361932Z Downloading svgpathtools-1.8.0-py2.py3-none-any.whl (70 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:41.9737093Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.0101279Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.0441876Z Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.0780013Z Downloading dataclasses_json-0.6.7-py3-none-any.whl (28 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.1112201Z Downloading marshmallow-3.26.2-py3-none-any.whl (50 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.1439605Z Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.1768229Z Downloading deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.2116821Z Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (240 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.2463163Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.2789488Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.3120298Z Downloading jedi-0.20.1-py2.py3-none-any.whl (4.9 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.3594203Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 106.4 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.3911128Z Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.4241506Z Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.4615059Z Downloading lib3mf-2.5.0-py3-none-manylinux2014_x86_64.whl (1.6 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.4689596Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 217.5 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.5006577Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.5349318Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.5380589Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 153.9 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.5730509Z Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.6063769Z Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.6441071Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.6777182Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.7109886Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.7456483Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.7784742Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.8116826Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.8172029Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 259.3 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.8490925Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:42.8832048Z Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.1706873Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 122.7 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.2027908Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.2366105Z Downloading svgwrite-1.4.3-py3-none-any.whl (67 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.2707272Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.2916349Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 306.9 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.3231652Z Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.3581459Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.3951577Z Downloading trianglesolver-1.2-py3-none-any.whl (5.4 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.4280816Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.4354893Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 154.3 MB/s  0:00:00
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:43.8685669Z Installing collected packages: trianglesolver, svgelements, pure_eval, ptyprocess, mpmath, lib3mf, wrapt, webcolors, wcwidth, urllib3, typing_extensions, traitlets, threadpoolctl, sympy, svgwrite, pyparsing, Pygments, psutil, platformdirs, pillow, pexpect, parso, packaging, numpy, narwhals, mypy_extensions, idna, fonttools, executing, cloudpickle, charset-normalizer, certifi, cadquery-ocp-proxy, asttokens, anytree, typing-inspect, stack-data, scipy, requests, prompt_toolkit, ocpsvg, matplotlib-inline, marshmallow, joblib, jedi, ipython_pygments_lexers, ezdxf, Deprecated, cadquery-ocp-novtk, svgpathtools, scikit-learn, ocp_gordon, ipython, dataclasses-json, pygltflib, threejs-materials, bd_materials, build123d
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:57.2640088Z 
+isolated-native-probe	Install the pinned native CAD tools	2026-12-05T23:54:57.2660826Z Successfully installed Deprecated-1.3.1 Pygments-2.21.0 anytree-2.13.0 asttokens-3.0.2 bd_materials-0.2.6 build123d-0.13.0 cadquery-ocp-novtk-8.0.1.1.0 cadquery-ocp-proxy-8.0.1.1.0 certifi-2026.11.20 charset-normalizer-3.5.3 cloudpickle-3.1.3 dataclasses-json-0.6.7 executing-2.3.0 ezdxf-1.4.5 fonttools-4.69.1 idna-3.21 ipython-9.19.1 ipython_pygments_lexers-1.2.0 jedi-0.20.1 joblib-1.6.0 lib3mf-2.5.0 marshmallow-3.26.2 matplotlib-inline-0.2.2 mpmath-1.3.0 mypy_extensions-1.2.0 narwhals-2.30.0 numpy-2.4.6 ocp_gordon-0.3.1 ocpsvg-0.7.0 packaging-26.4 parso-0.8.7 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.9 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure_eval-0.2.4 pygltflib-1.16.5 pyparsing-3.3.3 requests-2.34.2 scikit-learn-1.9.1 scipy-1.17.1 stack-data-0.6.3 svgelements-1.9.6 svgpathtools-1.8.0 svgwrite-1.4.3 sympy-1.14.0 threadpoolctl-3.8.0 threejs-materials-1.2.5 traitlets-5.16.1 trianglesolver-1.2 typing-inspect-0.9.0 typing_extensions-4.16.0 urllib3-2.8.0 wcwidth-0.9.6 webcolors-24.8.0 wrapt-2.5.2
+isolated-native-probe	Record isolated probe scope and environment	﻿2026-12-05T23:54:57.3898263Z ##[group]Run mkdir -p .tools/mechanical-r2-runner
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3898687Z ^[[36;1mmkdir -p .tools/mechanical-r2-runner^[[0m
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3899044Z ^[[36;1mgit rev-parse HEAD > .tools/mechanical-r2-runner/source-commit.txt^[[0m
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3899444Z ^[[36;1mcat /etc/os-release > .tools/mechanical-r2-runner/os-release.txt^[[0m
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3899794Z ^[[36;1muname -a > .tools/mechanical-r2-runner/uname.txt^[[0m
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3900142Z ^[[36;1mpython --version > .tools/mechanical-r2-runner/python-version.txt^[[0m
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3900598Z ^[[36;1mpython -m pip freeze > .tools/mechanical-r2-runner/requirements-lock.txt^[[0m
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3901226Z ^[[36;1mecho 'Isolated artificial-origin unit fixtures only. No installed assembly, project solve or registered study.' > .tools/mechanical-r2-runner/probe-scope.txt^[[0m
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3931586Z shell: /usr/bin/bash -e {0}
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3931904Z env:
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3932170Z   OMP_NUM_THREADS: 1
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3932542Z   OPENBLAS_NUM_THREADS: 1
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3932981Z   MKL_NUM_THREADS: 1
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3933237Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3933620Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3934135Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3934632Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3935104Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3935685Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3936212Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+isolated-native-probe	Record isolated probe scope and environment	2026-12-05T23:54:57.3936620Z ##[endgroup]
+isolated-native-probe	Check the specific native geometry failures in isolation	﻿2026-12-05T23:54:57.5571287Z ##[group]Run python -B - <<'PYPROBE'
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5571637Z ^[[36;1mpython -B - <<'PYPROBE'^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5571969Z ^[[36;1mimport build123d, importlib.metadata, json, platform, unittest^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5572316Z ^[[36;1mfrom pathlib import Path^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5573195Z ^[[36;1mexpected={'python':'3.11.15','build123d':'0.13.0','cadquery-ocp-novtk':'8.0.1.1.0','numpy':'2.4.6','scipy':'1.17.1'}^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5573893Z ^[[36;1mactual={'python':platform.python_version(),**{k:importlib.metadata.version(k) for k in expected if k!='python'}}^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5574433Z ^[[36;1mif actual!=expected:raise RuntimeError(f'Probe runtime differs from pins: {actual}')^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5574909Z ^[[36;1mnames=['tests.test_mechanical_r2_isolated_guides.QuickNativeProbes',^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5575307Z ^[[36;1m       'tests.test_mechanical_r2_isolated_guides.StaticWindows',^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5575670Z ^[[36;1m       'tests.test_mechanical_r2_routing_support.CurvedShellFixtures']^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5576267Z ^[[36;1mresult=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromNames(names))^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5576788Z ^[[36;1mif not result.wasSuccessful() or result.skipped or result.testsRun<9:raise SystemExit(1)^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5577332Z ^[[36;1mrecord=json.loads(Path('.tools/mechanical-r2-runner/quick-native.json').read_text())^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5577888Z ^[[36;1mif len(record['results'])!=2 or not all(v['pass'] for v in record['results']):raise RuntimeError('Missing or failed native probe records')^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5578337Z ^[[36;1mPYPROBE^[[0m
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5603674Z shell: /usr/bin/bash -e {0}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5603976Z env:
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5604182Z   OMP_NUM_THREADS: 1
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5604429Z   OPENBLAS_NUM_THREADS: 1
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5604685Z   MKL_NUM_THREADS: 1
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5604927Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5605224Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5605595Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5605957Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5606288Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5606598Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5606960Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:54:57.5607271Z ##[endgroup]
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:47.9624054Z test_critical_parts_at_synthetic_origin (tests.test_mechanical_r2_isolated_guides.QuickNativeProbes.test_critical_parts_at_synthetic_origin) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:47.9625987Z test_boolean_module_in_source_closure (tests.test_mechanical_r2_isolated_guides.StaticWindows.test_boolean_module_in_source_closure) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:47.9627710Z test_complete_target_box_including_all_boundaries (tests.test_mechanical_r2_isolated_guides.StaticWindows.test_complete_target_box_including_all_boundaries) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:47.9629290Z test_default_profiled_native_query_enabled (tests.test_mechanical_r2_isolated_guides.StaticWindows.test_default_profiled_native_query_enabled) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:47.9630499Z test_impossible_measurements_fail_closed (tests.test_mechanical_r2_isolated_guides.StaticWindows.test_impossible_measurements_fail_closed) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:47.9745136Z test_invalid_result_rejected_and_auxiliary_window_falls_back (tests.test_mechanical_r2_isolated_guides.StaticWindows.test_invalid_result_rejected_and_auxiliary_window_falls_back) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:47.9757291Z test_invalid_volume_cannot_establish_region_or_travel_clearance (tests.test_mechanical_r2_isolated_guides.StaticWindows.test_invalid_volume_cannot_establish_region_or_travel_clearance) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:47.9783058Z test_mutation_guard_detects_vertex_tolerance_change (tests.test_mechanical_r2_isolated_guides.StaticWindows.test_mutation_guard_detects_vertex_tolerance_change) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:48.1928931Z test_static_contact_and_reimport (tests.test_mechanical_r2_isolated_guides.StaticWindows.test_static_contact_and_reimport) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:48.9924772Z test_band_identity_excludes_geometric_and_topological_changes (tests.test_mechanical_r2_routing_support.CurvedShellFixtures.test_band_identity_excludes_geometric_and_topological_changes) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:55:48.9926008Z test_band_phase_trace (tests.test_mechanical_r2_routing_support.CurvedShellFixtures.test_band_phase_trace)
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:56:04.6377415Z Band phase trace {"radius": 17.416, "split": false, "baseline": {"volume_mm3": 0.5358300429962866, "valid": true, "centre_mm": [238.68909918552555, 109.30382488869769, 120.91051824672864], "bounds_mm": [[237.63694330248708, 108.21823835233168, 119.82771404745822], [239.76279750016585, 110.38876884583097, 121.99309706718374]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "05262217799aed0bb83379a0aea3a8b05d32edede1eb98106c9b21c6cb9a6d2c", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.53583004299626}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": true, "sha256": "44cc7d1505b1eb2165b5c91e90267e6f2a500fd9b14ed29f42d3881c929452aa", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.5358300429962373}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:56:19.6817236Z Band phase trace {"radius": 175.525, "split": false, "baseline": {"volume_mm3": 0.5358300429963476, "valid": true, "centre_mm": [235.9830259528825, 107.4587140083116, 129.11086206190595], "bounds_mm": [[234.94565959247512, 106.3691331685912, 128.12259093399004], [237.02015621492126, 108.54872852206692, 130.09496864969563]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "2045abf793b4e9313bbb9566db768ab19fe1e6b16dfc109ec3b28f37663ee7fc", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429963657}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": true, "sha256": "b79ff342d73cb5004ac8e41a1cb04920458139e643c1ddc47d7c49b907941176", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.5358300429963216}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.5358300429963657, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:56:32.9951334Z Band phase trace {"radius": 5155.256, "split": false, "baseline": {"volume_mm3": 0.5358300429961618, "valid": true, "centre_mm": [235.9545614410097, 107.04553965496532, 129.98465162171883], "bounds_mm": [[234.91989336910405, 105.95682543332283, 128.9584649529046], [236.98922922535252, 108.13427809988215, 131.01071952099835]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "4f43ac580bdee75b884f5edd67f6c1f372ac8498be40a6cb4d0c73f7d0386996", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429963707}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "0 direct cut", "changed": true, "sha256": "784cfb9abec6fc5bbe91dd1c1c39c8ce6b25dfeecda1ef1ebcd696f296a74e9c", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.535830042996364}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:56:33.2354358Z Band phase trace {"radius": 0, "split": true, "baseline": {"volume_mm3": 0.5358300429962732, "valid": true, "centre_mm": [20.00668757917411, 20.100074401427012, -0.008025915283761014], "bounds_mm": [[19.100617350501103, 19.4516269822769, -0.8928000999999999], [20.89280010000001, 20.75719814029266, 0.9053526528288178]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.000000055388892e-07, 1e-07, 1.0000000000000002e-07, 1.0000000558189902e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1.000000055388892e-07, 1e-07, 1.0000000000000002e-07, 1e-07, 1e-07, 1.0000000547087672e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": false, "original_sha256": "9e4ab2846e6206097634c7a79acf3d5d3cf8827bc57936c69d86d00b98cc9e49", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429962746}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": false}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "1 outer common", "changed": false}, {"phase": "1 outer volume", "changed": false, "result": 0.31078142493783734}, {"phase": "1 inner common", "changed": false}, {"phase": "1 inner volume", "changed": false, "result": 0.0}, {"phase": "1 direct cut", "changed": false}, {"phase": "1 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.2250486180584379, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.31078142493783734, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result", "Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:56:33.2363295Z Diagnostics for object state and coincident surface operations. ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:56:56.3487359Z Isolated band certificate {"counts": {"1": 575, "2": 28}, "max_error": {"volume_mm3": 2.319255898441952e-13, "area_mm2": 5.094591415399918e-12, "centre_mm": 1.0252028626881633e-11}, "failures": []}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:56:56.3530830Z test_canonical_identity_on_all_isolated_source_bands (tests.test_mechanical_r2_routing_support.CurvedShellFixtures.test_canonical_identity_on_all_isolated_source_bands) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:01.4486962Z Curved retention diagnostic {"radius": 17.416, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "original_equal": true, "flags_equal": true, "installed_sha256": "99e898db32c57d81ac6ecaabd94181ef5575b8bec13f5428a5d6e67fabba1b34", "reference_sha256": "99e898db32c57d81ac6ecaabd94181ef5575b8bec13f5428a5d6e67fabba1b34", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [238.6890991855255, 109.30382488869779, 120.91051824672859]}, "installed": {"volume_mm3": 0.53583004299626, "area_mm2": 14.253079143700589, "centre_mm": [238.6890991855254, 109.30382488869769, 120.91051824672856]}, "reference": {"volume_mm3": 0.53583004299626, "area_mm2": 14.253079143700589, "centre_mm": [238.6890991855254, 109.30382488869769, 120.91051824672856]}, "residual": {"volume_mm3": 1.4654943925052066e-14, "area_mm2": 3.304023721284466e-13, "centre_mm": 1.3406493525361332e-13}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 5.062616992290714e-14, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.594342292979132, "inner_common_mm3": 2.284973956416928, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:06.7742981Z Curved retention diagnostic {"radius": 175.525, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "original_equal": true, "flags_equal": true, "installed_sha256": "6d1b502597a4ec2cbed944cc7da35859825d616b5e0f12ee5f7043d6403786b8", "reference_sha256": "6d1b502597a4ec2cbed944cc7da35859825d616b5e0f12ee5f7043d6403786b8", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [235.9830259528826, 107.45871400831159, 129.1108620619058]}, "installed": {"volume_mm3": 0.5358300429963657, "area_mm2": 14.253079143701175, "centre_mm": [235.98302595288254, 107.45871400831159, 129.11086206190583]}, "reference": {"volume_mm3": 0.5358300429963657, "area_mm2": 14.253079143701175, "centre_mm": [235.98302595288254, 107.45871400831159, 129.11086206190583]}, "residual": {"volume_mm3": 9.103828801926284e-14, "area_mm2": 2.5579538487363607e-13, "centre_mm": 6.355287432313019e-14}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 4.884981308350689e-14, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.5943422929791793, "inner_common_mm3": 2.284973956416973, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:11.8590691Z Curved retention diagnostic {"radius": 5155.256, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "original_equal": true, "flags_equal": true, "installed_sha256": "942c5ba20161313e6f944894b9ca535a656586934492973cfe5aa06c79965b78", "reference_sha256": "942c5ba20161313e6f944894b9ca535a656586934492973cfe5aa06c79965b78", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [235.9545614410097, 107.04553965496507, 129.98465162172033]}, "installed": {"volume_mm3": 0.5358300429963707, "area_mm2": 14.253079143704099, "centre_mm": [235.95456144100953, 107.04553965496505, 129.98465162171956]}, "reference": {"volume_mm3": 0.5358300429963707, "area_mm2": 14.253079143704099, "centre_mm": [235.95456144100953, 107.04553965496505, 129.98465162171956]}, "residual": {"volume_mm3": 9.603429163007604e-14, "area_mm2": 3.1796787425264483e-12, "centre_mm": 7.862340790792958e-13}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 0.0, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.5943422929799738, "inner_common_mm3": 2.2849739564176774, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:12.2056938Z test_nested_filled_sweeps_cover_curved_annulus (tests.test_mechanical_r2_routing_support.CurvedShellFixtures.test_nested_filled_sweeps_cover_curved_annulus) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:12.2102997Z test_raw_tolerance_below_native_serialization_floor (tests.test_mechanical_r2_routing_support.CurvedShellFixtures.test_raw_tolerance_below_native_serialization_floor) ... ok
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:12.2103725Z 
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:12.2104104Z ----------------------------------------------------------------------
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:12.2104559Z Ran 14 tests in 131.190s
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:12.2104755Z 
+isolated-native-probe	Check the specific native geometry failures in isolation	2026-12-05T23:57:12.2104870Z OK
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	﻿2026-12-05T23:57:12.5546279Z ##[group]Run actions/upload-artifact@v7.0.2
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5546586Z with:
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5546916Z   name: mechanical-r2-isolated-probe-952a210401b84a0f2fa1e9808a2ef27101221792
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5547291Z   path: .tools/mechanical-r2-runner/
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5547545Z   if-no-files-found: error
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5547774Z   retention-days: 14
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5547985Z   compression-level: 6
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5548209Z   overwrite: false
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5548448Z   include-hidden-files: false
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5548665Z   archive: true
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5548899Z env:
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5549093Z   OMP_NUM_THREADS: 1
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5549303Z   OPENBLAS_NUM_THREADS: 1
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5549535Z   MKL_NUM_THREADS: 1
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5549741Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5550052Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5550399Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5550834Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5551158Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5551481Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5551834Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.5552089Z ##[endgroup]
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.6625095Z With the provided path, there will be 7 files uploaded
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.6626087Z Artifact name is valid!
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:12.6626532Z Root directory input is valid!
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:13.2140335Z Uploading artifact: mechanical-r2-isolated-probe-952a210401b84a0f2fa1e9808a2ef27101221792.zip
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:13.2166632Z Beginning upload of artifact content to blob storage
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:13.6724450Z Uploaded bytes 4119
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:13.7661375Z Finished uploading artifact content to blob storage!
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:13.7662214Z SHA256 digest of uploaded artifact is 59f9840bc444854766e3273ca71c3ef5fbc336d88a1deff666ababe5fbeb32a4
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:13.7663006Z Finalizing artifact upload
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:14.2859734Z Artifact mechanical-r2-isolated-probe-952a210401b84a0f2fa1e9808a2ef27101221792 successfully finalized. Artifact ID 15959842934
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:14.2860899Z Artifact mechanical-r2-isolated-probe-952a210401b84a0f2fa1e9808a2ef27101221792 has been successfully uploaded! Final size is 4119 bytes. Artifact ID is 15959842934
+isolated-native-probe	Run actions/upload-artifact@v7.0.2	2026-12-05T23:57:14.2863098Z Artifact download URL: https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47584828047/artifacts/15959842934
+isolated-native-probe	Post Run actions/setup-python@v7.1.0	﻿2026-12-05T23:57:14.2997091Z Post job cleanup.
+isolated-native-probe	Post Run actions/checkout@v7.0.1	﻿2026-12-05T23:57:14.3932362Z Post job cleanup.
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4598923Z [command]/usr/bin/git version
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4627348Z git version 2.56.1
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4649309Z Temporarily overriding HOME='/home/runner/work/_temp/d3489e1f-c58e-4f7d-bc1c-627644dea25b' before making global git config changes
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4650564Z Adding repository directory to the temporary git global config as a safe directory
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4653364Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4676007Z Removing SSH command configuration
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4680468Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4704029Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4870315Z Removing HTTP extra header
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4873887Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.4904459Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5134083Z Removing includeIf entries pointing to credentials config files
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5163340Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5193393Z includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5194361Z includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5197171Z includeif.gitdir:/github/workspace/.git.path
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5197824Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5199179Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5213713Z /home/runner/work/_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5216866Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-1ad8d692\-201c\-4726\-b76e\-cb5c350af186\.config
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5254796Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5293450Z /home/runner/work/_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5309356Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-1ad8d692\-201c\-4726\-b76e\-cb5c350af186\.config
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5312028Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5337564Z /github/runner_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5345854Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-1ad8d692\-201c\-4726\-b76e\-cb5c350af186\.config
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5369038Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5399668Z /github/runner_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5406177Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-1ad8d692\-201c\-4726\-b76e\-cb5c350af186\.config
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5436098Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+isolated-native-probe	Post Run actions/checkout@v7.0.1	2026-12-05T23:57:14.5588180Z Removing credentials config '/home/runner/work/_temp/git-credentials-1ad8d692-201c-4726-b76e-cb5c350af186.config'
+isolated-native-probe	Complete job	﻿2026-12-05T23:57:14.5686840Z Cleaning up orphan processes

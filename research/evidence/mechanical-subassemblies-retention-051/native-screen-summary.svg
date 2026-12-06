@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="700" viewBox="0 0 1080 700" role="img" aria-labelledby="title desc">
+<title id="title">Corrected local cassette native results</title>
+<desc id="desc">The corrected 051 local model passed 384 bearings and38 motions for31assemblies. No physical acceptance.</desc>
+<rect width="1080" height="700" fill="#f7f9fa"/>
+<g font-family="Arial,sans-serif" fill="#203441">
+<text x="36" y="48" font-size="28">051-run-01 · corrected local cassette model</text>
+<text x="36" y="80" font-size="16">Source-sized bodies, fitted sensor keepers, module lands and staged service checks</text>
+<text x="36" y="123" font-size="19">Recorded quantity</text><text x="690" y="123" font-size="19">048 first case</text><text x="875" y="123" font-size="19">051 revision</text>
+<rect x="36" y="145" width="1008" height="39" fill="#e4efea"/>
+<text x="49" y="171" font-size="19">Local assemblies</text><text x="800" y="171" text-anchor="end" font-size="21">31</text><text x="1000" y="171" text-anchor="end" font-size="21">31</text>
+<rect x="36" y="193" width="1008" height="39" fill="#e4efea"/>
+<text x="49" y="219" font-size="19">Native solids</text><text x="800" y="219" text-anchor="end" font-size="21">1,244</text><text x="1000" y="219" text-anchor="end" font-size="21">1,524</text>
+<rect x="36" y="241" width="1008" height="39" fill="#e4efea"/>
+<text x="49" y="267" font-size="19">Explicit bearing checks</text><text x="800" y="267" text-anchor="end" font-size="21">0</text><text x="1000" y="267" text-anchor="end" font-size="21">384</text>
+<rect x="36" y="289" width="1008" height="39" fill="#e4efea"/>
+<text x="49" y="315" font-size="19">Staged removal motions</text><text x="800" y="315" text-anchor="end" font-size="21">0</text><text x="1000" y="315" text-anchor="end" font-size="21">38</text>
+<text x="36" y="385" font-size="22">0 invalid solids · 0 unintended intersections · 31/31 STEP round trips</text>
+<text x="36" y="421" font-size="19">384/384 bearings pass · 38/38 motions pass · 520 references reconciled</text>
+<text x="36" y="455" font-size="16">Intersection threshold 1e−6 mm³ · AABB 1e−9 mm · motion sampling ≤0.5 mm</text>
+<rect x="36" y="481" width="1008" height="105" fill="#f7e7d2"/>
+<text x="50" y="513" font-size="20">Conditional finished local geometry · no physical acceptance</text>
+<text x="50" y="543" font-size="17">Measured-part liners and gauges required. Raw printed nut pockets fail.</text>
+<text x="50" y="569" font-size="17">Global enclosure, harness reach, loads and electrical function remain separate.</text>
+<text x="36" y="622" font-size="13">CAD source 856e82429ca4d898054d16ff6342e30bb44756a9 · 2026-12-05T19:01:55.756548+00:00</text>
+<text x="36" y="649" font-size="14">Raw: 051 manifest + native/descriptor coverage + each station report; earlier048 retained.</text>
+<text x="36" y="675" font-size="13">Counts summarize declared checks. New bearings/motions were absent from the first screen.</text>
+</g></svg>

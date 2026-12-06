@@ -1,0 +1,3065 @@
+{
+  "acquired_at": "2026-12-06T08:29:37.972080+00:00",
+  "scope": "Actual registered native execution interrupted by its declared 90 minute step limit; no final manifest or case verdict exists",
+  "artifact": {
+    "id": 15978805563,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3ODgwNTU2Mw==",
+    "name": "mechanical-r2-toolchain-eea2bd399004cbd0d8715f96a84a1cbf0f180a35",
+    "size_in_bytes": 22810354,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15978805563",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15978805563/zip",
+    "expired": false,
+    "digest": "sha256:06e46455872f772de30a5e7e3b04397080385e6da7e49134a4dfd0e8e066ecab",
+    "created_at": "2026-12-06T08:27:26Z",
+    "updated_at": "2026-12-06T08:27:26Z",
+    "expires_at": "2026-12-20T08:27:22Z",
+    "workflow_run": {
+      "id": 47616985741,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35"
+    }
+  },
+  "source_commit": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35",
+  "archive_sha256": "06e46455872f772de30a5e7e3b04397080385e6da7e49134a4dfd0e8e066ecab",
+  "archive_bytes": 22810354,
+  "archive_entries": [
+    {
+      "archive_path": ".tools/mechanical-r2-runner/055-run-01-start.json",
+      "bytes": 92700,
+      "sha256": "52de679ac792127a561aea30416d2eb8f1a5f1a30a061a92344c9070c64b8bde"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/native-checks.json",
+      "bytes": 2335,
+      "sha256": "fb7bfb9f3f2b04f208389243d79c83a4c48b54d6608464162079d52934dc760e"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/os-release.txt",
+      "bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/execution-reservation.json",
+      "bytes": 560,
+      "sha256": "d67ddcf1ba2232b73a728ffde0a7db63e11ca067da0d76918befd265d2670bb4"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/python-version.txt",
+      "bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/requirements-lock.txt",
+      "bytes": 1064,
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/source-commit.txt",
+      "bytes": 41,
+      "sha256": "47679448f25564ee35d6a35a34c80da8c897f734f72d9bfcd4f815952bc8cde5"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/synthetic-toolchain-probe.step",
+      "bytes": 15430,
+      "sha256": "b6762db85c0d2791b2109be7a3c2bfce391fa37f31fa1cc13642d03267c4a05a"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/toolchain-check.json",
+      "bytes": 220,
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/uname.txt",
+      "bytes": 128,
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/design.json",
+      "bytes": 2110405,
+      "sha256": "9243e6b37b655b466fb8d286acfad32a4cf21b29a669d125cfd16aba7beb56f6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/independent-export-audit.json",
+      "bytes": 28356,
+      "sha256": "d9c10cc14b5df9045eb8d9eda1a153feb8b449b3d471bdfa08a751e7986537f2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/manifest.json",
+      "bytes": 74919,
+      "sha256": "15dc69249cf515b5fd24bb5da72d5a30d482cb9909b162d712427ded9e12a3d8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/runtime.json",
+      "bytes": 27150,
+      "sha256": "ef66869bc3f04bdaf92040321bd0c8f7e2656e7a6c694d03721c69b254ce22ab"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/ESC-tray.step",
+      "bytes": 169822,
+      "sha256": "d178322f8b75e83a8c535f5874a365408a9a8cf235103fc80ceb6e40c21d117f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/ESC-tray.stl",
+      "bytes": 51884,
+      "sha256": "6b4f5ea22e0fc8a9a86a98b211bf77211b044592380ff0380087a3595ea71f14"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/assembly.glb",
+      "bytes": 163980,
+      "sha256": "29eb56ad2c1fa79d7f72d360e35a669fab7aedf374106727d7f090c7d98e696e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/assembly.step",
+      "bytes": 399466,
+      "sha256": "c907e6846d3ab664162de9afc8a0ce8a2aab7295e4a67e5afc728356862f4fd5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/esc-bridge.step",
+      "bytes": 25283,
+      "sha256": "7e2a72af863364bece6dacb0944d8fbb8eefb0f2896820864dabcdfc662079a9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/esc-bridge.stl",
+      "bytes": 15484,
+      "sha256": "57b405599dcf8f3368368478e114d32c4aec9f7baa1b5cba42061430be4c13b3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/mesh.json.gz",
+      "bytes": 17718,
+      "sha256": "e1f20738ed963e0e88b4d6c5da47aea6361ef1891ed8807515ae1a64fcba2ae7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/plan.svg",
+      "bytes": 2568,
+      "sha256": "0f733cd5d4f9ebbd79e43e45dec7db0dc6eadbfc0e11ca84f00d76115c431445"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/ESC/report.json",
+      "bytes": 2393,
+      "sha256": "1a8ba572ae21caf0eeff8decfbfb7c357b81b6c22b66cbf14a73284489e080b5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/GNSS/GNSS-tray.step",
+      "bytes": 151387,
+      "sha256": "4da2fb94353b8c3973182649929836219d5132c238cab0748662eed49eeba62e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/GNSS/GNSS-tray.stl",
+      "bytes": 78684,
+      "sha256": "0c1c8f6e8d7f49cc5717ebdaa2eb8e6b08659988b81c824713142eef150e995f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/GNSS/MOD2.step",
+      "bytes": 70550,
+      "sha256": "a16c7e5d2d8ad2da00c1850fafc90c82012e09553daa5fde2d30ed7bdf00fb27"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/GNSS/assembly.glb",
+      "bytes": 276420,
+      "sha256": "a379552b4a036fec433e65d93b4fc43e7a08056bc1d7a7f3bfbe972e62f2fe81"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/GNSS/mesh.json.gz",
+      "bytes": 37868,
+      "sha256": "1012195858c8e009c66fdbceecfe55b1083f26f0c332a5730368a72b5d22e9d4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/GNSS/assembly.step",
+      "bytes": 475315,
+      "sha256": "d9b83cf56565ba591593d498979129681ae8a125b98ef4ad1d9365a5a4d1e024"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/GNSS/plan.svg",
+      "bytes": 3112,
+      "sha256": "f46bd77a03ae9f9592eb1b29a89d93e5e157d4691c7e0992200db328d55f0934"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/GNSS/report.json",
+      "bytes": 3110,
+      "sha256": "27eb63f9b795e01bda1287b29bc19e9c19f61ded6f3c2e093c89ebadabc9fccf"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/J1103-clip.step",
+      "bytes": 25283,
+      "sha256": "897ca8b00dbca1583c3a8a0e8812db117ae43de051a89806dd9b73d78ccc70ce"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/J1103-clip.stl",
+      "bytes": 15484,
+      "sha256": "c0f1d78da7957f6b93d7a394bdaedba5db4099b104ddd9e2d408aed6a57a72a9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/J1103-tray.step",
+      "bytes": 169646,
+      "sha256": "89eea5ba7b6ccc79c416a4f85e2c47dcf08d56e33e6a0661c90c84262ad9e809"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/J1103-tray.stl",
+      "bytes": 51884,
+      "sha256": "a25eb9a31f4b885d5f686d8a0f330c22084ffc5ce1b2608137e7fdca48dcf117"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/assembly.glb",
+      "bytes": 144808,
+      "sha256": "075c2a2827fb19755d4074edf500fe0ea732f90dd39b9cb7d04b9b2d1431a283"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/assembly.step",
+      "bytes": 312284,
+      "sha256": "91010dcce919d036de0ef0dbd64697f1d0f9a652e3420d092064684fa55da9a3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/mesh.json.gz",
+      "bytes": 17499,
+      "sha256": "2834198ca2ce64cfb6321c5db30431e20329c4161a84e2e4cf27941b92385e6a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/plan.svg",
+      "bytes": 1710,
+      "sha256": "1b71fcaa511c20bbbe2cf08d0f0f38a6df201f837e1f9cb9a155856d934365ce"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1103/report.json",
+      "bytes": 1954,
+      "sha256": "cb49e90d6ae7cba3ddde7e93abe8edee9752d1965fc9b8f03d4d4d0692ec55ea"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/J1500-clip.step",
+      "bytes": 25283,
+      "sha256": "732559104c912095399b7815a552452fd141ec573ebd4a528a42d1bd94a63f3e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/J1500-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/J1500-tray.step",
+      "bytes": 169634,
+      "sha256": "798f225089dfcf403b9f77ebd2e546fb5ad62871bb12844c1a72e6939a6f1d14"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/J1500-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/assembly.glb",
+      "bytes": 176464,
+      "sha256": "266ec7ced5032a5c8a32035f872fd3aad2268c83459ed92bae62d6c6b366d725"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/assembly.step",
+      "bytes": 451822,
+      "sha256": "1c37020c89042d63b86a4a428d28bed917a810ca0dee7f0e42b5ce7bedbece7b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/mesh.json.gz",
+      "bytes": 18070,
+      "sha256": "7b3cdd79b14cd710e60e021bdfe9298bcb9728f331307697da3f97861e89f627"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/plan.svg",
+      "bytes": 2439,
+      "sha256": "6c5604d19476b0be88b4f480c1cc3ac94a9cb3a2e625ff5e65a264c6f2ff7a9d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1500/report.json",
+      "bytes": 3494,
+      "sha256": "1c616146c7a4aa11022cd7db68acb0cec2be1b883b5c0905478d16b52dc6912f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/J1503-clip.step",
+      "bytes": 25283,
+      "sha256": "726b67e801cf254b92b96f8e97953e123086ed0efea8470b0172257a4d6bbe30"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/J1503-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/J1503-tray.step",
+      "bytes": 169634,
+      "sha256": "0f207199b5fe818b350f47b24f420323755fc9380c794e51d85e181018d9e61e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/J1503-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/assembly.step",
+      "bytes": 382117,
+      "sha256": "2cf3fb196137e56700d6a51d08a8426ce867a6dca047904a78c41697c2fb0f92"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/assembly.glb",
+      "bytes": 160612,
+      "sha256": "15c7a510d6d72cbb634fd11befdf2d66de673de48a8afa0d74fe241723e3cacb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/mesh.json.gz",
+      "bytes": 17797,
+      "sha256": "18198d4cc220dbbc0ea4f9028232f96051dcd397f283a36f320a44d76310d362"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/plan.svg",
+      "bytes": 2075,
+      "sha256": "f8e8b309611a982c73e6e38f005ad35c1e2a93e20e07aac4cd1243da8fd3a9c9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1503/report.json",
+      "bytes": 2665,
+      "sha256": "d44984cf48a3c28c3e5f1b7e6d017b292cbdca0d512b0d56f23f946750608fa7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/J1506-clip.step",
+      "bytes": 25283,
+      "sha256": "4e705422ae525f2f7fee7a7a271d31812f7c5f8478cb726c946ca48834d05db4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/J1506-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/J1506-tray.step",
+      "bytes": 169634,
+      "sha256": "54a9618dacbe29be00c3eb607593466372f3293346d2c89b47940ef11d892ca8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/J1506-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/assembly.glb",
+      "bytes": 160640,
+      "sha256": "7f5b3992a01d3c0ca00bd5e5725c62588d5ece1d3a19de2e7653815fa7b97199"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/assembly.step",
+      "bytes": 382117,
+      "sha256": "1401068ffbc5d94d556d2e3ce937c7383899a187262126d06010aace2f153c3e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/mesh.json.gz",
+      "bytes": 17822,
+      "sha256": "0c2a79d55a899df036bc72d7d184740f9b06431de0d5030e7ccd74a57fbea726"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/plan.svg",
+      "bytes": 2075,
+      "sha256": "8400d9a96bc9c4dba56c322214792c270ff06605268bb3d3959d2c449b634af7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1506/report.json",
+      "bytes": 2753,
+      "sha256": "fb596967493a23b6f09c58a938efe408b5f8bfd565b11ffae15d3556b8a2a381"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/J1509-clip.step",
+      "bytes": 25283,
+      "sha256": "c3c031ea3cda6b6c4d1b6b7f96edad5faf39bb58bd8591f35ec1328ed05af576"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/J1509-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/J1509-tray.step",
+      "bytes": 169634,
+      "sha256": "70e8ab071cca03329ef53d9b07fc64aaa3eb43312f781a58b040527635bf561b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/J1509-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/assembly.glb",
+      "bytes": 176464,
+      "sha256": "125fab975cbe12aaa5c8a7f67faab8c5dd05ea59f2e438b34fae8ef43e2776cd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/assembly.step",
+      "bytes": 451822,
+      "sha256": "9116985ad8ca76aae98b28318d4b463dacb05cfe5c4e7fb3f1dbf69d5643cca3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/mesh.json.gz",
+      "bytes": 18070,
+      "sha256": "eedc9a4fa9b957e59d64bd2542eca396b9773be306fac866991ff0cab779878e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/plan.svg",
+      "bytes": 2439,
+      "sha256": "be1d1a1d905947973c4eb65d466ade538e23ce1fd35ab614866c444119d1eec3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1509/report.json",
+      "bytes": 3494,
+      "sha256": "b10487c6262fd8e65a2cbc138c319be6f8846f59eb36e8f0e30fbea106c64480"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/J1512-clip.step",
+      "bytes": 25283,
+      "sha256": "aff9ca590caf3ef453c60dffca6a1bc69d162ca0c1782dc20b3f2d6becc970e8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/J1512-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/J1512-tray.step",
+      "bytes": 169634,
+      "sha256": "6f41359b014782f24732b8e1093a6650fef441d60b9b1c96ee29068d9605f98f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/J1512-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/assembly.glb",
+      "bytes": 176464,
+      "sha256": "e5f960cfcb4107e263050b7a6042b11992bf6c523e502124456b771ec57683a9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/assembly.step",
+      "bytes": 451822,
+      "sha256": "862cd68f2dc6250791fee21f9fc7358c2ae003c1b5ae0686a445c76b509d3650"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/mesh.json.gz",
+      "bytes": 18068,
+      "sha256": "c386f63e45d0d6fd296d4a4880a6f190852cda26a6584874375196f14309e0f2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/plan.svg",
+      "bytes": 2439,
+      "sha256": "727cac80dff37457486c49b3df207b933f3f863eba801ac4587b2d6df3f41ad2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1512/report.json",
+      "bytes": 3494,
+      "sha256": "684c1141e327ef2efc8abb754ed7b0e77e1523bcc4a0d542384ff28c3350ac29"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/J1515-clip.step",
+      "bytes": 25283,
+      "sha256": "183a8767f79f3b1bd7a160107f952ac2ceb91677a15f03fef024f69e4f6c43b1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/J1515-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/J1515-tray.step",
+      "bytes": 169634,
+      "sha256": "a52ff590708cf051ef6bd27dd6065899cb4de3a8795657fe8854f450068869be"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/J1515-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/assembly.glb",
+      "bytes": 176464,
+      "sha256": "903fd866dbbdaaf3b75a3568136d657074fac14e3fbee7e2cd287f6d6b2ee597"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/assembly.step",
+      "bytes": 451822,
+      "sha256": "fbd5680f8f9446119a54ead676d6c517f532805ea87dba3d6edcdb583e9d7b3f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/mesh.json.gz",
+      "bytes": 18069,
+      "sha256": "8ef359fa2b2e9b352aa4a370680ab4e4d034868c27e1a458ded0fa3165b4bcc7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/plan.svg",
+      "bytes": 2439,
+      "sha256": "2fecf7c63ff64792dd7150c8aa51ab7b8994100faded50b931bfb3e8dd8bdf0b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1515/report.json",
+      "bytes": 3494,
+      "sha256": "65bfd5047beb1c7f520988a592e4997f983b06f126bdf34df32dcb8bffd39e79"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/J1518-clip.step",
+      "bytes": 25283,
+      "sha256": "2492cdddf79e27d0ba9ee87d4bd8e5d87c2e58373523a7318d9c073d81527aa2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/J1518-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/J1518-tray.step",
+      "bytes": 169634,
+      "sha256": "35f6693c9faf091b2448ee8d10cfc8b9b1e945cd7774348043a387c6d506441c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/assembly.glb",
+      "bytes": 176464,
+      "sha256": "c39505bf9c2ca9b6d463218c52896302af29e3354f07eae580fe9465a5da48dc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/J1518-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/assembly.step",
+      "bytes": 451822,
+      "sha256": "6c311926709abb65727434379ca3f80c99f7d664ea4a138b36389376b1412ff5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/mesh.json.gz",
+      "bytes": 18069,
+      "sha256": "67b117761bcc235456052320b100555db75eaf2c35944599452a6c4c4511bcfc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/plan.svg",
+      "bytes": 2439,
+      "sha256": "89a390946811f356b847f05d5e498cc56dac479cc007ef51724e0ba984d646bc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1518/report.json",
+      "bytes": 3494,
+      "sha256": "2f387ee4cc7198f0a7baf18b57186a6b42f0f5fe557804c520cf9ec62590a6e2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/J1521-clip.step",
+      "bytes": 25283,
+      "sha256": "f6da028547e3d4b15563110f05ba3e37f3967c943a3d761fad7219bcb36c8694"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/J1521-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/J1521-tray.step",
+      "bytes": 169634,
+      "sha256": "4cbfcf138b4e479265774eb8ee0d26f8ee8183027bf3ab8b74a1b1644fb301b1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/J1521-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/assembly.glb",
+      "bytes": 176464,
+      "sha256": "63f153e5fca9917b52fb17cf2788a44fd964a95c8ee0008ff90ef96726eb3793"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/assembly.step",
+      "bytes": 451822,
+      "sha256": "01dcd480a972531a4552ce8689c47cc6e8a3c4ee57b55c8eddcb70f1acedfb05"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/mesh.json.gz",
+      "bytes": 18068,
+      "sha256": "80bd656fbec19a56dc372b312f6f34778e06a8849b3bf26b98e0cbc3bfcc7191"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/plan.svg",
+      "bytes": 2439,
+      "sha256": "cdc3df01a7ffe7966cc7ab47029b7994a1c2a4335d72aab847833af78a2e63d3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1521/report.json",
+      "bytes": 3494,
+      "sha256": "e77594a3eaa9b4ad52783127fe1c6acc89ff9da835a6215c6bb46051d1b8ec0f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/J1524-clip.step",
+      "bytes": 25283,
+      "sha256": "81aadfb80ac339a0eff816655cedcdbfb824ff093ac07cfc703cf0e05200340f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/J1524-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/J1524-tray.step",
+      "bytes": 169634,
+      "sha256": "771eadb3f597f0a3b22e6ea9c5568ee90175c6ff2d58deffe9fd628c9cea798d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/J1524-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/assembly.glb",
+      "bytes": 176464,
+      "sha256": "f6abfbf7d6cab9ba36c12a24317726fd1f1aa05320b1bee95b986249c2421ddd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/assembly.step",
+      "bytes": 451822,
+      "sha256": "d1668f5c9e6679f61c14f0241cc0761571fd0694c369bcf2d44768894574795c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/mesh.json.gz",
+      "bytes": 18068,
+      "sha256": "cdb070b643f60d8430244f9b1b308051da46c336b36960c7642df117484ca03e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/plan.svg",
+      "bytes": 2439,
+      "sha256": "8ee9dbac583bc878ea0608053172e0dbef8255f367ee25fecf3fbc5103b28b93"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1524/report.json",
+      "bytes": 3494,
+      "sha256": "716d4510ef6fb0be89bf455493954fe15ccf66c20355e3feb33274ca7e522727"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/J1527-clip.step",
+      "bytes": 25283,
+      "sha256": "235a68fb7b65fcf9aa04995a6434400d2623dd16fdc679c0699b236cf4afb1fc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/J1527-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/J1527-tray.step",
+      "bytes": 169634,
+      "sha256": "0c8f37f2ed21869be6fde1e6b3060d4863fa8459accc4b479b0b58fa096db747"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/J1527-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/assembly.glb",
+      "bytes": 176464,
+      "sha256": "492554fe901ccc245c7aabb82a1cbb645a69d91bbee93ef368301efc3c7c9ae7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/assembly.step",
+      "bytes": 451822,
+      "sha256": "5a964e2ed82f1f0597db1218e9fccc9695aa7c7235c5f7d06cce6f197737a10c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/mesh.json.gz",
+      "bytes": 18069,
+      "sha256": "944c9182d3aa7137df191fad8c59c3b73584b436c76f2e4aee80b768470deb58"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/plan.svg",
+      "bytes": 2439,
+      "sha256": "d764dfc07241935464fb29d5172b69a9677864084d24d924618114b4446845c0"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1527/report.json",
+      "bytes": 3494,
+      "sha256": "bcfdd6ea26d14aef9d07ff70cdeccea5e0170a53442c12803feff142dee6248f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/J1530-clip.step",
+      "bytes": 25283,
+      "sha256": "7d409cf5d709b1c8e95ebc61d4fc39dd92c3f0354dc6dd6b09e31db45508bd1a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/J1530-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/J1530-tray.step",
+      "bytes": 169634,
+      "sha256": "e0fad9542cad45999dc6fd8f02d5089167b9d96ec0bab15180ef39a5493a3429"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/J1530-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/assembly.glb",
+      "bytes": 176464,
+      "sha256": "4e6746e964010cbe5e8dc893f194e6ff4de131640e1d88768530406adee080be"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/assembly.step",
+      "bytes": 451822,
+      "sha256": "75543989487ff894b06f99c085dee81d616bd5195c1eda6fa33e968f34ac212b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/mesh.json.gz",
+      "bytes": 18069,
+      "sha256": "b4ffb063b8cae5549d53811e1ba2665c119b3c43b238f2c0c71f48f91e483f05"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/plan.svg",
+      "bytes": 2439,
+      "sha256": "7a6f584bdbf24c214347c9621265cf5312625d8c4b8f7f555357ace14d531726"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1530/report.json",
+      "bytes": 3494,
+      "sha256": "e1fdd0c9e64c4136e4693b84cb23e4cfb3b4bdaa5843a16416573df0c4a1777f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/J1533-clip.step",
+      "bytes": 25283,
+      "sha256": "959f75b93a4cde42e1c7e8fa67267d2856d886d169e4bb653013b6b227d2e4a9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/J1533-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/J1533-tray.step",
+      "bytes": 169634,
+      "sha256": "9fa47797ab600510294a30ca41f5bff37db1d5d9dab219f1fb904997a3b231db"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/J1533-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/assembly.glb",
+      "bytes": 160612,
+      "sha256": "d4f7f4930bc22347cb28a7250fe93db4dc77037224732023b888c01622532006"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/assembly.step",
+      "bytes": 382117,
+      "sha256": "411e4109a50a4fdc9a3d77507e6130784c7dd13982556e4898c412878e6ec759"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/mesh.json.gz",
+      "bytes": 17797,
+      "sha256": "178cd7877a4cad6beeda8043cfa5d2185b7a296d70f4a5fcaeff3d1cd0fe6fd6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/plan.svg",
+      "bytes": 2075,
+      "sha256": "2bdb2e34c4f6283be0d8e31e84cceb62311f38708c5d174f513be227090a38b2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1533/report.json",
+      "bytes": 2665,
+      "sha256": "732c0ee78c1ea0f65e56afcfa78cc20515b5a5638494a7a85327675fd8e39f5f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/J1536-clip.step",
+      "bytes": 25283,
+      "sha256": "8d51ffbf979280da8a3996a5730ebdaf4d1842e7f3a4df9e2f4afafbd985ad67"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/J1536-tray.step",
+      "bytes": 169634,
+      "sha256": "22f1359d4023efdbfd0c0e45dc347165f05c9eec61179ee678bc9b3f4dfaf6ba"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/J1536-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/J1536-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/assembly.glb",
+      "bytes": 160612,
+      "sha256": "52ae682939edfaf3b9e1dbe6c68fe816db92ec93c30ec64b70b0eb59c919895d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/assembly.step",
+      "bytes": 382117,
+      "sha256": "b8832b64ab002d34888ec01fe6562a60bd1cabb52c6b11b1aa546a77eac422c7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/mesh.json.gz",
+      "bytes": 17797,
+      "sha256": "5473451edb3df9d0c7b8d5f5dc3603c929064555ad9c000e8941ef5e600c37e5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/plan.svg",
+      "bytes": 2075,
+      "sha256": "293202847cd6fb4b359f9180180815981d51c3458ced8c2abb941c41b1ec0f40"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1536/report.json",
+      "bytes": 2665,
+      "sha256": "52f3741ab2416e70ea965bd8e0bb6d8e98e81d3b35023e670be16713d1c9c977"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/J1539-clip.step",
+      "bytes": 25283,
+      "sha256": "b54e262842c6ab9c67a950dc912599f1cd0d03dc6d3e7d2e263ebe0b124a6be7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/J1539-clip.stl",
+      "bytes": 15484,
+      "sha256": "0452e2bedb90676fae651ca1a3d22bd0e89758dae39bb7f893a6e40040a93420"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/J1539-tray.step",
+      "bytes": 169634,
+      "sha256": "2ef6d3a10b04935518808e4be4a566e9579ee65021f31dce23ae37f21d058155"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/J1539-tray.stl",
+      "bytes": 51884,
+      "sha256": "535c2bc11650af0d813c1bef380391327a96b72fde66f2594ed8c0fd926aa888"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/assembly.glb",
+      "bytes": 160612,
+      "sha256": "e680d84e1db7bf967b2b0879981cbe2b591f8738053de620c61da52660bf16ea"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/assembly.step",
+      "bytes": 382117,
+      "sha256": "de143e77b3f3e0f9d41f6c124cc851dcb65d006bc3d04a5bc6046ebc1b774f21"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/plan.svg",
+      "bytes": 2075,
+      "sha256": "85b16890b83b72310fe60adce6c0acc2bd96bd95ff546964c2a030cce161e6e1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/mesh.json.gz",
+      "bytes": 17798,
+      "sha256": "90e8b7e7f07c55f75f0d31f2c6f6dacfe7905f8c5992f8f20f073957721744c2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/J1539/report.json",
+      "bytes": 2665,
+      "sha256": "7fad6ce169a39ad9b1c8197992bc6ccec069b070e1da0c83863525ba1f0d1c53"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB1/PCB1-tray.step",
+      "bytes": 151053,
+      "sha256": "d76a392ff1915ac2cd3f9af59b97fd236b3be2a1800230d946628dbca1a40d98"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB1/PCB1.step",
+      "bytes": 96826,
+      "sha256": "93e1de20c1978b9d9bb77be703dadfd0abc86fe5710640ca736ba145c428f14c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB1/assembly.glb",
+      "bytes": 712936,
+      "sha256": "0eda08d771a23d4a3661b39944bae1a75b8b96f02817b2fc624e63858c3ab97d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB1/PCB1-tray.stl",
+      "bytes": 78684,
+      "sha256": "e67635e3efa5feecf1d7c09bc2f38ea7e0da942fc47aa6c1078d0a5a03ad3940"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB1/assembly.step",
+      "bytes": 1386837,
+      "sha256": "520c82f38ad5e216f6adea54bf7559ae4d2ef030348b25fba91723ff48137412"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB1/mesh.json.gz",
+      "bytes": 71820,
+      "sha256": "82397bd2713b6c5128c5bad672d33c8dd0fbfa1f12e550ad735f74d0a4cf73c6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB1/plan.svg",
+      "bytes": 12332,
+      "sha256": "5a4e7aa717f42f4470db7526d38b4cb2a771ab796918c415dfbf601a0266bd9c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB1/report.json",
+      "bytes": 10972,
+      "sha256": "2c27396f91710d66b3c338960556912151d4f802540851767415d2e7757c349c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB10/PCB10-tray.step",
+      "bytes": 151039,
+      "sha256": "1b43476a80669d963b13ef92ed7db5b4e304f33208edd6b8da092a35e5ae7ad8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB10/PCB10-tray.stl",
+      "bytes": 78684,
+      "sha256": "294270e77fa1ab04537708c3325902001dbcbea039338462f6c5afb4b4c52fd2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB10/PCB10.step",
+      "bytes": 62653,
+      "sha256": "353630b58a017bf83ea3123b9fad74759a39068145a0fa2e095d2b9895d0c820"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB10/assembly.glb",
+      "bytes": 352260,
+      "sha256": "2b6208c290127cb6e1df9d356c4585f3bd6bb10eb4306c96b784acbef8a6de2a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB10/assembly.step",
+      "bytes": 516888,
+      "sha256": "ad3ebd06fef849f6db4f04428164077ed6bcd551d9994fff5d4cc0d56db1fcb6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB10/mesh.json.gz",
+      "bytes": 46748,
+      "sha256": "4dd179cc8094de208e6ef2e746d43abbd8e78de8000ed838a51ea212c8d64771"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB10/plan.svg",
+      "bytes": 3785,
+      "sha256": "74b6f8dbf9531e9a6b52f4a3d0d2814875b6d7fb9a699f8026ddadb20f0bf69d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB10/report.json",
+      "bytes": 4049,
+      "sha256": "89b14765aee69d981af88a55f31466136bb66055ae169940cf97d535d36e28d5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/MOD1.step",
+      "bytes": 18090,
+      "sha256": "05c5d852dc653f75b81a716e9ac51a1d220f76aed85aee7118f285350965b8b0"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/PCB11-tray.step",
+      "bytes": 239378,
+      "sha256": "9ff4b5d6bcc7f25feb067df6d47669a709fd1e38a6cdd5f537e3ad8b17468cc4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/PCB11-tray.stl",
+      "bytes": 111884,
+      "sha256": "708ee68807a01081715bad146c7fdb1965ca032a61cbb7f86676d556015c3b79"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/PCB11.step",
+      "bytes": 361529,
+      "sha256": "8c6fee178dee7ed26d619e911435ecfe1b463c18340745ecd052299deb7dde03"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/assembly.glb",
+      "bytes": 1668380,
+      "sha256": "2a8ba1d0568660e946f995fff7da99a257ed060587eece6e077c5830e374623b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/assembly.step",
+      "bytes": 2448201,
+      "sha256": "d7273bf61e47c8ae578eed702a21323a19aaf8fbd14d6e1f1424bf2e5342b902"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/esp-retainer.step",
+      "bytes": 25299,
+      "sha256": "c177e235a2b771ed7cc044aef8d37457131cb3cb506b1a2083b72b0bf4b90713"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/esp-retainer.stl",
+      "bytes": 15484,
+      "sha256": "34a6de6dce63e795ec7df4051a1d42e2a3addb89351e2b75ed0eeb038d85bb8f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/mesh.json.gz",
+      "bytes": 210512,
+      "sha256": "92b2ddc919b99df64c03f807f57bbbdf15590c98849d2764a277478fa4bc5199"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/plan.svg",
+      "bytes": 20928,
+      "sha256": "06aa1660bee81abe0000aa2cd60fea06937961f88f4591b9e1f5883c12dd729c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB11/report.json",
+      "bytes": 19021,
+      "sha256": "144c33a699a8842da2515d8d79fbeab77c38ae8cd46477d1ae1a7eeb90a0a3d4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB2/PCB2-tray.step",
+      "bytes": 165413,
+      "sha256": "14c7ae8ca840b013c523d27427f28db4ea9733959aa15ba7685c3650de83de62"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB2/PCB2-tray.stl",
+      "bytes": 79484,
+      "sha256": "d49c85111e0faab710a4e48730df8ab417f44b43f3dc7aa61e56b60dc181294a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB2/PCB2.step",
+      "bytes": 119935,
+      "sha256": "d6dfabf242d1ae2c63a93b9ee84371a2da5374ab0b21d460a6a27294616fa32d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB2/mesh.json.gz",
+      "bytes": 76328,
+      "sha256": "54734ceed1aaccb7b687986daac366ab3384374b028c75ceb2c2495c17a323ee"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB2/assembly.step",
+      "bytes": 1299832,
+      "sha256": "cc4a11fd54c5c95ec13ac41ec584ed2f9a615c65a75e8dcc04335d8dfae50907"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB2/plan.svg",
+      "bytes": 10036,
+      "sha256": "997466f7665d8011f23cf08444728ecaacb7e52e88cf1a856ffe77b486116dd8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB2/assembly.glb",
+      "bytes": 721324,
+      "sha256": "178211e99b114ef757783a8866815b0d154a06e9393bd30ef8bceb25ae8fdb2f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB2/report.json",
+      "bytes": 10329,
+      "sha256": "9cc87b5e2afd007654c14117dd8b19259decf01685bf85c6e706513ece30fed9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB3/PCB3-tray.stl",
+      "bytes": 78684,
+      "sha256": "2c8704e9229187d3ca432dfc21a366bd948aae6eb7b5bf0c39ece4cbebc42833"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB3/PCB3.step",
+      "bytes": 104399,
+      "sha256": "040f0128eb0c9e4b8633c348da3e414554aa7a34464a4a7053b92648bf2d9f98"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB3/PCB3-tray.step",
+      "bytes": 151071,
+      "sha256": "f5144ac2b9826a9458dca2b946adcd200ec419f2e0eda266b4b8d90f0872b189"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB3/assembly.glb",
+      "bytes": 750140,
+      "sha256": "b447c1c0915dafaf1601ed193fda1b2de1024ef9c47b230b950f304b16507dae"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB3/assembly.step",
+      "bytes": 1354077,
+      "sha256": "4e51bfe10a98a6620ec923b63e5494c4c609f5b5ac42e65953124e91bed667b9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB3/mesh.json.gz",
+      "bytes": 75324,
+      "sha256": "6c9324a71d39dc80cae5ceb468bd7ed00ea64f2e6626e2003c561013c72394f7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB3/plan.svg",
+      "bytes": 11828,
+      "sha256": "92c863fbb27044e63164eb923d02898139fb9e9fd1fc0068d8118975b4fadd64"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB3/report.json",
+      "bytes": 10478,
+      "sha256": "9284b45b319150fb84b5bebf1db8b88f057b8ad1c99bd283392b10d89451dd20"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB4/PCB4-tray.step",
+      "bytes": 151052,
+      "sha256": "b09568dc2066db2c965b9100648960cec1945d2d2beee8829f51b88c889a3050"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB4/PCB4-tray.stl",
+      "bytes": 78684,
+      "sha256": "ca4529836389fe4111f3cc3eae88c080faf16c4909ea30b12b6c41f3df3f38f7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB4/PCB4.step",
+      "bytes": 92977,
+      "sha256": "82d11886ce922627ddd335114ced962cbf992699d564faa26e6de4a25064b9cb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB4/assembly.glb",
+      "bytes": 682704,
+      "sha256": "a5cd4e00be305e640c6eed062cf0099037b7bc3e3012b5f3010dd78d8b4705e4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB4/assembly.step",
+      "bytes": 1270438,
+      "sha256": "feb701109462d54033b09c691e0d216ce132e136da1afc514e9b3e7e6c3e2da2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB4/plan.svg",
+      "bytes": 9742,
+      "sha256": "2175c10ef0cd75145970d7a214a1cd3d163d6f6d2f1f7fead46944b4a3e50fc4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB4/report.json",
+      "bytes": 10457,
+      "sha256": "616c17abff1c9082ba6d7ab1e74ccfbfc72cdd52e471254ce958c20224790970"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB5/PCB5-tray.step",
+      "bytes": 151088,
+      "sha256": "7c0a8ab0949fa8d6074aca7bba5973b89329861cc182acb97401ba39ef000c8d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB4/mesh.json.gz",
+      "bytes": 68327,
+      "sha256": "a45656db44f7c57d64cdef870828b68ddd44f83c4d055615ceae353bf65b323d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB5/assembly.step",
+      "bytes": 3115881,
+      "sha256": "536371d14328d2687a555366629dcbf20cee202fb1ee3da593efee73814f2b46"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB5/PCB5-tray.stl",
+      "bytes": 78684,
+      "sha256": "53e3a2d608d852fc82c16224549832b20a229369b6c3d02cc03b5b9c0f9965b1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB5/PCB5.step",
+      "bytes": 173032,
+      "sha256": "6e2884f1237adadea98f2ca03563d19670cf3db73237630f1644d6153ad43821"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB5/assembly.glb",
+      "bytes": 1433880,
+      "sha256": "e15c94397cc79fee5bb2f43255b0b3184260fb6dbb7ddf1838d4534a17f82c5f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB5/mesh.json.gz",
+      "bytes": 121182,
+      "sha256": "3fddaff7e13266f11c3f4e5a62636c18ef1ca3bdfa941e5c9f54246f145741f2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB5/plan.svg",
+      "bytes": 26906,
+      "sha256": "17fcb478c94bba01828ef5fff2c5d9481582dae1421dccb83e619cbbc1a6e110"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB5/report.json",
+      "bytes": 28170,
+      "sha256": "88a84b43a3294edaaa4984a319bec14dd1a4231be6073cba7a5ab33290d2f2a6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/PCB6-tray.step",
+      "bytes": 151094,
+      "sha256": "9c0aae344715f74ca8c5387ecc8a800db2f6a73e293e05a90068ec4c411de9cb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/PCB6-tray.stl",
+      "bytes": 78684,
+      "sha256": "df69bb33a4286979b59baf0fa8b6e481620009d7fb0089a461e9734355ac072e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/PCB6.step",
+      "bytes": 295752,
+      "sha256": "502a475f74dbdf14c5f38dbfa80a72bef03ebb169630afdcdabbb3500240c55a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/assembly.glb",
+      "bytes": 1686672,
+      "sha256": "99fcd8a39d07b945d579ee120bef0b90af9c025eedf3a5882bcc4f601dcd0684"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/assembly.step",
+      "bytes": 2657478,
+      "sha256": "e8a28a967e78d5f9ec458b0b4250a8ce4a83d17bf8b5af1f55ee9287aecaf343"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/mesh.json.gz",
+      "bytes": 187410,
+      "sha256": "228c1fc4f6034104268cc0a6b64e789a9a5a6c44ebfa392c35b4de09fb19695e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/plan.svg",
+      "bytes": 24944,
+      "sha256": "734bd3a0dcc404cefecfcfab3b78a632401dea634bbce8a5b3473d7dae8578d8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/regulator-frame.step",
+      "bytes": 98640,
+      "sha256": "2eef99873f317f614115cf797dd232e5a30477f3994606dd9fc3d3942d435fe1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/regulator-frame.stl",
+      "bytes": 19884,
+      "sha256": "926503149f49b3f13123efae593fe10c21f78287c74f720d58b4989a66fd36d9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB7/PCB7-tray.step",
+      "bytes": 151048,
+      "sha256": "dface6a5e01e74ce13da9ef18f0e80df97e0a120e64a6cef931da95e74bf4b61"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB6/report.json",
+      "bytes": 23634,
+      "sha256": "bf061a2c8c71e805b46e74759ba69d6783c30ac86406b1ba63f2b58ab063d228"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB7/PCB7-tray.stl",
+      "bytes": 78684,
+      "sha256": "1af773e5e22426ca44b116e53b9d1174b5388c0480420c93308d9463096680cc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB7/PCB7.step",
+      "bytes": 47280,
+      "sha256": "398c2d67489ec43dba49e8b249603125cd1f151da81b530189282b8eef907d35"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB7/assembly.glb",
+      "bytes": 320180,
+      "sha256": "699179e43ad679ffdd075c9327694304160cb01a8c85fca885b40bc917cda5cd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB7/assembly.step",
+      "bytes": 515631,
+      "sha256": "5fb954f7277f37f9609584d9ec253056c848a15df96534693ff8fcaca5e19c69"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB7/mesh.json.gz",
+      "bytes": 37764,
+      "sha256": "12575bd8e14f12a1fe929e909ce7665e99a490a67d9820980ab694cb207022b9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB7/plan.svg",
+      "bytes": 3436,
+      "sha256": "673b638f7e6e3cc28d8912a7fac7d2d9e2e07ad63799b98400c098f2656f6082"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB7/report.json",
+      "bytes": 3553,
+      "sha256": "0a76b89012331341b08910445badf7971548638853aa94360e5f5f37bcd36da1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/PCB8-tray.step",
+      "bytes": 380610,
+      "sha256": "49bed8c0a1760c5e0157c78bcf2b2cc9d50791fa363af4fbb224ccf6fe0d9101"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/PCB8-tray.stl",
+      "bytes": 147884,
+      "sha256": "f307ec59779bf97214296e0fee002f843f8731bb4c7c778d49679823c5182eab"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/assembly.glb",
+      "bytes": 1373912,
+      "sha256": "a59e2354d70a7e6ba2ae539be97809ba14a2ebf588940e360e973191103ae2ad"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/assembly.step",
+      "bytes": 1882202,
+      "sha256": "bbe36dc0902f3c68f6814a572d18b262845bd31ee1f855a414aaa64c86a763ad"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/PCB8.step",
+      "bytes": 127201,
+      "sha256": "896a9ddf760e0549aa53d7811b6565ee75b28873129f4af4b8ce334eef03ea79"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/bus-shield.step",
+      "bytes": 110385,
+      "sha256": "64aafd743ca892dd39de45e7e3ce20a3520870d364218c6a07c452a4491f5f99"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/bus-shield.stl",
+      "bytes": 49084,
+      "sha256": "f6681b6879b1455944f0ee8be922c8f218594e0c0452ef445110de3a296f4324"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/cell-bed.step",
+      "bytes": 109979,
+      "sha256": "689699581e1ab28d3d0992f9d549b1eb56f31b7ef9064a8f8deca47be930459a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/cell-bed.stl",
+      "bytes": 176684,
+      "sha256": "53097624df71d7fcf4eb39ca96bf5f0552cd9a241402900a4597750158cc87a8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/mesh.json.gz",
+      "bytes": 185143,
+      "sha256": "b7728f28974ec3dd54a07b200d01232c005fa23f2b4e254928f5c65d492fb7d0"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/plan.svg",
+      "bytes": 13505,
+      "sha256": "f17e7fa26841a7075c2154a42db7dd25533fc7c68f63487747ee97db5f8ceba4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/report.json",
+      "bytes": 11473,
+      "sha256": "e2ab2d6724f637043f8d7b84520f82709a63e65f954d3919045fd920d19fab92"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/upper-collar.step",
+      "bytes": 205013,
+      "sha256": "3dae5697775efb6ca23a2f5fb6c0863b6ee62deb4e6004b91aaed8f2492a34fe"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB8/upper-collar.stl",
+      "bytes": 153284,
+      "sha256": "ec2a87edeef984db8455feeaec90ed2cf1c0d5648d1b3b54f31dda00931223da"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/MOD3.step",
+      "bytes": 185351,
+      "sha256": "7c4c6245764ac6c3b5a91cb560cf50346b5cd217911861e8cbfbb26a45e85277"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/PCB9-tray.step",
+      "bytes": 225235,
+      "sha256": "03260ce5ae7ca5b283d21b3650e7dcee64bb63f942409331c8724b8d63f725b0"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/PCB9-tray.stl",
+      "bytes": 111084,
+      "sha256": "7303510c5575cfbf2d7d954daa564521dac49c96810ab0b63d90589afa73ee6c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/assembly.glb",
+      "bytes": 1483548,
+      "sha256": "950935ba955f50b87221c0a00264ac5424e31bb926dc13b74fb5faf69d305d03"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/assembly.step",
+      "bytes": 3385448,
+      "sha256": "4dd2ed080c17c82bb7e0dc135de4851e2ea117d426de1a093d5d392701a574dd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/PCB9.step",
+      "bytes": 200279,
+      "sha256": "ee55c6fe2976db1c6ac930f79a24ca56e0e1b358926113948bd9c3674c55ec8e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/mesh.json.gz",
+      "bytes": 187400,
+      "sha256": "9cf1dd468fc88dd54469b9efaf662c3202ca962f83b0f849e99138d7fe2e176e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/plan.svg",
+      "bytes": 23095,
+      "sha256": "902d5748ed2415a51137b3a2727e3960b49c81f39c7056ce664f8b6d4f57dc26"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/report.json",
+      "bytes": 27164,
+      "sha256": "4b89758b359ecc3b1252092948c3ab33b73608f3942ecd1113c5f4e6f45b628e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/tail-shroud.step",
+      "bytes": 53079,
+      "sha256": "853931abff2cef5a9d6ae26fed48f8ddf1702e6437ba1ace5328e8ce1870c652"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/PCB9/tail-shroud.stl",
+      "bytes": 17084,
+      "sha256": "92567b195b2a078cb59c39f1f59c2ce828e27ed02d3d699d739649d8edbd7cae"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/assembly.glb",
+      "bytes": 265552,
+      "sha256": "60e26c84e2dee1f6e84aceb52434e42bb1cd4d8322581df20d3e8883ddaa3742"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/assembly.step",
+      "bytes": 708576,
+      "sha256": "21e80245f607fcafe56e2662401c83f0210abfd61a7a8de443d86ea3813f0ac7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/battery-bridge0.step",
+      "bytes": 25352,
+      "sha256": "73514d9d2c2d7c06ce7d874c7073c793b4cb3a07e2df56f54baddea9fa111486"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/battery-bridge0.stl",
+      "bytes": 15484,
+      "sha256": "dc98bd860c2fbf8081b5c27d38c7b82717244a98dfa1a1b97cc53916ff708fc1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/battery-bridge1.step",
+      "bytes": 25352,
+      "sha256": "1c073b9d0c645ffd1cd238c8fa5d900f5a18e1408e6c61670c067804909e40b8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/battery-bridge1.stl",
+      "bytes": 15484,
+      "sha256": "1192a48f1ab6dd8d0818df468eff39e029b1d52784abdfb3ed9e612b8d31d41d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/battery-tray.step",
+      "bytes": 277842,
+      "sha256": "68f8f451f7de9c13cab176bf3eecb266e2557fba57a890a38b6e03aafcd2f92c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/battery-tray.stl",
+      "bytes": 58284,
+      "sha256": "67b073782aa212f2e98ec88bb875838fbd385da4eb5c3e78635147d1d7761d30"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/mesh.json.gz",
+      "bytes": 28190,
+      "sha256": "296080e357c1d78923ef52d68017820e575200bd7af07d8acbbbf587ae9a617a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/plan.svg",
+      "bytes": 3460,
+      "sha256": "eca9ae86c43ba1e2b85c70bdb25cd8c2adba532ee76d3b7b09962ed64067de17"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/battery/report.json",
+      "bytes": 3732,
+      "sha256": "ebab4d3bdc7b3a73d730c0fc14a6bd55b49eb65f72c7714e972d0183908d2451"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/design.json",
+      "bytes": 933520,
+      "sha256": "6b761a2d2c4c6e386c410655cfb3d54f9c7de9e3b00ad2ed06246895a4da0082"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/pv-switch/assembly.glb",
+      "bytes": 125888,
+      "sha256": "883fe44afe114518d671976c96648e585185f334207870fef1af93dcf016234b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/pv-switch/assembly.step",
+      "bytes": 253241,
+      "sha256": "84b04077f1097771cb27f2eb13d466fb2fdb097b77778776b51258a5c3892b26"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/pv-switch/mesh.json.gz",
+      "bytes": 16798,
+      "sha256": "a15e167c0c8584e7ba692d7a6c20531b19a2eaf5c37e235581c600541f876a90"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/pv-switch/plan.svg",
+      "bytes": 2326,
+      "sha256": "2f9c98c0a6d7b63fc67eceb10ad591d0bf10f9510acafeeea3c88df5e1e81195"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/pv-switch/pv-switch-panel.step",
+      "bytes": 32665,
+      "sha256": "7c72fbb16d47ba766114660a302566247ff154eb32926dfdae94ea5de02600a6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/pv-switch/pv-switch-panel.stl",
+      "bytes": 30284,
+      "sha256": "a7f5f074d6b54dc83c4f0e6a1727bf2fe95ddb570d61998a70459b4b9f596cbb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/pv-switch/report.json",
+      "bytes": 2896,
+      "sha256": "d73808fdaea26b1911a5e4ba48ebd6bceaee542b1345efc2b909f3ace1a01e3c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/report.json",
+      "bytes": 28258,
+      "sha256": "ea74c7c1cad4269a4fb554dcd8e852936bf38bb66d9fff6d81a0e013960f2440"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/stop/assembly.glb",
+      "bytes": 67092,
+      "sha256": "984231e8da8219dd1a02cd8ea31dae54da49947478611107dbe2b3d27871128f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/stop/assembly.step",
+      "bytes": 135485,
+      "sha256": "d76a07601d209da53398fab2c77b00bd49fdb9ad81b77d1b1d1cfc8d442baf13"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/stop/mesh.json.gz",
+      "bytes": 9990,
+      "sha256": "4e77b23a5ace49b4392e82b50bb47c38b0fd6e657579eead025534c5d729bfb8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/stop/plan.svg",
+      "bytes": 1522,
+      "sha256": "94891d9ebd992003ff4c752dea78196025d537c57fa8a9e3fec7f9777acc4ed7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/stop/report.json",
+      "bytes": 2001,
+      "sha256": "4827b0cfa1ee286228e8cc3ef52c7467749cb9dee4d63f20e7111b24f96cf5b9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/stop/stop-panel.step",
+      "bytes": 41289,
+      "sha256": "538eeb7c7d5748ac4c90d30114fd781f91822b2839e114cd8b5e49456f342b04"
+    },
+    {
+      "archive_path": "results/mechanical-r2/048-run-01/subassemblies/stop/stop-panel.stl",
+      "bytes": 23284,
+      "sha256": "74c43e616df03cfb003e06facf1b5a976b7a8d9dca1a7a2c8451650cd0943713"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/descriptor-coverage.json",
+      "bytes": 575,
+      "sha256": "c0e3467488814f9b8977639450c5c02d6e0e999345ee891b475cd40732b9c5fd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/design.json",
+      "bytes": 2552819,
+      "sha256": "added5ed2542a1ba487bb43b91141900d8c734eff8039b43f8af5c200c2c4b70"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/independent-export-audit.json",
+      "bytes": 28474,
+      "sha256": "967b75bb2a2f12a26c53b9cf596e97d6430c9de59481863d8568af1bbe6ea405"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/manifest.json",
+      "bytes": 80130,
+      "sha256": "6c40f42351cedbc3da78d274152929ec960faa768339b9c0ff03be5056ca7660"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/native-coverage.json",
+      "bytes": 575,
+      "sha256": "c0e3467488814f9b8977639450c5c02d6e0e999345ee891b475cd40732b9c5fd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/runtime.json",
+      "bytes": 29939,
+      "sha256": "1d4ff07c2d0af3faf5ceb852b443693be0814b393c5bf5db696cfa43b5fb9122"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/ESC-tray.step",
+      "bytes": 169822,
+      "sha256": "af6be9f88c3864ddb71af68c0ad8db913fc16220b69c5daeae489c85790af925"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/ESC-tray.stl",
+      "bytes": 51884,
+      "sha256": "6b4f5ea22e0fc8a9a86a98b211bf77211b044592380ff0380087a3595ea71f14"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/assembly.glb",
+      "bytes": 184440,
+      "sha256": "a1038ca5f5b28bd7ce6b06968810fcef025b883504602ab3040d05736040a062"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/mesh.json.gz",
+      "bytes": 18293,
+      "sha256": "7707b0c812cf39363408b82bf69d95ffce5c0e305ce1299de9f21043219e33b1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/assembly.step",
+      "bytes": 488020,
+      "sha256": "d9af6aaaeb3a0ca67994033cbb1d89914e4499485a494d6f851c25814703c3b9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/esc-bridge.step",
+      "bytes": 25283,
+      "sha256": "397bf7b54d738425bb801a49818bff4b8424f63c71d401a7041ac3537d59b79f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/esc-bridge.stl",
+      "bytes": 15484,
+      "sha256": "57b405599dcf8f3368368478e114d32c4aec9f7baa1b5cba42061430be4c13b3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/plan.svg",
+      "bytes": 23742,
+      "sha256": "78f1daf6a2d4c67fbb3a453915a7a9bfe289fccacd004fb6b4bfd8c77ec0f4fd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/GNSS-tray.step",
+      "bytes": 151387,
+      "sha256": "8a3e0072836511e908f13d24fce594e1490a63407dee780a60b3a5abe403cb95"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/ESC/report.json",
+      "bytes": 5785,
+      "sha256": "ed709ddfd6dfd5aff56c7a2ab2c3f339dd1ba04e7d0781d773b5b9be86cfe98e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/GNSS-tray.stl",
+      "bytes": 78684,
+      "sha256": "0c1c8f6e8d7f49cc5717ebdaa2eb8e6b08659988b81c824713142eef150e995f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/MOD2.step",
+      "bytes": 70550,
+      "sha256": "ae2cc96034d781b8ae31b9c52d514c2a541148304670b18170dad74af02d4439"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/assembly.step",
+      "bytes": 475322,
+      "sha256": "0ebb55786ea5c72761dc08c6913bfac3930cb1dc3371d115b77538c13380a155"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/assembly.glb",
+      "bytes": 276420,
+      "sha256": "a379552b4a036fec433e65d93b4fc43e7a08056bc1d7a7f3bfbe972e62f2fe81"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/mesh.json.gz",
+      "bytes": 37868,
+      "sha256": "1012195858c8e009c66fdbceecfe55b1083f26f0c332a5730368a72b5d22e9d4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/plan.svg",
+      "bytes": 47171,
+      "sha256": "305bfe50978c4bd1707ff7fb6a86dbd840a79af534e5734f75fcbc1185c9edef"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/report.json",
+      "bytes": 3176,
+      "sha256": "90c525a2a3b700891ebfe324e4c7ed156f636812513e15153d365a2689a21dee"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/J1103-clip.step",
+      "bytes": 25283,
+      "sha256": "d36fde0553021b80795a8b23efed5e88e32fef184bb75a9a4c7b7c7d28818fa8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/J1103-clip.stl",
+      "bytes": 15484,
+      "sha256": "c0f1d78da7957f6b93d7a394bdaedba5db4099b104ddd9e2d408aed6a57a72a9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/J1103-tray.step",
+      "bytes": 169646,
+      "sha256": "0aa83b312789b0e5c1bf1c3be1a66327d1b3e0d0e03725ed541f40be12c1b995"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/J1103-tray.stl",
+      "bytes": 51884,
+      "sha256": "a25eb9a31f4b885d5f686d8a0f330c22084ffc5ce1b2608137e7fdca48dcf117"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/assembly.glb",
+      "bytes": 144808,
+      "sha256": "075c2a2827fb19755d4074edf500fe0ea732f90dd39b9cb7d04b9b2d1431a283"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/assembly.step",
+      "bytes": 312284,
+      "sha256": "bcc21ef5d04f9571bcff28671bb583dd579a0a24ad327fa8c23b1f1d14169254"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/mesh.json.gz",
+      "bytes": 17499,
+      "sha256": "2834198ca2ce64cfb6321c5db30431e20329c4161a84e2e4cf27941b92385e6a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/plan.svg",
+      "bytes": 22485,
+      "sha256": "be2e4625f96fd409b23859435d50b869c41c86a41ff342c898ba63cb26974704"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1103/report.json",
+      "bytes": 2020,
+      "sha256": "83f6c1b61b6707cbd85fb98f8665b421552afcbc1d5d3cb02437120a255cca66"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/J1500-clip.step",
+      "bytes": 110904,
+      "sha256": "8c8fb5e00091342dede009bec41573c2dcf7417fd05ddfd740916166c817d28e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/J1500-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/J1500-tray.step",
+      "bytes": 199327,
+      "sha256": "f8f092c8d40955bce3abc4e426ed7f65ce4787e2e2d33d646e9ad2552bdf03b4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/J1500-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/assembly.glb",
+      "bytes": 281556,
+      "sha256": "14909c09ffaaa64d6833a76f5bc30c801a2cff21e9f672b23b99829473d83835"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/assembly.step",
+      "bytes": 935057,
+      "sha256": "72311ad610fb54d469fc5793e908f47492d02172610eaf3c2a18313c815f8535"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/plan.svg",
+      "bytes": 27216,
+      "sha256": "f6d44c6a5d7406bbe98fdce0fa62ff819eda11588ab52e16dccf4eb57576f2aa"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/mesh.json.gz",
+      "bytes": 22643,
+      "sha256": "878082c2eafad06c55f78ebdcffead251dc442c967b1ee9c84866fba0d61f64f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1500/report.json",
+      "bytes": 11214,
+      "sha256": "6d891ca5b10946f4ef1d9a3dbc0cbf33b9dfe526e6f3b0f0ec2aa3088a538c26"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/J1503-clip.step",
+      "bytes": 110904,
+      "sha256": "cd35be9a6c783fed0fe58fc2d9d5bec8a3f1d2008db5d2b6777405cb5327e4bb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/J1503-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/J1503-tray.step",
+      "bytes": 199327,
+      "sha256": "2471397c46f9d2a46d0f09b4b82f97dd03cce80ada2f78291378e413cbf082a4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/J1503-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/assembly.glb",
+      "bytes": 265628,
+      "sha256": "48d12a3ac5bd28d1266d238c657f005df65a77768e6b98ba7e2e0e9631a58354"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/assembly.step",
+      "bytes": 862038,
+      "sha256": "ace6ad52cec6df645352c852a8d0890ea6981b321d00fa734e2f4f6763a133ac"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/mesh.json.gz",
+      "bytes": 22386,
+      "sha256": "43dfe9bf215a0ad8a923ebc9946a0e3581c44448a2557c9c5fabf5a0aa49a761"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/plan.svg",
+      "bytes": 26684,
+      "sha256": "78bbce4cffdb3207e7e13ea026fc56884dc6d34544a54d86b034b117494b526a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1503/report.json",
+      "bytes": 10370,
+      "sha256": "a313db253351392573468084a2e0efea6a2044edb9d8295b3b5e46d61a2f2add"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/J1506-clip.step",
+      "bytes": 110904,
+      "sha256": "c1711adf407d2dcc408034c000fef502fec0c64cf338a8e458546582b6127a7b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/J1506-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/J1506-tray.step",
+      "bytes": 199327,
+      "sha256": "433bab53ab77080260ef9fc7235ff519037bde62afcf78692d377801ca58fee8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/J1506-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/assembly.glb",
+      "bytes": 265576,
+      "sha256": "04d8a5d78fd3dd869b280482f5acbb5f04c319dfb16029d61f2475a43c7a623f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/assembly.step",
+      "bytes": 862036,
+      "sha256": "5890d91d04fd0c0f1bbe6114d7b3551865c77c5ce70a72d442ce22eafc9bc34d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/mesh.json.gz",
+      "bytes": 22380,
+      "sha256": "d66b0a8759ef5b3080b1aa54bdf26d3c269125b6a48972c600a8e8e22a7085b3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/plan.svg",
+      "bytes": 26678,
+      "sha256": "28d8fad122071f986f56d6d6f60376e11b85ce056274808869cc05e77f6c2bea"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1506/report.json",
+      "bytes": 10366,
+      "sha256": "daebfaa67a2f1c4263702474c9ac013d0f41eac735e8999c7d1719100402156b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/J1509-clip.step",
+      "bytes": 110904,
+      "sha256": "026130f955375cc70283377d81862daee92b55e329f6f76cc5bb3c1d82086305"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/J1509-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/J1509-tray.step",
+      "bytes": 199327,
+      "sha256": "bf36b989968401a014aef82f98eb740f0cd958db5d2f5b903d6e03580e5a7732"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/J1509-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/assembly.glb",
+      "bytes": 281556,
+      "sha256": "72ed7da6d7104feb1596bc3f1180d36ef4af3577be33d5ee8d42dc6863772a2b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/assembly.step",
+      "bytes": 935057,
+      "sha256": "f87e52a5a304f5f12da28537b0496ee5f33b09b2c33eb0e763a3def1accfce24"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/mesh.json.gz",
+      "bytes": 22642,
+      "sha256": "0451093cc582c412434085eb89133458d4af62368392c949bc46f8b3d28c1d49"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/plan.svg",
+      "bytes": 27216,
+      "sha256": "1943165eb047943d49eb93095c25b6164766f0d04240a732c199aee2f289fcae"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1509/report.json",
+      "bytes": 11214,
+      "sha256": "40cff59a7c8a9b55f41063619eb510873c7ea2252d28fe0b5c31f6a5dee8d78b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/J1512-clip.step",
+      "bytes": 110904,
+      "sha256": "6ee3769c460077b72e9646b94476bacbed8c52556fbca68a5d49e38431c328f1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/J1512-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/J1512-tray.step",
+      "bytes": 199327,
+      "sha256": "83cb08180e02d104bd738bde260034c317cd593444f8df4173c11ed755cd8f3b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/J1512-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/assembly.glb",
+      "bytes": 281556,
+      "sha256": "d1f2bb5752e5ac50d6330b8267c23b1bb58abd8645117c58b011a4ae05276b22"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/assembly.step",
+      "bytes": 935057,
+      "sha256": "8a3ca75aed96d258b311800291dc614aa0d772e28f1916668e3361a4166c2057"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/mesh.json.gz",
+      "bytes": 22642,
+      "sha256": "bc93e8a28fe9b8c886bbc0539aecc0b8caebc7f033c0c7c4347941dc20d007db"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/plan.svg",
+      "bytes": 27216,
+      "sha256": "faf304e0ade0707aca9c1376c8f2352fb4a9af5d0f9a23d70d1634d178688cdd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1512/report.json",
+      "bytes": 11214,
+      "sha256": "afa27b276f989b7d06b19c1d4b878ed19f0847c063ed56d76f65ba315f7024da"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/J1515-clip.step",
+      "bytes": 110904,
+      "sha256": "2fadd7b7c1f75666f849c4e2426a2aadd040a22b6c125aa457a788a6e617f76c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/J1515-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/J1515-tray.step",
+      "bytes": 199327,
+      "sha256": "e83331d777aedd44f1f703261a653c740db766e22194c2f8dc949c03c84292f0"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/J1515-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/assembly.glb",
+      "bytes": 281556,
+      "sha256": "12131e68b6ab12b11f26961fcec1223ad3c913c3b99af4a90fe65acace854e12"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/assembly.step",
+      "bytes": 935057,
+      "sha256": "9c5b19219a54823890c9577f4e37003e36a93e5075357d37782e48642e62b4e9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/mesh.json.gz",
+      "bytes": 22642,
+      "sha256": "35da2ab3b00d303f767fe96eb156fb78893e76435e1151925adffd052b062c72"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/plan.svg",
+      "bytes": 27216,
+      "sha256": "76e57b148b6851040835c6b0dfe1600447e6c97a8608b8e1f48d3535f32cdd88"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1515/report.json",
+      "bytes": 11214,
+      "sha256": "e6ce0fb31e5de1923a07aec9c2563e51540099077b61541debdf14242a66a75f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/J1518-clip.step",
+      "bytes": 110904,
+      "sha256": "f8dd9c6fe59693f29fb3f5d0fdcfa60499fc386da955413ac3a0dcd1061a10bd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/J1518-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/J1518-tray.step",
+      "bytes": 199327,
+      "sha256": "e183d6b08d51c74341adaacb58e980cfc42ecdbb5c21acc59f240475a391c7d5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/J1518-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/assembly.glb",
+      "bytes": 281556,
+      "sha256": "75a26df38393ba98d6da7fc00ebe7da94b09e31eac4993a84cc430b226bd1aa6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/assembly.step",
+      "bytes": 935057,
+      "sha256": "af32dfe732d5ce223fddb61a0113b793cf22b9f056e7786d0c2d702f0de83c84"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/mesh.json.gz",
+      "bytes": 22642,
+      "sha256": "7e5846dd51ccb9f599b4a0d427676903755e3c8908d8858354740513468e7bb3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/plan.svg",
+      "bytes": 27216,
+      "sha256": "ec68febde52bd85067cf5530038a3c65de7b413e0da167fb6db75c021306f6af"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1518/report.json",
+      "bytes": 11214,
+      "sha256": "d32412fca02cf12259ed959b5cb0cab1803a7387a7125951a760690f4d2127e9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/J1521-clip.step",
+      "bytes": 110904,
+      "sha256": "3caf822c8b22e1ae7aee7cdd4b9c82dab54df74e3d26e4b9134d19b52496b6fe"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/J1521-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/J1521-tray.step",
+      "bytes": 199327,
+      "sha256": "e7a096d8ee5cd05fe344042e245aaae1afc8f605f0bd5a341b61c78e92b6556d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/J1521-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/assembly.glb",
+      "bytes": 281556,
+      "sha256": "29a122f4763ca1d91e5113e738eccbf4d1ba4cd421a9c333cdb33d4572c44365"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/assembly.step",
+      "bytes": 935057,
+      "sha256": "1dd8989dd27e13b692b25d6b64860c3a440f226937728b16304d74e858dd4432"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/mesh.json.gz",
+      "bytes": 22640,
+      "sha256": "11289c9366f83bb0d522d1fbc1cabbc182c7966ab9399f6f91f5e28e81cc3462"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/report.json",
+      "bytes": 11214,
+      "sha256": "d700ed4ad918587bad5e4adc1eb30c094659c69496d8c8fe98e0b7aeeb10d394"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1521/plan.svg",
+      "bytes": 27216,
+      "sha256": "940324c9fc456fc1031c0e13a145cedf2aa19f9d79dd5d660e84bba6d99ea92a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/J1524-clip.step",
+      "bytes": 110904,
+      "sha256": "9b451f3479692a411116b93f8243673f426822c1fa22e33827a560c911eed44a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/J1524-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/J1524-tray.step",
+      "bytes": 199327,
+      "sha256": "8240fee4dc3c9a6b789aad3ca757ff0dda0f8e9877953a4e9c213eaa112a251b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/J1524-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/assembly.glb",
+      "bytes": 281556,
+      "sha256": "0d5b345d219c672840ffd5bb8da034b01a7113801403ab406301054040686afa"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/assembly.step",
+      "bytes": 935057,
+      "sha256": "37e54b32c1373c48800028bdc2f21938b81197653caa44e7f028bcf07e965f1b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/mesh.json.gz",
+      "bytes": 22641,
+      "sha256": "bbac4c4f9e656cf0da22f0fedc2d90c677c5f8988ae84d6bd6416c332f6253e3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/plan.svg",
+      "bytes": 27216,
+      "sha256": "3dcc320ddc7189b4d94379da9387118f6e3716242dd40bdd2bcec60b8cec9051"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1524/report.json",
+      "bytes": 11214,
+      "sha256": "591943f87dba883e94839ccf3dd4b2fc0967634d4cd56ac29f8503a2b282ac67"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/J1527-clip.step",
+      "bytes": 110904,
+      "sha256": "96b451b3ac4d77340aad8da608c58bf7932eaeb15a4fd6fc5172c6919a413725"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/J1527-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/J1527-tray.step",
+      "bytes": 199327,
+      "sha256": "7acd27e28c762a2ea08fa63a98fe60798eb149eafb63648e9c157d26cd13b4c9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/J1527-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/assembly.glb",
+      "bytes": 281556,
+      "sha256": "5366f31e2a4b96baac7dc7f64f5b14a440236b377a99f3eca69b79117c93df09"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/assembly.step",
+      "bytes": 935057,
+      "sha256": "fc77b53aab7a8e059b67fa774b072834c934f5c72c683d11ef46e2f3b100769b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/mesh.json.gz",
+      "bytes": 22642,
+      "sha256": "9811b4117aa2c7149aea82e9aefe7a6b9e2cac589482d2eb511736cbc15ab061"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/plan.svg",
+      "bytes": 27216,
+      "sha256": "86459b6683896ee297f4e8c56e0d542b2b4499537861e21d673b22d39fa19ceb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1527/report.json",
+      "bytes": 11214,
+      "sha256": "29523ce58037ec0a64d49d22144bd40e72f8ad22666bb8ac1dc1ae3b7a3c578f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/J1530-clip.step",
+      "bytes": 110904,
+      "sha256": "034bd5c009739aad3e39d90fde708dbc27ab3073d13ac097d08991afe52bccfd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/J1530-tray.step",
+      "bytes": 199327,
+      "sha256": "5dd82118340c2bdaae7c85caae82d20be0e887b4c6b0e88d19a9a8684d3aa071"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/J1530-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/J1530-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/assembly.glb",
+      "bytes": 281556,
+      "sha256": "e6d51d3956d8c53396fc0a312a6b0c3067766623fc64cef2d298123842b730d8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/assembly.step",
+      "bytes": 935057,
+      "sha256": "a8675463e1b295cf6ae971d01f87a5b062eab4490efa0ce3d5bd11426a5a65ea"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/mesh.json.gz",
+      "bytes": 22642,
+      "sha256": "40282d544328a5dcc0ebad9c2e6d877fe2a7472dfe3acd3c3faae50fd707bd37"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/plan.svg",
+      "bytes": 27216,
+      "sha256": "4e9c7cc3c75b793b8dad0be35be689073899c73535d9b46f499de566b234f39d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1530/report.json",
+      "bytes": 11214,
+      "sha256": "67963c7aa2c3039d254b9e5ac14d77678a9ed64d06e6737d991f4cef555544b0"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/J1533-clip.step",
+      "bytes": 110904,
+      "sha256": "9d7e981ee8849698d402eda829002fa54529209e9ed7258d9b166ff265505f86"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/J1533-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/J1533-tray.step",
+      "bytes": 199327,
+      "sha256": "15e2ec98dfd635090fd3b404b195a1fc04d78745cb660eaf42b135208ca0a33c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/assembly.glb",
+      "bytes": 265628,
+      "sha256": "c687250a2b023342a050c9fb5d2d827ca5129ecbbf694f76cfd1480f5d0bf4cc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/assembly.step",
+      "bytes": 862038,
+      "sha256": "aa91d9754021a0e167f988455c7a9f51467e588540a125b448b6010472feca9f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/J1533-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/mesh.json.gz",
+      "bytes": 22386,
+      "sha256": "c5a9361386346925f571e6bedc4b4338ee2fe09ea8aacbca8919a7881ff11367"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/plan.svg",
+      "bytes": 26684,
+      "sha256": "b173afc66ec4ec971c91f4ab34201ddc7c45c6a6b6e5a0a76f03fc66f8aea0eb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1533/report.json",
+      "bytes": 10370,
+      "sha256": "ba041b498b1ab279e0c0c32688641a6d04026eac22e9d0f24139170677e40b27"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/J1536-clip.step",
+      "bytes": 110904,
+      "sha256": "9c8186f3b88a654e7650f037705277fe549cda1648dd1e55e876df6914b09da6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/J1536-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/J1536-tray.step",
+      "bytes": 199327,
+      "sha256": "27395a18db10c5205caaffea5b1cc5a6e7dd74e8ee85ff998aaac7efae5b3ab3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/J1536-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/assembly.glb",
+      "bytes": 265628,
+      "sha256": "7df64eb65f8f2104b43318760f8af638ff2c3ad05f89c60c13e7369580b3678a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/assembly.step",
+      "bytes": 862038,
+      "sha256": "2e8cbb5a744bd8fcdb5bcf0b3e47c649e17043a9b7e0200bf31697e56a44a9f9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/mesh.json.gz",
+      "bytes": 22386,
+      "sha256": "a4e5293ece5e3e76812f31df969ca9bc056358775f8d52f0baf403e7b5efb4dc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/plan.svg",
+      "bytes": 26684,
+      "sha256": "f161f3a05ea7d41f66bbec4e8e6402a1f10657b23503e4a6cd347b5cc66b5d99"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/J1539-clip.stl",
+      "bytes": 20284,
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1536/report.json",
+      "bytes": 10370,
+      "sha256": "5128f13489c468783e7ae194e83b460c1cd7185e723c1530ddf595757f1069e1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/J1539-clip.step",
+      "bytes": 110904,
+      "sha256": "ebb5e97949076b47207852fc51daf33f4031cf591528696411475dacc7a7771a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/J1539-tray.step",
+      "bytes": 199327,
+      "sha256": "36f1368cf370480edc3c734713095c127c17df2610f53bce7fef45596a3ae7a6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/J1539-tray.stl",
+      "bytes": 53484,
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/assembly.glb",
+      "bytes": 265628,
+      "sha256": "239c972daf2af183684a6522bc6a40114201dfbd907e1fe8fd84df7e44d3e325"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/assembly.step",
+      "bytes": 862038,
+      "sha256": "89f9170366d559e9cc985f84e15cb067b4b5574c833019126c2e0b6d77c7b769"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/mesh.json.gz",
+      "bytes": 22386,
+      "sha256": "cc4481c32711cffd4fc8f5c7f49031464161e5bfcd34e1dd20f3dbf31d8aa13f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/plan.svg",
+      "bytes": 26684,
+      "sha256": "9dc2fe14de15237a2b7b6bf06983c87c3dd895129cdfb3e88815e6cada8d94cb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/J1539/report.json",
+      "bytes": 10370,
+      "sha256": "958b6a98085c48a87cb37a628d327583050806326c41ab8e9152ecd7b576f73a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/PCB1-tray.step",
+      "bytes": 151053,
+      "sha256": "ac354f70fa64789324c2dad0d3da0dd62f080ba9a20f5b3bf70a4c2e5b4eb318"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/PCB1-tray.stl",
+      "bytes": 78684,
+      "sha256": "e67635e3efa5feecf1d7c09bc2f38ea7e0da942fc47aa6c1078d0a5a03ad3940"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/PCB1.step",
+      "bytes": 96826,
+      "sha256": "fa690135878face868d01dc632624381ab02d2d2525d11a4f230998e34833bf3"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/assembly.glb",
+      "bytes": 712936,
+      "sha256": "0eda08d771a23d4a3661b39944bae1a75b8b96f02817b2fc624e63858c3ab97d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/assembly.step",
+      "bytes": 1386837,
+      "sha256": "263706466c3572f6dd06087be7ba6f2e6fb434fb7cb272f114a2b45770605e3b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/mesh.json.gz",
+      "bytes": 71820,
+      "sha256": "82397bd2713b6c5128c5bad672d33c8dd0fbfa1f12e550ad735f74d0a4cf73c6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/plan.svg",
+      "bytes": 136540,
+      "sha256": "e65d7d45fa5d579c475ef4c207afb03bb3eb7953993fc1dfec8bd5db4142b315"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/report.json",
+      "bytes": 11038,
+      "sha256": "cf3bf4cadfca3ef9b517d7bd7c7a60df644bb5d0f2668df7d0249892ec080d3c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/PCB10-tray.step",
+      "bytes": 151039,
+      "sha256": "c97c08fd9c4bcd9c158542f9c50ac315d6a40c9cab39375a9566b7007e26a3d6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/PCB10-tray.stl",
+      "bytes": 78684,
+      "sha256": "294270e77fa1ab04537708c3325902001dbcbea039338462f6c5afb4b4c52fd2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/PCB10.step",
+      "bytes": 62653,
+      "sha256": "d32342d9c0dab314d1286256688d722af715385334d49b65eaebda78e9d0741f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/assembly.step",
+      "bytes": 516888,
+      "sha256": "42e86cf3b0ef9cdca234d6767fc3515389b9a89607a731a3399d8e52a3e2afd1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/mesh.json.gz",
+      "bytes": 46748,
+      "sha256": "4dd179cc8094de208e6ef2e746d43abbd8e78de8000ed838a51ea212c8d64771"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/assembly.glb",
+      "bytes": 352260,
+      "sha256": "2b6208c290127cb6e1df9d356c4585f3bd6bb10eb4306c96b784acbef8a6de2a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/plan.svg",
+      "bytes": 66797,
+      "sha256": "4ad61b06b0c1515f6f3d1fe005c05f16dbd91186104b7f41e91419e60cc1973b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/report.json",
+      "bytes": 4115,
+      "sha256": "c5924391484806b2f222f0232a2100e18e4825d931900b30e9d6e474f7cff1c6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/MOD1.step",
+      "bytes": 18091,
+      "sha256": "d30566a0a2f683ac78743e659d42043ac8d88877a024982c9ddd0793db2a0bd4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/PCB11-tray.step",
+      "bytes": 239379,
+      "sha256": "bf4d7878ba6f9c5e3a5f840823466daa0d068d257cd923f8690c788822087409"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/PCB11-tray.stl",
+      "bytes": 111884,
+      "sha256": "708ee68807a01081715bad146c7fdb1965ca032a61cbb7f86676d556015c3b79"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/PCB11.step",
+      "bytes": 361530,
+      "sha256": "8f13cb72c9f4f394503a3b86e2134ccbce73f5cc6c1e1aa59cc7233f522208dc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/assembly.glb",
+      "bytes": 1851048,
+      "sha256": "7a90adbf1badd9461789cac6745bb1d4f4b739201986a2d14c0cf58bcb44f9d5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/esp-retainer.step",
+      "bytes": 25303,
+      "sha256": "676f88c710ea171d55578932c831be004048bc6c3508bb6a4a6b328adc17be6c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/assembly.step",
+      "bytes": 3253910,
+      "sha256": "f3608abf4ce7d2262344ce170026758fbfdde999454c52f4807d5d11ad8b4350"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/esp-retainer.stl",
+      "bytes": 15484,
+      "sha256": "34a6de6dce63e795ec7df4051a1d42e2a3addb89351e2b75ed0eeb038d85bb8f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/mesh.json.gz",
+      "bytes": 214343,
+      "sha256": "f249dad886d83537c934c42cce5cd102491ac93691cadf4f7a9573ff09ab1ef6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/plan.svg",
+      "bytes": 380819,
+      "sha256": "c3088c67eef31f5c3c2fb3d21939f896d3c6b904cfaaa0bcdaedb3e6d00149ca"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/report.json",
+      "bytes": 30484,
+      "sha256": "71f7d8823dfe02972b35c5e47075b00d30afda36251c9dc54cabd4c460f1a81b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/PCB2-tray.step",
+      "bytes": 165413,
+      "sha256": "fb5550cb7168dd350e093a43dbd33e7d7183d16d9cd05b436f9dc70c6505df10"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/PCB2-tray.stl",
+      "bytes": 79484,
+      "sha256": "d49c85111e0faab710a4e48730df8ab417f44b43f3dc7aa61e56b60dc181294a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/PCB2.step",
+      "bytes": 119935,
+      "sha256": "aac29c147470937365bbd0f6213fe993a472f70a795bbebcc2524da676cca05b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/assembly.glb",
+      "bytes": 721324,
+      "sha256": "178211e99b114ef757783a8866815b0d154a06e9393bd30ef8bceb25ae8fdb2f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/assembly.step",
+      "bytes": 1299832,
+      "sha256": "66eecaa91b106f0d185d9238f50dd4f0627df50d8d05cd2c76356e231c74298f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/mesh.json.gz",
+      "bytes": 76328,
+      "sha256": "54734ceed1aaccb7b687986daac366ab3384374b028c75ceb2c2495c17a323ee"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/plan.svg",
+      "bytes": 144864,
+      "sha256": "1defa502ef6e099bfa1c7cbea23c609b6dbef276696e1311334b8e6a855c3817"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/report.json",
+      "bytes": 10395,
+      "sha256": "bbcb06d585976db72607a573553803bf7fae856d9104d63ed1b17592ef1bbbaa"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/PCB3-tray.step",
+      "bytes": 151071,
+      "sha256": "83241ccbf0abd4182a01994e5e1b98dd09388e7fc7e15c8a7d12287dcbd11315"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/PCB3-tray.stl",
+      "bytes": 78684,
+      "sha256": "2c8704e9229187d3ca432dfc21a366bd948aae6eb7b5bf0c39ece4cbebc42833"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/PCB3.step",
+      "bytes": 104399,
+      "sha256": "3c132ac460eba2e8f6293b63b724f56f7bb4c42ba5c8aca83a4c894a5499dc82"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/assembly.glb",
+      "bytes": 750140,
+      "sha256": "b447c1c0915dafaf1601ed193fda1b2de1024ef9c47b230b950f304b16507dae"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/assembly.step",
+      "bytes": 1354077,
+      "sha256": "95585e1e8c69b70cdc559f6e4e4c5483ceb413596b10da1a53bf0455c586dda5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/mesh.json.gz",
+      "bytes": 75324,
+      "sha256": "6c9324a71d39dc80cae5ceb468bd7ed00ea64f2e6626e2003c561013c72394f7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/plan.svg",
+      "bytes": 153694,
+      "sha256": "218f9a62654dc96f17d51bb36ee3480cdaef70edddbe94da205626ddc97395fc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/report.json",
+      "bytes": 10544,
+      "sha256": "d8f21503a1f411db017e053c668b55b1b4478377df5a711ccb188f82fe355380"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/PCB4-tray.step",
+      "bytes": 151052,
+      "sha256": "30a9500c117ce6685b43d954b955557ef6311cc460b2e72c213f56e97b310611"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/PCB4-tray.stl",
+      "bytes": 78684,
+      "sha256": "ca4529836389fe4111f3cc3eae88c080faf16c4909ea30b12b6c41f3df3f38f7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/PCB4.step",
+      "bytes": 92977,
+      "sha256": "a9d7f1f9e96916654f4ae7ead0115fe4ba3d7e221c9cc114fd5920783beeda6e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/assembly.glb",
+      "bytes": 682704,
+      "sha256": "a5cd4e00be305e640c6eed062cf0099037b7bc3e3012b5f3010dd78d8b4705e4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/assembly.step",
+      "bytes": 1270438,
+      "sha256": "228bd24274c77214f8fa19670902ad156dcd59ba58a9e4061a0f49836645760b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/mesh.json.gz",
+      "bytes": 68327,
+      "sha256": "a45656db44f7c57d64cdef870828b68ddd44f83c4d055615ceae353bf65b323d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/plan.svg",
+      "bytes": 135761,
+      "sha256": "ce1687ba96495c9ae9b7721d7dddbd70983a2e807f67035c28157c9f65776f6a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/report.json",
+      "bytes": 10523,
+      "sha256": "f5151c36ce49834f68e9b480c9801353f7391495c8ab74384121c9166fd9f5cc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/PCB5-tray.stl",
+      "bytes": 78684,
+      "sha256": "53e3a2d608d852fc82c16224549832b20a229369b6c3d02cc03b5b9c0f9965b1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/PCB5.step",
+      "bytes": 173032,
+      "sha256": "5625a2a85827c4518e749befdc2fb132a0f49528071563de13b68be694fc9060"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/assembly.glb",
+      "bytes": 1433880,
+      "sha256": "e15c94397cc79fee5bb2f43255b0b3184260fb6dbb7ddf1838d4534a17f82c5f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/PCB5-tray.step",
+      "bytes": 151088,
+      "sha256": "1e2b2495d7789d034bf720716684277e069fa096e21e452153cb87834da3e863"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/assembly.step",
+      "bytes": 3115881,
+      "sha256": "6211d89ab7930d930a2566cb98fc5edbda9914978fdf54e6dbc8109008665fc7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/mesh.json.gz",
+      "bytes": 121182,
+      "sha256": "3fddaff7e13266f11c3f4e5a62636c18ef1ca3bdfa941e5c9f54246f145741f2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/plan.svg",
+      "bytes": 269887,
+      "sha256": "d6c056372769283b0c1b365d95ec04c7fb880d32ce39857fdf78725fcbae8d08"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/report.json",
+      "bytes": 28236,
+      "sha256": "70148d66048fc3fa50fd2c9b0d4179fa85e44dea998a514ae3e0dd124ff34208"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/PCB6-tray.step",
+      "bytes": 151094,
+      "sha256": "978430d4fd298903875bd1122c07df974dbc2b9d44bdacf716ba4007faa61eae"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/PCB6-tray.stl",
+      "bytes": 78684,
+      "sha256": "df69bb33a4286979b59baf0fa8b6e481620009d7fb0089a461e9734355ac072e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/PCB6.step",
+      "bytes": 314987,
+      "sha256": "cdecbb99c191e4739701cfb6c9f93b2f4fe8319543147ae6ca3c81189018e2a4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/assembly.glb",
+      "bytes": 1824856,
+      "sha256": "6b0d1a8e8d9890fabe399f2b91e44764d6d641bd881d05cfc667b81e42dc236d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/assembly.step",
+      "bytes": 2917651,
+      "sha256": "651e1f12193301c6634042472dad6d8fa942c8829bfda202ca8a31eb66e89975"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/mesh.json.gz",
+      "bytes": 209625,
+      "sha256": "d0cc1cbec14aeb1797db415d3c6ac7ce76c6c94fbc9bca9fed1d20ed22cd99c8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/plan.svg",
+      "bytes": 375206,
+      "sha256": "fb0ed99e9c9d28aa59a19e3da996a1da256c21dca216d1bd376edb22b8c7fce2"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/regulator-frame.step",
+      "bytes": 69766,
+      "sha256": "f3ddae3b98e57476d8b94ba1d31a4658cf286a364fbee7e5c534d688cc80cedb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/regulator-frame.stl",
+      "bytes": 18084,
+      "sha256": "5b617571dc0fee956b542b8604b9eedfe8ba3b5bbc7eb175fc62aacc4928523b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/report.json",
+      "bytes": 26442,
+      "sha256": "4991cf9159ee53fe43245ac8183fdad45057e0fa321542caadfe04340cacd1cb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/PCB7-tray.stl",
+      "bytes": 78684,
+      "sha256": "1af773e5e22426ca44b116e53b9d1174b5388c0480420c93308d9463096680cc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/PCB7-tray.step",
+      "bytes": 151048,
+      "sha256": "5cfe7391853b28bbbe3ebbf39605573dd21adc011333b79e90570d1f74aa5dbd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/PCB7.step",
+      "bytes": 47280,
+      "sha256": "be7b369cb6bdfc79ed47c88a94f760faf159ba7c864ab6ab14f00da946c72617"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/assembly.glb",
+      "bytes": 320180,
+      "sha256": "699179e43ad679ffdd075c9327694304160cb01a8c85fca885b40bc917cda5cd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/assembly.step",
+      "bytes": 515631,
+      "sha256": "ffeb18e7afe065ec18210d62dd86d502e07c023bb31799258567f16e3751bde9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/mesh.json.gz",
+      "bytes": 37764,
+      "sha256": "12575bd8e14f12a1fe929e909ce7665e99a490a67d9820980ab694cb207022b9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/plan.svg",
+      "bytes": 61514,
+      "sha256": "b2b8675edd7d0d3b47cf01ae9b2542a9a57908a8df6b3eb50ecfba1eeb2cee2d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/report.json",
+      "bytes": 3619,
+      "sha256": "23aab5c19ac0db206d2e2613b52b78fb586aea0a9358418a5f45eac2dbd733d4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/PCB8-tray.step",
+      "bytes": 424881,
+      "sha256": "586c24d49ff174b96639ddf22a874e25b8a5ccf3a73524db000841cea35882cd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/PCB8-tray.stl",
+      "bytes": 164484,
+      "sha256": "7fa64875b1ba79a72c70fd593d617222b7b62b1df4a27303ff5d31425d625640"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/PCB8.step",
+      "bytes": 127201,
+      "sha256": "fac3266bea7ef0955467b2a3a716affbfb4e94e299badb2078efe30145ee264f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/TH301-cap.step",
+      "bytes": 49374,
+      "sha256": "811b9de36266cfe1a8e9a3e78bb59ae71889c87b194ac12b676210d649f69d80"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/TH301-pod.step",
+      "bytes": 139914,
+      "sha256": "82676091bb1517b8204cb658fd044006f9bc18977de5a828d8b8880dc33d8940"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/TH301-cap.stl",
+      "bytes": 9684,
+      "sha256": "460fb770a8b23c756e847aa4f3b7494ca73af91018c6c4a3b4fe82ae94c05b99"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/TH301-pod.stl",
+      "bytes": 14884,
+      "sha256": "a5b9ece91296297ac3ecf5dac8aabc889936cfb2f816e080b7a5835b430c9856"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/assembly.glb",
+      "bytes": 1519904,
+      "sha256": "3cb0da27cf6392f4ab54c3c65d8ae866c1fe52ef6e922b439b4e098bf99f8f8b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/assembly.step",
+      "bytes": 2399287,
+      "sha256": "5e76ae0794d4518eeb783db96d324bc68ee07c88caf3550a66171d6588e42a91"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/bus-shield.step",
+      "bytes": 110385,
+      "sha256": "4458361cda6a3f7bbbadd8d071475094fbb77ba9e599a0ee7fef4da4f58e2a19"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/bus-shield.stl",
+      "bytes": 49084,
+      "sha256": "f6681b6879b1455944f0ee8be922c8f218594e0c0452ef445110de3a296f4324"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/cell-bed.step",
+      "bytes": 109979,
+      "sha256": "c318f4cfc064be86eaa1ec301498c3614b91b9eba93c9893b5ad127e7a92faec"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/cell-bed.stl",
+      "bytes": 176684,
+      "sha256": "53097624df71d7fcf4eb39ca96bf5f0552cd9a241402900a4597750158cc87a8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/mesh.json.gz",
+      "bytes": 198442,
+      "sha256": "689f5efdc3115d1751abcc7f4201f2baef9fbdf38c0483f312ab6e0e597a5ed8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/plan.svg",
+      "bytes": 291723,
+      "sha256": "b097bdfadbac7d33a1111d659bd12861b88a3fe946ebbeada6f0ca8448a8e0a9"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/report.json",
+      "bytes": 18031,
+      "sha256": "94a31ed8a44ca3e735379735e10601be9aae7ef0b6fd74bf30e890f621d201ee"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/upper-collar.stl",
+      "bytes": 153284,
+      "sha256": "9dc499b49891e7a8c5585587e1ca1967d7251683cbef3f3c01228da8880ea710"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/MOD3.step",
+      "bytes": 185351,
+      "sha256": "7bd021ba1a4188105559cd3585d5e6b22175c0a8f7f370c1da8343fc9804abbb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/upper-collar.step",
+      "bytes": 205277,
+      "sha256": "1046ae6b53c185242d7f5c7cd51b45e514214db2206d6a71c15192953424caea"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/PCB9-tray.step",
+      "bytes": 225235,
+      "sha256": "1a82519b4863777292837a463f6df5000ed2acd892c352e13cac87b16bcfe4cb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/PCB9-tray.stl",
+      "bytes": 111084,
+      "sha256": "7303510c5575cfbf2d7d954daa564521dac49c96810ab0b63d90589afa73ee6c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/assembly.glb",
+      "bytes": 1483548,
+      "sha256": "950935ba955f50b87221c0a00264ac5424e31bb926dc13b74fb5faf69d305d03"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/PCB9.step",
+      "bytes": 200279,
+      "sha256": "70d8582395b8ea09d1a2539e3eac6b3c166c5e2d17034b02598d30a20f3f5dee"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/assembly.step",
+      "bytes": 3385448,
+      "sha256": "135e21f959f353650d7de4f22c4a785de78c5d522ed8d600329d2a5d06aa283d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/mesh.json.gz",
+      "bytes": 187400,
+      "sha256": "9cf1dd468fc88dd54469b9efaf662c3202ca962f83b0f849e99138d7fe2e176e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/plan.svg",
+      "bytes": 234649,
+      "sha256": "bb495d68bd90a705371d138a6a89ee91954272f7f26eeded7e08cb043997557f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/report.json",
+      "bytes": 29622,
+      "sha256": "36d8f99af0b303774b32062588f00de817940ce55ed5454a0ef709215b95133e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/tail-shroud.step",
+      "bytes": 53079,
+      "sha256": "452c9d479fb50d7036d628aacda10ea105930681e6e99baa0f3ba9f96831dab4"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/tail-shroud.stl",
+      "bytes": 17084,
+      "sha256": "92567b195b2a078cb59c39f1f59c2ce828e27ed02d3d699d739649d8edbd7cae"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/TH101-cap.stl",
+      "bytes": 9684,
+      "sha256": "a63961c6c61b75169d8778ee4f0c70168805660f37d6f412544fc8b8b5961076"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/TH101-pod.step",
+      "bytes": 139914,
+      "sha256": "6179156067698e8aad7cad291257608d692c760353bc0bfbbf0d84ea9564fe85"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/TH101-cap.step",
+      "bytes": 49373,
+      "sha256": "589c10998a145dcd75f6137a844b612328cb3c57e9aa02e8cbad7e538c36bdbc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/TH101-pod.stl",
+      "bytes": 14884,
+      "sha256": "f3eaad256622c950c43e4a9d4035f85b74b05097db56fe2c67d55cb337d468e8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/TH201-cap.step",
+      "bytes": 49373,
+      "sha256": "931ff66f1b02529c7b523ef9e74bac000b8e8e6566bcf81502675f9eba61e6bb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/TH201-pod.step",
+      "bytes": 139914,
+      "sha256": "039f15d4c049c1a1a7df88d622e4ac854635a3a8840f8e3bac37efb5d55e638e"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/TH201-cap.stl",
+      "bytes": 9684,
+      "sha256": "6a5ad5fa94331d147cf571b1faa4deba9aa3432cdd087afdbbd8a3a0a85c7dd5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/TH201-pod.stl",
+      "bytes": 14884,
+      "sha256": "990e3daa685c8608094b3d5b26148477ba9eddc73dadd8a8eb3b19db1717cdcc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/assembly.glb",
+      "bytes": 556996,
+      "sha256": "874562561afc20bf0694f6658e562e8128dfb4c4877268bcfbe894a469f62ec1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/assembly.step",
+      "bytes": 1742800,
+      "sha256": "cc7b88d3e98c5588fe7ef257cebc85a27c4c50c84ef56e1161647428da509e81"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/battery-bridge0.step",
+      "bytes": 25352,
+      "sha256": "8b242a7df6a284ca36baf1ecdc0a174381ae905cfdf1e726ef50379204829e2f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/battery-bridge0.stl",
+      "bytes": 15484,
+      "sha256": "dc98bd860c2fbf8081b5c27d38c7b82717244a98dfa1a1b97cc53916ff708fc1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/battery-bridge1.step",
+      "bytes": 25352,
+      "sha256": "7b5dc875c98d2ce8bbc21f82d7f28839afaef4eac98d2bfd5ab991020b6fdc9f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/battery-bridge1.stl",
+      "bytes": 15484,
+      "sha256": "1192a48f1ab6dd8d0818df468eff39e029b1d52784abdfb3ed9e612b8d31d41d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/battery-tray.stl",
+      "bytes": 91484,
+      "sha256": "4a088f551883d8eefe7c2f152e8150950d427091a31df7810c26c1b3542dd388"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/mesh.json.gz",
+      "bytes": 53267,
+      "sha256": "2fa35b074b95ccd1c5ebc42ef4aa8ff0a6818ce885587f2ffd903840cbce76dd"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/battery-tray.step",
+      "bytes": 366371,
+      "sha256": "8aa9b98b4be5791fc2b4ab272ad7d9529b60c949afec62f93502a92e3b05b7bf"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/plan.svg",
+      "bytes": 57319,
+      "sha256": "a3c39fc4bb128c125890648b82e05e8e76656dd82f5c47e1d9c405043da7b2d5"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/battery/report.json",
+      "bytes": 15873,
+      "sha256": "04015016a227f926394b9c0a0366dbc70f9ca9be6b8f432ed8926a6be978ea2a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/design.json",
+      "bytes": 1146048,
+      "sha256": "3979e3af38ecfd1665c5caa8ec902f98e9257ebdf7818b77b301028adf4ade8d"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/assembly.glb",
+      "bytes": 125888,
+      "sha256": "883fe44afe114518d671976c96648e585185f334207870fef1af93dcf016234b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/assembly.step",
+      "bytes": 253241,
+      "sha256": "9ebd42c2931093e7dbd2003e2e71cdbaa323d953da41f1baa3c8df9ef0f58a0a"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/mesh.json.gz",
+      "bytes": 16798,
+      "sha256": "a15e167c0c8584e7ba692d7a6c20531b19a2eaf5c37e235581c600541f876a90"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/plan.svg",
+      "bytes": 20348,
+      "sha256": "d6e863b27035fb5a17b2d635088be186f89ee8d34461c651523a2a14cdcdacac"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/pv-switch-panel.step",
+      "bytes": 32665,
+      "sha256": "a81362082d682889d81bb9b75430cc8fd12dadf42990f14659c3a4d753a6e8e6"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/pv-switch-panel.stl",
+      "bytes": 30284,
+      "sha256": "a7f5f074d6b54dc83c4f0e6a1727bf2fe95ddb570d61998a70459b4b9f596cbb"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/report.json",
+      "bytes": 2962,
+      "sha256": "d5e739ea467c0dcfdaa08c8c419c2594cfd8a420962685ba873f0afe87e2a52f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/report.json",
+      "bytes": 134194,
+      "sha256": "5df4777d0a8a50ed130667ebf04edfd0964ca1e2fa0a039b92b82e88986c2c13"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/stop/assembly.glb",
+      "bytes": 67092,
+      "sha256": "984231e8da8219dd1a02cd8ea31dae54da49947478611107dbe2b3d27871128f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/stop/mesh.json.gz",
+      "bytes": 9990,
+      "sha256": "4e77b23a5ace49b4392e82b50bb47c38b0fd6e657579eead025534c5d729bfb8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/stop/plan.svg",
+      "bytes": 11209,
+      "sha256": "a6766553fe1b45bc1e5f5027e8147172bcd0e55e17b6f6072417cc24ee42d1a7"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/stop/assembly.step",
+      "bytes": 135485,
+      "sha256": "c42e994e601b3bf9e71b0bf67273bbfe72c2912132d38699925aaf054fe2c10b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/stop/report.json",
+      "bytes": 2067,
+      "sha256": "0883593e250170f7680b7854ead7219be05bb19e91fa3acdc86f0a43b2ac411b"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/stop/stop-panel.step",
+      "bytes": 41289,
+      "sha256": "0e23b8c8ac807435db4c4f9c932b15ce6bf12bb215f8b092c7b0cfac4f353e81"
+    },
+    {
+      "archive_path": "results/mechanical-r2/051-run-01/subassemblies/stop/stop-panel.stl",
+      "bytes": 23284,
+      "sha256": "74c43e616df03cfb003e06facf1b5a976b7a8d9dca1a7a2c8451650cd0943713"
+    },
+    {
+      "archive_path": "results/mechanical-r2/052-run-01/execution-failure.json",
+      "bytes": 1322,
+      "sha256": "f050959a6a923ba0a4ddb5471b79179fea099fda00affbb2756c1f3df2498d29"
+    },
+    {
+      "archive_path": "results/mechanical-r2/052-run-01/manifest.json",
+      "bytes": 43379,
+      "sha256": "0b964414d5fa77c871f4ab5a4ac69271bac9975f42960a6e6fd6b7797701d8e8"
+    },
+    {
+      "archive_path": "results/mechanical-r2/052-run-01/runtime-coverage.json",
+      "bytes": 571,
+      "sha256": "24ad9b05a43735b51f31a0a9fd3694b3b46a35ac939eb6aebbc86803e07ee12f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/052-run-01/runtime.json",
+      "bytes": 42847,
+      "sha256": "67f4481f7737bddd4515f9069a52cc76f5f2d708c802ea1be912bf495f59a5ae"
+    },
+    {
+      "archive_path": "results/mechanical-r2/053-run-01/execution-failure.json",
+      "bytes": 450,
+      "sha256": "e93e2d7ea21ba28944526591a671214352b306cbb271dd552bcee4501d5a4c95"
+    },
+    {
+      "archive_path": "results/mechanical-r2/053-run-01/manifest.json",
+      "bytes": 81173,
+      "sha256": "d66de5cda84698f7329b116995c2f0ae4e99687ce45db1792c766aa45eff0e0c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/053-run-01/runtime-coverage.json",
+      "bytes": 7133,
+      "sha256": "6875639587f8c7a3a6d70a8e3e72e94055d58323e5a9d8dc91df8916cada19bc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/053-run-01/runtime.json",
+      "bytes": 80641,
+      "sha256": "68fe09d08ec348a6462e309f9a85e5446cde60fd43568893b2b570ff906d1d59"
+    },
+    {
+      "archive_path": "results/mechanical-r2/054-run-01/execution-failure.json",
+      "bytes": 2230,
+      "sha256": "c1cbe53e56b755029a835c85ba8b415068d6b3cfbebc5a318a4139f6c706860f"
+    },
+    {
+      "archive_path": "results/mechanical-r2/054-run-01/manifest.json",
+      "bytes": 92171,
+      "sha256": "01562b159ec77d6a6f7b291c7d5febfaa5ee7431a731cdbbcc7199c0efa10f80"
+    },
+    {
+      "archive_path": "results/mechanical-r2/054-run-01/runtime-coverage.json",
+      "bytes": 600,
+      "sha256": "b75993707febb76d8b66f685152d3830ac53a4342d5c9f6bc01c7c6543d213b1"
+    },
+    {
+      "archive_path": "results/mechanical-r2/054-run-01/runtime.json",
+      "bytes": 91639,
+      "sha256": "46bb1094ba1e70a1e2086770de9c8412a18e9a8c20cee2cb5f72c80f081a15bc"
+    }
+  ],
+  "verified_inputs": 475,
+  "actual_result_files": 0,
+  "runner_files": 10,
+  "raw_job_log_sha256": "ed50f56cd00858d41b0d40e94e864d9ce52571d97902c6d7d1cde20fde00e8b2",
+  "raw_job_metadata_sha256": "54522f21cbeff12848cd354d9d49c6d9bdc4a15f98010a0554eb662fde6876a7",
+  "archive_retention": "Digest and CRC verified in RAM. All new runner bytes retained. Historical result duplicates independently matched producing Git objects. No raw evidence changed."
+}

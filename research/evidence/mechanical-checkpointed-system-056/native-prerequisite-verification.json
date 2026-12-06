@@ -1,0 +1,195 @@
+{
+  "status": "PASS",
+  "scope": "Covering fixture corpus only; no registered 056 project execution or fit claim.",
+  "source_commit": "1c4966685a2913ac614ad62cf74088ef09061a83",
+  "workflow_run_id": 47633739307,
+  "context": {
+    "lock_sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b",
+    "pins": {
+      "Deprecated": "1.3.1",
+      "Pygments": "2.21.0",
+      "anytree": "2.13.0",
+      "asttokens": "3.0.2",
+      "bd_materials": "0.2.6",
+      "build123d": "0.13.0",
+      "cadquery-ocp-novtk": "8.0.1.1.0",
+      "cadquery-ocp-proxy": "8.0.1.1.0",
+      "certifi": "2026.11.20",
+      "charset-normalizer": "3.5.3",
+      "cloudpickle": "3.1.3",
+      "dataclasses-json": "0.6.7",
+      "executing": "2.3.0",
+      "ezdxf": "1.4.5",
+      "fonttools": "4.69.1",
+      "idna": "3.21",
+      "ipython": "9.19.1",
+      "ipython_pygments_lexers": "1.2.0",
+      "jedi": "0.20.1",
+      "joblib": "1.6.0",
+      "lib3mf": "2.5.0",
+      "marshmallow": "3.26.2",
+      "matplotlib-inline": "0.2.2",
+      "mpmath": "1.3.0",
+      "mypy_extensions": "1.2.0",
+      "narwhals": "2.30.0",
+      "numpy": "2.4.6",
+      "ocp_gordon": "0.3.1",
+      "ocpsvg": "0.7.0",
+      "packaging": "26.4",
+      "parso": "0.8.7",
+      "pexpect": "4.9.0",
+      "pillow": "13.0.0",
+      "platformdirs": "4.14.9",
+      "prompt_toolkit": "3.0.53",
+      "psutil": "7.2.2",
+      "ptyprocess": "0.7.0",
+      "pure_eval": "0.2.4",
+      "pygltflib": "1.16.5",
+      "pyparsing": "3.3.3",
+      "requests": "2.34.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "stack-data": "0.6.3",
+      "svgelements": "1.9.6",
+      "svgpathtools": "1.8.0",
+      "svgwrite": "1.4.3",
+      "sympy": "1.14.0",
+      "threadpoolctl": "3.8.0",
+      "threejs-materials": "1.2.5",
+      "traitlets": "5.16.1",
+      "trianglesolver": "1.2",
+      "typing-inspect": "0.9.0",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0",
+      "wcwidth": "0.9.6",
+      "webcolors": "24.8.0",
+      "wrapt": "2.5.2"
+    },
+    "python": "3.11.15",
+    "run_attempt": "1",
+    "run_id": "47633739307",
+    "source_sha": "1c4966685a2913ac614ad62cf74088ef09061a83",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "total_methods": 380,
+  "shards": [
+    {
+      "shard": "core",
+      "count": 352,
+      "elapsed_seconds": 567.6725611,
+      "record": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/core-unittest.json",
+      "record_sha256": "34ec8ad29ef93b0f619e9fb9b35a936c7c571fd2c810b2ceb3f3d591f3078c7f",
+      "log_sha256": "b46b9651534e8e5e7ac28863aaf53fddfa14fa6a663871dd9c3c4b4c7300d7ab",
+      "acquisition": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/acquisition.json",
+      "acquisition_sha256": "62bf879d4cf3ac453ecce9b293c5f426cf82fd40b634359dbdfffc398ba84db8",
+      "artifact_id": 15980599224,
+      "archive_sha256": "410ffcfc4c791b6176bdb6f0c5d43ed225652ba4c892944056cc66ef55f985d0"
+    },
+    {
+      "shard": "query-frames",
+      "count": 3,
+      "elapsed_seconds": 282.17562647,
+      "record": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/query-frames-unittest.json",
+      "record_sha256": "6f24f464ff514fdbc436a42baa7086ed1f6357851d8f503e8c640ac9c25464bb",
+      "log_sha256": "df634ea79ce916c6bad3a91f5252360d552fc4aa8affd0c3037457fd303e7b28",
+      "acquisition": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/acquisition.json",
+      "acquisition_sha256": "24ba15bafeb1daab7e0c970bd370774f6eee76dc1055c53e200263f725d1e995",
+      "artifact_id": 15981585516,
+      "archive_sha256": "4eae620b012cdc20d341af15d2af5c4045680f33735d72778d9cab876cf013b2"
+    },
+    {
+      "shard": "world-guides",
+      "count": 9,
+      "elapsed_seconds": 2167.997865232,
+      "record": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guides-unittest.json",
+      "record_sha256": "aa0ce92407b4248f46980bfb0e3a25d7f05d02f3683fc11af3e3db017990dc26",
+      "log_sha256": "22861df5a282f582f06df4e98e907aac2562ec037d0a5eded3c7222de0d4544a",
+      "acquisition": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/acquisition.json",
+      "acquisition_sha256": "c295adf96dd9f135f7e272fe9820787e074a32c95196c9377e31b9e306babbd7",
+      "artifact_id": 15982471302,
+      "archive_sha256": "ddb87e5789590ee7ed35e55865e759c8886d7cf0a7fcc5f731ff083f11fcccf1"
+    },
+    {
+      "shard": "isolated-guides-topology",
+      "count": 16,
+      "elapsed_seconds": 1681.394211498,
+      "record": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides-topology-unittest.json",
+      "record_sha256": "55d253cdbc000c2e5916cb9f7feb4a787b8d0003f3a7b3fe808a974b1581ffbc",
+      "log_sha256": "7a6db8339a2ff27b7038d948bf23ee645d1b57a9dd87f8165c356dd41ca4b655",
+      "acquisition": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/acquisition.json",
+      "acquisition_sha256": "a63998c8a68a4513f6dfe0f80e69fe8755e62bd84d3a9639e0a820675cb8893c",
+      "artifact_id": 15981604464,
+      "archive_sha256": "8746213f1d5b81378d31e191950551fa67bf248949dfb2466f8768c553b63b0f"
+    }
+  ],
+  "proof_files": [
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/core-unittest.json",
+      "sha256": "34ec8ad29ef93b0f619e9fb9b35a936c7c571fd2c810b2ceb3f3d591f3078c7f"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/core-unittest.log",
+      "sha256": "b46b9651534e8e5e7ac28863aaf53fddfa14fa6a663871dd9c3c4b4c7300d7ab"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/acquisition.json",
+      "sha256": "62bf879d4cf3ac453ecce9b293c5f426cf82fd40b634359dbdfffc398ba84db8"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/query-frames-unittest.json",
+      "sha256": "6f24f464ff514fdbc436a42baa7086ed1f6357851d8f503e8c640ac9c25464bb"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/query-frames-unittest.log",
+      "sha256": "df634ea79ce916c6bad3a91f5252360d552fc4aa8affd0c3037457fd303e7b28"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/acquisition.json",
+      "sha256": "24ba15bafeb1daab7e0c970bd370774f6eee76dc1055c53e200263f725d1e995"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guides-unittest.json",
+      "sha256": "aa0ce92407b4248f46980bfb0e3a25d7f05d02f3683fc11af3e3db017990dc26"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guides-unittest.log",
+      "sha256": "22861df5a282f582f06df4e98e907aac2562ec037d0a5eded3c7222de0d4544a"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/acquisition.json",
+      "sha256": "c295adf96dd9f135f7e272fe9820787e074a32c95196c9377e31b9e306babbd7"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides-topology-unittest.json",
+      "sha256": "55d253cdbc000c2e5916cb9f7feb4a787b8d0003f3a7b3fe808a974b1581ffbc"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides-topology-unittest.log",
+      "sha256": "7a6db8339a2ff27b7038d948bf23ee645d1b57a9dd87f8165c356dd41ca4b655"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/acquisition.json",
+      "sha256": "a63998c8a68a4513f6dfe0f80e69fe8755e62bd84d3a9639e0a820675cb8893c"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-corpus/native-corpus.json",
+      "sha256": "b6fe81b8bc0a663ab2af6937fb129e144b9e20fc1ac39cb1e8cc4ccd31cc3c71"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-corpus/acquisition.json",
+      "sha256": "228714f7a8bc8a9aae80f8cb75a628d93bef0a712f0fad009277635f924e006f"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/native-checks.json",
+      "sha256": "f420d03cfbdd90091e54fd9b5c2dd82c6f874f6ac713804043cbafacddd5f750"
+    },
+    {
+      "path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/acquisition.json",
+      "sha256": "2a744520e67666a59448ddc01f53723f572b253249493836a6c933ac06cfe063"
+    }
+  ]
+}

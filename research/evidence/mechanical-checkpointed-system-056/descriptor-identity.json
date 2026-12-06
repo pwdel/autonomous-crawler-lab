@@ -1,0 +1,19 @@
+{
+  "scope": "Pure descriptor identity; no native CAD or project solve",
+  "reference": {
+    "path": "configs/mechanical-r2/system-placement-055-freeze.json",
+    "sha256": "b6790901cd051e741b01b738eb16b39fb3c097c951f76f87a17142d412be38ff"
+  },
+  "successor": {
+    "path": "configs/mechanical-r2/system-placement-056-freeze.json",
+    "sha256": "639919f1a41ae89abcbb000d000f21ed815f01c41d20ba7abfe77813c0c4e4e0"
+  },
+  "metadata_excluded": [
+    "stage",
+    "source_paths"
+  ],
+  "physical_canonical_sha256": "9a023febcea83a1f03e077713a25cf948997f8a46857a6a1fe05c997d18dd323",
+  "physical_equal": true,
+  "proposed_instances": 3402,
+  "inventory_rows": 823
+}

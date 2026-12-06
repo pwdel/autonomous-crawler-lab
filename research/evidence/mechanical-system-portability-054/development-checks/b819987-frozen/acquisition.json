@@ -1,0 +1,68 @@
+{
+  "scope": "Pure frozen-source comparison; no native geometry or project execution",
+  "acquired_at": "2026-12-06T01:00:11.051414+00:00",
+  "artifact": {
+    "id": 15962460488,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk2MjQ2MDQ4OA==",
+    "name": "mechanical-r2-frozen-audit-b819987c0cd36243f795d356fbe3097441e7a71c",
+    "size_in_bytes": 8154,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15962460488",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15962460488/zip",
+    "expired": false,
+    "digest": "sha256:ebbb29bafdf3b080eb2878b0cb3cedf0861c285310a1fb46f4bffa706908d70b",
+    "created_at": "2026-12-06T00:49:27Z",
+    "updated_at": "2026-12-06T00:49:27Z",
+    "expires_at": "2026-12-20T00:49:26Z",
+    "workflow_run": {
+      "id": 47589738642,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "b819987c0cd36243f795d356fbe3097441e7a71c"
+    }
+  },
+  "archive_sha256": "ebbb29bafdf3b080eb2878b0cb3cedf0861c285310a1fb46f4bffa706908d70b",
+  "files": [
+    {
+      "archive_path": "frozen-bore-diagnostic.json",
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/frozen-bore-diagnostic.json",
+      "bytes": 61141,
+      "sha256": "5bab6f4f4ad7f933f9f97953198955a2725538a687a59bf18c3e02f1df464711"
+    },
+    {
+      "archive_path": "os-release.txt",
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/os-release.txt",
+      "bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "archive_path": "probe-scope.txt",
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/probe-scope.txt",
+      "bytes": 106,
+      "sha256": "bc5ed6a590a3ae349784d4f90631fbcae039bb3f776a70c26870d5163d2ee07b"
+    },
+    {
+      "archive_path": "python-version.txt",
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/python-version.txt",
+      "bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "archive_path": "source-commit.txt",
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/source-commit.txt",
+      "bytes": 41,
+      "sha256": "4c486e40ffc2e4c2e62ea9b2e9df40ade9b1153dc1010c235f52b7ee3a744bcc"
+    },
+    {
+      "archive_path": "uname.txt",
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/uname.txt",
+      "bytes": 128,
+      "sha256": "b29c7958bd4d5d9244da6ba73c1e6155d02ddd1c30a5466ca4b3998898a1bf56"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/unit-transcript.txt",
+      "bytes": 12086,
+      "sha256": "c6b37614a0abdb43ea6066f8d6efe1aabd5fbe825c6c3a71c426d20314abb024"
+    }
+  ]
+}

@@ -1,0 +1,1605 @@
+
+
+
+
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="en">
+<!--<![endif]-->
+<head>
+	<style type="text/css">
+		.hidden {
+			display: none;
+		}
+
+		.on-page-editor #onetrust-consent-sdk {
+			display: none !important;
+		}
+	</style>
+	<!-- start component styles -->
+
+<link href="/-/media/feature/experience-accelerator/bootstrap/bootstrap/styles/bootstrap.css?rev=c86a61aa90c5458db649c529a1893470" rel="stylesheet" />
+<link href="/-/media/base-themes/core-libraries/styles/mediaelementplayer.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/core-libraries/styles/mediaelementplayer-legacy.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/core-libraries/styles/font-awesomemin.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/core-libraries/styles/fullcalendar.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/core-libraries/styles/jquerymcustomscrollbar.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/core-libraries/styles/jquery-ui.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/main-theme/styles/author.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/main-theme/styles/core.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/main-theme/styles/file-type-icons.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/main-theme/styles/grayscale-mode.css?rev=-1" rel="stylesheet" />
+<link href="/-/media/base-themes/main-theme/styles/reset.css?rev=-1" rel="stylesheet" />
+<link href="/areas/alphawire/assets/styles/authenticating-placeholder-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/aw-header-search-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/search-tabs-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-accordion-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-archive-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-aw-forms-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-breadcrumb-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-carousel-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-column-splitter-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-container-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-content-module-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-disteLogin-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-divider-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-event-list-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-facebook-comments-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-feed-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-field-editor-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-file-list-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-flash-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-flip-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-forms-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-fullcalendar-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-galleria-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-iframe-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-image-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-language-selector-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-link-list-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-link-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-login-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-logout-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-map-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-media-link-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-membership-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-modal-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-navigation-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-page-list-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-pagination-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-playlist-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-products-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-promo-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-richtext-content-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-search-other-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-search-results-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-site-selector-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/utility-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-social-media-share-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-tabs-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-tag-cloud-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-tag-list-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-toggle-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-twitter-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/component-video-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/jquery-ui-slider-pipsmin-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/main-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/overlay-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/privacy-warning-min.css?v=7ee001ab" rel="stylesheet">
+<link href="/areas/alphawire/assets/styles/styles-min.css?v=7ee001ab" rel="stylesheet">	
+
+	<!-- end component styles -->
+
+
+	
+
+
+
+
+<!-- Consent Mode -->
+<script> 
+  // Define dataLayer and the gtag function. 
+  window.dataLayer = window.dataLayer || []; 
+  function gtag(){dataLayer.push(arguments);} 
+ 
+  // Default ad_storage to 'denied'. 
+  gtag('consent', 'default', { 
+        ad_storage: "denied", 
+        analytics_storage: "denied", 
+        functionality_storage: "denied", 
+        personalization_storage: "denied", 
+        security_storage: "denied",  
+        ad_user_data: "denied",
+        ad_personalization: "denied", 
+'wait_for_update': 500 
+ 
+  }); 
+</script> 
+<!-- End Consent Mode -->
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MQPLFGG');</script>
+<!-- End Google Tag Manager -->
+
+<!-- OneTrust Cookies Consent Notice start for www.alphawire.com -->
+<script src=https://cdn.cookielaw.org/scripttemplates/otSDKStub.js  type="text/javascript" charset="UTF-8" data-domain-script="60855ccf-d19c-48f0-bb1b-70b490a326a0" ></script>
+<script type="text/javascript">
+function OptanonWrapper() { }
+</script>
+<!-- OneTrust Cookies Consent Notice end for www.alphawire.com -->
+
+<!-- Pardot -->
+<script type="text/javascript">
+piAId = '801793';
+piCId = '3119';
+piHostname = 'pi.pardot.com';
+
+(function() {
+    function async_load(){
+        var s = document.createElement('script'); s.type = 'text/javascript';
+        s.src = ('https:' == document.location.protocol ? 'https://pi' : 'http://cdn') + '.pardot.com/pd.js';
+        var c = document.getElementsByTagName('script')[0]; c.parentNode.insertBefore(s, c);
+    }
+    if(window.attachEvent) { window.attachEvent('onload', async_load); }
+    else { window.addEventListener('load', async_load, false); }
+})();
+</script>
+
+    <title>Hook Up Wire |  3051 | Alpha Wire</title>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+
+
+
+
+<meta name="description" content="Our hook-up wire is available in a variety of insulations to meet your electrical and mechanical needs." />
+<meta name="keywords" content="Hook-up-Wire, Hookup,Lead wire, Copper wire, Tin wire, Tinned copper wire, Hook up wire, Wiring, wire platings, UL rated wire, CSA rated wire, hook-up wire kits, wire for solar power, harsh environment wire, wire for extreme temperatures, abrasion resistant wire, bus bar, ribbon cable, photovoltaic wire, oil resistant wire, solvent resistant wire, chemical resistant wire" />
+
+
+<script>
+    window.debuggingSwitches = window.debuggingSwitches || {};
+    window.debuggingSwitches.alphawireContextDebugEnabled = false;
+</script>
+
+<link type="canonical" href="https://www.alphawire.com/en/products/wire/hook-up-wire/premium/3051"/>
+
+
+
+
+
+<meta property="og:title"  content="Hook Up Wire |  3051 | Alpha Wire" /><meta property="og:url"  content="https://www.alphawire.com/en/Products/Wire/Hook-Up-Wire/Premium/3051" />
+    <link href="/-/media/images/alpha-logos/favicon.png?rev=94b58eea28b140079772e94c12a6e1f1" rel="shortcut icon" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "brand": "Alpha Wire",
+  "name": "3051",
+  "description": "Our hook-up wire is available in a variety of insulations to meet your electrical and mechanical needs.",
+  "image": "https://www.alphawire.com/-/media/images/product-images/hook-up-wire-5.jpg?rev=66e7982f2d2a422a9c56746423afe2f9",
+  "category":"Hook-Up Wire/Premium"
+}
+</script>
+
+
+
+
+
+
+
+	<script>
+		function updateCoveoAnalyticsFromConsent() {
+			try {
+				var analyticsConsentState = 'C0002';
+				var activeGroups = String(window.OnetrustActiveGroups || '');
+
+				var userConsentedAnalytics = activeGroups
+					.split(',')
+					.map(function (part) { return part.trim(); })
+					.some(function (activeGroup) { return activeGroup === analyticsConsentState; });
+
+				var searchInterfaces = document.querySelectorAll('atomic-search-interface');
+
+				if (searchInterfaces && searchInterfaces.length) {
+					searchInterfaces.forEach(function (searchInterface) {
+						searchInterface.analytics = userConsentedAnalytics;
+					});
+				}
+			} catch (error) {
+				console.error('[Coveo Consent] Error:', error);
+			}
+		}
+
+		// Call immediately in case OneTrust already initialized
+		updateCoveoAnalyticsFromConsent();
+
+		// Also call on window load as fallback
+		window.addEventListener('load', function () {
+			updateCoveoAnalyticsFromConsent();
+		});
+
+		// Register on multiple OneTrust event names (implementations vary)
+		window.addEventListener('OTConsentApplied', function () {
+			updateCoveoAnalyticsFromConsent();
+		});
+		document.addEventListener('OneTrustGroupsUpdated', function () {
+			updateCoveoAnalyticsFromConsent();
+		});
+
+		// If OneTrust object is available, register via callback
+		if (window.OneTrust && typeof window.OneTrust.OnConsentChanged === 'function') {
+			window.OneTrust.OnConsentChanged(updateCoveoAnalyticsFromConsent);
+		}
+	</script>
+
+</head>
+<body class="default-device bodyclass">
+	
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MQPLFGG"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<style>
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i&subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese');
+
+@import url('https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700');
+
+@import url('https://fonts.googleapis.com/css?family=Roboto|Roboto+Condensed');
+</style>
+	
+<!-- #wrapper -->
+<div id="wrapper">
+    <!-- #header -->
+    <header>
+        <div id="header" class="container">
+            <div class="row">
+                
+<div class="component plain-html">
+    <div class="component-content">
+<!-- BEGIN NOINDEX -->    </div>
+</div>
+
+
+<div class="component container aw-topbar-wrap">
+    <div class="component-content" >
+
+<div class="component language-selector">
+    <div class="component-content">
+        <div class="language-selector-select-item" data-language-code="en" data-country-code="us">
+            <a class="language-selector-select-link">
+                
+                English
+            </a>
+        </div>
+            <ul class="language-selector-item-container">
+                    <li class="language-selector-item is-active" data-language-code="en" data-country-code="us">
+                        <a href="/en/Products/Wire/Hook-Up-Wire/Premium/3051">
+                            English
+                        </a>
+                    </li>
+                    <li class="language-selector-item" data-language-code="es" data-country-code="es">
+                        <a href="/es-ES/Products/Wire/Hook-Up-Wire/Premium/3051">
+                            Spanish
+                        </a>
+                    </li>
+                    <li class="language-selector-item" data-language-code="zh" data-country-code="cn">
+                        <a href="/zh-CN/Products/Wire/Hook-Up-Wire/Premium/3051">
+                            简体中文
+                        </a>
+                    </li>
+            </ul>
+    </div>
+</div>
+
+
+<div class="component title region-switcher">
+    <div class="component-content">
+<div class="dropdown"><a class="dropdown-toggle" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+Region <span data-alphawire-region-current="none"></span>
+    <span class="caret"></span>
+</a><ul class="dropdown-menu"><li class="field-enumerationdisplaytext" data-alphawire-action="region-switcher" data-alphawire-data="{ &quot;region&quot;: &quot;Africa and Middle East&quot; }"><a title="Africa and Middle East" href="/Data/Product/EnumerationData/ProductRegions/Africa-and-Middle-East">Africa &amp; Middle East</a></li><li class="field-enumerationdisplaytext" data-alphawire-action="region-switcher" data-alphawire-data="{ &quot;region&quot;: &quot;Asia-Pacific&quot; }"><a title="Asia-Pacific" href="/Data/Product/EnumerationData/ProductRegions/Asia-Pacific">APAC</a></li><li class="field-enumerationdisplaytext" data-alphawire-action="region-switcher" data-alphawire-data="{ &quot;region&quot;: &quot;Europe&quot; }"><a title="Europe" href="/Data/Product/EnumerationData/ProductRegions/Europe">Europe</a></li><li class="field-enumerationdisplaytext" data-alphawire-action="region-switcher" data-alphawire-data="{ &quot;region&quot;: &quot;North America&quot; }"><a title="North America" href="/Data/Product/EnumerationData/ProductRegions/North-America">North America</a></li><li class="field-enumerationdisplaytext" data-alphawire-action="region-switcher" data-alphawire-data="{ &quot;region&quot;: &quot;South America&quot; }"><a title="South America" href="/Data/Product/EnumerationData/ProductRegions/South-America">South America</a></li></ul></div>    </div>
+</div>
+
+<div class="component link hidden-xs aw-topbar-dev">
+    <div class="component-content">
+
+<div data-alphawire-auth="{ &quot;denyRoles&quot;: [&quot;Anonymous&quot;] }" style="display:none"><div class="field-link"><a href="/Membership/Dashboard" data-variantitemid="{96678DE5-96EE-4DA6-8CB5-9D22E03E28F9}" data-variantfieldname="Link">Dashboard</a></div></div>    </div>
+</div>
+
+<div class="component link aw-topbar-dev">
+    <div class="component-content">
+
+<div data-alphawire-auth="{ &quot;requiresLogin&quot;: true, &quot;roles&quot;: [&quot;Anonymous&quot;] }" style="display:none"><a href="/Membership/Join" data-variantitemid="{1F84E508-7532-4DF3-A7A5-9883B718EF45}" data-variantfieldname="Link">Join</a></div>    </div>
+</div>
+
+<div class="component plain-html aw-topbar-dev" data-alphawire-text-data="{&quot;LoggedInWelcome&quot;: &quot;Welcome, &quot;}">
+    <div class="component-content">
+        <div id="divLoggedIn" data-alphawire-auth='{ "denyRoles": ["Anonymous"] }' style="display:none">
+            <span data-alphawire-text="LoggedInWelcome">Welcome</span>
+            <a href="/Membership/Profile" class="user-display-name"><span data-alphawire-login-displayname="DisplayName">User</span></a>
+
+            <a href="#" class="logoutBtn" data-alphawire-action="logout">LOGOUT</a>
+        </div>
+        <a href="/Login" data-alphawire-auth='{ "requiresLogin": true, "roles": ["Anonymous"] }'>LOGIN</a>
+    </div>
+</div>
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    if (false) {
+        
+        window.dataLayer.push({
+            event: "logged_in_state",
+            "logged_in_state": "true",
+            "contact_type": ""
+        });
+    }
+    else {
+        window.dataLayer.push({
+            event: "logged_in_state",
+            "logged_in_state": "false",
+        });
+    }
+</script>
+<div class="component title">
+    <div class="component-content">
+<div class="cart-header" data-alphawire-auth="{ &quot;roles&quot;: [&quot;Place Orders&quot;] }" style="display: none" data-prevent-migrated="true" data-prevent-blackout="true"><span><a class="fa fa-shopping-cart cart-icon" href="/membership/checkout" title="View Cart and Checkout"></a></span><span class="cart-count" data-alphawire-cart-count="0">0</span></div>    </div>
+</div>    </div>
+</div><div class="component plain-html">
+    <div class="component-content">
+<style>
+.alertbanner {
+    background-color: #fc0;
+    margin-bottom: 20px;
+    margin-top: -13px;
+    width: 100vw !important;
+    position: relative;
+    left: calc(-1 * (100vw - 100%) / 2);
+    color:#000;
+    text-align:center;
+    display:none;
+}
+
+.alertbanner h3, .alertbanner p {
+    margin:8px 0;
+}
+.alertbanner ul li {
+display:inline-block;
+padding-right:10px;
+font-style:italic;
+</style>
+
+<div id="alertbanner" class="alertbanner">
+<h3>Unsupported Browser</h3>
+<p>It looks like you’re using a web browser that we don’t support.<br />To get the best experience, please use one of these supported browsers.</p>
+<ul>
+<li>&check; Chrome</li>
+<li>&check; Firefox</li>
+<li>&check; Edge</li>
+<li>&check; Opera</li>
+<li>&check; Safari</li>
+</ul>
+
+</div>    </div>
+</div>
+
+<div class="component image file-type-icon-media-link col-xs-3 visible-xs-block">
+    <div class="component-content">
+<a title="Image 3" href="#" data-target=".hamburger-target .mylistwrap" data-toggle="dropdown"><img src="/-/media/project/alphawire/alphawire/interface/btn-product-menu.png?h=28&amp;iar=0&amp;w=35&amp;rev=e6027261668d4defafebb50c8133f53f&amp;hash=A92021F00D87630C2EF7230044085D4D" alt="" width="35" height="28" data-variantitemid="{AAD8F350-EE67-4BC9-A8BF-34BED31AA42D}" data-variantfieldname="Image" /></a>    </div>
+</div>
+
+<div class="component image file-type-icon-media-link col-xs-6 col-sm-6 col-md-6 aw-logo-wrap">
+    <div class="component-content">
+<a title="Alpha Wire" href="/"><img src="/-/media/project/alphawire/alphawire/branding/alphawire-prod-logo-white.svg?iar=0&amp;rev=5666cb9d39fe477882a562ff9bf9f554&amp;hash=3157B67C57090D840988637548857B0F" alt="Alpha Wire" data-variantitemid="{9915CDF8-5148-4030-840F-92D3C3F01C6C}" data-variantfieldname="Image" /></a>    </div>
+</div>
+
+
+
+
+      <link rel="stylesheet"
+            href="https://static.cloud.coveo.com/atomic/v2.78.1/themes/coveo.css" />
+      <link rel="stylesheet" href="/atomic-search-style.css" />
+      <script type="module"
+              src="https://static.cloud.coveo.com/atomic/v2.78.1/atomic.esm.js"></script>
+        <script>
+        (async () => {
+          await customElements.whenDefined("atomic-search-interface");
+          const searchInterface = document.querySelector("#_header_sxa_logo_header_atomic_search_interface");
+
+          await searchInterface.initialize({
+            accessToken: "xxba6ce410-a5cc-4843-9ac6-4ee3462179b0",
+            organizationId: "beldencableproductionbugpvwoi",
+            organizationEndpoints: await searchInterface.getOrganizationEndpoints("beldencableproductionbugpvwoi"),
+          });
+          searchInterface.i18n.addResourceBundle('en', 'translation', {
+            search: 'Search Site'
+          })
+          
+        })();
+      </script>
+    <atomic-search-interface id="_header_sxa_logo_header_atomic_search_interface" search-hub="Alpha Wire Search - Site - Prod">
+        <style>
+          :root {
+            --atomic-font-family: 'Open Sans', sans-serif;
+            --atomic-neutral-dark: #545861;
+            --dark-background: #20396D;
+            --dark-text: #14243d;
+            --light-background: #0A6DF7;
+            --light-border: #c7c7c7;
+            --light-text: #fff;
+          }
+          atomic-search-box::part(wrapper) {
+            border-radius: 8px;
+          }
+          atomic-search-box::part(wrapper),
+          atomic-search-box::part(suggestions-wrapper) {
+            border-color: var(--light-border);
+            border-width: 1.5px;
+          }
+          atomic-search-box::part(textarea),
+          atomic-search-box::part(textarea-spacer) {
+            color: var(--dark-text);
+            font-size: 15px;
+            line-height: 22.5px;
+            padding: 10px 20px 10px;
+          }
+          atomic-search-box::part(submit-button-wrapper) {
+            border-radius: 0 8px 8px 0;
+            margin: 0;
+            min-width: 50px;
+            padding: 0;
+          }
+          atomic-search-box::part(submit-button) {
+            background: var(--light-background);
+            border-radius: 0 6px 6px 0;
+            min-width: 50px;
+            height: 100%;
+          }
+          atomic-search-box::part(submit-icon) {
+            color: var(--light-text);
+            height: 17.5px;
+            width: 17.5px;
+          }
+          atomic-search-box::part(suggestion) {
+              border-bottom-left-radius: 0.5rem;
+              border-bottom-right-radius: 0.5rem;
+              padding: 0 15px;
+          }
+          atomic-search-box::part(suggestions-wrapper) {
+            border-width: 1.5px;
+          }
+          atomic-search-box::part(query-suggestion-text) {
+            color: var(--dark-text);
+            font-size: 15px;
+            line-height: 22.5px;
+          }
+          @media (max-width: 767px) {
+            atomic-search-box::part(wrapper),
+            atomic-search-box::part(suggestions-wrapper) {
+              border-color: var(--light-background);
+            }
+            atomic-search-layout#header-search-box {
+              background: var(--dark-background);
+            }
+            atomic-search-box::part(submit-button) {
+              border-radius: 0 0.25rem 0.25rem 0;
+            }
+          }
+          @media (min-width: 1024px) {
+            #_header_sxa_logo_header_atomic_search_interface atomic-search-layout {
+              z-index: 101; /* allow header search box suggestions drawer to appear over main nav items */
+            }
+            #header-search-box atomic-layout-section[section="search"] {
+              margin: 0 !important;
+            }
+            #header-search-box {
+              display: flex !important;
+              margin-block-end: 20px;
+              margin-block-start: 6px;
+              width: 50%;
+            }
+          }
+        </style>
+        <atomic-search-layout>
+            <atomic-layout-section section="search">
+                <atomic-search-box redirection-url="/search" textarea="true">
+                    <atomic-search-box-query-suggestions max-without-query="0"></atomic-search-box-query-suggestions>
+                </atomic-search-box>
+            </atomic-layout-section>
+        </atomic-search-layout>
+    </atomic-search-interface>
+
+
+
+
+<!-- \Views\Feature\DropdownNavigation\DropdownNavigation.cshtml START -->
+
+
+<div class="component link-list col-xs-12 aw-menubar">
+    <div class="component-content">
+        <ul>
+
+                <li class="item0 ">
+                    <div class="field-link">
+<a href="/Products">Products</a>
+                            <button data-toggle="collapse" data-target="#products-menu-1" aria-expanded="false" aria-controls="products-menu-1"><span class="fa fa-chevron-down"></span></button>
+                    </div>
+
+                        <div id="products-menu-1" class="collapse">
+                            <ul>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Products/Cable">Cable</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Products/Wire">Wire</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Products/Accessories">Accessories</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Custom">Custom</a>
+                                        </div>
+
+                                    </li>
+                            </ul>
+                        </div>
+                </li>
+                <li class="item0 ">
+                    <div class="field-link">
+<a href="/Markets">Markets</a>
+                            <button data-toggle="collapse" data-target="#products-menu-2" aria-expanded="false" aria-controls="products-menu-2"><span class="fa fa-chevron-down"></span></button>
+                    </div>
+
+                        <div id="products-menu-2" class="collapse">
+                            <ul>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Aerospace-and-Defense">Aerospace and Defense</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Automated-Systems">Automated Systems</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Consumer-Electronics" target="_blank">Consumer Electronics</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Energy">Energy</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Industrial-Packaging">Industrial Packaging</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Medical-Devices">Medical Devices</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Pulp-and-Paper">Pulp and Paper</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Robotics" target="_blank">Robotics</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Markets/Semiconductor-CapEx">Semiconductor</a>
+                                        </div>
+
+                                    </li>
+                            </ul>
+                        </div>
+                </li>
+                <li class="item0 ">
+                    <div class="field-link">
+<a href="/Resource-Center">Resources</a>
+                            <button data-toggle="collapse" data-target="#products-menu-3" aria-expanded="false" aria-controls="products-menu-3"><span class="fa fa-chevron-down"></span></button>
+                    </div>
+
+                        <div id="products-menu-3" class="collapse">
+                            <ul>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Resource-Center/Knowledge-Center">Knowledge Center</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Resource-Center/Regulation-and-Compliance">Regulation and Compliance</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Resource-Center/Terms-and-Conditions">Terms and Conditions</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Resource-Center/Tools">Tools</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Resource-Center/Regulation-and-Compliance/RoHS-REACH-Restricted-Substances/RoHS-Certification-Search">RoHS Certification Search</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+<a href="/About-Alpha-Wire/Get-Help">Help</a>
+                                        </div>
+
+                                    </li>
+                            </ul>
+                        </div>
+                </li>
+                <li class="item0 last">
+                    <div class="field-link">
+<a href="/Products">Partners</a>
+                            <button data-toggle="collapse" data-target="#products-menu-4" aria-expanded="false" aria-controls="products-menu-4"><span class="fa fa-chevron-down"></span></button>
+                    </div>
+
+                        <div id="products-menu-4" class="collapse">
+                            <ul>
+                                    <li>
+                                        <div class="field-link">
+<a href="/Find-a-Distributor">Find a Distributor</a>
+                                        </div>
+
+                                    </li>
+                                    <li>
+                                        <div class="field-link">
+
+                                        </div>
+
+                                    </li>
+                            </ul>
+                        </div>
+                </li>
+        </ul>
+    </div>
+</div>
+
+<script type="text/javascript">
+    document.addEventListener("DOMContentLoaded", function () {
+        var hamburger = jQuery('a[data-target=".hamburger-target .mylistwrap"]');
+        hamburger.removeAttr('data-toggle');
+        hamburger.on("click", toggleNavDropdown);
+    });
+
+    function toggleNavDropdown(e) {
+        var hamburger = jQuery('a[data-target=".hamburger-target .mylistwrap"]');
+        var dropdownList = jQuery(".aw-menubar");
+        if (dropdownList.hasClass("hidden") || dropdownList.css('display') == 'none') {
+            dropdownList.removeClass("hidden");
+            dropdownList.show();
+            hamburger.attr('aria-expanded', true);
+        } else {
+            dropdownList.addClass("hidden");
+            dropdownList.hide();
+            hamburger.attr('aria-expanded', false);
+        }
+    }
+</script>
+<style>
+    .dropdown-backdrop{
+        display: none;
+    }
+</style>
+
+<!-- \Views\Feature\DropdownNavigation\DropdownNavigation.cshtml END -->
+            </div>
+        </div>
+    </header>
+    <!-- /#header -->
+    <!-- #content -->
+    <main>
+        <div id="content" class="container">
+            <div class="row">
+                
+
+
+
+
+      <div class="component plain-html col-xs-12 col-sm-4 product-search-box search-box-mobile">
+      <div class="component-content">
+        <script>
+        (async () => {
+          await customElements.whenDefined("atomic-search-interface");
+          const searchInterface = document.querySelector("#_main_sxa_mobile_search_box_atomic_search_interface");
+
+          await searchInterface.initialize({
+            accessToken: "xxba6ce410-a5cc-4843-9ac6-4ee3462179b0",
+            organizationId: "beldencableproductionbugpvwoi",
+            organizationEndpoints: await searchInterface.getOrganizationEndpoints("beldencableproductionbugpvwoi"),
+          });
+          searchInterface.i18n.addResourceBundle('en', 'translation', {
+            search: 'Search Site'
+          })
+          
+        })();
+      </script>
+    <atomic-search-interface id="_main_sxa_mobile_search_box_atomic_search_interface" search-hub="Alpha Wire Search - Site - Prod">
+        <style>
+          :root {
+            --atomic-font-family: 'Open Sans', sans-serif;
+            --atomic-neutral-dark: #545861;
+            --dark-background: #20396D;
+            --dark-text: #14243d;
+            --light-background: #0A6DF7;
+            --light-border: #c7c7c7;
+            --light-text: #fff;
+          }
+          atomic-search-box::part(wrapper) {
+            border-radius: 8px;
+          }
+          atomic-search-box::part(wrapper),
+          atomic-search-box::part(suggestions-wrapper) {
+            border-color: var(--light-border);
+            border-width: 1.5px;
+          }
+          atomic-search-box::part(textarea),
+          atomic-search-box::part(textarea-spacer) {
+            color: var(--dark-text);
+            font-size: 15px;
+            line-height: 22.5px;
+            padding: 10px 20px 10px;
+          }
+          atomic-search-box::part(submit-button-wrapper) {
+            border-radius: 0 8px 8px 0;
+            margin: 0;
+            min-width: 50px;
+            padding: 0;
+          }
+          atomic-search-box::part(submit-button) {
+            background: var(--light-background);
+            border-radius: 0 6px 6px 0;
+            min-width: 50px;
+            height: 100%;
+          }
+          atomic-search-box::part(submit-icon) {
+            color: var(--light-text);
+            height: 17.5px;
+            width: 17.5px;
+          }
+          atomic-search-box::part(suggestion) {
+              border-bottom-left-radius: 0.5rem;
+              border-bottom-right-radius: 0.5rem;
+              padding: 0 15px;
+          }
+          atomic-search-box::part(suggestions-wrapper) {
+            border-width: 1.5px;
+          }
+          atomic-search-box::part(query-suggestion-text) {
+            color: var(--dark-text);
+            font-size: 15px;
+            line-height: 22.5px;
+          }
+          @media (max-width: 767px) {
+            atomic-search-box::part(wrapper),
+            atomic-search-box::part(suggestions-wrapper) {
+              border-color: var(--light-background);
+            }
+            atomic-search-layout#header-search-box {
+              background: var(--dark-background);
+            }
+            atomic-search-box::part(submit-button) {
+              border-radius: 0 0.25rem 0.25rem 0;
+            }
+          }
+          @media (min-width: 1024px) {
+            #_main_sxa_mobile_search_box_atomic_search_interface atomic-search-layout {
+              z-index: 101; /* allow header search box suggestions drawer to appear over main nav items */
+            }
+            #header-search-box atomic-layout-section[section="search"] {
+              margin: 0 !important;
+            }
+            #header-search-box {
+              display: flex !important;
+              margin-block-end: 20px;
+              margin-block-start: 6px;
+              width: 50%;
+            }
+          }
+        </style>
+        <atomic-search-layout>
+            <atomic-layout-section section="search">
+                <atomic-search-box redirection-url="/search" textarea="true">
+                    <atomic-search-box-query-suggestions max-without-query="0"></atomic-search-box-query-suggestions>
+                </atomic-search-box>
+            </atomic-layout-section>
+        </atomic-search-layout>
+    </atomic-search-interface>
+        </div>
+        </div>
+
+
+<div class="component plain-html">
+    <div class="component-content">
+<!-- END NOINDEX -->    </div>
+</div>
+
+<div class="component breadcrumb navigation-title col-xs-12 hidden-xs">
+    <div class="component-content">
+        <nav>
+            <ol>
+                    <li class="breadcrumb-item home">
+<div class="navigation-title field-navigationtitle"><a title="Home" href="/">Alpha Wire</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item ">
+<div class="navigation-title field-navigationtitle"><a title="Products" href="/Products">Products</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item ">
+<div class="navigation-title field-navigationtitle"><a title="Wire" href="/Products/Wire">Wire</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item ">
+<div class="navigation-title field-navigationtitle"><a title="Hook-Up-Wire" href="/Products/Wire/Hook-Up-Wire">Hook-Up Wire</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item ">
+<div class="navigation-title field-navigationtitle"><a title="Premium" href="/Products/Wire/Hook-Up-Wire/Premium">Premium</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item last">
+<div class="navigation-title field-productpartnumber"><a title="3051" href="/Products/Wire/Hook-Up-Wire/Premium/3051">3051</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<div class="component title aw-page-title col-xs-12">
+    <div class="component-content">
+<h1>Premium<span>&nbsp;</span>3051</h1>    </div>
+</div>
+
+<div class="component breadcrumb product-detail-navigation-title list-header col-xs-12 visible-xs-block bc-product-detail">
+    <div class="component-content">
+        <nav>
+            <ol>
+                    <li class="breadcrumb-item home">
+<div class="navigation-title field-navigationtitle"><a title="Products" href="/Products">Products</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item ">
+<div class="navigation-title field-navigationtitle"><a title="Wire" href="/Products/Wire">Wire</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item ">
+<div class="navigation-title field-navigationtitle"><a title="Hook-Up-Wire" href="/Products/Wire/Hook-Up-Wire">Hook-Up Wire</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item ">
+<div class="navigation-title field-navigationtitle"><a title="Premium" href="/Products/Wire/Hook-Up-Wire/Premium">Premium</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+                    <li class="breadcrumb-item last">
+<div class="navigation-title field-navigationtitle"><a title="3051" href="/Products/Wire/Hook-Up-Wire/Premium/3051">3051</a></div>                            <span class="separator">&gt;</span>
+                    </li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+
+<div class="component title aw-main-tabs col-xs-12 hidden-xs">
+    <div class="component-content">
+
+   <span data-alphawire-current-family-tabid="hook-up-wire"> </span>
+   <ul class="nav nav-tabs" role="tablist"><li class="field-navigationtitle" role="presentation"><a title="Wire" href="/Products/Wire" role="tab">Wire</a></li><li role="presentation" style="display: none"><span class="hide">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;ancestor&quot;, &quot;parentElementSelector&quot;:&quot;li&quot; }"> </span>
+</span><a title="EcoGen" href="/Products/Wire/EcoGen" role="tab" data-sort="" data-target="#ecogen">EcoGen&#174;️</a></li><li role="presentation" style="display: none"><span class="hide">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;ancestor&quot;, &quot;parentElementSelector&quot;:&quot;li&quot; }"> </span>
+</span><a title="Hook-Up-Wire" href="/Products/Wire/Hook-Up-Wire" role="tab" data-sort="" data-target="#hook-up-wire">Hook-Up Wire</a></li></ul>    </div>
+</div>
+
+
+<div class="row component column-splitter">
+        <div class="col-xs-12 col-sm-9">
+            
+<div class="component content">
+    <div class="component-content">
+<div class="result-item aw-item-detail" data-alphawire-data="{ &quot;bpcsPartNumber&quot;: &quot;3051&quot;, &quot;ProductPartNumber&quot;: &quot;3051&quot; }" data-alphawire-text-data="{ &quot;Part Number Column Text&quot;: &quot;Part #&quot;, &quot;Description Column Text&quot;: &quot;Description&quot;, &quot;Color Column Text&quot;: &quot;Color&quot;, &quot;PutUp Column Text&quot;: &quot;Put Up&quot;, &quot;Quantity Column Text&quot;: &quot;Quantity&quot;, &quot;Stock Level Column Text&quot;: &quot;In Stock&quot;, &quot;On Order Column Text&quot;: &quot;Next Avail Date&quot;, &quot;Lead Time Column Text&quot;: &quot;Std. Lead Time&quot;, &quot;Minimum Quantity Column Text&quot;: &quot;Min:&quot;, &quot;Price Breaks Column Text&quot;: &quot;Price Breaks&quot;, &quot;Weight Column Text&quot;: &quot;Weight&quot;, &quot;NCNR Column Text&quot;: &quot;NCNR&quot;, &quot;Stock Level Title Text&quot;: &quot;Inventory Shown is subject to prior sale&quot;, &quot;Call for Pricing Text&quot;: &quot;Call for Pricing&quot;, &quot;Add to Cart Button Text&quot;: &quot;Add&quot;, &quot;Added to Cart Text&quot;: &quot;Added (&lt;span class=\&quot;quantity\&quot;>&lt;/span>) &#39;&lt;span class=\&quot;description\&quot;>&lt;/span>&#39; to your cart&quot;, &quot;Cart Text&quot;: &quot;Cart&quot;, &quot;On Order Title&quot;: &quot;Availability confirmed at date of order receipt&quot;, &quot;NCNR Prompt Text&quot;: &quot;This Part is a Non-Cancelable, Non-Returnable product. Please confirm that you agree to the NCNR policy and you want to order this NCNR item?&quot;, &quot;NCNR I Agree Checkbox Text&quot;: &quot;I Agree&quot;, &quot;NCNR OK Button Text&quot;: &quot;Ok&quot; }"><div class="row result-data"><div class="col-sm-4 col-xs-12 result-thumb"><div class="visible-xs mobile-title"><h2>Premium<span>&nbsp;</span>3051</h2></div><div class="field-bodyimage"><img src="/-/media/images/product-images/hook-up-wire-5.jpg?h=288&amp;iar=0&amp;w=432&amp;rev=66e7982f2d2a422a9c56746423afe2f9" alt="Hook-Up Wire" width="432" height="288" data-variantitemid="{E6CBBCC2-F689-4B8C-B369-16FD1C25DC29}" data-variantfieldname="BodyImage" /></div><div class="product-detail-caption">This picture is representative only and may not match the specific configuration of the product listed on this page. Please refer to the product specifications for more information on this part number and its exact configuration.</div>
+
+
+
+ 
+       <a class="visible-xs" href="/RohsSearch/PrintRoHS?productPartNumber=3051" target="_blank">
+           Download RoHS Certificate
+      </a>
+ 
+
+     
+</div><div class="col-xs-12 col-sm-8"><div class="col-sm-8 hidden-xs"><h2>Premium<span>&nbsp;</span>3051</h2><div class="hidden-xs field-bpcspartnumber"><span>Part Number: </span>3051</div>
+
+
+
+ 
+       <a href="/RohsSearch/PrintRoHS?productPartNumber=3051" target="_blank">
+           Download RoHS Certificate
+      </a>
+  
+
+     
+</div>
+
+
+<!-- links to trigger Modals-->
+<div class="col-sm-4 hidden-xs cable-sharing" data-alphawire-data='{ "partId": "094cbca2-d3b6-44c2-9642-1616f1e4122e" }'>
+  <div class="toolbox-icons">
+      <a href="/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=3051" target="_blank">
+          <img src="/-/media/Project/AlphaWire/alphawire/Interface/icon-download-png">
+      </a>
+
+      <a href="#" data-toggle="modal" data-target="#share-modal-094cbca2d3b644c296421616f1e4122e">
+          <img src="/-/media/Project/AlphaWire/alphawire/Interface/icon-share-png">
+      </a>
+
+      <a class="fa  fa-heart-o" href="#" data-target=""
+          data-alphawire-action="favorite" data-alphawire-auth='{ "requiresLogin": true}'
+          title="Add Product to Favorites"></a>
+  </div>
+</div>
+
+<!-- MODAL SHARE-->
+<div class="modal fade" id="share-modal-094cbca2d3b644c296421616f1e4122e" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div class="modal-dialog" role="document">
+      <div class="modal-content">
+          <div class="modal-header">
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+              <h5>Share Alpha Wire's Premium 3051</h5>
+
+              <ul class="modal-icons">
+                  <li>
+                      <a href="https://twitter.com/share?url=https://www.alphawire.com/Products/Wire/Hook-Up-Wire/Premium/3051" target="_blank">
+                          <img src="/-/media/Project/AlphaWire/alphawire//Interface/icon-twitter">
+                      </a>
+                      <span>twitter</span>
+                  </li>
+
+                  <li>
+                      <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.alphawire.com/Products/Wire/Hook-Up-Wire/Premium/3051&title=&summary=&source=Alphawire">
+                          <img src="/-/media/Project/AlphaWire/alphawire//Interface/icon-linkedin" target="_blank">
+                      </a>
+                      <span>linkedin</span>
+                  </li>
+
+                  <li>
+                      <a href="/cdn-cgi/l/email-protection#c5fab6b0a7afa0a6b1f88daaaaaee590b5e592acb7a0e5b9e5e5f6f5f0f4e5b9e584a9b5ada4e592acb7a0e3a7aaa1bcf88ce5b2aab0a9a1e5a9acaea0e5b1aae5b6ada4b7a0e5a4e5b2a0a7e5b5a4a2a0e5a3b7aaa8e584a9b5ada4e592acb7a0e5b2acb1ade5bcaab0ebe0f584adb1b1b5b6ffeaeab2b2b2eba4a9b5ada4b2acb7a0eba6aaa8ea95b7aaa1b0a6b1b6ea92acb7a0ea8daaaaaee890b5e892acb7a0ea95b7a0a8acb0a8eaf6f5f0f4">
+                          <img src="/-/media/Project/AlphaWire/alphawire//Interface/icon-email">
+                      </a>
+                      <span>email</span>
+                  </li>
+
+                  <li>
+                      <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.alphawire.com/Products/Wire/Hook-Up-Wire/Premium/3051" target="_blank">
+                          <img src="/-/media/Project/AlphaWire/alphawire//Interface/icon-facebook">
+                      </a>
+                      <span>facebook</span>
+                  </li>
+
+                  <li>
+                      <a href="#" id="copy-clipboard-094cbca2d3b644c296421616f1e4122e" data-clipboard-text="https://www.alphawire.com/Products/Wire/Hook-Up-Wire/Premium/3051">
+                          <img src="/-/media/Project/AlphaWire/alphawire//Interface/icon-copyurl">
+                      </a>
+                      <span>copy url</span>
+                  </li>
+
+                  <li class="modal-hidden">
+                      <a href="sms:?&body=https://www.alphawire.com/Products/Wire/Hook-Up-Wire/Premium/3051" target="_blank">
+                          <img src="/-/media/Project/AlphaWire/alphawire//Interface/icon-sms">
+                      </a>
+                      <span>send as sms</span>
+                  </li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</div>
+
+<!-- FAVES MODAL 
+<div class="modal fade" id="fave-modal-094cbca2d3b644c296421616f1e4122e" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div class="modal-dialog" role="document">
+      <div class="modal-content">
+          <div class="modal-header">
+              <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+              <h4 class="modal-title" id="myModalLabel">[DEMO HTML] Favorites</h4>
+          </div>
+          <div class="modal-body">
+              <h5>Favorites Tool Premium 3051</h5>
+              <div class="txt-start">demo HTML</div>
+          </div>
+      </div>
+  </div>
+</div> --><div class="col-sm-12"><div class="field-bodycopy"><p>The broad range of hook-up wire from Alpha means you will find the product exactly suited to your application&mdash; whether it&rsquo;s as straightforward as a control cabinet in a protected environment or as specialized as a machine tool on the factory floor, a high-temperature oven, or off-road construction equipment.</p>
+<p>Our hook-up wire is available in a variety of insulations to meet your needs for temperature, ability to withstand wear and abrasion, electrical performance, or resistance to oil, solvents, and chemicals.</p></div></div></div></div><div class="hidden visible-xs"><div role="presentation">
+
+<div class="mobile-cta">
+    <a href="/Resource-Center/Tools/Sample-Request?productnumber=3051" class="aw-button">Request Samples</a>
+
+    <a href="#" class="aw-button aw-button-order" data-alphawire-action="pricing"
+        data-alphawire-auth='{ "roles": ["View Pricing"] }'
+        data-alphawire-data=' { "pricingType": "view-pricing", "itemId": "094cbca2d3b644c296421616f1e4122e", "isoCode": "en-US" }'
+        data-alphawire-text="Order Now">View Pricing</a>
+    <a href="#" class="aw-button aw-button-order" data-alphawire-action="pricing"
+        data-alphawire-auth='{ "roles": ["Customer"] }'
+        data-alphawire-data=' { "pricingType": "add-to-cart", "itemId": "094cbca2d3b644c296421616f1e4122e", "isoCode": "en-US" }'
+        data-alphawire-text="Pricing">Add to Cart</a>
+    <a href="https://dilp.netcomponents.com/alphawire_result.html?Region=NA&mode=1&partnumber1=3051&lang=en" class="aw-button aw-button-order"  
+         target="_blank"
+        data-alphawire-auth='{ "roles": ["Anonymous"] }'
+        data-alphawire-text="Find a Stocking Distributor">Find a Stocking Distributor</a>
+</div>
+
+<div data-item-id="094cbca2d3b644c296421616f1e4122e" class="pricingTable  stock-detail-section" style="display: none">
+    <table class="" style="width: 100%">
+        <thead>
+            <tr>
+                <th data-alphawire-text="Part Number Column Text" class="partNumber"></th>
+                <th data-alphawire-text="Description Column Text" style="display:none"></th>
+                <th data-alphawire-text="Color Column Text"></th>
+                <th data-alphawire-text="Put Up Column Text"></th>
+                <th data-alphawire-text="Quantity Column Text" class="hideForNonDistributorPurchase"
+                    data-alphawire-auth='{ "roles": ["Place Orders"] }'></th>
+                <th data-alphawire-text="Stock Level Column Text" class="helpicon"
+                    data-alphawire-text:title="Stock Level Title Text"></th>
+                <th data-alphawire-text="On Order Column Text" class="helpicon"
+                    data-alphawire-text:title="On Order Title">
+                </th>
+                <th data-alphawire-text="Lead Time Column Text" style="display:none"></th>
+                <th data-alphawire-text="Price Breaks Column Text"></th>
+                <th data-alphawire-text="Weight Column Text"></th>
+                <th data-alphawire-text="NCNR Column Text"></th>
+                <th class="actions showForPlaceOrders" data-alphawire-auth='{ "roles": ["Place Orders"] }'>&nbsp;</th>
+            </tr>
+        </thead>
+          <tbody>
+              <tr class="product" data-id="" data-partNumber="" style="white-space: nowrap; ">
+                <td data-field="PartNumber" class="partnumber" style="white-space: nowrap;"></td>
+                <td class="description" style="display:none" style="white-space: nowrap;"></td>
+                <td data-field="Color" class="color" style="white-space: nowrap;"></td>
+                <td data-field="PutUp" class="putUp" style="white-space: nowrap;"></td>
+                <td class="quantity hideForNonDistributorPurchase" data-alphawire-auth='{ "roles": ["Place Orders"] }'>
+                    <input type="number" name="quantity" value="" autocomplete="off" />
+                    <div class="minimumQuantityContainer">
+                        <span data-alphawire-text="Minimum Quantity Column Text"></span>
+                        <span data-field="QuantityMinimum" class="quantityMinimum"></span>
+                    </div>
+                </td>
+                <td class="stock" data-alphawire-text:title="Stock Level Title Text" style="white-space: nowrap;"></td>
+                <td class="onOrder" data-alphawire-text:title="On Order Title Text" align="right" style="width:100px;">
+                </td>
+                <td style="display:none" class="leadTime"   align="center" style="white-space: nowrap;"></td>
+                <td class="pricing" style="white-space: nowrap;">
+                    <div class="priceBreak" data-field="PriceBreak"></div>
+                    <span data-alphawire-text="Call For Pricing Text" class="callForPricing" data-show="CallForPricing"></span>
+                </td>
+                <td data-field="PartWeight" class="weight" align="right" style="white-space: nowrap;"></td>
+                <td data-field="NCNRText" class="NCNR" align="center" style="white-space: nowrap;"></td>
+                <td class="actions showForPlaceOrders" data-alphawire-auth='{ "roles": ["Place Orders"] }'><button
+                        class="addToCart" data-target="#cart-modal-094cbca2d3b644c296421616f1e4122e" data-alphawire-text="Add to Cart Button Text"
+                        data-alphawire-action="pricing-add-to-cart"></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- links to trigger mobile Modals-->
+<div class="mobile-tools" data-alphawire-data='{ "partId": "094cbca2-d3b6-44c2-9642-1616f1e4122e" }'>
+    <a href="#" data-target="#download-modal-094cbca2d3b644c296421616f1e4122e" data-alphawire-action="specpdf" data-alphawire-auth='{ "requiresLogin": false }'>
+        <img src="/-/media/Project/AlphaWire/alphawire/Interface/icon-mobile-download">
+    </a>
+
+    <!-- <a href="#" data-toggle="modal" data-target="#download-modal-094cbca2d3b644c296421616f1e4122e"><img src="/-/media/Project/AlphaWire/alphawire/Interface/icon-mobile-download"></a>-->
+
+    <a href="#" data-toggle="modal" data-target="#share-modal-094cbca2d3b644c296421616f1e4122e">
+        <img src="/-/media/Project/AlphaWire/alphawire/Interface/icon-mobile-share">
+    </a>
+    <a class=" mobile-favorite fa-heart-o" href="#" data-target="" data-alphawire-action="favorite"
+            data-alphawire-auth='{ "requiresLogin": true}' title="Add Product to Favorites"></a>
+</div></div></div><div class="hidden-xs tabs-detail"><ul class="nav nav-tabs hidden-xs"><li class="active" role="presentation"><a title="3051" href="#tab1" data-toggle="tab" role="tab">Construction</a></li><li role="presentation"><a title="3051" href="#tab2" data-toggle="tab" role="tab">Applicable specifications</a></li><li role="presentation"><a title="3051" href="#tab3" data-toggle="tab" role="tab">Environmental</a></li><li role="presentation"><a title="3051" href="#tab5" data-toggle="tab" role="tab">Other</a></li><li role="presentation"><a title="3051" href="#tab4" data-toggle="tab" role="tab">Properties</a></li><li role="presentation">
+ 
+ 
+
+
+
+
+
+
+
+<a role="tab" href="https://dilp.netcomponents.com/alphawire_result.html?Region=NA&mode=1&partnumber1=3051&lang=en" 
+  target="_blank"
+  data-alphawire-text="Find a Stocking Distributor">Find a Stocking Distributor</a>
+</li></ul><div class="tab-content"><div class="tab-pane active field-productconstruction" role="tabpanel" id="tab1"><span>Construction</span><table class="three_column" cellspacing="0"><tr><td colspan="2">&#160;</td><td><strong>Diameters (In)</strong></td></tr><tr><td>1) Component 1</td><td> 1 X 1 HOOKUP</td><td>&#160;</td></tr><tr><td class="indent"> a) Conductor</td><td> 22 (7/30) AWG Tinned Copper</td><td> 0.030</td></tr><tr><td class="indent"> b) Insulation</td><td> 0.016" Wall, Nom. PVC</td><td> 0.062+/- 0.002</td></tr><tr><td class="indent double"> (1) Print</td><td colspan="2"> ALPHA WIRE E163869-* RU AWM STYLES 1569 105C<br>OR 1007 80C 300V VW-1 IEC 60332-2 22 AWG<br>OR CRU TR-64 90C FT1   CE    ROHS<br>{0} * = Factory Code<br></td></tr><tr><td class="indent double"> (2) Color(s)</td><td colspan="2"> WHITE, BLACK, RED, GREEN, YELLOW, BLUE, BROWN<br>ORANGE, SLATE, VIOLET, WHITE/BLACK, WHITE/RED<br>WHITE/GREEN, WHITE/YELLOW, WHITE/BLUE<br>WHITE/BROWN, WHITE/ORANGE, WHITE/SLATE<br>WHITE/VIOLET, GREEN/YELLOW, YELLOW/GREEN, PINK</td></tr></table></div><div class="tab-pane field-productindustryapprovals" role="tabpanel" id="tab2"><span>Applicable Specifications</span><table class="three_column" cellspacing="0"><tr><td> 1) UL </td><td>AWM/STYLE 1007</td><td> 80&deg;C / 300 V<sub>RMS</sub></td></tr><tr><td>&#160;</td><td>AWM/STYLE 1569</td><td> 105&deg;C / 300 V<sub>RMS</sub></td></tr><tr><td>&#160;</td><td>VW-1</td><td>&#160;</td></tr><tr><td> 2) CSA International </td><td>TR-64</td><td> 90&deg;C </td></tr><tr><td>&#160;</td><td>FT1</td><td>&#160;</td></tr><tr><td> 3) IEC </td><td>EN 60332-2 Flame Behavior</td><td>&#160;</td></tr><tr><td class="name"> 4) CE:</td><td colspan="2">EU Low Voltage Directive 2014/35/EU</td></tr></table></div><div class="tab-pane field-productenvironmental" role="tabpanel" id="tab3"><span>Environmental</span><table class="three_column" cellspacing="0"><tr><td class="name" colspan="3"> 1) EU Directive 2011/65/EU(RoHS2), EU Directive 2015/863/EU (RoHS3):</td></tr> <tr><td>&#160;</td><td colspan="2">All materials used in the manufacture of this part are in compliance with European Directive 2011/65/EU and the amending Directive 2015/863/EU of 4 June 2015 regarding the restriction of use of certain hazardous substances in electrical and electronic equipment.</td></tr><tr><td class="name" colspan="3"> 2) REACH Regulation (EC 1907/2006):</td></tr> <tr><td>&#160;</td><td colspan="2">This product does not contain Substances of Very High Concern (SVHC) listed on the European Union's REACH candidate list in excess of 0.1% mass of the item.</td></tr><tr><td class="name"> 3) California Proposition 65:</td><td colspan="2">This product may contain substances known to the State of California to cause Cancer or Reproductive Harm, but is exempt from labeling based on the Consent Judgement.  See the Alpha Wire website for more information.</td></tr></table></div><div class="tab-pane field-productproperties" role="tabpanel" id="tab4"><span>Properties</span><table class="two_column" cellspacing="0"><tr><th colspan="2">Physical &amp; Mechanical Properties</th></tr><tr><td class="name"> 1) Temperature Range</td><td>-40 to 105&deg;C</td></tr><tr><td class="name"> 2) Bend Radius</td><td> 10X Cable Diameter</td></tr><tr><td class="name"> 3) Pull Tension</td><td> 5.5 Lbs, Maximum</td></tr><tr><th> Electrical Properties</th><td>(For Engineering purposes only)</td></tr><tr><td class="name"> 1) Voltage Rating</td><td> 300 V<sub>RMS</sub></td></tr><tr><td>2) Inductance</td><td>0.06 &mu;H/ft, Nominal
+</td></tr><tr><td>3) Conductor DCR</td><td>16.2 &#937;/1000ft @20&deg;C, Nominal
+</td></tr></table></div><div class="tab-pane field-productother" role="tabpanel" id="tab5"><span>Other</span><table cellspacing="0"><tr><td colspan="1"><b>Packaging</b></td><td colspan="1">Flange x Traverse x Barrel (inches)</td></tr><tr><td class="indent" colspan="1">a) 5000 FT   </td> <td colspan="1"> 10.5 x 5 x 3.5  Continuous length</td></tr><tr><td class="indent" colspan="1">b) 1000 FT   </td> <td colspan="1"> 6.5 x 4 x 2.5  Continuous length</td></tr><tr><td class="indent" colspan="1">c) 100 FT    </td> <td colspan="1"> 2.75 x 2 x 1.125  Continuous length</td></tr><tr><td class="indent" colspan="1">&#160;</td><td colspan="1"><em>[Spool dimensions may vary slightly]</em></td></tr><tr><td colspan="2"><b>Notes:</b></td></tr><tr><td class="indent" colspan="2">a) Certain color and put-up combinations may only be available by special order. Minimums may apply.</td></tr></table></div>
+
+
+
+
+<div data-item-id="094cbca2d3b644c296421616f1e4122e" id="tabPricing" class="pricingTable col-sm-12 stock-detail-section" style="display: none">
+  <table class="" style="width: 100%">
+    <thead>
+      <tr>
+        <th data-alphawire-text="Part Number Column Text" class="partNumber"></th>
+        <th data-alphawire-text="Description Column Text" style="display:none"></th>
+        <th data-alphawire-text="Color Column Text"></th>
+        <th data-alphawire-text="Put Up Column Text"></th>
+        <th data-alphawire-text="Quantity Column Text" class="hideForNonDistributorPurchase"
+          data-alphawire-auth='{ "roles": ["View Pricing", "Place Orders"] }'></th>
+        <th data-alphawire-text="Stock Level Column Text" class="helpicon"
+        data-alphawire-text:title="Stock Level Title Text"></th>
+        <th data-alphawire-text="On Order Column Text" class="helpicon" data-alphawire-text:title="On Order Title">
+        </th>
+        <th data-alphawire-text="Lead Time Column Text" style="display:none"></th>
+        <th data-alphawire-text="Price Breaks Column Text"></th>
+        <th data-alphawire-text="Weight Column Text"></th>
+        <th data-alphawire-text="NCNR Column Text"></th>
+        <th class="actions showForPlaceOrders" data-alphawire-auth='{ "roles": ["Place Orders"] }'>&nbsp;</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="product" data-id="" data-partNumber="" style="white-space: nowrap; ">
+        <td data-field="PartNumber" class="partnumber" style="white-space: nowrap;">
+        </td>
+        <td class="description" style="display:none" style="white-space: nowrap;"></td>
+        <td data-field="Color" class="color" style="white-space: nowrap;"></td>
+        <td data-field="PutUp" class="putUp" style="white-space: nowrap;"></td>
+
+        <td class="quantity hideForNonDistributorPurchase">
+          <input type="number" name="quantity" value="" autocomplete="off"
+            data-alphawire-auth='{ "roles": ["Place Orders"] }' />
+          <div class="minimumQuantityContainer" data-alphawire-auth='{ "roles": ["View Pricing"] }'>
+            <span data-alphawire-text="Minimum Quantity Column Text"></span><span data-field="QuantityMinimum"
+              class="quantityMinimum"></span>
+          </div>
+        </td>
+
+        <td class="stock" data-alphawire-text:title="Stock Level Title Text" style="white-space: nowrap;"></td>
+        <td class="onOrder" data-alphawire-text:title="On Order Title Text" align="right" style="width:100px;"></td>
+        <td style="display:none" class="leadTime" align="center" style="white-space: nowrap;"></td>
+        <td class="pricing" style="white-space: nowrap;">
+          <div class="priceBreak" data-field="PriceBreak"></div>
+          <span data-alphawire-text="Call For Pricing Text" class="callForPricing" data-show="CallForPricing"></span>
+        </td>
+        <td data-field="PartWeight" class="weight" align="right" style="white-space: nowrap;"></td>
+        <td data-field="NCNRText" class="NCNR" align="center" style="white-space: nowrap;"></td>
+        <td class="actions showForPlaceOrders" data-alphawire-auth='{ "roles": ["Place Orders"] }'><button
+            class="addToCart" data-target="#cart-modal-094cbca2d3b644c296421616f1e4122e" data-alphawire-text="Add to Cart Button Text"
+            data-alphawire-action="pricing-add-to-cart"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="modal fade" id="NCNRAcknowledgementOverlay" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="ncnrPrompt" data-alphawire-text="NCNR Prompt Text">
+          Prompt Text
+        </div>
+        <div class="ncnrCheck">
+          <input type="checkbox" name="Ack" id="chkAck"><label for="chkAck"
+            data-alphawire-text="NCNR I Agree Checkbox Text">I Agree</label>
+        </div>
+        <div class="ncnrCheckbox">
+          <button class="okButton btn aw-button-order" style="display: none;" data-alphawire-action="NCNR-OK"
+            data-alphawire-text="NCNR OK Button Text">OK</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CARTADD MODAL -->
+<div class="cart-modal modal fade" id="cart-modal-094cbca2d3b644c296421616f1e4122e" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+        <h4 class="modal-title" id="myModalLabel" data-alphawire-text="Cart Text">Cart</h4>
+      </div>
+      <div class="modal-body" data-alphawire-text="Added to Cart Text">Added (<span class="quantity"></span>) '<span
+          class="description"></span>' to your cart</div>
+    </div>
+  </div>
+</div>
+</div></div></div>    </div>
+</div>
+
+        </div>
+        <div class="col-xs-12 col-sm-3">
+            
+
+    <div class="component sxa-promo aw-content-promo aw-module-base aw-module-hasimage awr002 col-xs-12">
+        <div class="component-content">
+<div class="field-boxtitle">Get a Sample</div><div class="field-boximage"><img src="/-/media/project/alphawire/alphawire/banners/218x120.png?h=120&amp;iar=0&amp;w=218&amp;rev=f8783fff238349d4a8e1ae84983fc678" alt="" width="218" height="120" data-variantitemid="{11E6E2D2-0F49-4FBB-8A3D-9FFAA2D8054B}" data-variantfieldname="BoxImage" /></div><div class="field-boxheadline">Request a free product sample</div><div class="field-boxtext"></div><div class="field-btnlink"><a href="/Resource-Center/Tools/Sample-Request" data-variantitemid="{11E6E2D2-0F49-4FBB-8A3D-9FFAA2D8054B}" data-variantfieldname="BtnLink" target="|Custom">Get Sample</a></div>        </div>
+    </div>
+
+        </div>
+</div>
+            </div>
+        </div>
+    </main>
+    <!-- /#content -->
+    <!-- #footer -->
+    <footer>
+        <div id="footer" class="container">
+            <div class="row">
+                
+<div class="component plain-html">
+    <div class="component-content">
+<!-- BEGIN NOINDEX -->    </div>
+</div>
+
+<div class="component image file-type-icon-media-link col-md-12 hidden-xs">
+    <div class="component-content">
+<a title="Image 1" href="#"><img src="/-/media/project/alphawire/alphawire/branding/aw-logo-gray.png?h=45&amp;iar=0&amp;w=240&amp;rev=0f3ac10c36b84f2ab27059436169a521&amp;hash=DD0AEFC88B1D0C10835A9C22A41720CB" alt="AlphaWire" width="240" height="45" data-variantitemid="{5B1645AF-C868-402F-922E-F2B146981745}" data-variantfieldname="Image" /></a><span class="image-caption field-imagecaption"></span>    </div>
+</div>
+
+<div class="component link-list Footer-LinkList col-xs-12 col-sm-3 list-vert-footer">
+    <div class="component-content">
+        <h3>Quick Links</h3>
+                <ul>
+                <li class="item0 odd first">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Regulation-and-Compliance/RoHS-REACH-Restricted-Substances/RoHS-Certification-Search" data-variantitemid="{8F35A4A5-0008-4D36-99CE-CEDD5CA3614A}" data-variantfieldname="Link">RoHS Search</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{8F35A4A5-0008-4D36-99CE-CEDD5CA3614A}']&quot; }"></span></span>                </li>
+                <li class="item1 even">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Tools/Cross-Reference-Charts" data-variantitemid="{A833C2B9-CE0D-4A15-9987-5A89F00E18B9}" data-variantfieldname="Link">Competitor Cross</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{A833C2B9-CE0D-4A15-9987-5A89F00E18B9}']&quot; }"></span></span>                </li>
+                <li class="item2 odd">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Regulation-and-Compliance/RoHS-REACH-Restricted-Substances" data-variantitemid="{C9DF8A61-3A60-4F86-90A4-F85906BCE62D}" data-variantfieldname="Link">REACH</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{C9DF8A61-3A60-4F86-90A4-F85906BCE62D}']&quot; }"></span></span>                </li>
+                <li class="item3 even">
+<div class="Footer-LinkList-Link field-link"></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{C92DDB0A-41C8-4051-A278-96667512BA13}']&quot; }"></span></span>                </li>
+                <li class="item4 odd last">
+<div class="Footer-LinkList-Link field-link"><a href="/Find-a-Distributor" data-variantitemid="{A4430992-A81A-462D-A7AB-A483EC90A5D8}" data-variantfieldname="Link">Find a Distributor</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{A4430992-A81A-462D-A7AB-A483EC90A5D8}']&quot; }"></span></span>                </li>
+        </ul>
+    </div>
+</div>
+
+<div class="component link-list Footer-LinkList col-xs-12 col-sm-3 list-vert-footer">
+    <div class="component-content">
+        <h3>Resources</h3>
+                <ul>
+                <li class="item0 odd first">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Tools/Sample-Request" data-variantitemid="{C46FF666-BE6C-40AC-9EAC-C5B748A90957}" data-variantfieldname="Link">Request a Sample</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{C46FF666-BE6C-40AC-9EAC-C5B748A90957}']&quot; }"></span></span>                </li>
+                <li class="item1 even">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Tools/Heat-Shrink-Size-Guide" data-variantitemid="{9FD5BDBC-194F-4DFA-8FED-39CDF2907E66}" data-variantfieldname="Link">Heat Shrink Size Guide</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{9FD5BDBC-194F-4DFA-8FED-39CDF2907E66}']&quot; }"></span></span>                </li>
+                <li class="item2 odd">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Regulation-and-Compliance" data-variantitemid="{40D30D0B-FD2F-46BC-BB8B-DF51A5C72996}" data-variantfieldname="Link">Regulation and Compliance</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{40D30D0B-FD2F-46BC-BB8B-DF51A5C72996}']&quot; }"></span></span>                </li>
+                <li class="item3 even">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Tools/Speak-to-Sales" data-variantitemid="{0C53B7E7-1134-489F-9090-0C4F799F0A22}" data-variantfieldname="Link">Speak to Sales</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{0C53B7E7-1134-489F-9090-0C4F799F0A22}']&quot; }"></span></span>                </li>
+                <li class="item4 odd last">
+<div class="Footer-LinkList-Link field-link"><a href="/Product-Changes" data-variantitemid="{67F037BF-A679-4FD7-A255-6D321F09BFEC}" data-variantfieldname="Link">Product Changes</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{67F037BF-A679-4FD7-A255-6D321F09BFEC}']&quot; }"></span></span>                </li>
+        </ul>
+    </div>
+</div>
+
+<div class="component link-list Footer-LinkList col-xs-12 col-sm-3 list-vert-footer">
+    <div class="component-content">
+        <h3>About Alpha Wire</h3>
+                <ul>
+                <li class="item0 odd first">
+<div class="Footer-LinkList-Link field-link"><a href="/About-Alpha-Wire" data-variantitemid="{E85E2653-F247-42B2-BF5D-B1240BAFE571}" data-variantfieldname="Link">About Alpha Wire</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{E85E2653-F247-42B2-BF5D-B1240BAFE571}']&quot; }"></span></span>                </li>
+                <li class="item1 even">
+<div class="Footer-LinkList-Link field-link"><a href="/About-Alpha-Wire/About-EcoGen" data-variantitemid="{F9002379-5E76-4D57-AD03-067B9894C345}" data-variantfieldname="Link">About Eco Gen</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{F9002379-5E76-4D57-AD03-067B9894C345}']&quot; }"></span></span>                </li>
+                <li class="item2 odd">
+<div class="Footer-LinkList-Link field-link"></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{3916CF5D-57BF-4C12-9619-D625B37F66D1}']&quot; }"></span></span>                </li>
+                <li class="item3 even">
+<div class="Footer-LinkList-Link field-link"><a href="/About-Alpha-Wire/Career-Opportunities" data-variantitemid="{DEE17B21-7B90-4740-8B8F-4CC6D890FFB0}" data-variantfieldname="Link">Career Opportunities</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{DEE17B21-7B90-4740-8B8F-4CC6D890FFB0}']&quot; }"></span></span>                </li>
+                <li class="item4 odd">
+<div class="Footer-LinkList-Link field-link"><a href="/About-Alpha-Wire/Get-Help" data-variantitemid="{D70B1CCE-B801-4B9F-9CFC-FD724265D366}" data-variantfieldname="Link">Help</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{D70B1CCE-B801-4B9F-9CFC-FD724265D366}']&quot; }"></span></span>                </li>
+                <li class="item5 even last">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Regulation-and-Compliance/ISO-Certifications" data-variantitemid="{B33190B1-E3EE-4553-8055-6948105EC87C}" data-variantfieldname="Link">ISO Certifications</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{B33190B1-E3EE-4553-8055-6948105EC87C}']&quot; }"></span></span>                </li>
+        </ul>
+    </div>
+</div>
+
+<div class="component link-list Footer-LinkList col-xs-12 col-sm-3 list-vert-footer">
+    <div class="component-content">
+        <h3>Follow Us</h3>
+                <ul>
+                <li class="item0 odd first">
+<div class="Footer-LinkList-Link field-link"><a href="https://www.facebook.com/alphawireandcable/" rel="noopener noreferrer" data-variantitemid="{86F0157C-38FF-4CF3-BC90-D626971FD8EF}" data-variantfieldname="Link" target="_blank">Facebook</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{86F0157C-38FF-4CF3-BC90-D626971FD8EF}']&quot; }"></span></span>                </li>
+                <li class="item1 even last">
+<div class="Footer-LinkList-Link field-link"><a href="https://www.linkedin.com/company/alphawire" rel="noopener noreferrer" data-variantitemid="{AA9F1B54-E9E4-4512-AB73-50D4065BF2F3}" data-variantfieldname="Link" target="_blank">LinkedIn</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{AA9F1B54-E9E4-4512-AB73-50D4065BF2F3}']&quot; }"></span></span>                </li>
+        </ul>
+    </div>
+</div>
+
+<div class="component link-list Footer-LinkList col-xs-12 aw-list-noheading list-horizontal">
+    <div class="component-content">
+        
+                <ul>
+                <li class="item0 odd first">
+<div class="Footer-LinkList-Link field-link"><a href="tel:18005225742" data-variantitemid="{D096259D-5C08-44B8-91BA-3EF040743961}" data-variantfieldname="Link">1-800-52-ALPHA</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{D096259D-5C08-44B8-91BA-3EF040743961}']&quot; }"></span></span>                </li>
+                <li class="item1 even">
+<div class="Footer-LinkList-Link field-link"><a href="/Resource-Center/Terms-and-Conditions" data-variantitemid="{3EB6C15C-A1EE-460A-899C-C8BD412A4634}" data-variantfieldname="Link">Terms and Conditions</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{3EB6C15C-A1EE-460A-899C-C8BD412A4634}']&quot; }"></span></span>                </li>
+                <li class="item2 odd">
+<div class="Footer-LinkList-Link field-link"><a href="/Company/Privacy" data-variantitemid="{9D0762CF-3CF1-4336-B0F8-E0CB23324878}" data-variantfieldname="Link">Privacy Policy</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{9D0762CF-3CF1-4336-B0F8-E0CB23324878}']&quot; }"></span></span>                </li>
+                <li class="item3 even">
+<div class="Footer-LinkList-Link field-link"><a href="/About-Alpha-Wire/Customer-Support" data-variantitemid="{AE6E9ABF-62CC-49A4-BDC4-20F8F5E6C7F0}" data-variantfieldname="Link">Customer Support</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{AE6E9ABF-62CC-49A4-BDC4-20F8F5E6C7F0}']&quot; }"></span></span>                </li>
+                <li class="item4 odd last">
+<div class="Footer-LinkList-Link field-link"><a href="/Sitemap" data-variantitemid="{92AA2742-FAEE-40E1-9079-0209A180ADD0}" data-variantfieldname="Link">Sitemap</a></div><span class="Footer-LinkList-Link">
+
+<span data-alphawire-region="{ &quot;regions&quot;: [&quot;Africa and Middle East&quot;,&quot;Asia-Pacific&quot;,&quot;Europe&quot;,&quot;North America&quot;,&quot;South America&quot;], &quot;parentElementSelectorType&quot;:&quot;global&quot;, &quot;parentElementSelector&quot;:&quot;[data-variantitemid='{92AA2742-FAEE-40E1-9079-0209A180ADD0}']&quot; }"></span></span>                </li>
+        </ul>
+    </div>
+</div>
+
+
+    <div class="component rich-text col-xs-12 col-sm-6">
+        <div class="component-content">
+Copyright &copy; 2026 Alpha Wire, All Rights Reserved.        </div>
+    </div>
+<div class="component plain-html col-xs-12 col-sm-6">
+    <div class="component-content">
+<!-- OneTrust Cookies Settings button start -->
+<button id="ot-sdk-btn" class="ot-sdk-show-settings">Cookie Settings</button> <!-- OneTrust Cookies Settings button end -->
+
+<!-- Custom button style -->
+<style>#ot-sdk-btn {background: none;border: 1px solid #a0a0a0 !important;color:#a0a0a0 !important;margin-top:10px;float:right;}#ot-sdk-btn.ot-sdk-show-settings:hover {background: none !important;color:#ccc !important;}
+@media(max-width:767px){#ot-sdk-btn {width:100%;float:none;}}</style>    </div>
+</div><div class="component plain-html col-xs-12">
+    <div class="component-content">
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+document.addEventListener("DOMContentLoaded", function(event) { 
+	
+	jQuery(".list-vert-footer ul").addClass("collapse");
+	
+	jQuery(window).on("load", function (e) {
+	
+		if (jQuery('.Footer-LinkList').css('width') > "320px") {
+		
+			jQuery(".list-vert-footer h3").click(function(){
+				jQuery(this).next().collapse('toggle');
+			});
+		
+		} else {
+			jQuery(".list-vert-footer h3").off("click");
+		}
+	
+	});
+	
+	jQuery(window).on("resize", function (e) {
+	
+		if (jQuery('.Footer-LinkList').css('width') > "320px") {
+		
+			jQuery(".list-vert-footer h3").click(function(){
+				jQuery(this).next().collapse('toggle');
+			});
+		
+		} else {
+			jQuery(".list-vert-footer h3").off("click");
+		}
+	
+	});
+	
+});
+</script>     </div>
+</div><div class="component plain-html">
+    <div class="component-content">
+<!-- END NOINDEX -->    </div>
+</div>
+            </div>
+        </div>
+    </footer>
+    <!-- /#footer -->
+</div>
+<!-- /#wrapper -->
+
+	
+	<!-- start component scripts -->
+
+<script src="/-/media/base-themes/core-libraries/scripts/ie-origin-fix.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/xaquery.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/moment.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/lo-dash.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/modernizr.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/galleria-161.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/fullcalendar.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/gcal.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/jqueryuitouch-punchmin.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/hammer.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/backbone-min.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/typeahead.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/jquerymcustomscrollbar.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/flash-polyfill.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/mediaelement-and-player.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/dailymotion.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/facebook.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/soundcloud.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/twitch.js?rev=-1"></script>
+<script src="/-/media/base-themes/core-libraries/scripts/vimeo.js?rev=-1"></script>
+<script src="/-/media/base-themes/xa-api/scripts/xa.js?rev=-1"></script>
+<script src="/-/media/base-themes/main-theme/scripts/observer.js?rev=-1"></script>
+<script src="/-/media/base-themes/main-theme/scripts/partial-design-highlight.js?rev=-1"></script>
+<script src="/-/media/base-themes/google-maps-js-connector/scripts/google-maps-connector.js?rev=-1"></script>
+<script src="/-/media/base-themes/maps/scripts/component-location-service.js?rev=-1"></script>
+<script src="/-/media/base-themes/maps/scripts/component-map.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-location-service.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-ajax.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-base-model.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-base-view.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-box.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-facet-data.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-facet-summary.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-facet-dropdown.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-facet-managed-range.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-facet-range-slider.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-facet-slider.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-load-more.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-location-filter.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-page-selector.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-page-size.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-parameters.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-query.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-radius-filter.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-results.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-results-count.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-results-filter.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-sort.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-url.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-variant-filter.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-service.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-router.js?rev=-1"></script>
+<script src="/-/media/base-themes/searchtheme/scripts/component-search-facet-daterange.js?rev=-1"></script>
+<script src="/-/media/base-themes/resolve-conflicts/scripts/resolveconflicts.js?rev=-1"></script>
+<script src="/-/media/feature/distributor-finder/distributor-finder/scripts/_distributorfinder.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/accessibility.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-accordions.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-archive.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-breadcrumb.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-carousel.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-container.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-disqus.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-facebook.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-flash.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-flip.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-fullcalendar.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-galleria.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-language-selector.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-navigation.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-overlay.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-snippet.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-social.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-tabs.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-toggle.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-video.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/component-video-playlist.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/details-polyfill.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/fixheight.js?rev=-1"></script>
+<script src="/-/media/base-themes/components-theme/scripts/search-fixheight.js?rev=-1"></script>
+<script src="/areas/alphawire/assets/scripts/waitforglobal-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-region-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/aw-header-search-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/clipboard.min-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/collapse-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/promise.min-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/dropdown-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/jquery.initialize.min-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/greedy-tab-menu-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/jquery.balloon.min-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/jquerycapture-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.debug-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/results-specs-ui-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.handler.API-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/revised-component-search-base-model-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.handler.authentication-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/transition-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.handler.buttonActions-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/jqueryinitializemin-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.handler.elements-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/facet-reveal-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.handler.events-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/modal-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.handler.loadingSpinner-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/tab-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.handler.session-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/revised-component-search-results-filter-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.handler.utilities-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/browser-alert-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/alphawire-context.z_last-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/diste-pricing-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/diste-favorite-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/product-tabs-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/share-copytoclipboard-min.js?v=7ee001ab"></script>
+<script src="/areas/alphawire/assets/scripts/diste-login-min.js?v=7ee001ab"></script>	
+
+	<!-- end component scripts -->
+	<!-- /#wrapper -->
+</body>
+</html>

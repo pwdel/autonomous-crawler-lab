@@ -1,0 +1,86 @@
+{
+  "scope": "Isolated unit checks only; no registered project execution",
+  "acquired_at": "2026-12-05T23:05:57.414687+00:00",
+  "artifact": {
+    "id": 15957613377,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk1NzYxMzM3Nw==",
+    "name": "mechanical-r2-toolchain-b91a14189141759879a2b532584c3e9ba818dd5e",
+    "size_in_bytes": 22729251,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15957613377",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15957613377/zip",
+    "expired": false,
+    "digest": "sha256:f6895c1da49c9cca047a7e0e9c7c7daac7d1d94e8a1ab5645f0f04b958db1ddd",
+    "created_at": "2026-12-05T23:04:37Z",
+    "updated_at": "2026-12-05T23:04:37Z",
+    "expires_at": "2026-12-19T23:04:33Z",
+    "workflow_run": {
+      "id": 47579557306,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "b91a14189141759879a2b532584c3e9ba818dd5e"
+    }
+  },
+  "archive_sha256": "f6895c1da49c9cca047a7e0e9c7c7daac7d1d94e8a1ab5645f0f04b958db1ddd",
+  "files": [
+    {
+      "archive_path": ".tools/mechanical-r2-runner/isolated-guides.json",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/isolated-guides.json",
+      "size_bytes": 20878,
+      "sha256": "37c0c8374d065bbf13d153c0074cbe505b859d0a0412e8a29e10e52cb44dd908"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/isolated-topology.json",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/isolated-topology.json",
+      "size_bytes": 83789,
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/os-release.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/os-release.txt",
+      "size_bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/python-version.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/python-version.txt",
+      "size_bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/requirements-lock.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/requirements-lock.txt",
+      "size_bytes": 1064,
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/source-commit.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/source-commit.txt",
+      "size_bytes": 41,
+      "sha256": "7b292e0b7e8a61d88501d8148f7ede6d1a9ea45b3d9708f8a2ba21fcbc6d5b90"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/synthetic-toolchain-probe.step",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/synthetic-toolchain-probe.step",
+      "size_bytes": 15430,
+      "sha256": "8db84d6e35b3c30e894b2bd79bdc3f6518004728a7256f9876742862268680cc"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/toolchain-check.json",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/toolchain-check.json",
+      "size_bytes": 220,
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/uname.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/uname.txt",
+      "size_bytes": 128,
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/failure-transcript.txt",
+      "size_bytes": 79782,
+      "sha256": "af8db97e8df5ea4af5cc9e3e895705e427045483c4ea4f0e3bad9a20816ef5dd"
+    }
+  ]
+}

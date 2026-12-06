@@ -1,0 +1,48 @@
+{
+  "bond": "tack/cut-144-0",
+  "result": {
+    "direct_agrees": true,
+    "direct_cut_mm3": 0.0,
+    "direct_diagnostic_errors": [],
+    "errors": [],
+    "expected_mm3": 0.30936833656225515,
+    "inner_common_mm3": 2.28497395641693,
+    "length_mm": 1.25,
+    "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.",
+    "missing_mm3": 0.0,
+    "outer_common_mm3": 2.5943422929791984,
+    "ownership": {
+      "child_count": 8,
+      "children_unchanged": true,
+      "sectors": [
+        {
+          "inner_common_mm3": 1.1424869782084683,
+          "inner_mm3": 1.1424869782084666,
+          "missing_mm3": 0.0,
+          "outer_common_mm3": 1.2971711464896056,
+          "outer_mm3": 1.297171146489594,
+          "source_index": 0,
+          "start_mm": 36.249097000770696,
+          "stop_mm": 36.874097000770696
+        },
+        {
+          "inner_common_mm3": 1.1424869782084617,
+          "inner_mm3": 1.1424869782084666,
+          "missing_mm3": 0.0,
+          "outer_common_mm3": 1.2971711464895925,
+          "outer_mm3": 1.297171146489594,
+          "source_index": 1,
+          "start_mm": 0.0,
+          "stop_mm": 0.625
+        }
+      ],
+      "source_sections": 8,
+      "source_unchanged": true
+    },
+    "pass": true,
+    "thickness_mm": 0.050000000000000044,
+    "volume_tolerance_mm3": 1e-07
+  },
+  "sha256": "b6790901cd051e741b01b738eb16b39fb3c097c951f76f87a17142d412be38ff",
+  "source": "configs/mechanical-r2/system-placement-055-freeze.json"
+}

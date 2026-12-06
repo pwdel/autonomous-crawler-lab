@@ -1,0 +1,82 @@
+{
+  "accepted_base_command": "/private/tmp/mechroutes/plan /private/tmp/mechroutes/release-priority 120 1 < /private/tmp/mechroutes/release-input",
+  "base_search_command": "SERVICE=1 bash /private/tmp/mechroutes/repeat.sh",
+  "base_seed": 120,
+  "boundary": "The exact generated planner inputs are identified by their temporary artifact hashes. Authoring scripts, exploratory planner source, binary and temporary inputs remain outside the repository. The search is not independently rerunnable from released files. Hosted CAD reads only the frozen coordinate file and derives eight additional paths analytically. No search runs in the study.",
+  "build": "c++ -O3 -std=c++17 -ffp-contract=off /private/tmp/mechroutes/plan.cpp -o /private/tmp/mechroutes/plan",
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.3.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "generator": "std::mt19937",
+  "input_command": "SERVICE=1 EXT=1 PYTHONPATH=. python3 -B /private/tmp/mechroutes/input.py",
+  "method": "Bidirectional randomized search with tangent circular arcs and biarc joins. Initial straight leads reserved separately. Axis-aligned box obstacles and sampled centerline clearance. Paths are proposals subject to independent native checks.",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "refinement_command": "/private/tmp/mechroutes/plan /dev/null 1911 1",
+  "refinement_descriptor_snapshot": "dbc3295ac24af729668ac3fd1f563c2b3ee440d0",
+  "refinement_input": "Fresh base obstacles plus projections for added wings, battery, ESC and tool paths and CSI service. For each single-wire correction, reserve all other accepted wire centerlines sampled at 0.85 mm, omitting unrepaired wires. Seed resets per invocation.",
+  "refinement_log": {
+    "accepted_refinements": [
+      {
+        "input_sha256": "d189e35e53084d7e8e7a4fa1e7f49f795583f6fc40ce488d912b90340395ad3d",
+        "item": "wire:W1503:PCB11.8>J1509.2",
+        "output_sha256": "abe37c17ef955814a64403c0c125672cb17d6afba7d8a9b8bb994ca0788de68f",
+        "seed": 1911,
+        "subset": [
+          "wire:W1503:PCB11.8>J1509.2"
+        ]
+      },
+      {
+        "input_sha256": "ac707738de1a48e869a6a62b9be261338e22d91e32c94d5a4e70a88598729097",
+        "item": "wire:W1602:J1504.1>PCB11.5",
+        "output_sha256": "02cf312f38f44eabaddfaa24f898064482eb5da890f17d78962c1d4a73725071",
+        "seed": 1911,
+        "subset": [
+          "wire:W1602:J1504.1>PCB11.5"
+        ]
+      },
+      {
+        "input_sha256": "ff9c5dda74fc5c3f0d634970cee1911ee4c6e814b6a0fc182934abb02b387645",
+        "item": "wire:W1602:J1504.2>PCB11.6",
+        "output_sha256": "613b0717347caa36ab860f0102596be7cd765e7166ac58558b41d9395e8f999f",
+        "seed": 1911,
+        "subset": [
+          "wire:W1602:J1504.2>PCB11.6"
+        ]
+      }
+    ],
+    "initial_candidate_sha256": "c968d499f19ad0187d568847baf348fc1ba7b068f59b1497475cec78d6fead9e",
+    "remaining": []
+  },
+  "refinement_snapshot_files_sha256": {
+    "configs/mechanical-r2/routing-placement.json": "47b867c5062b8d322364f8b118dddaa3dab9c7e06d5d51eb9ba082791e177abd",
+    "experiments/mechanical_r2_cad.py": "68b225928b128cf706c0c087cc40d2d968bac6df3308377bd17daee133453483",
+    "experiments/mechanical_r2_docking.py": "e45f56053ab08c3ff463e591ec4f6bf90d9d1e6ee12bf8068cea1bdf88f4373c",
+    "experiments/mechanical_r2_exterior.py": "180ac6a6fcf48907543604f357398b1b0e77f750cc7f3f6352b3b042847c7eae",
+    "experiments/mechanical_r2_geometry.py": "b72093478c9fc8530b57cc708dc90f6da8aa1249100b2061b7970df3a2459462",
+    "experiments/mechanical_r2_inventory.py": "16cfa8e62a99dec9053d7fa40303d5d846ccde8bbdce998c34260cc285059307",
+    "experiments/mechanical_r2_routing.py": "071c41d0ebf10b74c0e618bb7d443833c42a23e65f7b245a77e0c2ace2e7281f",
+    "experiments/mechanical_r2_study.py": "81374cdef5ff711e6be420e682f18300f5a019d0fb128385c830cf0fc6f894e7",
+    "experiments/mechanical_r2_subassembly_run.py": "42453a530056359312fabeded5e7c5c1574e2fa421e12a5c97bbfeed3a6dabda",
+    "experiments/mechanical_r2_system_cad.py": "20d315989835d17af7037f0a9739f287644ff72844647908ed3013bd23293773",
+    "experiments/mechanical_r2_system_run.py": "d3ca2c6ee64305cb6a1f78b1b53a434f8e1146a91a3bff651f45573ab5874561",
+    "research/sources/mechanical-r2-2026-12-05/signal-wire-candidate.json": "c185074304126e712c43c9770aed140f4ebea9c4a68dd790468542b2a62084cc",
+    "results/junction-carrier/run-05/harness/wire-cut-list.csv": "9aaa22e09727bf51546af4fb39b2d02d3815ecef5eaa54c9691aafb0701fdf47"
+  },
+  "routes_file": "configs/mechanical-r2/routing-paths.json",
+  "routes_sha256": "b1527d804f49841431fac4c0c70d64c2f6d7bde366f9883085fd9c000493701a",
+  "serialization": "Copy repaired to best, then python3 -B /private/tmp/mechroutes/save.py to reinsert the straight sections from tails.",
+  "stationary_paths": 168,
+  "temporary_artifact_sha256": {
+    "input": "620ebfa9ffbb373a3f0cd1b3380df8e20396ff5d9b0d82def3c635bf04c5ea58",
+    "input.py": "b2a6b50d0c672f1a8654cb2e2b7f2570e6eb901e6c3e7233edc6b85ab86727a0",
+    "plan": "3913bc4af2ca0accb45f007f168f9dc2e4699893b91e617d9648a3ebdcc0f2c2",
+    "plan.cpp": "6b2e753ff1b06b72db9693df7914edbe036f5c6a8d08cc3af64e8a4a785167be",
+    "release-best": "c968d499f19ad0187d568847baf348fc1ba7b068f59b1497475cec78d6fead9e",
+    "release-input": "47105aa234aa95d272cd06150e479d6f0040e921961cb06589c2e43b2252a8a4",
+    "release-priority": "64b50f1b029279a582e7d1dd775636a0795a60022a9107687f91c31b5ef3962a",
+    "release-tails": "180f6bf54e3c93483cbd67b4c0d12a4ccd8a91ef9cd1874ac69c88bd03763945",
+    "repaired": "5fe2fa058af766a3614c1010657b29c13f89bbea542c347d082f51778a80b472",
+    "repeat.sh": "cbc853d55ca7b9cd7e53f29fb7f3ee3e1ddbc9e17b00ec8043ea1ccd7975eb42",
+    "save.py": "3f57c91a554fabe10333c33c32add705d20711343483b2a42d7010b6cd69434f",
+    "tails": "180f6bf54e3c93483cbd67b4c0d12a4ccd8a91ef9cd1874ac69c88bd03763945"
+  }
+}

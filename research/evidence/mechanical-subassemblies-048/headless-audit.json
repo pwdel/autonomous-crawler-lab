@@ -1,0 +1,239 @@
+{
+  "captured_at": "2026-12-05T18:14:10.199Z",
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "3c5e1f8d26fc2c9b8132102e6f9e5bd63a760237",
+    "path": "web/mechanical-r2/subassemblies.html"
+  },
+  "tool": {
+    "browser": "Chromium headless shell",
+    "browser_version": "149.0.7827.55",
+    "playwright_version": "1.65.2"
+  },
+  "isolation": "Fresh temporary profile; sandbox enabled; no user Chrome access; network limited to local test server",
+  "station_count": 31,
+  "checks": [
+    {
+      "id": "PCB1",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "70 exported native solids · 50 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB2",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "64 exported native solids · 89 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB3",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "68 exported native solids · 54 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB4",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "63 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB5",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "167 exported native solids · 90 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB6",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "148 exported native solids · 161 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB7",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "20 exported native solids · 24 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB8",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "73 exported native solids · 213 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB9",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "152 exported native solids · 284 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB10",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "22 exported native solids · 34 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "PCB11",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "115 exported native solids · 211 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "GNSS",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "15 exported native solids · 18 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "ESC",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "13 exported native solids · 9 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "stop",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "7 exported native solids · 3 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "pv-switch",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "14 exported native solids · 6 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "battery",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "21 exported native solids · 28 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1103",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "8 exported native solids · 10 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1500",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1503",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "12 exported native solids · 18 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1506",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "12 exported native solids · 18 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1509",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1512",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1515",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1518",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1521",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1524",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1527",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1530",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "16 exported native solids · 26 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1533",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "12 exported native solids · 18 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1536",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "12 exported native solids · 18 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "id": "J1539",
+      "fit": "Modeled checks pass · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass.",
+      "status": "12 exported native solids · 18 native boolean pairs tested · volume threshold 0.000001 mm³."
+    }
+  ],
+  "captures": [
+    {
+      "path": "reserve-desktop.png",
+      "captured_at": "2026-12-05T18:14:07.093Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?station=PCB8",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Recorded eight-cell reserve cassette, assembled native geometry"
+    },
+    {
+      "path": "compute-power-desktop.png",
+      "captured_at": "2026-12-05T18:14:07.815Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?station=PCB5",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Recorded populated compute power capacity board; circuits unrouted"
+    },
+    {
+      "path": "pi-exploded-desktop.png",
+      "captured_at": "2026-12-05T18:14:08.686Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?station=PCB9",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Recorded Pi/fanout native geometry with explode viewing aid and terminal selected"
+    },
+    {
+      "path": "pi-section-desktop.png",
+      "captured_at": "2026-12-05T18:14:09.294Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?station=PCB9",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Recorded Pi/fanout with section viewing plane at50percent"
+    },
+    {
+      "path": "battery-mobile.png",
+      "captured_at": "2026-12-05T18:14:10.199Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?station=battery",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "context": "Recorded battery cassette at390x844 responsive viewport"
+    }
+  ],
+  "controls": {
+    "station_selector": true,
+    "explode": true,
+    "section_value": "50",
+    "part_inspection": true,
+    "carrier_visibility": true,
+    "reset": true
+  },
+  "mobile": {
+    "width": 390,
+    "document": 390,
+    "context_lost": false
+  },
+  "page_errors": [],
+  "bad_responses": []
+}

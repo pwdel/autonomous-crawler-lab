@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "mpn": "1554VB2GY",
+  "path": null,
+  "rotate_xyz_deg": [
+    0,
+    0,
+    0
+  ],
+  "source_mode": "dimensioned_drawing_with_conservative_obstruction_reservations",
+  "drawing_path": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf",
+  "cavity_mm": [
+    [
+      4.88,
+      6.88,
+      3.2
+    ],
+    [
+      235.12,
+      153.12,
+      116.5
+    ]
+  ],
+  "cavity_basis": "Optimistic symmetric bounds from sourced section dimensions; occupied native blockers additionally represent walls, lid, full floorboss envelope and6cover-column reservations. This is not a manufactured rectangular void.",
+  "blockers": {
+    "floor-boss-envelope": {
+      "xyz": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        240,
+        160,
+        6
+      ],
+      "kind": "box",
+      "role": "comparator",
+      "source": "Hammond1554VB drawing nominal section; conservative occupied-region reconstruction, not factoryCAD; wholefloor to6mm reserves all floorbosses, deliberately overestimates their footprint"
+    },
+    "lid": {
+      "xyz": [
+        0,
+        0,
+        116.5
+      ],
+      "size": [
+        240,
+        160,
+        3.5
+      ],
+      "kind": "box",
+      "role": "comparator",
+      "source": "Hammond1554VB drawing nominal section; conservative occupied-region reconstruction, not factoryCAD"
+    },
+    "wall-x0": {
+      "xyz": [
+        0,
+        0,
+        6
+      ],
+      "size": [
+        4.88,
+        160,
+        110.5
+      ],
+      "kind": "box",
+      "role": "comparator",
+      "source": "Hammond1554VB drawing nominal section; conservative occupied-region reconstruction, not factoryCAD"
+    },
+    "wall-x1": {
+      "xyz": [
+        235.12,
+        0,
+        6
+      ],
+      "size": [
+        4.88,
+        160,
+        110.5
+      ],
+      "kind": "box",
+      "role": "comparator",
+      "source": "Hammond1554VB drawing nominal section; conservative occupied-region reconstruction, not factoryCAD"
+    },
+    "wall-y0": {
+      "xyz": [
+        4.88,
+        0,
+        6
+      ],
+      "size": [
+        230.24,
+        6.88,
+        110.5
+      ],
+      "kind": "box",
+      "role": "comparator",
+      "source": "Hammond1554VB drawing nominal section; conservative occupied-region reconstruction, not factoryCAD"
+    },
+    "wall-y1": {
+      "xyz": [
+        4.88,
+        153.12,
+        6
+      ],
+      "size": [
+        230.24,
+        6.88,
+        110.5
+      ],
+      "kind": "box",
+      "role": "comparator",
+      "source": "Hammond1554VB drawing nominal section; conservative occupied-region reconstruction, not factoryCAD"
+    },
+    "cover-column-reservation-0": {
+      "xyz": [
+        -1.5,
+        -1.5,
+        6
+      ],
+      "size": [
+        16,
+        16,
+        110.5
+      ],
+      "kind": "cylinder",
+      "role": "comparator",
+      "source": "Cover axes derived from227x147 drawing pitch; D16 is explicit engineering occupied-space reservation, not supplier boss diameter"
+    },
+    "cover-column-reservation-1": {
+      "xyz": [
+        -1.5,
+        145.5,
+        6
+      ],
+      "size": [
+        16,
+        16,
+        110.5
+      ],
+      "kind": "cylinder",
+      "role": "comparator",
+      "source": "Cover axes derived from227x147 drawing pitch; D16 is explicit engineering occupied-space reservation, not supplier boss diameter"
+    },
+    "cover-column-reservation-2": {
+      "xyz": [
+        112,
+        -1.5,
+        6
+      ],
+      "size": [
+        16,
+        16,
+        110.5
+      ],
+      "kind": "cylinder",
+      "role": "comparator",
+      "source": "Cover axes derived from227x147 drawing pitch; D16 is explicit engineering occupied-space reservation, not supplier boss diameter"
+    },
+    "cover-column-reservation-3": {
+      "xyz": [
+        112,
+        145.5,
+        6
+      ],
+      "size": [
+        16,
+        16,
+        110.5
+      ],
+      "kind": "cylinder",
+      "role": "comparator",
+      "source": "Cover axes derived from227x147 drawing pitch; D16 is explicit engineering occupied-space reservation, not supplier boss diameter"
+    },
+    "cover-column-reservation-4": {
+      "xyz": [
+        225.5,
+        -1.5,
+        6
+      ],
+      "size": [
+        16,
+        16,
+        110.5
+      ],
+      "kind": "cylinder",
+      "role": "comparator",
+      "source": "Cover axes derived from227x147 drawing pitch; D16 is explicit engineering occupied-space reservation, not supplier boss diameter"
+    },
+    "cover-column-reservation-5": {
+      "xyz": [
+        225.5,
+        145.5,
+        6
+      ],
+      "size": [
+        16,
+        16,
+        110.5
+      ],
+      "kind": "cylinder",
+      "role": "comparator",
+      "source": "Cover axes derived from227x147 drawing pitch; D16 is explicit engineering occupied-space reservation, not supplier boss diameter"
+    }
+  },
+  "hardware": [
+    {
+      "mpn": "SSCF-M3-10-A2",
+      "manufacturer": "AccuScrews",
+      "vendor_url": "https://accu-components.com/us/metric-cap-head-screws/3819-SSCF-M3-10-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=3819",
+      "source_kind": "manufacturer_specification_observed_via_web",
+      "observed_at": "2026-12-05T20:12:18.061815+00:00",
+      "standard": "DIN912 / ISO4762",
+      "thread": "M3x0.5",
+      "nominal_length_mm": 10,
+      "length_tolerance_mm": null,
+      "full_thread": true,
+      "head_diameter_mm": {
+        "nominal": 5.5,
+        "minimum": 5.32,
+        "maximum": 5.5
+      },
+      "head_height_mm": {
+        "nominal": 3,
+        "minimum": 2.86,
+        "maximum": 3
+      },
+      "hex_key_mm": 2.5,
+      "drive_depth_mm": 1.3,
+      "supplier_unit_mass_g": 1.0,
+      "mass_basis": "Published100g/100pieces, not weighing",
+      "stock_status": "Not inferred from conflicting hidden page templates",
+      "raw_capture_status": "Direct requests403; official page fields inspected with web tool"
+    },
+    {
+      "mpn": "HPN-M3-A2",
+      "manufacturer": "AccuScrews",
+      "vendor_url": "https://accu-components.com/us/hexagon-nuts/7888-HPN-M3-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=7888",
+      "source_kind": "manufacturer_specification_observed_via_web",
+      "observed_at": "2026-12-05T20:12:18.062034+00:00",
+      "standard": "DIN934 exactSKU; familyISO4032 is not an exactSKU claim",
+      "thread": "M3x0.5",
+      "across_flats_mm": {
+        "nominal": 5.5,
+        "minimum": 5.32,
+        "maximum": 5.5
+      },
+      "height_mm": {
+        "nominal": 2.4,
+        "minimum": 2.15,
+        "maximum": 2.4
+      },
+      "supplier_unit_mass_g": 0.38,
+      "mass_basis": "Published38g/100pieces, not weighing",
+      "stock_status": "Not inferred from conflicting hidden page templates",
+      "raw_capture_status": "Direct requests403; official page and generated datasheet inspected with web tool"
+    }
+  ],
+  "source_paths": [
+    "research/sources/mechanical-r2-integration-2026-12-05/integration-observations.json",
+    "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf"
+  ],
+  "limitations": [
+    "Factory STEP unavailable; source-derived nominal bounding reconstruction only.",
+    "Unknown boss/taper/gasket details are engineering reservations, not sourced extrema.",
+    "Failure of unchanged310mm candidate within the240mm exterior/section bound is independent of reserved boss sizes. This does not test all possible repackings or prove fit of a smaller layout."
+  ]
+}

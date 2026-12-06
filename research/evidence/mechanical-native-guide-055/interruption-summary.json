@@ -1,0 +1,58 @@
+{
+  "stage_id": "mechanical-native-guide-055",
+  "run_id": "055-run-01",
+  "source_commit": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35",
+  "status": "interrupted",
+  "reason": "Declared 90 minute step limit",
+  "step_started_at": "2026-12-06T06:57:09Z",
+  "step_completed_at": "2026-12-06T08:27:21Z",
+  "build_and_helpers_started_at": "2026-12-06T06:57:12.0489854Z",
+  "selected_audit_block_reached_at": "2026-12-06T07:59:39.4293520Z",
+  "timeout_log_at": "2026-12-06T08:27:21.8498571Z",
+  "verified_inputs": 475,
+  "native_fixture_methods_passed": 349,
+  "requested_cases": 6,
+  "persisted_final_case_records": 0,
+  "actual_result_files": 0,
+  "archive_sha256": "06e46455872f772de30a5e7e3b04397080385e6da7e49134a4dfd0e8e066ecab",
+  "tools": {
+    "python": "3.11.15",
+    "build123d": "0.13.0",
+    "cadquery-ocp-novtk": "8.0.1.1.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "boundary": "The first interval includes construction and helper audits. The exact selected subaudit active at timeout is unknown. No final fit, service, reimport, manufacturing or load verdict exists.",
+  "source_files": [
+    {
+      "path": "producer-environment/055-run-01-start.json",
+      "sha256": "52de679ac792127a561aea30416d2eb8f1a5f1a30a061a92344c9070c64b8bde",
+      "bytes": 92700
+    },
+    {
+      "path": "producer-environment/raw-job-metadata.json",
+      "sha256": "54522f21cbeff12848cd354d9d49c6d9bdc4a15f98010a0554eb662fde6876a7",
+      "bytes": 3860
+    },
+    {
+      "path": "producer-environment/raw-job-log.txt",
+      "sha256": "ed50f56cd00858d41b0d40e94e864d9ce52571d97902c6d7d1cde20fde00e8b2",
+      "bytes": 95626
+    },
+    {
+      "path": "interruption-acquisition.json",
+      "sha256": "e07fbfd29ab8b94aa634354e5d9f4af8e4a523e008be900122370f874c120ca7",
+      "bytes": 128253
+    },
+    {
+      "path": "native-validation/aggregate/native-checks.json",
+      "sha256": "fb7bfb9f3f2b04f208389243d79c83a4c48b54d6608464162079d52934dc760e",
+      "bytes": 2335
+    },
+    {
+      "path": "build_interruption_figure.py",
+      "sha256": "f807c21cb5ba768113166f7f4f04656941c1d3ad8f7e001b46913b2a551e4ca4",
+      "bytes": 5108
+    }
+  ]
+}

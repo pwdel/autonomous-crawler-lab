@@ -1,0 +1,34 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T07:00:49.366123+00:00",
+  "artifact": {
+    "id": 15974100816,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3NDEwMDgxNg==",
+    "name": "mechanical-r2-corpus-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1",
+    "size_in_bytes": 14515,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15974100816",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15974100816/zip",
+    "expired": false,
+    "digest": "sha256:228d3cc36cfff7181a91a7a2a154a41f94935dba4ec37a7c74c7ba916ea764e0",
+    "created_at": "2026-12-06T06:16:33Z",
+    "updated_at": "2026-12-06T06:16:33Z",
+    "expires_at": "2026-12-20T06:16:31Z",
+    "workflow_run": {
+      "id": 47616985741,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35"
+    }
+  },
+  "archive_sha256": "228d3cc36cfff7181a91a7a2a154a41f94935dba4ec37a7c74c7ba916ea764e0",
+  "files": [
+    {
+      "archive_path": "native-corpus.json",
+      "bytes": 70808,
+      "sha256": "8a9c58c6ea428b35564463f5e4fb41b13b80285f1371e1461cdfd653a7aa0c8c",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/corpus/native-corpus.json"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

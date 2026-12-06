@@ -477,6 +477,3091 @@
     "research/sources/interconnect-2026-12-04/wire-purchase-and-crimp-fit.json": [
       "interconnect-sourcing-043",
       "junction-carrier-046"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/source-inspection-manifest.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/original-user-goal.txt": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/sparkfun-native-mechanical-evidence.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw-source-manifest.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-options.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/findings.md": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-decision.md": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/hammond-1554VB2GY.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/rpi-camera3-standard.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/espressif-devkitc1-v1-dimensions.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-dimensions.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VAPL.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/vector-fr4-catalog.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-v10.zip": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/rpi-camera3-standard.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "docs/superpowers/specs/2026-12-05-mechanical-r2-design.md": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    "docs/superpowers/plans/2026-12-05-mechanical-r2.md": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    ".github/workflows/mechanical-r2.yml": [
+      "mechanical-subassemblies-048",
+      "mechanical-native-guide-055",
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-gea50002s14nv-manufacturer.html": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf": [
+      "mechanical-sourcing-047"
+    ],
+    "configs/mechanical-r2/selection.json": [
+      "mechanical-sourcing-047"
+    ],
+    "experiments/mechanical_r2_inventory.py": [
+      "mechanical-sourcing-047"
+    ],
+    "tests/test_mechanical_r2_inventory.py": [
+      "mechanical-sourcing-047"
+    ],
+    "configs/mechanical-r2/cad-requirements-lock.txt": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/source-commit.txt": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/synthetic-toolchain-probe.step": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/toolchain-check.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/python-version.txt": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/requirements-lock.txt": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/rpi-zero2-source.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-physical-spec.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-mechanical.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-mechanical.pdf": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-product-brief.pdf": [
+      "mechanical-subassemblies-048"
+    ],
+    "experiments/mechanical_r2_geometry.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    "tests/test_mechanical_r2_geometry.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049",
+      "mechanical-retention-load-050"
+    ],
+    "configs/mechanical-r2/protocol.json": [
+      "mechanical-native-guide-055",
+      "mechanical-retention-load-050",
+      "mechanical-subassemblies-048",
+      "mechanical-subassemblies-retention-051",
+      "mechanical-system-cad-049",
+      "mechanical-system-cad-052",
+      "mechanical-system-portability-054",
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_2x20_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Bourns_SRN5040.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RNM0015A.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Carrier_Wire_Lands_044.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_JST--JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-6.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Fuse--Fuse_Littelfuse-NANO2-451_453.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DRZ0012A.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2512_6332Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XxL4020.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--WQFN-38-1EP_5x7mm_P0.5mm_EP3.15x5.15mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1206_3216Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_2.3x2mm_P0.5mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1210_3225Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_THT--CP_Radial_D10.0mm_P5.00mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--Vishay_PowerPAK_1212-8_Single.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--MSOP-10_3x3mm_P0.5mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-563.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Drive_Splitter_Lands_044.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--SOIC-14_3.9x8.7mm_P1.27mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DNH0008A.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0805_2012Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_DIP--DIP-14_W7.62mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0603_1608Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RPW0010A.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_VQFN-HR-12_2x2.5mm_P0.5mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Button_Switch_SMD--SW_SPST_PTS645Sx43SMTR92.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x02_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--ESP_Fanout_Lands_044.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SON--Texas_S-PVSON-N8.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_0603_1608Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-523.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2010_5025Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_3x3mm_P0.65mm.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_THT--TO-92_Inline.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-5.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XAL5030-XXX.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_2x20_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0402_1005Metric.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-323.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x03_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Infineon_TSDSON8.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_Molex--Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_1x22_P2.54mm_Vertical.kicad_mod": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/footprint-source-manifest.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/970250354-product-confirmation.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/signal-wire-candidate.json": [
+      "mechanical-sourcing-047",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-manufacturer-page.html": [
+      "mechanical-sourcing-047",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-spec.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-system-cad-049"
+    ],
+    "experiments/mechanical_r2_cad.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-subassemblies-retention-051",
+      "mechanical-system-cad-049"
+    ],
+    "tests/test_mechanical_r2_cad.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-subassemblies-retention-051"
+    ],
+    "results/junction-carrier/run-05/harness/wire-cut-list.csv": [
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/mechanical-followup-observations.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/mechanical-followup-source-manifest.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-pcb.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-outline.dxf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-610.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-976.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-product.html": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-specs.html": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-product.html": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/samtec-ssw-series-drawing.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/prusament-petg-properties.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-610.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-switch-blocks.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-976.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/esp32-v1.1-outline.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m-detail.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/samtec-ssw.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-onepiece.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/mechanical-followup-inspection-manifest.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-dimensions.jpg": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048",
+      "mechanical-system-cad-049"
+    ],
+    "configs/mechanical-r2/assemblies.json": [
+      "mechanical-retention-load-050",
+      "mechanical-subassemblies-048",
+      "mechanical-subassemblies-retention-051",
+      "mechanical-system-cad-049"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/component-dimension-source-manifest.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/component-dimension-observations.json": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/bourns-srn5040.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xfl4020.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/ck-7000-manufacturer-via-rs.pdf": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xal5000-dimensions.gif": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/ck-7000-dpdt.png": [
+      "mechanical-sourcing-047",
+      "mechanical-subassemblies-048"
+    ],
+    "experiments/mechanical_r2_subassembly_run.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-subassemblies-retention-051"
+    ],
+    "tests/test_mechanical_r2_subassembly_run.py": [
+      "mechanical-subassemblies-048",
+      "mechanical-subassemblies-retention-051"
+    ],
+    "configs/mechanical-r2/subassembly-placement-freeze.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "web/mechanical-r2/subassemblies.html": [
+      "mechanical-subassemblies-048",
+      "mechanical-subassemblies-retention-051"
+    ],
+    "web/mechanical-r2/subassemblies.js": [
+      "mechanical-subassemblies-048",
+      "mechanical-subassemblies-retention-051"
+    ],
+    "web/mechanical-r2/subassemblies.css": [
+      "mechanical-subassemblies-048"
+    ],
+    "results/mechanical-r2/048-run-01/manifest.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "results/mechanical-r2/048-run-01/independent-export-audit.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/pi-exploded-desktop.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/battery-desktop.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/capture-headless.cjs": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/headless-capture-render-failed.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/reserve-desktop.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/headless-audit.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/headless-capture.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/battery-desktop-render-failed.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/pi-section-desktop.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/compute-power-desktop.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/battery-mobile.png": [
+      "mechanical-subassemblies-048"
+    ],
+    "results/mechanical-r2/048-run-01/runtime.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "results/mechanical-r2/048-run-01/design.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "results/mechanical-r2/048-run-01/subassemblies/report.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/summarize-native-result.py": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/native-screen-summary.svg": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/evidence/mechanical-subassemblies-048/independent-design-review.md": [
+      "mechanical-subassemblies-048"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/retention-revision-observations.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/retention-revision-source-manifest.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/retention-revision-inspection-manifest.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/semitec-at-manufacturer.pdf": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-manufacturer.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-cautions.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/molex-43020-family-via-rapid.pdf": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43020-family-via-rapid.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/raw/molex-43025-family-via-rapid.pdf": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43025-family-via-rapid.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-048/installed-part-sources.json": [
+      "mechanical-subassemblies-048"
+    ],
+    "configs/mechanical-r2/retention-placement-freeze.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "tools/capture_mechanical_r2.cjs": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "results/mechanical-r2/051-run-01/manifest.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "results/mechanical-r2/051-run-01/independent-export-audit.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/summarize-native-result.py": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/installed-part-sources.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/download-provenance.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/native-screen-summary.svg": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "tools/audit_mechanical_r2_exports.py": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/independent-production-review.md": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/producer-environment/source-commit.txt": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/producer-environment/toolchain-check.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/producer-environment/python-version.txt": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/producer-environment/runner-os-evidence.txt": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/producer-environment/requirements-lock.txt": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/producer-environment/execution-command-result.log": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/capture-01/regulator-desktop.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/capture-01/pi-exploded-desktop.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/capture-01/battery-desktop.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/capture-01/reserve-desktop.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/capture-01/capture-audit.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/capture-01/pi-section-desktop.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "research/evidence/mechanical-subassemblies-retention-051/capture-01/battery-mobile.png": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "results/mechanical-r2/051-run-01/runtime.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "results/mechanical-r2/051-run-01/design.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "results/mechanical-r2/051-run-01/subassemblies/report.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "results/mechanical-r2/051-run-01/descriptor-coverage.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "results/mechanical-r2/051-run-01/native-coverage.json": [
+      "mechanical-subassemblies-retention-051"
+    ],
+    "experiments/mechanical_r2_routing.py": [
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053"
+    ],
+    "experiments/mechanical_r2_exterior.py": [
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053"
+    ],
+    "experiments/mechanical_r2_system_cad.py": [
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053",
+      "mechanical-system-portability-054",
+      "mechanical-checkpointed-system-056"
+    ],
+    "experiments/mechanical_r2_study.py": [
+      "mechanical-native-guide-055",
+      "mechanical-system-cad-052",
+      "mechanical-system-portability-054",
+      "mechanical-system-retention-053",
+      "mechanical-checkpointed-system-056"
+    ],
+    "experiments/mechanical_r2_docking.py": [
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053"
+    ],
+    "experiments/mechanical_r2_system_run.py": [
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053",
+      "mechanical-system-portability-054",
+      "mechanical-checkpointed-system-056"
+    ],
+    "tests/test_mechanical_r2_system_run.py": [
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053",
+      "mechanical-system-portability-054"
+    ],
+    "tests/test_mechanical_r2_system.py": [
+      "mechanical-system-cad-052"
+    ],
+    "tests/test_mechanical_r2_exterior.py": [
+      "mechanical-system-cad-052"
+    ],
+    "tests/test_mechanical_r2_system_docking.py": [
+      "mechanical-system-cad-052"
+    ],
+    "tests/test_mechanical_r2_routing.py": [
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/root-source-inspection.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/integration-observations.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/root-source-manifest.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page2.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page1.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-54-00060-page1.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/alpha-3053.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page5.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page4.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page1.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page2.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/easycomposites-pultrusions.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-page23.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-14.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pin-catalog.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-10-02875-revA.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/raw/alpha-3053.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-54-00060-revA2.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/raw/rpi-camera-cables-pcn36.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/raw/easycomposites-pultrusions.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pins-catalog-page23.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-6116-drawing.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-system-2026-12-05/component-links.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-system-2026-12-05/millmax-3305.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "web/mechanical-r2/index.html": [
+      "mechanical-native-guide-055",
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053"
+    ],
+    "web/mechanical-r2/app.js": [
+      "mechanical-native-guide-055",
+      "mechanical-system-cad-052",
+      "mechanical-system-retention-053",
+      "mechanical-checkpointed-system-056"
+    ],
+    "web/mechanical-r2/style.css": [
+      "mechanical-system-cad-052"
+    ],
+    "configs/mechanical-r2/comparator-source.json": [
+      "mechanical-system-cad-052"
+    ],
+    "configs/mechanical-r2/routing-paths.json": [
+      "mechanical-system-cad-052"
+    ],
+    "configs/mechanical-r2/routing-placement.json": [
+      "mechanical-system-cad-052"
+    ],
+    "configs/mechanical-r2/system-docking-pin.json": [
+      "mechanical-system-cad-052"
+    ],
+    "configs/mechanical-r2/routing-planning-provenance.json": [
+      "mechanical-system-cad-052"
+    ],
+    "configs/mechanical-r2/routing-molex-application.json": [
+      "mechanical-system-cad-052"
+    ],
+    "notes/mechanical-r2.md": [
+      "mechanical-native-guide-055",
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-system-2026-12-05/manifest.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/pre-execution-guard-review.md": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-system-2026-12-05/custominsul-sheet.html.gz": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-system-2026-12-05/takachi-panel-catalog.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-system-2026-12-05/takachi-c-series.html.gz": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-system-2026-12-05/sheet-stock.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/sources/mechanical-r2-system-2026-12-05/aurubis-c11000.pdf": [
+      "mechanical-system-cad-052"
+    ],
+    "configs/mechanical-r2/system-placement-freeze.json": [
+      "mechanical-system-cad-052"
+    ],
+    "tools/capture_mechanical_r2_system.cjs": [
+      "mechanical-native-guide-055",
+      "mechanical-system-cad-052",
+      "mechanical-system-portability-054",
+      "mechanical-system-retention-053",
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-system-cad-052/independent-review.md": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/construction-failure.svg": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/artifact-acquisition.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/source-commit.txt": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/synthetic-toolchain-probe.step": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/uname.txt": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/toolchain-check.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/execution-command-result.txt": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/052-run-01-start.json": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/os-release.txt": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/python-version.txt": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/producer-environment/requirements-lock.txt": [
+      "mechanical-system-cad-052"
+    ],
+    "results/mechanical-r2/052-run-01/runtime.json": [
+      "mechanical-system-cad-052"
+    ],
+    "results/mechanical-r2/052-run-01/execution-failure.json": [
+      "mechanical-system-cad-052"
+    ],
+    "results/mechanical-r2/052-run-01/runtime-coverage.json": [
+      "mechanical-system-cad-052"
+    ],
+    "results/mechanical-r2/052-run-01/manifest.json": [
+      "mechanical-system-cad-052"
+    ],
+    "tools/capture_mechanical_r2_failure.cjs": [
+      "mechanical-system-cad-052"
+    ],
+    "web/mechanical-r2/trials/052.html": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/capture-01/construction-failure-desktop.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/capture-01/construction-failure-mobile.png": [
+      "mechanical-system-cad-052"
+    ],
+    "research/evidence/mechanical-system-cad-052/capture-01/capture-audit.json": [
+      "mechanical-system-cad-052"
+    ],
+    "experiments/mechanical_r2_features.py": [
+      "mechanical-system-retention-053",
+      "mechanical-system-portability-054"
+    ],
+    "experiments/mechanical_r2_population.py": [
+      "mechanical-system-retention-053",
+      "mechanical-system-portability-054"
+    ],
+    "experiments/mechanical_r2_material_plan.py": [
+      "mechanical-system-retention-053"
+    ],
+    "tests/test_mechanical_r2_retention.py": [
+      "mechanical-native-guide-055",
+      "mechanical-system-portability-054",
+      "mechanical-system-retention-053",
+      "mechanical-checkpointed-system-056"
+    ],
+    "tests/test_mechanical_r2_material_plan.py": [
+      "mechanical-system-retention-053"
+    ],
+    "configs/mechanical-r2/retention-population.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/materials.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/manifest.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/mg-832b.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/clad.html.gz": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/rc02101.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/sponge.html.gz": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/rc0323.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/rc0323-tran.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/np130.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/fortex.html.gz": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/solid.html.gz": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/jlc.html.gz": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/sizes.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c834385/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "experiments/mechanical_r2_routing_support.py": [
+      "mechanical-native-guide-055",
+      "mechanical-system-portability-054",
+      "mechanical-system-retention-053"
+    ],
+    "configs/mechanical-r2/routing-retention-053.json": [
+      "mechanical-system-retention-053"
+    ],
+    "tests/test_mechanical_r2_routing_support.py": [
+      "mechanical-system-retention-053"
+    ],
+    "tests/test_mechanical_r2_guide_population.py": [
+      "mechanical-native-guide-055",
+      "mechanical-system-portability-054",
+      "mechanical-system-retention-053",
+      "mechanical-checkpointed-system-056"
+    ],
+    "tests/test_mechanical_r2_isolated_guides.py": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-routing-053/routing-materials.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-routing-053/routing-epotek-301.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/solder-stock.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-sac305.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-index.html.gz": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-275.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-rohs-2022.pdf": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/pre-freeze-support-review-01.md": [
+      "mechanical-system-retention-053"
+    ],
+    "experiments/mechanical_r2_loads.py": [
+      "mechanical-system-retention-053"
+    ],
+    "experiments/mechanical_r2_ligaments.py": [
+      "mechanical-system-retention-053",
+      "mechanical-system-portability-054"
+    ],
+    "tests/test_mechanical_r2_loads.py": [
+      "mechanical-system-retention-053"
+    ],
+    "tests/test_mechanical_r2_ligaments.py": [
+      "mechanical-system-retention-053",
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/unit-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/pre-freeze-support-review-02.md": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/pre-execution-guard-review-02.md": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/pre-freeze-integration-review-02.md": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/a187871/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/b91a141/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/pre-freeze-support-review-03.md": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/61f089f/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "experiments/mechanical_r2_boolean.py": [
+      "mechanical-system-retention-053"
+    ],
+    ".github/workflows/mechanical-r2-probe.yml": [
+      "mechanical-system-retention-053",
+      "mechanical-system-portability-054",
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/quick-native.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/probe-scope.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/pre-freeze-integration-review-03.md": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/quick-native.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/probe-scope.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/phase-records.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/quick-native.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/pre-freeze-support-review-04.md": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/quick-native.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/native-band-summary.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/probe-scope.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/unit-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/failure-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/quick-native.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/c976352/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/quick-native.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/unit-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/development-checks/952a210/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "tests/test_mechanical_r2_frozen_bores.py": [
+      "mechanical-native-guide-055",
+      "mechanical-system-portability-054"
+    ],
+    "configs/mechanical-r2/system-placement-053-freeze.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/notebooks/mechanical-system-portability-054.md": [
+      "mechanical-system-portability-054"
+    ],
+    "results/mechanical-r2/053-run-01/runtime.json": [
+      "mechanical-system-retention-053"
+    ],
+    "results/mechanical-r2/053-run-01/execution-failure.json": [
+      "mechanical-system-retention-053"
+    ],
+    "results/mechanical-r2/053-run-01/runtime-coverage.json": [
+      "mechanical-system-retention-053"
+    ],
+    "results/mechanical-r2/053-run-01/manifest.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/source-commit.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/synthetic-toolchain-probe.step": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/quick-native.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/uname.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/toolchain-check.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/isolated-topology.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/command-transcript.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/os-release.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/python-version.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/isolated-guides.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/requirements-lock.txt": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/producer-environment/053-run-01-start.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/artifact-acquisition.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/input-git-audit.json": [
+      "mechanical-system-retention-053"
+    ],
+    "configs/mechanical-r2/system-placement-054-freeze.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/source-commit.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/acquisition.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/uname.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/frozen-bore-diagnostic.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/probe-scope.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/os-release.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/python-version.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/unit-transcript.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-retention-053/descriptor-audit-failure.svg": [
+      "mechanical-system-retention-053"
+    ],
+    "web/mechanical-r2/trials/053.html": [
+      "mechanical-system-retention-053"
+    ],
+    "tools/capture_mechanical_r2_failed_run.cjs": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/capture-01/descriptor-audit-failure-mobile.png": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/capture-01/capture-audit.json": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-retention-053/capture-01/descriptor-audit-failure-desktop.png": [
+      "mechanical-system-retention-053"
+    ],
+    "research/evidence/mechanical-system-portability-054/pre-freeze-portability-review-05.md": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/source-commit.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/uname.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/frozen-bore-diagnostic.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/probe-scope.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/os-release.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/python-version.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/acquisition.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/unit-transcript.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/source-commit.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/quick-native.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/acquisition.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/uname.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/probe-scope.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/os-release.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/python-version.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/unit-transcript.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/requirements-lock.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/source-commit.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/synthetic-toolchain-probe.step": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/quick-native.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/acquisition.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/uname.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/toolchain-check.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/frozen-bore-diagnostic.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/isolated-topology.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/os-release.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/python-version.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/isolated-guides.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/unit-transcript.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/requirements-lock.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "results/mechanical-r2/054-run-01/runtime.json": [
+      "mechanical-system-portability-054"
+    ],
+    "results/mechanical-r2/054-run-01/execution-failure.json": [
+      "mechanical-system-portability-054"
+    ],
+    "results/mechanical-r2/054-run-01/runtime-coverage.json": [
+      "mechanical-system-portability-054"
+    ],
+    "results/mechanical-r2/054-run-01/manifest.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/input-git-audit.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/artifact-acquisition.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/source-commit.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/synthetic-toolchain-probe.step": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/quick-native.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/uname.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/toolchain-check.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/frozen-bore-diagnostic.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/isolated-topology.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/054-run-01-start.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/os-release.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/python-version.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/isolated-guides.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/producer-environment/requirements-lock.txt": [
+      "mechanical-system-portability-054"
+    ],
+    "research/notebooks/mechanical-native-guide-055.md": [
+      "mechanical-native-guide-055"
+    ],
+    "tests/test_mechanical_r2_world_guides.py": [
+      "mechanical-native-guide-055"
+    ],
+    "web/mechanical-r2/trials/054.html": [
+      "mechanical-system-portability-054"
+    ],
+    "tools/capture_mechanical_r2_guide_failure.cjs": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/wire-guide-construction-failure.svg": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/capture-01/wire-guide-construction-failure-mobile.png": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/capture-01/capture-audit.json": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-system-portability-054/capture-01/wire-guide-construction-failure-desktop.png": [
+      "mechanical-system-portability-054"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/world-guide-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/1782375-world/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "configs/mechanical-r2/system-placement-055-freeze.json": [
+      "mechanical-native-guide-055"
+    ],
+    "tests/test_mechanical_r2_fusion.py": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/frozen-bore-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-frozen/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/placed-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/world-guide-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-world/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "tests/test_mechanical_r2_query_frames.py": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-frozen/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-frozen/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-frozen/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-frozen/frozen-bore-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-frozen/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-frozen/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-frozen/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/d93b382-placed/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/placed-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/fusion-omission.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/world-guide-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-world/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/job-log-acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/job-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/bound-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/jacket-join-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "tests/test_mechanical_r2_native_bounds.py": [
+      "mechanical-native-guide-055"
+    ],
+    "tests/test_mechanical_r2_jacket_ownership.py": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/5986697-bounds/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/5986697-bounds/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/5986697-bounds/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/5986697-bounds/bound-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/5986697-bounds/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/5986697-bounds/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/5986697-bounds/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/5986697-bounds/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/c15fd47-placed/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/notebooks/mechanical-sourcing-047.md": [
+      "mechanical-sourcing-047"
+    ],
+    "tools/capture_mechanical_r2_sourcing.cjs": [
+      "mechanical-sourcing-047"
+    ],
+    "web/mechanical-r2/sourcing.html": [
+      "mechanical-sourcing-047"
+    ],
+    "web/mechanical-r2/sourcing.js": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/proposed-registry-patch.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/battery-comparison.svg": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/verify_record.py": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/source-record.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/build_figure.py": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/inventory-tests.txt": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-01/capture-audit.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-03/sourcing-adverse-desktop.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-03/capture-audit.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-03/sourcing-reference-mobile.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-03/sourcing-reference-desktop.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-04/sourcing-adverse-desktop.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-04/capture-audit.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-04/sourcing-reference-mobile.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-04/sourcing-reference-desktop.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-02/sourcing-adverse-desktop.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-02/capture-audit.json": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-sourcing-047/capture-02/sourcing-reference-desktop.png": [
+      "mechanical-sourcing-047"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-joins/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-joins/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-joins/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-joins/jacket-join-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-joins/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-joins/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-joins/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-joins/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/deafb6f-probes/probe-state-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/deafb6f-probes/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/deafb6f-probes/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/deafb6f-probes/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/deafb6f-probes/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/deafb6f-probes/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/deafb6f-probes/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/deafb6f-probes/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/jacket-owning-child.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-placed/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/quick-native.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-isolated/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-owned/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-owned/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-owned/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-owned/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-owned/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-owned/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-owned/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-owned/jacket-probe-initialization.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/jacket-owning-child.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-owned/jacket-probe-initialization.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/quick-native.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/placed-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/native-bounds-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/fusion-omission.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/world-guide-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-frozen/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-frozen/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-frozen/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-frozen/frozen-bore-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-frozen/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-frozen/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-frozen/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/probe-state-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/bound-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/jacket-join-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/jacket-owning-child.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/jacket-probe-initialization.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/placed-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/synthetic-toolchain-probe.step": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/quick-native.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/native-bounds-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/jacket-owning-child.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/bound-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/toolchain-check.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/frozen-bore-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/jacket-join-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/isolated-topology.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/fusion-omission.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/world-guide-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/isolated-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/15ca65b-full/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/probe-state-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/placed-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/synthetic-toolchain-probe.step": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/quick-native.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/native-bounds-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/jacket-owning-child.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/bound-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/toolchain-check.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/frozen-bore-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/jacket-join-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/isolated-topology.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/fusion-omission.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/world-guide-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/isolated-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/e681f55-full/jacket-probe-initialization.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/probe-state-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/placed-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/synthetic-toolchain-probe.step": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/quick-native.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/native-bounds-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/jacket-owning-child.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/bound-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/toolchain-check.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/frozen-bore-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/jacket-join-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/isolated-topology.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/fusion-omission.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/world-guide-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/isolated-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-full/jacket-probe-initialization.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/jacket-owning-child.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/probe-scope.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/unit-transcript.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-placed/jacket-probe-initialization.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-isolated/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-world/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/development-checks/b2c829b-query/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/aggregate/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/aggregate/native-checks.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/aggregate/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/aggregate/synthetic-toolchain-probe.step": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/aggregate/toolchain-check.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/core-unittest.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/frozen-bore-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/jacket-owning-child.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/jacket-probe-initialization.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/native-bounds-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/synthetic-toolchain-probe.step": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/toolchain-check.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/corpus/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/corpus/native-corpus.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/corpus/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/isolated-guides-topology-unittest.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/isolated-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/isolated-topology.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/quick-native.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/job-log-acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/query-frames/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/query-frames/bound-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/query-frames/jacket-join-query-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/query-frames/probe-state-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/query-frames/query-frames-unittest.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/query-frames/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/fusion-omission.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/placed-guides.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/placed-regression.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/world-guide-diagnostic.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/world-guides-unittest.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/world-jackets.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/build_interruption_figure.py": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/interruption-acquisition.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/interruption-summary.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-study-interruption.svg": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/interrupted-input-git-audit.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/native-checks.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/source-commit.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/synthetic-toolchain-probe.step": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/uname.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/toolchain-check.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/055-run-01-start.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/raw-job-metadata.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/os-release.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/python-version.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/requirements-lock.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/raw-job-log.txt": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/producer-environment/execution-reservation.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/core/core-unittest.log": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/world-guides/world-guides-unittest.log": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/isolated-guides-topology-unittest.log": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/native-validation/query-frames/query-frames-unittest.log": [
+      "mechanical-native-guide-055"
+    ],
+    "web/mechanical-r2/trials/055.html": [
+      "mechanical-native-guide-055"
+    ],
+    "tools/capture_mechanical_r2_interruption.cjs": [
+      "mechanical-native-guide-055"
+    ],
+    "tools/audit_mechanical_r2_system_exports.py": [
+      "mechanical-native-guide-055"
+    ],
+    "tests/test_mechanical_r2_system_exports.py": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/capture-01/controller-failure.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/capture-02/native-study-interruption-mobile.png": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/capture-02/native-study-interruption-desktop.png": [
+      "mechanical-native-guide-055"
+    ],
+    "research/evidence/mechanical-native-guide-055/capture-02/capture-audit.json": [
+      "mechanical-native-guide-055"
+    ],
+    "research/notebooks/mechanical-checkpointed-system-056.md": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "configs/mechanical-r2/system-placement-056-freeze.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "experiments/mechanical_r2_checkpoints.py": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "tests/test_mechanical_r2_checkpoints.py": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "tests/test_mechanical_r2_successor.py": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/checkpoint-preparation-review.md": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/checkpoint-preparation.md": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/descriptor-identity.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/successor-integration-review.md": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/portability-test-correction.md": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/portability-review.md": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-query/probe-state-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-query/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-query/query-frames-unittest.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-query/bound-query-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-query/jacket-join-query-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-query/query-frames-unittest.log": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-corpus/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-corpus/native-corpus.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/synthetic-toolchain-probe.step": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/job-log-acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/native-bounds-regression.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/jacket-owning-child.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/toolchain-check.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/core-unittest.log": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/frozen-bore-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/core-unittest.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/raw-job-log.txt": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/b53a230-core-failed/jacket-probe-initialization.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/native-checks.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/synthetic-toolchain-probe.step": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/toolchain-check.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/core-unittest.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/core-unittest.log": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/frozen-bore-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/jacket-owning-child.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/jacket-probe-initialization.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/native-bounds-regression.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/raw-job-log.txt": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/synthetic-toolchain-probe.step": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-core/toolchain-check.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-corpus/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-corpus/native-corpus.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides-topology-unittest.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides-topology-unittest.log": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-topology.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/quick-native.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/bound-query-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/jacket-join-query-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/probe-state-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/query-frames-unittest.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-query/query-frames-unittest.log": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/acquisition.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/fusion-omission.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/placed-guides.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/placed-regression.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guide-diagnostic.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guides-unittest.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guides-unittest.log": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-jackets.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/native-prerequisite-verification.json": [
+      "mechanical-checkpointed-system-056"
+    ],
+    "research/evidence/mechanical-checkpointed-system-056/preliminary-freeze-review.md": [
+      "mechanical-checkpointed-system-056"
     ]
   }
 }

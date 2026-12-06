@@ -1,0 +1,58 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T07:00:50.000325+00:00",
+  "artifact": {
+    "id": 15973194319,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3MzE5NDMxOQ==",
+    "name": "mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-query-frames",
+    "size_in_bytes": 1728814,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15973194319",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15973194319/zip",
+    "expired": false,
+    "digest": "sha256:a331f3395263d68d0c795471891733c28be29eb5b21e65e00cdb425ad7010c74",
+    "created_at": "2026-12-06T06:22:35Z",
+    "updated_at": "2026-12-06T06:22:35Z",
+    "expires_at": "2026-12-20T06:22:33Z",
+    "workflow_run": {
+      "id": 47616985741,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35"
+    }
+  },
+  "archive_sha256": "a331f3395263d68d0c795471891733c28be29eb5b21e65e00cdb425ad7010c74",
+  "files": [
+    {
+      "archive_path": "bound-query-diagnostic.json",
+      "bytes": 863970,
+      "sha256": "432dda24efd11748c2b1eb3426192af259a942aec733e3074b76e64a83459d72",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/query-frames/bound-query-diagnostic.json"
+    },
+    {
+      "archive_path": "jacket-join-query-diagnostic.json",
+      "bytes": 57146497,
+      "sha256": "bb8e9ff45373dec7915b5c4e5ed1e03390a7b85c83e1089e7bbc89a72b1b4b2a",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/query-frames/jacket-join-query-diagnostic.json"
+    },
+    {
+      "archive_path": "probe-state-diagnostic.json",
+      "bytes": 33688323,
+      "sha256": "44e02409ed37b45b3bf77f25a74e15b1c30ba69900e8b74551481d8ec3e4c213",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/query-frames/probe-state-diagnostic.json"
+    },
+    {
+      "archive_path": "query-frames-unittest.json",
+      "bytes": 37293,
+      "sha256": "37f6ab685fcb28a1809326527b84535147a906268fd2aba24d0d9483a7bc41aa",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/query-frames/query-frames-unittest.json"
+    },
+    {
+      "archive_path": "query-frames-unittest.log",
+      "bytes": 2035,
+      "sha256": "4b5105d59b0ceb4e9d67a7df847ea7930ae0b23f478246b19455e24d13a4e053",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/query-frames/query-frames-unittest.log"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

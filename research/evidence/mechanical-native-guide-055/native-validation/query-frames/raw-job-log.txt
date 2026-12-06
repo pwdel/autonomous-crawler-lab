@@ -1,0 +1,779 @@
+﻿2026-12-06T06:16:40.3604112Z Current runner version: '2.338.2'
+2026-12-06T06:16:40.3621070Z ##[group]Runner Image Provisioner
+2026-12-06T06:16:40.3621740Z Hosted Compute Agent
+2026-12-06T06:16:40.3622143Z Version: 20261111.635
+2026-12-06T06:16:40.3622638Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T06:16:40.3623153Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T06:16:40.3623630Z Worker ID: {b6c70017-7911-4d44-ab6a-a555d96374b5}
+2026-12-06T06:16:40.3624157Z Region: us-west-2
+2026-12-06T06:16:40.3624550Z Cloud: AWS
+2026-12-06T06:16:40.3624971Z ##[endgroup]
+2026-12-06T06:16:40.3625871Z ##[group]Operating System
+2026-12-06T06:16:40.3626304Z Ubuntu
+2026-12-06T06:16:40.3626910Z 24.04.5
+2026-12-06T06:16:40.3627285Z LTS
+2026-12-06T06:16:40.3627699Z ##[endgroup]
+2026-12-06T06:16:40.3628083Z ##[group]Runner Image
+2026-12-06T06:16:40.3628481Z Image: ubuntu-24.04
+2026-12-06T06:16:40.3628907Z Version: 20261129.29.1
+2026-12-06T06:16:40.3629777Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T06:16:40.3630871Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T06:16:40.3631532Z ##[endgroup]
+2026-12-06T06:16:40.3632352Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T06:16:40.3633861Z Contents: read
+2026-12-06T06:16:40.3634333Z Metadata: read
+2026-12-06T06:16:40.3634732Z ##[endgroup]
+2026-12-06T06:16:40.3636199Z Secret source: Actions
+2026-12-06T06:16:40.3637041Z Cache mode: write
+2026-12-06T06:16:40.3637685Z Prepare workflow directory
+2026-12-06T06:16:40.4003724Z Prepare all required actions
+2026-12-06T06:16:40.4041786Z Getting action download info
+2026-12-06T06:16:40.7439783Z Download action repository 'actions/checkout@v7.0.1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-06T06:16:42.4503530Z Download action repository 'actions/setup-python@v7.1.0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+2026-12-06T06:16:42.6279435Z Download action repository 'actions/download-artifact@v8.0.2' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-06T06:16:42.9406098Z Download action repository 'actions/upload-artifact@v7.0.2' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-06T06:16:43.2388868Z Complete job name: native-shards (query-frames)
+2026-12-06T06:16:43.2922069Z ##[group]Run actions/checkout@v7.0.1
+2026-12-06T06:16:43.2922547Z with:
+2026-12-06T06:16:43.2922850Z   ref: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:16:43.2923221Z   persist-credentials: false
+2026-12-06T06:16:43.2923544Z   repository: pwdel/autonomous-crawler-lab
+2026-12-06T06:16:43.2925478Z   token: ***
+2026-12-06T06:16:43.2925738Z   ssh-strict: true
+2026-12-06T06:16:43.2925999Z   ssh-user: git
+2026-12-06T06:16:43.2926265Z   clean: true
+2026-12-06T06:16:43.2926543Z   sparse-checkout-cone-mode: true
+2026-12-06T06:16:43.2927134Z   fetch-depth: 1
+2026-12-06T06:16:43.2927415Z   fetch-tags: false
+2026-12-06T06:16:43.2927693Z   show-progress: true
+2026-12-06T06:16:43.2927992Z   lfs: false
+2026-12-06T06:16:43.2928236Z   submodules: false
+2026-12-06T06:16:43.2928529Z   set-safe-directory: true
+2026-12-06T06:16:43.2928833Z   allow-unsafe-pr-checkout: false
+2026-12-06T06:16:43.2929278Z env:
+2026-12-06T06:16:43.2929574Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:16:43.2930061Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:16:43.2930451Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:16:43.2930739Z   OMP_NUM_THREADS: 1
+2026-12-06T06:16:43.2930996Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:16:43.2931284Z   MKL_NUM_THREADS: 1
+2026-12-06T06:16:43.2931541Z   SHARD: query-frames
+2026-12-06T06:16:43.2931841Z ##[endgroup]
+2026-12-06T06:16:46.4363910Z Syncing repository: pwdel/autonomous-crawler-lab
+2026-12-06T06:16:46.4365216Z ##[group]Getting Git version info
+2026-12-06T06:16:46.4365683Z Working directory is '/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab'
+2026-12-06T06:16:46.4366312Z [command]/usr/bin/git version
+2026-12-06T06:16:46.6769715Z git version 2.56.1
+2026-12-06T06:16:46.6783618Z ##[endgroup]
+2026-12-06T06:16:46.6792772Z Temporarily overriding HOME='/home/runner/work/_temp/adfc13d4-d243-4047-8c89-f97c74a5279b' before making global git config changes
+2026-12-06T06:16:46.6793929Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T06:16:46.6797470Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+2026-12-06T06:16:46.7164004Z Deleting the contents of '/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab'
+2026-12-06T06:16:46.7165032Z ##[group]Determining repository object format
+2026-12-06T06:16:46.7165502Z ##[endgroup]
+2026-12-06T06:16:46.7166016Z ##[group]Initializing the repository
+2026-12-06T06:16:46.7167461Z [command]/usr/bin/git init /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+2026-12-06T06:16:46.8199529Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T06:16:46.8200354Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T06:16:46.8201054Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T06:16:46.8201458Z hint: call:
+2026-12-06T06:16:46.8201716Z hint:
+2026-12-06T06:16:46.8202146Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T06:16:46.8202462Z hint:
+2026-12-06T06:16:46.8202780Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T06:16:46.8203275Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T06:16:46.8203652Z hint:
+2026-12-06T06:16:46.8203911Z hint: 	git branch -m <name>
+2026-12-06T06:16:46.8204179Z hint:
+2026-12-06T06:16:46.8204504Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T06:16:46.8207894Z Initialized empty Git repository in /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/
+2026-12-06T06:16:46.8215508Z [command]/usr/bin/git remote add origin https://github.com/pwdel/autonomous-crawler-lab
+2026-12-06T06:16:46.8260392Z ##[endgroup]
+2026-12-06T06:16:46.8260909Z ##[group]Disabling automatic garbage collection
+2026-12-06T06:16:46.8262550Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T06:16:46.8287205Z ##[endgroup]
+2026-12-06T06:16:46.8287841Z ##[group]Setting up auth
+2026-12-06T06:16:46.8288322Z Removing SSH command configuration
+2026-12-06T06:16:46.8291930Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T06:16:46.8319903Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T06:16:47.1837052Z Removing HTTP extra header
+2026-12-06T06:16:47.1841442Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T06:16:47.1878398Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T06:16:47.2020314Z Removing includeIf entries pointing to credentials config files
+2026-12-06T06:16:47.2025287Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T06:16:47.2051463Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T06:16:47.2200411Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T06:16:47.2227322Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path /home/runner/work/_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config
+2026-12-06T06:16:47.2249928Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config
+2026-12-06T06:16:47.2273240Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config
+2026-12-06T06:16:47.2297100Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config
+2026-12-06T06:16:47.2319131Z ##[endgroup]
+2026-12-06T06:16:47.2319522Z ##[group]Fetching the repository
+2026-12-06T06:16:47.2325168Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:13.1143214Z From https://github.com/pwdel/autonomous-crawler-lab
+2026-12-06T06:17:13.1143822Z  * branch            eea2bd399004cbd0d8715f96a84a1cbf0f180a35 -> FETCH_HEAD
+2026-12-06T06:17:13.1151066Z [command]/usr/bin/git rev-parse --verify --quiet eea2bd399004cbd0d8715f96a84a1cbf0f180a35^{object}
+2026-12-06T06:17:13.1173906Z eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:13.1177617Z ##[endgroup]
+2026-12-06T06:17:13.1178154Z ##[group]Determining the checkout info
+2026-12-06T06:17:13.1178808Z ##[endgroup]
+2026-12-06T06:17:13.1182084Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T06:17:13.1248529Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T06:17:13.1271443Z ##[group]Checking out the ref
+2026-12-06T06:17:13.1274472Z [command]/usr/bin/git checkout --progress --force eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:14.2326312Z Updating files:  15% (1156/7674)
+2026-12-06T06:17:14.4915056Z Updating files:  16% (1228/7674)
+2026-12-06T06:17:14.5022306Z Updating files:  17% (1305/7674)
+2026-12-06T06:17:14.5045016Z Updating files:  18% (1382/7674)
+2026-12-06T06:17:14.5187917Z Updating files:  19% (1459/7674)
+2026-12-06T06:17:14.5333155Z Updating files:  20% (1535/7674)
+2026-12-06T06:17:14.5431279Z Updating files:  21% (1612/7674)
+2026-12-06T06:17:14.6261437Z Updating files:  22% (1689/7674)
+2026-12-06T06:17:14.6792164Z Updating files:  23% (1766/7674)
+2026-12-06T06:17:14.8462378Z Updating files:  24% (1842/7674)
+2026-12-06T06:17:14.8894085Z Updating files:  25% (1919/7674)
+2026-12-06T06:17:14.9076175Z Updating files:  26% (1996/7674)
+2026-12-06T06:17:14.9883571Z Updating files:  27% (2072/7674)
+2026-12-06T06:17:15.0198571Z Updating files:  28% (2149/7674)
+2026-12-06T06:17:15.0452882Z Updating files:  29% (2226/7674)
+2026-12-06T06:17:15.0692440Z Updating files:  30% (2303/7674)
+2026-12-06T06:17:15.0927216Z Updating files:  31% (2379/7674)
+2026-12-06T06:17:15.1144107Z Updating files:  32% (2456/7674)
+2026-12-06T06:17:15.1338076Z Updating files:  33% (2533/7674)
+2026-12-06T06:17:15.1350264Z Updating files:  34% (2610/7674)
+2026-12-06T06:17:15.1535054Z Updating files:  34% (2619/7674)
+2026-12-06T06:17:15.1688556Z Updating files:  35% (2686/7674)
+2026-12-06T06:17:15.1889494Z Updating files:  36% (2763/7674)
+2026-12-06T06:17:15.1991509Z Updating files:  37% (2840/7674)
+2026-12-06T06:17:15.2086220Z Updating files:  38% (2917/7674)
+2026-12-06T06:17:15.4127457Z Updating files:  39% (2993/7674)
+2026-12-06T06:17:15.6387838Z Updating files:  40% (3070/7674)
+2026-12-06T06:17:15.8821406Z Updating files:  41% (3147/7674)
+2026-12-06T06:17:16.1155974Z Updating files:  42% (3224/7674)
+2026-12-06T06:17:16.1349033Z Updating files:  43% (3300/7674)
+2026-12-06T06:17:16.3548319Z Updating files:  43% (3306/7674)
+2026-12-06T06:17:16.5983103Z Updating files:  44% (3377/7674)
+2026-12-06T06:17:16.8309517Z Updating files:  45% (3454/7674)
+2026-12-06T06:17:17.1078109Z Updating files:  46% (3531/7674)
+2026-12-06T06:17:17.1401717Z Updating files:  47% (3607/7674)
+2026-12-06T06:17:17.3503691Z Updating files:  47% (3616/7674)
+2026-12-06T06:17:17.3788679Z Updating files:  48% (3684/7674)
+2026-12-06T06:17:17.4048274Z Updating files:  49% (3761/7674)
+2026-12-06T06:17:17.4545708Z Updating files:  50% (3837/7674)
+2026-12-06T06:17:17.4880608Z Updating files:  51% (3914/7674)
+2026-12-06T06:17:17.5095608Z Updating files:  52% (3991/7674)
+2026-12-06T06:17:17.5490874Z Updating files:  53% (4068/7674)
+2026-12-06T06:17:17.6021627Z Updating files:  54% (4144/7674)
+2026-12-06T06:17:17.6125744Z Updating files:  55% (4221/7674)
+2026-12-06T06:17:17.6259658Z Updating files:  56% (4298/7674)
+2026-12-06T06:17:17.9203280Z Updating files:  57% (4375/7674)
+2026-12-06T06:17:18.0945717Z Updating files:  58% (4451/7674)
+2026-12-06T06:17:18.1357388Z Updating files:  59% (4528/7674)
+2026-12-06T06:17:18.2312231Z Updating files:  59% (4548/7674)
+2026-12-06T06:17:18.3084914Z Updating files:  60% (4605/7674)
+2026-12-06T06:17:18.3128597Z Updating files:  61% (4682/7674)
+2026-12-06T06:17:18.3217795Z Updating files:  62% (4758/7674)
+2026-12-06T06:17:18.3235092Z Updating files:  63% (4835/7674)
+2026-12-06T06:17:18.3261971Z Updating files:  64% (4912/7674)
+2026-12-06T06:17:18.3332081Z Updating files:  65% (4989/7674)
+2026-12-06T06:17:18.3357304Z Updating files:  66% (5065/7674)
+2026-12-06T06:17:18.3425933Z Updating files:  67% (5142/7674)
+2026-12-06T06:17:18.3896089Z Updating files:  68% (5219/7674)
+2026-12-06T06:17:18.4474510Z Updating files:  69% (5296/7674)
+2026-12-06T06:17:18.5073815Z Updating files:  70% (5372/7674)
+2026-12-06T06:17:18.5768472Z Updating files:  71% (5449/7674)
+2026-12-06T06:17:18.6373134Z Updating files:  72% (5526/7674)
+2026-12-06T06:17:18.6901090Z Updating files:  73% (5603/7674)
+2026-12-06T06:17:18.7276934Z Updating files:  74% (5679/7674)
+2026-12-06T06:17:18.7495609Z Updating files:  75% (5756/7674)
+2026-12-06T06:17:18.8647152Z Updating files:  76% (5833/7674)
+2026-12-06T06:17:18.8782873Z Updating files:  77% (5909/7674)
+2026-12-06T06:17:18.8931388Z Updating files:  78% (5986/7674)
+2026-12-06T06:17:18.9997678Z Updating files:  79% (6063/7674)
+2026-12-06T06:17:19.0844742Z Updating files:  80% (6140/7674)
+2026-12-06T06:17:19.1330324Z Updating files:  81% (6216/7674)
+2026-12-06T06:17:19.1673641Z Updating files:  82% (6293/7674)
+2026-12-06T06:17:19.1968370Z Updating files:  82% (6306/7674)
+2026-12-06T06:17:19.2768287Z Updating files:  83% (6370/7674)
+2026-12-06T06:17:19.3570188Z Updating files:  84% (6447/7674)
+2026-12-06T06:17:19.3694722Z Updating files:  85% (6523/7674)
+2026-12-06T06:17:19.3802468Z Updating files:  86% (6600/7674)
+2026-12-06T06:17:19.3907910Z Updating files:  87% (6677/7674)
+2026-12-06T06:17:19.4017104Z Updating files:  88% (6754/7674)
+2026-12-06T06:17:19.4129240Z Updating files:  89% (6830/7674)
+2026-12-06T06:17:19.4886432Z Updating files:  90% (6907/7674)
+2026-12-06T06:17:19.5319251Z Updating files:  91% (6984/7674)
+2026-12-06T06:17:19.5485739Z Updating files:  92% (7061/7674)
+2026-12-06T06:17:19.6186987Z Updating files:  93% (7137/7674)
+2026-12-06T06:17:19.6626992Z Updating files:  94% (7214/7674)
+2026-12-06T06:17:19.6788626Z Updating files:  95% (7291/7674)
+2026-12-06T06:17:19.7089180Z Updating files:  96% (7368/7674)
+2026-12-06T06:17:19.7448953Z Updating files:  97% (7444/7674)
+2026-12-06T06:17:19.7481047Z Updating files:  98% (7521/7674)
+2026-12-06T06:17:19.7645162Z Updating files:  99% (7598/7674)
+2026-12-06T06:17:19.7645630Z Updating files: 100% (7674/7674)
+2026-12-06T06:17:19.7646073Z Updating files: 100% (7674/7674), done.
+2026-12-06T06:17:19.7761265Z Note: switching to 'eea2bd399004cbd0d8715f96a84a1cbf0f180a35'.
+2026-12-06T06:17:19.7761824Z 
+2026-12-06T06:17:19.7762491Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T06:17:19.7763195Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T06:17:19.7764108Z state without impacting any branches by switching back to a branch.
+2026-12-06T06:17:19.7764556Z 
+2026-12-06T06:17:19.7765265Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T06:17:19.7765896Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T06:17:19.7767126Z 
+2026-12-06T06:17:19.7767398Z   git switch -c <new-branch-name>
+2026-12-06T06:17:19.7767927Z 
+2026-12-06T06:17:19.7768159Z Or undo this operation with:
+2026-12-06T06:17:19.7768485Z 
+2026-12-06T06:17:19.7768705Z   git switch -
+2026-12-06T06:17:19.7769017Z 
+2026-12-06T06:17:19.7769404Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T06:17:19.7769849Z 
+2026-12-06T06:17:19.7770309Z HEAD is now at eea2bd3 Execute registered guide construction study 055 run 01
+2026-12-06T06:17:19.7884813Z ##[endgroup]
+2026-12-06T06:17:19.7924957Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T06:17:19.7956045Z eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:19.7962812Z ##[group]Removing auth
+2026-12-06T06:17:19.7963175Z Removing SSH command configuration
+2026-12-06T06:17:19.7965724Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T06:17:19.7990820Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T06:17:19.8152072Z Removing HTTP extra header
+2026-12-06T06:17:19.8154444Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T06:17:19.8177879Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T06:17:19.8339003Z Removing includeIf entries pointing to credentials config files
+2026-12-06T06:17:19.8341127Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T06:17:19.8359461Z includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path
+2026-12-06T06:17:19.8360357Z includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path
+2026-12-06T06:17:19.8360966Z includeif.gitdir:/github/workspace/.git.path
+2026-12-06T06:17:19.8361435Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-06T06:17:19.8365653Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path
+2026-12-06T06:17:19.8384629Z /home/runner/work/_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config
+2026-12-06T06:17:19.8391686Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-4d0512b4\-bcd5\-4718\-a621\-fb821feaaf04\.config
+2026-12-06T06:17:19.8421356Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path
+2026-12-06T06:17:19.8437287Z /home/runner/work/_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config
+2026-12-06T06:17:19.8444149Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-4d0512b4\-bcd5\-4718\-a621\-fb821feaaf04\.config
+2026-12-06T06:17:19.8801271Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-06T06:17:19.8819551Z /github/runner_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config
+2026-12-06T06:17:19.8823836Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-4d0512b4\-bcd5\-4718\-a621\-fb821feaaf04\.config
+2026-12-06T06:17:19.9029265Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-06T06:17:19.9047806Z /github/runner_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config
+2026-12-06T06:17:19.9052195Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-4d0512b4\-bcd5\-4718\-a621\-fb821feaaf04\.config
+2026-12-06T06:17:19.9298534Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T06:17:19.9458862Z Removing credentials config '/home/runner/work/_temp/git-credentials-4d0512b4-bcd5-4718-a621-fb821feaaf04.config'
+2026-12-06T06:17:19.9467387Z ##[endgroup]
+2026-12-06T06:17:19.9704479Z ##[group]Run actions/setup-python@v7.1.0
+2026-12-06T06:17:19.9704825Z with:
+2026-12-06T06:17:19.9705059Z   python-version: 3.11.15
+2026-12-06T06:17:19.9705352Z   check-latest: false
+2026-12-06T06:17:19.9707238Z   token: ***
+2026-12-06T06:17:19.9707546Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+2026-12-06T06:17:19.9707901Z   update-environment: true
+2026-12-06T06:17:19.9708144Z   allow-prereleases: false
+2026-12-06T06:17:19.9708399Z   freethreaded: false
+2026-12-06T06:17:19.9708642Z env:
+2026-12-06T06:17:19.9708926Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:19.9709312Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:19.9709649Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:19.9709904Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:19.9710127Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:19.9710341Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:19.9710581Z   SHARD: query-frames
+2026-12-06T06:17:19.9710862Z ##[endgroup]
+2026-12-06T06:17:20.0563544Z ##[group]Installed versions
+2026-12-06T06:17:20.0859503Z Version 3.11.15 was not found in the local cache
+2026-12-06T06:17:20.8322477Z Version 3.11.15 is available for downloading
+2026-12-06T06:17:20.8323409Z Download from "https://github.com/actions/python-versions/releases/download/3.11.15-27649667267/python-3.11.15-linux-24.04-x64.tar.gz"
+2026-12-06T06:17:22.1042728Z Extract downloaded archive
+2026-12-06T06:17:22.1145622Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/f6d5eec0-3028-449b-90b0-de16c403f3bf -f /home/runner/work/_temp/8f64ff78-26e6-4046-8e2f-e717b556e0ce
+2026-12-06T06:17:23.7528322Z Execute installation script
+2026-12-06T06:17:23.7598753Z Check if Python hostedtoolcache folder exist...
+2026-12-06T06:17:23.7599102Z Create Python 3.11.15 folder
+2026-12-06T06:17:23.7607317Z Copy Python binaries to hostedtoolcache folder
+2026-12-06T06:17:24.0917935Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+2026-12-06T06:17:24.0947058Z Upgrading pip...
+2026-12-06T06:17:27.6431615Z Collecting pip
+2026-12-06T06:17:27.6838281Z Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+2026-12-06T06:17:27.6942877Z Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+2026-12-06T06:17:27.8030798Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 18.4 MB/s eta 0:00:00
+2026-12-06T06:17:27.8031202Z 
+2026-12-06T06:17:27.8374990Z Installing collected packages: pip
+2026-12-06T06:17:27.8375408Z   Attempting uninstall: pip
+2026-12-06T06:17:27.8385822Z Found existing installation: pip 24.0
+2026-12-06T06:17:27.8588155Z Uninstalling pip-24.0:
+2026-12-06T06:17:27.8623155Z Successfully uninstalled pip-24.0
+2026-12-06T06:17:28.4000157Z Successfully installed pip-26.3
+2026-12-06T06:17:28.4592366Z Create complete file
+2026-12-06T06:17:28.4630394Z Successfully set up CPython (3.11.15)
+2026-12-06T06:17:28.4631013Z ##[endgroup]
+2026-12-06T06:17:28.4752644Z ##[group]Run python -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt
+2026-12-06T06:17:28.4753178Z [36;1mpython -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt[0m
+2026-12-06T06:17:29.1852955Z shell: /usr/bin/bash -e {0}
+2026-12-06T06:17:29.1853328Z env:
+2026-12-06T06:17:29.1853642Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:29.1854040Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:29.1854381Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:29.1854600Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:29.1854848Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:29.1855095Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:29.1855473Z   SHARD: query-frames
+2026-12-06T06:17:29.1855759Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:29.1856150Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:17:29.1856843Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:29.1857216Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:29.1857621Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:29.1857963Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:17:29.1858268Z ##[endgroup]
+2026-12-06T06:17:29.9599425Z Collecting anytree==2.13.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 1))
+2026-12-06T06:17:30.0817578Z   Downloading anytree-2.13.0-py3-none-any.whl.metadata (8.0 kB)
+2026-12-06T06:17:30.0986386Z Collecting asttokens==3.0.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 2))
+2026-12-06T06:17:30.1294645Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+2026-12-06T06:17:30.1464928Z Collecting bd_materials==0.2.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 3))
+2026-12-06T06:17:30.1827083Z   Downloading bd_materials-0.2.6-py3-none-any.whl.metadata (33 kB)
+2026-12-06T06:17:30.2158270Z Collecting build123d==0.13.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 4))
+2026-12-06T06:17:30.2483047Z   Downloading build123d-0.13.0-py3-none-any.whl.metadata (14 kB)
+2026-12-06T06:17:30.2831972Z Collecting cadquery-ocp-novtk==8.0.1.1.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 5))
+2026-12-06T06:17:30.3159068Z   Downloading cadquery_ocp_novtk-8.0.1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (886 bytes)
+2026-12-06T06:17:30.3286127Z Collecting cadquery-ocp-proxy==8.0.1.1.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 6))
+2026-12-06T06:17:30.3615412Z   Downloading cadquery_ocp_proxy-8.0.1.1.0-py3-none-any.whl.metadata (4.7 kB)
+2026-12-06T06:17:30.3797337Z Collecting certifi==2026.11.20 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 7))
+2026-12-06T06:17:30.4112141Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-06T06:17:30.5060588Z Collecting charset-normalizer==3.5.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 8))
+2026-12-06T06:17:30.5389113Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+2026-12-06T06:17:30.5623203Z Collecting cloudpickle==3.1.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 9))
+2026-12-06T06:17:30.5928909Z   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+2026-12-06T06:17:30.6088114Z Collecting dataclasses-json==0.6.7 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 10))
+2026-12-06T06:17:30.6395497Z   Downloading dataclasses_json-0.6.7-py3-none-any.whl.metadata (25 kB)
+2026-12-06T06:17:30.6553314Z Collecting Deprecated==1.3.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 11))
+2026-12-06T06:17:30.6868978Z   Downloading deprecated-1.3.1-py2.py3-none-any.whl.metadata (5.9 kB)
+2026-12-06T06:17:30.7001227Z Collecting executing==2.3.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 12))
+2026-12-06T06:17:30.7318272Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+2026-12-06T06:17:30.7933295Z Collecting ezdxf==1.4.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 13))
+2026-12-06T06:17:30.8288032Z   Downloading ezdxf-1.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (10 kB)
+2026-12-06T06:17:30.9115579Z Collecting fonttools==4.69.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 14))
+2026-12-06T06:17:30.9424547Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+2026-12-06T06:17:30.9986130Z Collecting idna==3.21 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 15))
+2026-12-06T06:17:31.0318924Z   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+2026-12-06T06:17:31.0544760Z Collecting ipython==9.19.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 16))
+2026-12-06T06:17:31.0851468Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+2026-12-06T06:17:31.1119475Z Collecting ipython_pygments_lexers==1.2.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 17))
+2026-12-06T06:17:31.1428863Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+2026-12-06T06:17:31.1557247Z Collecting jedi==0.20.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 18))
+2026-12-06T06:17:31.1867111Z   Downloading jedi-0.20.1-py2.py3-none-any.whl.metadata (23 kB)
+2026-12-06T06:17:31.2043341Z Collecting joblib==1.6.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 19))
+2026-12-06T06:17:31.2350310Z   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+2026-12-06T06:17:31.2514733Z Collecting lib3mf==2.5.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 20))
+2026-12-06T06:17:31.2837066Z   Downloading lib3mf-2.5.0-py3-none-manylinux2014_x86_64.whl.metadata (6.2 kB)
+2026-12-06T06:17:31.3050231Z Collecting marshmallow==3.26.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 21))
+2026-12-06T06:17:31.3375763Z   Downloading marshmallow-3.26.2-py3-none-any.whl.metadata (7.3 kB)
+2026-12-06T06:17:31.3501802Z Collecting matplotlib-inline==0.2.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 22))
+2026-12-06T06:17:31.3809964Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+2026-12-06T06:17:31.3946247Z Collecting mpmath==1.3.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 23))
+2026-12-06T06:17:31.4258626Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+2026-12-06T06:17:31.4383459Z Collecting mypy_extensions==1.2.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 24))
+2026-12-06T06:17:31.4700256Z   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+2026-12-06T06:17:31.4926038Z Collecting narwhals==2.30.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 25))
+2026-12-06T06:17:31.5349610Z   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+2026-12-06T06:17:31.6534554Z Collecting numpy==2.4.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 26))
+2026-12-06T06:17:31.6852145Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-06T06:17:31.6999560Z Collecting ocp_gordon==0.3.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 27))
+2026-12-06T06:17:31.7326767Z   Downloading ocp_gordon-0.3.1-py3-none-any.whl.metadata (5.2 kB)
+2026-12-06T06:17:31.7477295Z Collecting ocpsvg==0.7.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 28))
+2026-12-06T06:17:31.7793573Z   Downloading ocpsvg-0.7.0-py3-none-any.whl.metadata (918 bytes)
+2026-12-06T06:17:31.7937143Z Collecting packaging==26.4 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 29))
+2026-12-06T06:17:31.8243685Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-06T06:17:31.8456513Z Collecting parso==0.8.7 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 30))
+2026-12-06T06:17:31.8766882Z   Downloading parso-0.8.7-py2.py3-none-any.whl.metadata (8.2 kB)
+2026-12-06T06:17:31.9068983Z Collecting pexpect==4.9.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 31))
+2026-12-06T06:17:31.9378603Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+2026-12-06T06:17:32.2683869Z Collecting pillow==13.0.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 32))
+2026-12-06T06:17:32.2988369Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-06T06:17:32.4977868Z Collecting platformdirs==4.14.9 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 33))
+2026-12-06T06:17:32.5279084Z   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+2026-12-06T06:17:32.6974124Z Collecting prompt_toolkit==3.0.53 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 34))
+2026-12-06T06:17:32.7300779Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+2026-12-06T06:17:32.9001528Z Collecting psutil==7.2.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 35))
+2026-12-06T06:17:32.9314120Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+2026-12-06T06:17:32.9448957Z Collecting ptyprocess==0.7.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 36))
+2026-12-06T06:17:32.9766233Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+2026-12-06T06:17:32.9884045Z Collecting pure_eval==0.2.4 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 37))
+2026-12-06T06:17:33.0193136Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+2026-12-06T06:17:33.0337064Z Collecting pygltflib==1.16.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 38))
+2026-12-06T06:17:33.0647106Z   Downloading pygltflib-1.16.5-py3-none-any.whl.metadata (33 kB)
+2026-12-06T06:17:33.0813797Z Collecting Pygments==2.21.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 39))
+2026-12-06T06:17:33.1119355Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-06T06:17:33.1310209Z Collecting pyparsing==3.3.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 40))
+2026-12-06T06:17:33.1618846Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+2026-12-06T06:17:33.1788957Z Collecting requests==2.34.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 41))
+2026-12-06T06:17:33.2096906Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+2026-12-06T06:17:33.2610712Z Collecting scikit-learn==1.9.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 42))
+2026-12-06T06:17:33.2917105Z   Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+2026-12-06T06:17:33.3652130Z Collecting scipy==1.17.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 43))
+2026-12-06T06:17:33.3963674Z   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-06T06:17:33.4175866Z Collecting stack-data==0.6.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 44))
+2026-12-06T06:17:33.4493652Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+2026-12-06T06:17:33.4656400Z Collecting svgelements==1.9.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 45))
+2026-12-06T06:17:33.4961914Z   Downloading svgelements-1.9.6-py2.py3-none-any.whl.metadata (44 kB)
+2026-12-06T06:17:33.5117237Z Collecting svgpathtools==1.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 46))
+2026-12-06T06:17:33.5453680Z   Downloading svgpathtools-1.8.0-py2.py3-none-any.whl.metadata (22 kB)
+2026-12-06T06:17:33.5625382Z Collecting svgwrite==1.4.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 47))
+2026-12-06T06:17:33.5954176Z   Downloading svgwrite-1.4.3-py3-none-any.whl.metadata (8.8 kB)
+2026-12-06T06:17:33.6102212Z Collecting sympy==1.14.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 48))
+2026-12-06T06:17:33.6417131Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+2026-12-06T06:17:33.6550477Z Collecting threadpoolctl==3.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 49))
+2026-12-06T06:17:33.6858030Z   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+2026-12-06T06:17:33.7010395Z Collecting threejs-materials==1.2.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 50))
+2026-12-06T06:17:33.7347382Z   Downloading threejs_materials-1.2.5-py3-none-any.whl.metadata (56 kB)
+2026-12-06T06:17:33.7529269Z Collecting traitlets==5.16.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 51))
+2026-12-06T06:17:33.7830377Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+2026-12-06T06:17:33.7965009Z Collecting trianglesolver==1.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 52))
+2026-12-06T06:17:33.8313034Z   Downloading trianglesolver-1.2-py3-none-any.whl.metadata (1.7 kB)
+2026-12-06T06:17:33.8432509Z Collecting typing-inspect==0.9.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 53))
+2026-12-06T06:17:33.8734735Z   Downloading typing_inspect-0.9.0-py3-none-any.whl.metadata (1.5 kB)
+2026-12-06T06:17:33.8884285Z Collecting typing_extensions==4.16.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 54))
+2026-12-06T06:17:33.9188185Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-06T06:17:33.9353443Z Collecting urllib3==2.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 55))
+2026-12-06T06:17:33.9657457Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+2026-12-06T06:17:34.0068649Z Collecting wcwidth==0.9.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 56))
+2026-12-06T06:17:34.0381786Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+2026-12-06T06:17:34.0513811Z Collecting webcolors==24.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 57))
+2026-12-06T06:17:34.0835491Z   Downloading webcolors-24.8.0-py3-none-any.whl.metadata (2.6 kB)
+2026-12-06T06:17:34.2824686Z Collecting wrapt==2.5.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 58))
+2026-12-06T06:17:34.3137333Z   Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+2026-12-06T06:17:34.3907723Z Downloading anytree-2.13.0-py3-none-any.whl (45 kB)
+2026-12-06T06:17:34.4416174Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+2026-12-06T06:17:34.4761402Z Downloading bd_materials-0.2.6-py3-none-any.whl (79 kB)
+2026-12-06T06:17:34.5116047Z Downloading threejs_materials-1.2.5-py3-none-any.whl (89.8 MB)
+2026-12-06T06:17:35.2534117Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.8/89.8 MB 126.3 MB/s  0:00:00
+2026-12-06T06:17:35.2854995Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+2026-12-06T06:17:35.4132187Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 132.9 MB/s  0:00:00
+2026-12-06T06:17:35.4447717Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+2026-12-06T06:17:35.5168270Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 99.8 MB/s  0:00:00
+2026-12-06T06:17:35.5475773Z Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+2026-12-06T06:17:35.5796126Z Downloading pygltflib-1.16.5-py3-none-any.whl (27 kB)
+2026-12-06T06:17:35.6112205Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-12-06T06:17:35.6455581Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+2026-12-06T06:17:35.6794973Z Downloading idna-3.21-py3-none-any.whl (69 kB)
+2026-12-06T06:17:35.7121668Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+2026-12-06T06:17:35.7499937Z Downloading webcolors-24.8.0-py3-none-any.whl (15 kB)
+2026-12-06T06:17:35.7829156Z Downloading build123d-0.13.0-py3-none-any.whl (387 kB)
+2026-12-06T06:17:35.8179310Z Downloading cadquery_ocp_novtk-8.0.1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl (66.6 MB)
+2026-12-06T06:17:36.8252312Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.6/66.6 MB 66.1 MB/s  0:00:01
+2026-12-06T06:17:36.8572775Z Downloading ezdxf-1.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.0 MB)
+2026-12-06T06:17:36.8880127Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 161.5 MB/s  0:00:00
+2026-12-06T06:17:36.9189767Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+2026-12-06T06:17:36.9662223Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 145.3 MB/s  0:00:00
+2026-12-06T06:17:36.9968555Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+2026-12-06T06:17:37.0124260Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 42.8 MB/s  0:00:00
+2026-12-06T06:17:37.0453311Z Downloading ocp_gordon-0.3.1-py3-none-any.whl (52 kB)
+2026-12-06T06:17:37.0773322Z Downloading cadquery_ocp_proxy-8.0.1.1.0-py3-none-any.whl (3.2 kB)
+2026-12-06T06:17:37.1129359Z Downloading ocpsvg-0.7.0-py3-none-any.whl (20 kB)
+2026-12-06T06:17:37.1460464Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+2026-12-06T06:17:37.1792174Z Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+2026-12-06T06:17:37.2629923Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 110.2 MB/s  0:00:00
+2026-12-06T06:17:37.2945411Z Downloading svgelements-1.9.6-py2.py3-none-any.whl (137 kB)
+2026-12-06T06:17:37.3304427Z Downloading svgpathtools-1.8.0-py2.py3-none-any.whl (70 kB)
+2026-12-06T06:17:37.3720079Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-06T06:17:37.4056549Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-06T06:17:37.4378817Z Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+2026-12-06T06:17:37.4703428Z Downloading dataclasses_json-0.6.7-py3-none-any.whl (28 kB)
+2026-12-06T06:17:37.5028620Z Downloading marshmallow-3.26.2-py3-none-any.whl (50 kB)
+2026-12-06T06:17:37.5355090Z Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
+2026-12-06T06:17:37.5674504Z Downloading deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
+2026-12-06T06:17:37.6018570Z Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (240 kB)
+2026-12-06T06:17:37.6339207Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+2026-12-06T06:17:37.6653804Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+2026-12-06T06:17:37.6971356Z Downloading jedi-0.20.1-py2.py3-none-any.whl (4.9 MB)
+2026-12-06T06:17:37.7392430Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 123.2 MB/s  0:00:00
+2026-12-06T06:17:37.7698107Z Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+2026-12-06T06:17:37.8018972Z Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+2026-12-06T06:17:37.8353949Z Downloading lib3mf-2.5.0-py3-none-manylinux2014_x86_64.whl (1.6 MB)
+2026-12-06T06:17:37.8463797Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 138.5 MB/s  0:00:00
+2026-12-06T06:17:37.8771387Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+2026-12-06T06:17:37.9092091Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+2026-12-06T06:17:37.9127302Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 157.2 MB/s  0:00:00
+2026-12-06T06:17:37.9430981Z Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+2026-12-06T06:17:37.9745487Z Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+2026-12-06T06:17:38.0120290Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-06T06:17:38.0446902Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+2026-12-06T06:17:38.0764258Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+2026-12-06T06:17:38.1083172Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+2026-12-06T06:17:38.1400457Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+2026-12-06T06:17:38.1724289Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-06T06:17:38.1770870Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 332.5 MB/s  0:00:00
+2026-12-06T06:17:38.2074178Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+2026-12-06T06:17:38.2399133Z Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-06T06:17:38.3791600Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 255.9 MB/s  0:00:00
+2026-12-06T06:17:38.4100716Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+2026-12-06T06:17:38.4435300Z Downloading svgwrite-1.4.3-py3-none-any.whl (67 kB)
+2026-12-06T06:17:38.4760052Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+2026-12-06T06:17:38.4920040Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 416.5 MB/s  0:00:00
+2026-12-06T06:17:38.5224262Z Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+2026-12-06T06:17:38.5540257Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+2026-12-06T06:17:38.5892284Z Downloading trianglesolver-1.2-py3-none-any.whl (5.4 kB)
+2026-12-06T06:17:38.6222455Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+2026-12-06T06:17:38.6261591Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 264.6 MB/s  0:00:00
+2026-12-06T06:17:39.0977060Z Installing collected packages: trianglesolver, svgelements, pure_eval, ptyprocess, mpmath, lib3mf, wrapt, webcolors, wcwidth, urllib3, typing_extensions, traitlets, threadpoolctl, sympy, svgwrite, pyparsing, Pygments, psutil, platformdirs, pillow, pexpect, parso, packaging, numpy, narwhals, mypy_extensions, idna, fonttools, executing, cloudpickle, charset-normalizer, certifi, cadquery-ocp-proxy, asttokens, anytree, typing-inspect, stack-data, scipy, requests, prompt_toolkit, ocpsvg, matplotlib-inline, marshmallow, joblib, jedi, ipython_pygments_lexers, ezdxf, Deprecated, cadquery-ocp-novtk, svgpathtools, scikit-learn, ocp_gordon, ipython, dataclasses-json, pygltflib, threejs-materials, bd_materials, build123d
+2026-12-06T06:17:52.5352074Z 
+2026-12-06T06:17:52.5371940Z Successfully installed Deprecated-1.3.1 Pygments-2.21.0 anytree-2.13.0 asttokens-3.0.2 bd_materials-0.2.6 build123d-0.13.0 cadquery-ocp-novtk-8.0.1.1.0 cadquery-ocp-proxy-8.0.1.1.0 certifi-2026.11.20 charset-normalizer-3.5.3 cloudpickle-3.1.3 dataclasses-json-0.6.7 executing-2.3.0 ezdxf-1.4.5 fonttools-4.69.1 idna-3.21 ipython-9.19.1 ipython_pygments_lexers-1.2.0 jedi-0.20.1 joblib-1.6.0 lib3mf-2.5.0 marshmallow-3.26.2 matplotlib-inline-0.2.2 mpmath-1.3.0 mypy_extensions-1.2.0 narwhals-2.30.0 numpy-2.4.6 ocp_gordon-0.3.1 ocpsvg-0.7.0 packaging-26.4 parso-0.8.7 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.9 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure_eval-0.2.4 pygltflib-1.16.5 pyparsing-3.3.3 requests-2.34.2 scikit-learn-1.9.1 scipy-1.17.1 stack-data-0.6.3 svgelements-1.9.6 svgpathtools-1.8.0 svgwrite-1.4.3 sympy-1.14.0 threadpoolctl-3.8.0 threejs-materials-1.2.5 traitlets-5.16.1 trianglesolver-1.2 typing-inspect-0.9.0 typing_extensions-4.16.0 urllib3-2.8.0 wcwidth-0.9.6 webcolors-24.8.0 wrapt-2.5.2
+2026-12-06T06:17:52.6602596Z ##[group]Run python - <<'PY'
+2026-12-06T06:17:52.6602973Z [36;1mpython - <<'PY'[0m
+2026-12-06T06:17:52.6603241Z [36;1mfrom hashlib import sha256[0m
+2026-12-06T06:17:52.6603546Z [36;1mfrom importlib.metadata import version[0m
+2026-12-06T06:17:52.6603818Z [36;1mimport json[0m
+2026-12-06T06:17:52.6604030Z [36;1mimport os[0m
+2026-12-06T06:17:52.6604252Z [36;1mimport platform[0m
+2026-12-06T06:17:52.6604502Z [36;1mfrom pathlib import Path[0m
+2026-12-06T06:17:52.6604761Z [36;1mimport subprocess[0m
+2026-12-06T06:17:52.6604983Z [36;1m[0m
+2026-12-06T06:17:52.6605292Z [36;1msource = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()[0m
+2026-12-06T06:17:52.6605833Z [36;1mif source != os.environ['SOURCE_SHA']:[0m
+2026-12-06T06:17:52.6606213Z [36;1m    raise SystemExit('Checkout does not match the exact requested source SHA')[0m
+2026-12-06T06:17:52.6606803Z [36;1mif platform.python_version() != os.environ['NATIVE_PYTHON']:[0m
+2026-12-06T06:17:52.6607468Z [36;1m    raise SystemExit('Python does not match the native pin')[0m
+2026-12-06T06:17:52.6607886Z [36;1mlock = Path('configs/mechanical-r2/cad-requirements-lock.txt').read_bytes()[0m
+2026-12-06T06:17:52.6608337Z [36;1mpins = dict(line.split('==', 1) for line in lock.decode().splitlines() if line)[0m
+2026-12-06T06:17:52.6608751Z [36;1m# The aggregate compares the committed lock against installed versions[0m
+2026-12-06T06:17:52.6609187Z [36;1m# reported by native jobs. It does not need CAD packages itself.[0m
+2026-12-06T06:17:52.6609582Z [36;1mif os.environ.get('COMPARE_LOCK_ONLY') != '1':[0m
+2026-12-06T06:17:52.6609932Z [36;1m    installed = {name: version(name) for name in pins}[0m
+2026-12-06T06:17:52.6610253Z [36;1m    if installed != pins:[0m
+2026-12-06T06:17:52.6610604Z [36;1m        raise SystemExit(f'Installed native tools differ from the lock: {installed}')[0m
+2026-12-06T06:17:52.6611020Z [36;1m[0m
+2026-12-06T06:17:52.6611228Z [36;1mcontext = dict([0m
+2026-12-06T06:17:52.6611476Z [36;1m    source_sha=source,[0m
+2026-12-06T06:17:52.6611778Z [36;1m    run_id=os.environ['GITHUB_RUN_ID'],[0m
+2026-12-06T06:17:52.6612096Z [36;1m    run_attempt=os.environ['GITHUB_RUN_ATTEMPT'],[0m
+2026-12-06T06:17:52.6612414Z [36;1m    python=platform.python_version(),[0m
+2026-12-06T06:17:52.6612707Z [36;1m    lock_sha256=sha256(lock).hexdigest(),[0m
+2026-12-06T06:17:52.6612976Z [36;1m    pins=pins,[0m
+2026-12-06T06:17:52.6613258Z [36;1m    threads={name: os.environ[name] for name in[0m
+2026-12-06T06:17:52.6613605Z [36;1m             ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS')},[0m
+2026-12-06T06:17:52.6613937Z [36;1m)[0m
+2026-12-06T06:17:52.6614216Z [36;1mwith open(os.environ['GITHUB_ENV'], 'a') as env:[0m
+2026-12-06T06:17:52.6614591Z [36;1m    env.write('NATIVE_CONTEXT=' + json.dumps(context, sort_keys=True) + '\n')[0m
+2026-12-06T06:17:52.6614951Z [36;1mPY[0m
+2026-12-06T06:17:52.6644385Z shell: /usr/bin/bash -e {0}
+2026-12-06T06:17:52.6644670Z env:
+2026-12-06T06:17:52.6644937Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:52.6645356Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:52.6645702Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:52.6645966Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:52.6646189Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:52.6646412Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:52.6646791Z   SHARD: query-frames
+2026-12-06T06:17:52.6647066Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:52.6647726Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:17:52.6648091Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:52.6648426Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:52.6648821Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:52.6649154Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:17:52.6649870Z ##[endgroup]
+2026-12-06T06:17:52.7367993Z ##[group]Run actions/download-artifact@v8.0.2
+2026-12-06T06:17:52.7368272Z with:
+2026-12-06T06:17:52.7368680Z   name: mechanical-r2-corpus-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:52.7369152Z   path: .tools/mechanical-r2-corpus/
+2026-12-06T06:17:52.7369427Z   merge-multiple: false
+2026-12-06T06:17:52.7369679Z   repository: pwdel/autonomous-crawler-lab
+2026-12-06T06:17:52.7369953Z   run-id: 47616985741
+2026-12-06T06:17:52.7370192Z   skip-decompress: false
+2026-12-06T06:17:52.7370424Z   digest-mismatch: error
+2026-12-06T06:17:52.7370642Z env:
+2026-12-06T06:17:52.7370881Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:52.7371488Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:52.7371872Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:52.7372099Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:52.7372321Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:52.7372556Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:52.7372883Z   SHARD: query-frames
+2026-12-06T06:17:52.7373154Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:52.7373529Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:17:52.7373913Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:52.7374293Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:52.7374631Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:52.7374982Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:17:52.7378430Z   NATIVE_CONTEXT: {"lock_sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b", "pins": {"Deprecated": "1.3.1", "Pygments": "2.21.0", "anytree": "2.13.0", "asttokens": "3.0.2", "bd_materials": "0.2.6", "build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0", "cadquery-ocp-proxy": "8.0.1.1.0", "certifi": "2026.11.20", "charset-normalizer": "3.5.3", "cloudpickle": "3.1.3", "dataclasses-json": "0.6.7", "executing": "2.3.0", "ezdxf": "1.4.5", "fonttools": "4.69.1", "idna": "3.21", "ipython": "9.19.1", "ipython_pygments_lexers": "1.2.0", "jedi": "0.20.1", "joblib": "1.6.0", "lib3mf": "2.5.0", "marshmallow": "3.26.2", "matplotlib-inline": "0.2.2", "mpmath": "1.3.0", "mypy_extensions": "1.2.0", "narwhals": "2.30.0", "numpy": "2.4.6", "ocp_gordon": "0.3.1", "ocpsvg": "0.7.0", "packaging": "26.4", "parso": "0.8.7", "pexpect": "4.9.0", "pillow": "13.0.0", "platformdirs": "4.14.9", "prompt_toolkit": "3.0.53", "psutil": "7.2.2", "ptyprocess": "0.7.0", "pure_eval": "0.2.4", "pygltflib": "1.16.5", "pyparsing": "3.3.3", "requests": "2.34.2", "scikit-learn": "1.9.1", "scipy": "1.17.1", "stack-data": "0.6.3", "svgelements": "1.9.6", "svgpathtools": "1.8.0", "svgwrite": "1.4.3", "sympy": "1.14.0", "threadpoolctl": "3.8.0", "threejs-materials": "1.2.5", "traitlets": "5.16.1", "trianglesolver": "1.2", "typing-inspect": "0.9.0", "typing_extensions": "4.16.0", "urllib3": "2.8.0", "wcwidth": "0.9.6", "webcolors": "24.8.0", "wrapt": "2.5.2"}, "python": "3.11.15", "run_attempt": "1", "run_id": "47616985741", "source_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35", "threads": {"MKL_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}}
+2026-12-06T06:17:52.7381812Z ##[endgroup]
+2026-12-06T06:17:52.8418029Z Downloading single artifact
+2026-12-06T06:17:53.1448511Z Preparing to download the following artifacts:
+2026-12-06T06:17:53.1449292Z - mechanical-r2-corpus-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1 (ID: 15974100816, Size: 14515, Expected Digest: sha256:228d3cc36cfff7181a91a7a2a154a41f94935dba4ec37a7c74c7ba916ea764e0)
+2026-12-06T06:17:53.6987439Z Redirecting to blob download url: https://productionresultssa16.blob.core.windows.net/actions-results/ad678e0e-c5b0-88d4-90f2-0081634af99a/workflow-job-run-293afe0f-29d7-5ca4-a8bb-0b42e8dd0cdb/artifacts/94b0392ca1459034f6676e78f7d4fa1a01532c93d3571f525c4c4cb8b9a52f59.zip
+2026-12-06T06:17:53.6989657Z Starting download of artifact to: /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.tools/mechanical-r2-corpus
+2026-12-06T06:17:54.0583918Z (node:2345) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-06T06:17:54.0584866Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T06:17:54.0630433Z SHA256 digest of downloaded artifact is 228d3cc36cfff7181a91a7a2a154a41f94935dba4ec37a7c74c7ba916ea764e0
+2026-12-06T06:17:54.0631266Z Artifact download completed successfully.
+2026-12-06T06:17:54.0631669Z Total of 1 artifact(s) downloaded
+2026-12-06T06:17:54.0634515Z Download artifact has finished successfully
+2026-12-06T06:17:54.0735063Z ##[group]Run mkdir -p .tools/mechanical-r2-runner
+2026-12-06T06:17:54.0735545Z [36;1mmkdir -p .tools/mechanical-r2-runner[0m
+2026-12-06T06:17:54.0735919Z [36;1mpython -u - <<'PY' 2>&1 | tee ".tools/mechanical-r2-runner/$SHARD-unittest.log"[0m
+2026-12-06T06:17:54.0736330Z [36;1mimport json[0m
+2026-12-06T06:17:54.0736733Z [36;1mimport os[0m
+2026-12-06T06:17:54.0737002Z [36;1mfrom pathlib import Path[0m
+2026-12-06T06:17:54.0737269Z [36;1mimport sys[0m
+2026-12-06T06:17:54.0737476Z [36;1mimport time[0m
+2026-12-06T06:17:54.0737744Z [36;1mimport unittest[0m
+2026-12-06T06:17:54.0737966Z [36;1m[0m
+2026-12-06T06:17:54.0738226Z [36;1mclass TrackingResult(unittest.TextTestResult):[0m
+2026-12-06T06:17:54.0738558Z [36;1m    def __init__(self, *args, **kwargs):[0m
+2026-12-06T06:17:54.0738878Z [36;1m        super().__init__(*args, **kwargs)[0m
+2026-12-06T06:17:54.0739161Z [36;1m        self.started_ids = [][0m
+2026-12-06T06:17:54.0739515Z [36;1m        self.success_ids = [][0m
+2026-12-06T06:17:54.0739774Z [36;1m[0m
+2026-12-06T06:17:54.0739988Z [36;1m    def startTest(self, test):[0m
+2026-12-06T06:17:54.0740287Z [36;1m        super().startTest(test)[0m
+2026-12-06T06:17:54.0740571Z [36;1m        self.started_ids.append(test.id())[0m
+2026-12-06T06:17:54.0740876Z [36;1m[0m
+2026-12-06T06:17:54.0741139Z [36;1m    def addSuccess(self, test):[0m
+2026-12-06T06:17:54.0741437Z [36;1m        super().addSuccess(test)[0m
+2026-12-06T06:17:54.0741734Z [36;1m        self.success_ids.append(test.id())[0m
+2026-12-06T06:17:54.0741992Z [36;1m[0m
+2026-12-06T06:17:54.0742336Z [36;1mshard = os.environ['SHARD'][0m
+2026-12-06T06:17:54.0742664Z [36;1mcontext = json.loads(os.environ['NATIVE_CONTEXT'])[0m
+2026-12-06T06:17:54.0743100Z [36;1mcorpus = json.loads(Path('.tools/mechanical-r2-corpus/native-corpus.json').read_text())[0m
+2026-12-06T06:17:54.0743531Z [36;1mif corpus['context'] != context:[0m
+2026-12-06T06:17:54.0743955Z [36;1m    raise SystemExit('Corpus belongs to a different source, attempt or toolchain')[0m
+2026-12-06T06:17:54.0744371Z [36;1mselected = corpus['shards'][shard][0m
+2026-12-06T06:17:54.0744702Z [36;1mif not selected or len(selected) != len(set(selected)):[0m
+2026-12-06T06:17:54.0745100Z [36;1m    raise SystemExit('Shard has zero tests or duplicate IDs')[0m
+2026-12-06T06:17:54.0745518Z [36;1mrecord = dict(context=context, shard=shard, all_ids=corpus['all_ids'],[0m
+2026-12-06T06:17:54.0745889Z [36;1m              selected_ids=selected, result=None)[0m
+2026-12-06T06:17:54.0746284Z [36;1mtarget = Path('.tools/mechanical-r2-runner') / f'{shard}-unittest.json'[0m
+2026-12-06T06:17:54.0746879Z [36;1mtarget.write_text(json.dumps(record, indent=2) + '\n')[0m
+2026-12-06T06:17:54.0747181Z [36;1m[0m
+2026-12-06T06:17:54.0747469Z [36;1m# Discovery uses tests/ as the top-level directory. Keep its names[0m
+2026-12-06T06:17:54.0747843Z [36;1m# and order when reconstructing these suites.[0m
+2026-12-06T06:17:54.0748214Z [36;1msys.path.insert(0, str(Path('tests').resolve()))[0m
+2026-12-06T06:17:54.0748522Z [36;1mloader = unittest.TestLoader()[0m
+2026-12-06T06:17:54.0748812Z [36;1msuite = loader.loadTestsFromNames(selected)[0m
+2026-12-06T06:17:54.0749197Z [36;1mif loader.errors or suite.countTestCases() != len(selected):[0m
+2026-12-06T06:17:54.0749605Z [36;1m    raise SystemExit(f'Could not load the exact selected tests: {loader.errors}')[0m
+2026-12-06T06:17:54.0750007Z [36;1mstarted = time.monotonic()[0m
+2026-12-06T06:17:54.0750409Z [36;1mresult = unittest.TextTestRunner(verbosity=2, resultclass=TrackingResult).run(suite)[0m
+2026-12-06T06:17:54.0750801Z [36;1mrecord['result'] = dict([0m
+2026-12-06T06:17:54.0751057Z [36;1m    tests_run=result.testsRun,[0m
+2026-12-06T06:17:54.0751320Z [36;1m    started_ids=result.started_ids,[0m
+2026-12-06T06:17:54.0751662Z [36;1m    success_ids=result.success_ids,[0m
+2026-12-06T06:17:54.0751989Z [36;1m    errors=[[test.id(), detail] for test, detail in result.errors],[0m
+2026-12-06T06:17:54.0752584Z [36;1m    failures=[[test.id(), detail] for test, detail in result.failures],[0m
+2026-12-06T06:17:54.0753029Z [36;1m    skipped=[[test.id(), detail] for test, detail in result.skipped],[0m
+2026-12-06T06:17:54.0753477Z [36;1m    expected_failures=[[test.id(), detail] for test, detail in result.expectedFailures],[0m
+2026-12-06T06:17:54.0753956Z [36;1m    unexpected_successes=[test.id() for test in result.unexpectedSuccesses],[0m
+2026-12-06T06:17:54.0754339Z [36;1m    was_successful=result.wasSuccessful(),[0m
+2026-12-06T06:17:54.0754691Z [36;1m    elapsed_seconds=time.monotonic() - started,[0m
+2026-12-06T06:17:54.0754983Z [36;1m)[0m
+2026-12-06T06:17:54.0755249Z [36;1mtarget.write_text(json.dumps(record, indent=2) + '\n')[0m
+2026-12-06T06:17:54.0755749Z [36;1mif not result.wasSuccessful() or result.testsRun != len(selected) or ([0m
+2026-12-06T06:17:54.0756145Z [36;1m        result.started_ids != selected or result.success_ids != selected):[0m
+2026-12-06T06:17:54.0757031Z [36;1m    raise SystemExit('Shard did not pass every selected test exactly once')[0m
+2026-12-06T06:17:54.0757390Z [36;1mPY[0m
+2026-12-06T06:17:54.0788395Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-06T06:17:54.0788792Z env:
+2026-12-06T06:17:54.0789044Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:54.0789453Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:54.0789812Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:54.0790065Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:54.0790301Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:54.0790555Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:54.0790773Z   SHARD: query-frames
+2026-12-06T06:17:54.0791052Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:54.0791444Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:17:54.0791843Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:54.0792206Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:54.0792542Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:54.0792918Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:17:54.0796120Z   NATIVE_CONTEXT: {"lock_sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b", "pins": {"Deprecated": "1.3.1", "Pygments": "2.21.0", "anytree": "2.13.0", "asttokens": "3.0.2", "bd_materials": "0.2.6", "build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0", "cadquery-ocp-proxy": "8.0.1.1.0", "certifi": "2026.11.20", "charset-normalizer": "3.5.3", "cloudpickle": "3.1.3", "dataclasses-json": "0.6.7", "executing": "2.3.0", "ezdxf": "1.4.5", "fonttools": "4.69.1", "idna": "3.21", "ipython": "9.19.1", "ipython_pygments_lexers": "1.2.0", "jedi": "0.20.1", "joblib": "1.6.0", "lib3mf": "2.5.0", "marshmallow": "3.26.2", "matplotlib-inline": "0.2.2", "mpmath": "1.3.0", "mypy_extensions": "1.2.0", "narwhals": "2.30.0", "numpy": "2.4.6", "ocp_gordon": "0.3.1", "ocpsvg": "0.7.0", "packaging": "26.4", "parso": "0.8.7", "pexpect": "4.9.0", "pillow": "13.0.0", "platformdirs": "4.14.9", "prompt_toolkit": "3.0.53", "psutil": "7.2.2", "ptyprocess": "0.7.0", "pure_eval": "0.2.4", "pygltflib": "1.16.5", "pyparsing": "3.3.3", "requests": "2.34.2", "scikit-learn": "1.9.1", "scipy": "1.17.1", "stack-data": "0.6.3", "svgelements": "1.9.6", "svgpathtools": "1.8.0", "svgwrite": "1.4.3", "sympy": "1.14.0", "threadpoolctl": "3.8.0", "threejs-materials": "1.2.5", "traitlets": "5.16.1", "trianglesolver": "1.2", "typing-inspect": "0.9.0", "typing_extensions": "4.16.0", "urllib3": "2.8.0", "wcwidth": "0.9.6", "webcolors": "24.8.0", "wrapt": "2.5.2"}, "python": "3.11.15", "run_attempt": "1", "run_id": "47616985741", "source_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35", "threads": {"MKL_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}}
+2026-12-06T06:17:54.0799497Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+2026-12-06T06:17:54.0799875Z ##[endgroup]
+2026-12-06T06:17:59.4349695Z test_one_source_post_fresh_queries (test_mechanical_r2_query_frames.BoundQueryDiagnostic.test_one_source_post_fresh_queries) ... ok
+2026-12-06T06:18:06.3413386Z test_all_source_join_sites_and_adverse_materials (test_mechanical_r2_query_frames.JacketJoinDiagnostic.test_all_source_join_sites_and_adverse_materials) ... Join query diagnostic harness/cut-144 tack/cut-144-0
+2026-12-06T06:18:16.1108591Z Join query diagnostic harness/cut-144 tack/cut-144-2
+2026-12-06T06:18:22.0532851Z Join query diagnostic harness/cut-009 tack/cut-009-1
+2026-12-06T06:18:31.3135951Z Join query diagnostic harness/cut-016 tack/cut-016-0
+2026-12-06T06:18:42.9629915Z Join query diagnostic harness/cut-019 tack/cut-019-10
+2026-12-06T06:18:48.6562033Z Join query diagnostic harness/cut-019 tack/cut-019-2
+2026-12-06T06:18:55.0380907Z Join query diagnostic harness/cut-023 tack/cut-023-1
+2026-12-06T06:19:00.9927868Z Join query diagnostic harness/cut-023 tack/cut-023-2
+2026-12-06T06:19:11.8478209Z Join query diagnostic harness/cut-027 tack/cut-027-3
+2026-12-06T06:19:22.7760898Z Join query diagnostic harness/cut-029 tack/cut-029-0
+2026-12-06T06:19:33.5092807Z Join query diagnostic harness/cut-051 tack/cut-051-0
+2026-12-06T06:19:44.6177171Z Join query diagnostic harness/cut-052 tack/cut-052-0
+2026-12-06T06:19:55.7819326Z Join query diagnostic harness/cut-061 tack/cut-061-1
+2026-12-06T06:20:07.2702653Z Join query diagnostic harness/cut-068 tack/cut-068-0
+2026-12-06T06:20:18.6800962Z Join query diagnostic harness/cut-071 tack/cut-071-2
+2026-12-06T06:20:29.1133254Z Join query diagnostic harness/cut-072 tack/cut-072-0
+2026-12-06T06:20:37.8807651Z Join query diagnostic harness/cut-077 tack/cut-077-0
+2026-12-06T06:20:47.5242141Z Join query diagnostic harness/cut-081 tack/cut-081-0
+2026-12-06T06:20:56.6077795Z Join query diagnostic harness/cut-098 tack/cut-098-0
+2026-12-06T06:21:07.5568464Z Join query diagnostic harness/cut-100 tack/cut-100-2
+2026-12-06T06:21:16.5529055Z Join query diagnostic harness/cut-102 tack/cut-102-1
+2026-12-06T06:21:27.7849442Z Join query diagnostic harness/cut-113 tack/cut-113-1
+2026-12-06T06:21:37.9789390Z Join query diagnostic harness/cut-122 tack/cut-122-1
+2026-12-06T06:21:42.7794114Z Join query diagnostic harness/cut-137 tack/cut-137-3
+2026-12-06T06:21:53.2522013Z Join query diagnostic harness/cut-145 tack/cut-145-1
+2026-12-06T06:22:04.8797373Z Join query diagnostic harness/cut-153 tack/cut-153-3
+2026-12-06T06:22:16.2529563Z Join query diagnostic harness/pigtail/return tack/pigtail/return-0
+2026-12-06T06:22:27.4236134Z Join query diagnostic harness/servo/0 tack/servo/0-0
+2026-12-06T06:22:29.8296908Z ok
+2026-12-06T06:22:32.5498826Z test_curved_canonical_probe_query_phases (test_mechanical_r2_query_frames.ProbeStateDiagnostic.test_curved_canonical_probe_query_phases) ... ok
+2026-12-06T06:22:32.5499458Z 
+2026-12-06T06:22:32.5499701Z ----------------------------------------------------------------------
+2026-12-06T06:22:32.5500272Z Ran 3 tests in 278.361s
+2026-12-06T06:22:32.5500488Z 
+2026-12-06T06:22:32.5500624Z OK
+2026-12-06T06:22:32.9052724Z ##[group]Run actions/upload-artifact@v7.0.2
+2026-12-06T06:22:32.9053037Z with:
+2026-12-06T06:22:32.9053417Z   name: mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-query-frames
+2026-12-06T06:22:32.9053885Z   path: .tools/mechanical-r2-runner/
+2026-12-06T06:22:32.9054158Z   include-hidden-files: true
+2026-12-06T06:22:32.9054426Z   if-no-files-found: error
+2026-12-06T06:22:32.9054673Z   retention-days: 14
+2026-12-06T06:22:32.9054914Z   compression-level: 6
+2026-12-06T06:22:32.9055164Z   overwrite: false
+2026-12-06T06:22:32.9055378Z   archive: true
+2026-12-06T06:22:32.9055603Z env:
+2026-12-06T06:22:32.9055880Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:22:32.9056240Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:22:32.9056800Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:22:32.9057045Z   OMP_NUM_THREADS: 1
+2026-12-06T06:22:32.9057339Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:22:32.9057865Z   MKL_NUM_THREADS: 1
+2026-12-06T06:22:32.9058098Z   SHARD: query-frames
+2026-12-06T06:22:32.9058379Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:22:32.9058857Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:22:32.9059250Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:22:32.9059605Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:22:32.9059964Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:22:32.9060355Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:22:32.9063886Z   NATIVE_CONTEXT: {"lock_sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b", "pins": {"Deprecated": "1.3.1", "Pygments": "2.21.0", "anytree": "2.13.0", "asttokens": "3.0.2", "bd_materials": "0.2.6", "build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0", "cadquery-ocp-proxy": "8.0.1.1.0", "certifi": "2026.11.20", "charset-normalizer": "3.5.3", "cloudpickle": "3.1.3", "dataclasses-json": "0.6.7", "executing": "2.3.0", "ezdxf": "1.4.5", "fonttools": "4.69.1", "idna": "3.21", "ipython": "9.19.1", "ipython_pygments_lexers": "1.2.0", "jedi": "0.20.1", "joblib": "1.6.0", "lib3mf": "2.5.0", "marshmallow": "3.26.2", "matplotlib-inline": "0.2.2", "mpmath": "1.3.0", "mypy_extensions": "1.2.0", "narwhals": "2.30.0", "numpy": "2.4.6", "ocp_gordon": "0.3.1", "ocpsvg": "0.7.0", "packaging": "26.4", "parso": "0.8.7", "pexpect": "4.9.0", "pillow": "13.0.0", "platformdirs": "4.14.9", "prompt_toolkit": "3.0.53", "psutil": "7.2.2", "ptyprocess": "0.7.0", "pure_eval": "0.2.4", "pygltflib": "1.16.5", "pyparsing": "3.3.3", "requests": "2.34.2", "scikit-learn": "1.9.1", "scipy": "1.17.1", "stack-data": "0.6.3", "svgelements": "1.9.6", "svgpathtools": "1.8.0", "svgwrite": "1.4.3", "sympy": "1.14.0", "threadpoolctl": "3.8.0", "threejs-materials": "1.2.5", "traitlets": "5.16.1", "trianglesolver": "1.2", "typing-inspect": "0.9.0", "typing_extensions": "4.16.0", "urllib3": "2.8.0", "wcwidth": "0.9.6", "webcolors": "24.8.0", "wrapt": "2.5.2"}, "python": "3.11.15", "run_attempt": "1", "run_id": "47616985741", "source_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35", "threads": {"MKL_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}}
+2026-12-06T06:22:32.9067649Z ##[endgroup]
+2026-12-06T06:22:33.0145783Z With the provided path, there will be 5 files uploaded
+2026-12-06T06:22:33.0149404Z Artifact name is valid!
+2026-12-06T06:22:33.0149879Z Root directory input is valid!
+2026-12-06T06:22:33.5362235Z Uploading artifact: mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-query-frames.zip
+2026-12-06T06:22:33.5389611Z Beginning upload of artifact content to blob storage
+2026-12-06T06:22:34.8288298Z Uploaded bytes 1728814
+2026-12-06T06:22:34.9200037Z Finished uploading artifact content to blob storage!
+2026-12-06T06:22:34.9200628Z SHA256 digest of uploaded artifact is a331f3395263d68d0c795471891733c28be29eb5b21e65e00cdb425ad7010c74
+2026-12-06T06:22:34.9201765Z Finalizing artifact upload
+2026-12-06T06:22:35.4205793Z Artifact mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-query-frames successfully finalized. Artifact ID 15973194319
+2026-12-06T06:22:35.4207262Z Artifact mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-query-frames has been successfully uploaded! Final size is 1728814 bytes. Artifact ID is 15973194319
+2026-12-06T06:22:35.4210478Z Artifact download URL: https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47616985741/artifacts/15973194319
+2026-12-06T06:22:35.4353778Z Post job cleanup.
+2026-12-06T06:22:35.5282122Z Post job cleanup.
+2026-12-06T06:22:35.5998231Z [command]/usr/bin/git version
+2026-12-06T06:22:35.6029316Z git version 2.56.1
+2026-12-06T06:22:35.6060404Z Temporarily overriding HOME='/home/runner/work/_temp/cf2df7dd-452f-40a1-8661-33d0537130a8' before making global git config changes
+2026-12-06T06:22:35.6061512Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T06:22:35.6064771Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+2026-12-06T06:22:35.6090590Z Removing SSH command configuration
+2026-12-06T06:22:35.6095284Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T06:22:35.6121286Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T06:22:35.6289118Z Removing HTTP extra header
+2026-12-06T06:22:35.6308239Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T06:22:35.6324863Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T06:22:35.6536842Z Removing includeIf entries pointing to credentials config files
+2026-12-06T06:22:35.6568830Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T06:22:35.6592772Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T06:22:35.6923704Z Cleaning up orphan processes

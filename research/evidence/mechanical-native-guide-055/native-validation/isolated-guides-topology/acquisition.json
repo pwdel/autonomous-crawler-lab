@@ -1,0 +1,58 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T07:00:48.397780+00:00",
+  "artifact": {
+    "id": 15974308624,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3NDMwODYyNA==",
+    "name": "mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-isolated-guides-topology",
+    "size_in_bytes": 35798,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15974308624",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15974308624/zip",
+    "expired": false,
+    "digest": "sha256:3c4a45a0ad3e695d3237ca370b89eceded665267f8569ef21d70705c1ab5fdf5",
+    "created_at": "2026-12-06T06:46:13Z",
+    "updated_at": "2026-12-06T06:46:13Z",
+    "expires_at": "2026-12-20T06:46:12Z",
+    "workflow_run": {
+      "id": 47616985741,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35"
+    }
+  },
+  "archive_sha256": "3c4a45a0ad3e695d3237ca370b89eceded665267f8569ef21d70705c1ab5fdf5",
+  "files": [
+    {
+      "archive_path": "isolated-guides-topology-unittest.json",
+      "bytes": 41263,
+      "sha256": "ceebcc46d8e95068a5cad1aa2bcfab706f66f941e617a6221594e5192613e8a5",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/isolated-guides-topology-unittest.json"
+    },
+    {
+      "archive_path": "isolated-guides-topology-unittest.log",
+      "bytes": 3605,
+      "sha256": "2698e829a71e44df0664c49957e14d8f6ccef0b90378a1954b72330b5d75bb9e",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/isolated-guides-topology-unittest.log"
+    },
+    {
+      "archive_path": "isolated-guides.json",
+      "bytes": 22821,
+      "sha256": "1622f4e1f614524a76578b402c79cd98101b04ce20fb8025328f813adcef901b",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/isolated-guides.json"
+    },
+    {
+      "archive_path": "isolated-topology.json",
+      "bytes": 83789,
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/isolated-topology.json"
+    },
+    {
+      "archive_path": "quick-native.json",
+      "bytes": 17404,
+      "sha256": "a5a14a4a19532429c204f914722dde29c5e59bdae3920ac05f4668404e4c7dbd",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/quick-native.json"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

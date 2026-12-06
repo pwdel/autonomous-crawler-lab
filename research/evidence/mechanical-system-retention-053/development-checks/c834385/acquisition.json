@@ -1,0 +1,51 @@
+{
+  "scope": "Isolated source-derived unit topology and synthetic fixtures only; no053project study executed",
+  "job": 47571037360,
+  "source_commit": "c834385b4fcf8cf31f1258e9688653e0513ec50d",
+  "artifact": 15954123501,
+  "zip_sha256": "afdf3aad86bb86bb5b2b0375fd769e358c7c600706a3b1d056e5f4bd09c65e91",
+  "zip_bytes": 22726186,
+  "result": "219 of220tests passed; isolated dock/PCB10-strip disconnected; only1failed unique shape among288",
+  "files": [
+    {
+      "path": "isolated-topology.json",
+      "sha256": "2ce893b912d572fb4998d6696a2c2cf5e01207ccd31ad0b0a9ca992b26a81457",
+      "bytes": 83995
+    },
+    {
+      "path": "os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "bytes": 400
+    },
+    {
+      "path": "python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0",
+      "bytes": 15
+    },
+    {
+      "path": "requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b",
+      "bytes": 1064
+    },
+    {
+      "path": "source-commit.txt",
+      "sha256": "4663109e080ae88615ad909ba8e5550df0eb7cf5502d8850d1552b227b8fbb74",
+      "bytes": 41
+    },
+    {
+      "path": "synthetic-toolchain-probe.step",
+      "sha256": "7b7b9c6a050438470d35d2b6d1b145dc122a0a9eee737a658e2f4756b9264f7e",
+      "bytes": 15430
+    },
+    {
+      "path": "toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653",
+      "bytes": 220
+    },
+    {
+      "path": "uname.txt",
+      "sha256": "1bb3291e4f5747f8b5587731f4158bd52f7a662cb10c85ef104fc9e3a5a355ae",
+      "bytes": 128
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "3c898ac6ac2e500074091d1e885c00e9fd4a37be",
+    "path": "web/mechanical-r2/trials/054.html"
+  },
+  "started_at": "2026-12-06T01:53:42.326Z",
+  "mode": "Actual failed-execution record replay; no CAD assembly exported and no new native execution",
+  "isolation": "Fresh temporary profile; Chromium sandbox enabled; local-server network only; no user browser/profile access",
+  "status": "passed",
+  "finished_at": "2026-12-06T01:53:44.758Z",
+  "capture_script": {
+    "path": "tools/capture_mechanical_r2_guide_failure.cjs",
+    "sha256": "e4ff97ffceae30432bc29653bc820c47adfe60368614f7e7bd9c986a9805023a"
+  },
+  "tools": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "os_release": "25.6.0",
+    "node": "26.13.1",
+    "playwright": "1.65.2",
+    "browser": "149.0.7827.55"
+  },
+  "native_execution": {
+    "stage_id": "mechanical-system-portability-054",
+    "source_commit": "ed31e0e960c112d75b6cf6d2f11b14a23084271f",
+    "started_at": "2026-12-06T01:46:59.993461+00:00",
+    "finished_at": "2026-12-06T01:48:43.165125+00:00",
+    "status": "execution_failed"
+  },
+  "captures": [
+    {
+      "path": "wire-guide-construction-failure-desktop.png",
+      "sha256": "98d8ff50398fc958a58999f18d9343ece2dbaefd92f799d8989e143667d4c7cd",
+      "captured_at": "2026-12-06T01:53:44.711Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1240
+      },
+      "description": "Actual replay of the failed054 execution record; no native CAD was exported"
+    },
+    {
+      "path": "wire-guide-construction-failure-mobile.png",
+      "sha256": "c77a0a22a20e5949c58632c64d21654d985ea1a1b3578409d3198ad1d0bb03cb",
+      "captured_at": "2026-12-06T01:53:44.758Z",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "description": "Actual retained failure record at390x844"
+    }
+  ],
+  "served_committed_bytes": [
+    {
+      "path": "web/mechanical-r2/trials/054.html",
+      "sha256": "4f9d104fea8b448138b93e76741c30131ecec1f9c4eac37aebb9806ccd96db53"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/wire-guide-construction-failure.svg",
+      "sha256": "332aa42a416e7b4a65cd91cb7d2c0981836fa073e88e11f5112a5dc490408608"
+    },
+    {
+      "path": "results/mechanical-r2/054-run-01/runtime-coverage.json",
+      "sha256": "b75993707febb76d8b66f685152d3830ac53a4342d5c9f6bc01c7c6543d213b1"
+    },
+    {
+      "path": "results/mechanical-r2/054-run-01/execution-failure.json",
+      "sha256": "c1cbe53e56b755029a835c85ba8b415068d6b3cfbebc5a318a4139f6c706860f"
+    },
+    {
+      "path": "results/mechanical-r2/054-run-01/manifest.json",
+      "sha256": "01562b159ec77d6a6f7b291c7d5febfaa5ee7431a731cdbbcc7199c0efa10f80"
+    }
+  ],
+  "controls": {
+    "traceback_disclosure": true
+  },
+  "mobile": {
+    "width": 390,
+    "document": 390
+  },
+  "page_errors": [],
+  "bad_responses": []
+}

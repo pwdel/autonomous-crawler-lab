@@ -1,0 +1,91 @@
+{
+  "recorded": "2026-12-05 20:40:18 UTC",
+  "items": {
+    "MECH9": {
+      "mpn": "R2-052-MECH9",
+      "cut_id": "R2-052-MECH9",
+      "mpn_basis": "Custom cut identifier. The blank has a supplier SKU and no identified manufacturer part number.",
+      "material": "Custominsul yellow G10 FR4 fiberglass epoxy",
+      "stock_mpn": null,
+      "stock_vendor_sku": "14:200051424#yellow 300mmx335mm;158:200007694#0.5mm",
+      "stock_variant": 49455751299354,
+      "blank_mm": [
+        335,
+        300,
+        0.5
+      ],
+      "cut_mm": [
+        80,
+        29,
+        0.5
+      ],
+      "vendor_url": "https://custominsul.com/products/g10-fr4-fiberglass-sheet-335x300mm/?variant=49455751299354",
+      "manual_url": "https://custominsul.com/products/g10-fr4-fiberglass-sheet-335x300mm/",
+      "source": "Custominsul product listing, yellow 0.5 mm option. Exact thickness tolerance, grade certification and finished dielectric performance unverified.",
+      "density_g_cm3": null,
+      "price_observation": {
+        "currency": "USD",
+        "per_sheet": 28.44,
+        "source": "https://custominsul.com/products/g10-fr4-fiberglass-sheet-335x300mm/?variant=49455751299354",
+        "recorded": "2026-12-05 20:40:18 UTC",
+        "scope": "Displayed asking price. Structured validity expired 2026-10-29. Requote before procurement."
+      },
+      "mass_basis": "Vendor provides no density for this variant. Use measured strip mass or explicit independent sensitivity.",
+      "procurement_unit": "sheet",
+      "procurement_quantity": 1,
+      "quantity_unit": "finished cut",
+      "physical_qualification": false,
+      "price_basis": null,
+      "cost": null,
+      "mass": null,
+      "finishing": "Gauge nominal 0.50 mm sheet thickness. Cut and deburr per final CAD including apertures. Verify assembled stack, retaining shoulders, edge condition and insulation. Reject or revise if delivered thickness changes fit."
+    },
+    "MECH10": {
+      "mpn": "C110-0.5x5x80",
+      "cut_id": "C110-0.5x5x80",
+      "mpn_basis": "Existing custom strip identifier. Procurement uses Takachi C-3 plate.",
+      "material": "Takachi JIS C1100P-1/4H copper",
+      "stock_mpn": "C-3",
+      "stock_manufacturer": "Takachi",
+      "stock_vendor_sku": "69-7111-34",
+      "blank_mm": [
+        200,
+        100,
+        0.5
+      ],
+      "cut_mm": [
+        80,
+        5,
+        0.5
+      ],
+      "vendor_url": "https://axel.as-1.co.jp/asone/d/69-7111-34/",
+      "manual_url": "https://www.takachi-el.co.jp/assets/attachments/images/abs_catalog.pdf",
+      "source": "Takachi C-3, catalog page 2, C1100P-1/4H. Independent Aurubis Cu-ETP density is a comparable-alloy estimate. Require material certificate and finished gauge.",
+      "density_g_cm3": 8.9,
+      "density_source": "https://www.aurubis.com/en/dam/jcr%3A46190e64-c82a-4f86-b990-a0870243bbe8/PNA%2520211_Cu-ETP_C11000-E.N-%255BRP%255D.pdf",
+      "supplier_blank_mass_g": 85.8,
+      "price_observation": {
+        "currency": "JPY",
+        "per_sheet": 1430,
+        "source": "https://www.takachi-el.co.jp/products/C",
+        "recorded": "2026-12-05 20:40:18 UTC",
+        "scope": "Manufacturer list price. No shipping, tax, currency conversion or US quote assumed."
+      },
+      "mass_basis": "Use native cut volume × 8.9 g/cm³ comparable Cu-ETP grade. The catalog 85.8 g describes a full uncut plate.",
+      "procurement_unit": "sheet",
+      "procurement_quantity": 1,
+      "quantity_unit": "finished cut",
+      "physical_qualification": false,
+      "price_basis": null,
+      "cost": null,
+      "mass": null,
+      "finishing": "Gauge nominal 0.50 mm sheet thickness. Cut and deburr per final CAD including apertures. Verify assembled stack, retaining shoulders, edge condition and insulation. Reject or revise if delivered thickness changes fit."
+    }
+  },
+  "raw_paths": [
+    "aurubis-c11000.pdf",
+    "custominsul-sheet.html.gz",
+    "takachi-c-series.html.gz",
+    "takachi-panel-catalog.pdf"
+  ]
+}

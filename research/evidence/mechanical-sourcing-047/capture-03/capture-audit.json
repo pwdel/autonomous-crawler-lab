@@ -1,0 +1,14 @@
+{
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "4e8ea7cada1948bdb45dbc7817c173f33a060e12",
+    "path": "web/mechanical-r2/sourcing.html"
+  },
+  "started_at": "2026-12-06T04:24:04.923Z",
+  "mode": "historical-source-record-replay",
+  "context": "Actual browser appearance and controls of dated 2026-12-05 manufacturer/source documentation; no native CAD, solver, bench test, purchase or live supplier lookup.",
+  "isolation": "Fresh temporary Chromium profile; sandbox enabled; 127.0.0.1 server origin only; no user browser/profile access",
+  "status": "failed",
+  "finished_at": "2026-12-06T04:24:05.685Z",
+  "error": "Error: {\"errors\":[],\"badResponses\":[],\"validationErrors\":[\"Served bytes differ from consumer HEAD: research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv\"],\"blocked\":[]}\n    at main (/Users/patrick/.codex/worktrees/mechanical-r2-lab/tools/capture_mechanical_r2_sourcing.cjs:64:90)"
+}

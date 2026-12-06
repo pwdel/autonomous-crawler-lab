@@ -1,0 +1,127 @@
+{
+  "recorded": "2026-12-05T21:47:42.650554+00:00",
+  "descriptor": {
+    "path": "configs/mechanical-r2/system-placement-freeze.json",
+    "bytes": 5707123,
+    "sha256": "0d1695a608bf0d55083897f70a118b8cab0f725e176b0b691b3c791735d5e5d6"
+  },
+  "sources": [
+    "research/sources/mechanical-r2-materials-2026-12-05/manifest.json",
+    "research/sources/mechanical-r2-materials-2026-12-05/solder-stock.json",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-275.pdf",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-index.html.gz",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-rohs-2022.pdf",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-sac305.pdf"
+  ],
+  "raw_paths": [
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-275.pdf",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-index.html.gz",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-rohs-2022.pdf",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-sac305.pdf"
+  ],
+  "items": {
+    "MAT046": {
+      "reference": "MAT046",
+      "mpn": "SAC305-JOINT-EQUIVALENT",
+      "baseline_mpn": "SAC305-JOINT-EQUIVALENT",
+      "description": "Cable and junction solder deposit equivalents",
+      "quantity": 160,
+      "quantity_unit": "nominal solder deposit equivalent",
+      "mass": {
+        "mpn": "SAC305-JOINT-EQUIVALENT",
+        "installed_quantity": 160,
+        "unit_mass_g": {
+          "low": 0.025,
+          "nominal": 0.05,
+          "high": 0.1
+        },
+        "installed_mass_g": {
+          "low": 4.0,
+          "nominal": 8.0,
+          "high": 16.0
+        },
+        "provenance": {
+          "source_kind": "design_assumption",
+          "rationale": "160 equivalent common field-wire deposits (budget), plus actual 96 junction joints on carrier; 0.025/0.05/0.10 g retained metal per deposit."
+        }
+      },
+      "disposition": "distributed-solder",
+      "mpn_basis": "Historical installed allowance identifier. The proposed physical product is identified by stock_mpn.",
+      "stock_mpn": "24-7068-7617",
+      "stock_manufacturer": "Kester",
+      "stock_vendor_sku": "20AM5235",
+      "vendor_url": "https://www.newark.com/kester-solder/24-7068-7617/solder-wire-no-clean-lead-free/dp/20AM5235",
+      "manual_url": "https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?DownloadMethod=attachment&EntryId=45174&PortalId=0",
+      "identity_url": "https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?DownloadMethod=attachment&EntryId=43033&PortalId=0#page=7",
+      "second_vendor_url": "https://us.rs-online.com/product/kester-solder/24-7068-7617/71094944/",
+      "second_vendor_sku": "71094944",
+      "material": "Kester SAC305 lead-free 275 no-clean flux-cored solder wire",
+      "source": "Kester 2022 Wire, Bar and Preform Solder RoHS Product Certificate of Compliance, p. 7, exact part table. Kester 275 Flux-Cored Wire TDS, 17 May 2021, family and process. Newark product 20AM5235 corroborates MPN, 0.025 inch diameter and 1 lb package.",
+      "technical_scope": "Manufacturer identifies the stock product. MAT046 estimates distributed retained alloy. The 199 modeled collars belong to the same allowance. Joint formation, consumption, waste and reliability remain unverified.",
+      "stock_alloy": "Sn96.5Ag3Cu0.5",
+      "flux": "275",
+      "flux_classification": "ROL0",
+      "flux_content_percent": 2.2,
+      "diameter_in": 0.025,
+      "diameter_mm": 0.635,
+      "diameter_tolerance_mm": null,
+      "procurement_quantity": 1,
+      "procurement_unit": "spool",
+      "stock_mass_lb": 1,
+      "stock_mass_g": 453.59237,
+      "stock_mass_basis": "Exact conversion of nominal 1 lb net flux-cored wire. Excludes reel and packaging. Delivered mass tolerance, retained metal and flux residue unknown.",
+      "density_g_cm3": 7.37,
+      "density_source": "https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?DownloadMethod=attachment&EntryId=45147&PortalId=0#page=2",
+      "density_basis": "SAC305 bulk alloy TDS, 16 March 2022, p. 2. Applicable to retained metal volume only. Flux-cored wire and residues have different densities.",
+      "mass_basis": "Preserve 160 deposit equivalents and 4/8/16 g low/nominal/high retained metal budget. All 199 modeled swage collars in 052 have MAT046 as parent. Their mass is within the distributed allowance. Baseline reference to 96 joints describes historical provenance. Exclude spool, unconsumed stock, waste and duplicate collar mass. Reconcile measured metal and residues once a joint-level process is defined.",
+      "price_observation": null,
+      "price_basis": null,
+      "cost": null,
+      "availability": null,
+      "consumption_g": null,
+      "flux_residue_g": null,
+      "waste_g": null,
+      "physical_qualification": false,
+      "limitations": "One spool is proposed for planning. Quote exact SKU, lot and availability. Historical 50 g budget spool and per-equivalent prices are superseded for procurement. Establish actual alloy retention, residue, process waste, compatibility, electrical performance and joint strength by qualification.",
+      "manufacturer": "Kester",
+      "unit_price_usd": null,
+      "source_paths": [
+        "research/sources/mechanical-r2-materials-2026-12-05/manifest.json",
+        "research/sources/mechanical-r2-materials-2026-12-05/solder-stock.json",
+        "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-275.pdf",
+        "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-index.html.gz",
+        "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-rohs-2022.pdf",
+        "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-sac305.pdf"
+      ]
+    }
+  },
+  "inspections": [
+    {
+      "url": "https://www.newark.com/kester-solder/24-7068-7617/solder-wire-no-clean-lead-free/dp/20AM5235",
+      "scope": "Exact SKU 20AM5235. Web page inspection confirmed 24-7068-7617, nominal 0.025 inch, 1 lb and rounded 453.592 g. Direct capture failed with HTTP/2 stream error and HTTP/1.1 timeout."
+    },
+    {
+      "url": "https://us.rs-online.com/product/kester-solder/24-7068-7617/71094944/",
+      "scope": "Exact SKU 71094944 and Kester MPN in indexed product listing. Direct HTML returned HTTP 403. No stock or price observation used."
+    }
+  ],
+  "manufacturer": "Kester",
+  "vendor_url": "https://www.newark.com/kester-solder/24-7068-7617/solder-wire-no-clean-lead-free/dp/20AM5235",
+  "manual_url": "https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?DownloadMethod=attachment&EntryId=45174&PortalId=0",
+  "procurement_unit": "spool",
+  "procurement_quantity": 1,
+  "unit_price_usd": null,
+  "price_basis": null,
+  "source_paths": [
+    "research/sources/mechanical-r2-materials-2026-12-05/manifest.json",
+    "research/sources/mechanical-r2-materials-2026-12-05/solder-stock.json",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-275.pdf",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-index.html.gz",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-rohs-2022.pdf",
+    "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-sac305.pdf"
+  ],
+  "stock_mass_g": 453.59237,
+  "baseline_mpn": "SAC305-JOINT-EQUIVALENT",
+  "mpn": "24-7068-7617",
+  "scope": "Top-level procurement identity and items.MAT046 describe the same single purchase. Use items.MAT046 to update the existing inventory row. It retains the baseline deposit identifier in mpn and the physical product in stock_mpn. Do not issue a separate stock row."
+}

@@ -1,0 +1,1126 @@
+﻿2026-12-06T06:16:41.1765173Z Current runner version: '2.338.2'
+2026-12-06T06:16:41.1789789Z ##[group]Runner Image Provisioner
+2026-12-06T06:16:41.1790867Z Hosted Compute Agent
+2026-12-06T06:16:41.1791473Z Version: 20261111.635
+2026-12-06T06:16:41.1792172Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T06:16:41.1792913Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T06:16:41.1793674Z Worker ID: {01ea5810-be07-4b45-83ce-b72cc737e914}
+2026-12-06T06:16:41.1794483Z Region: westus3
+2026-12-06T06:16:41.1795040Z Cloud: Azure
+2026-12-06T06:16:41.1795624Z ##[endgroup]
+2026-12-06T06:16:41.1797395Z ##[group]Operating System
+2026-12-06T06:16:41.1798111Z Ubuntu
+2026-12-06T06:16:41.1798782Z 24.04.5
+2026-12-06T06:16:41.1799307Z LTS
+2026-12-06T06:16:41.1799855Z ##[endgroup]
+2026-12-06T06:16:41.1800442Z ##[group]Runner Image
+2026-12-06T06:16:41.1801086Z Image: ubuntu-24.04
+2026-12-06T06:16:41.1801707Z Version: 20261129.29.1
+2026-12-06T06:16:41.1802964Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T06:16:41.1804604Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T06:16:41.1805627Z ##[endgroup]
+2026-12-06T06:16:41.1806808Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T06:16:41.1809091Z Contents: read
+2026-12-06T06:16:41.1809811Z Metadata: read
+2026-12-06T06:16:41.1810390Z ##[endgroup]
+2026-12-06T06:16:41.1812467Z Secret source: Actions
+2026-12-06T06:16:41.1813546Z Cache mode: write
+2026-12-06T06:16:41.1814505Z Prepare workflow directory
+2026-12-06T06:16:41.2449773Z Prepare all required actions
+2026-12-06T06:16:41.2501924Z Getting action download info
+2026-12-06T06:16:41.5962698Z Download action repository 'actions/checkout@v7.0.1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-06T06:16:41.7578107Z Download action repository 'actions/setup-python@v7.1.0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+2026-12-06T06:16:41.9019697Z Download action repository 'actions/download-artifact@v8.0.2' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-06T06:16:42.6005703Z Download action repository 'actions/upload-artifact@v7.0.2' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-06T06:16:42.7856193Z Complete job name: native-shards (core)
+2026-12-06T06:16:42.8727421Z ##[group]Run actions/checkout@v7.0.1
+2026-12-06T06:16:42.8728554Z with:
+2026-12-06T06:16:42.8729108Z   ref: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:16:42.8729812Z   persist-credentials: false
+2026-12-06T06:16:42.8730420Z   repository: pwdel/autonomous-crawler-lab
+2026-12-06T06:16:42.8734505Z   token: ***
+2026-12-06T06:16:42.8734990Z   ssh-strict: true
+2026-12-06T06:16:42.8735478Z   ssh-user: git
+2026-12-06T06:16:42.8735949Z   clean: true
+2026-12-06T06:16:42.8736449Z   sparse-checkout-cone-mode: true
+2026-12-06T06:16:42.8737176Z   fetch-depth: 1
+2026-12-06T06:16:42.8737669Z   fetch-tags: false
+2026-12-06T06:16:42.8738168Z   show-progress: true
+2026-12-06T06:16:42.8738675Z   lfs: false
+2026-12-06T06:16:42.8739139Z   submodules: false
+2026-12-06T06:16:42.8739684Z   set-safe-directory: true
+2026-12-06T06:16:42.8740245Z   allow-unsafe-pr-checkout: false
+2026-12-06T06:16:42.8741093Z env:
+2026-12-06T06:16:42.8741658Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:16:42.8742617Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:16:42.8743458Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:16:42.8743994Z   OMP_NUM_THREADS: 1
+2026-12-06T06:16:42.8744507Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:16:42.8745028Z   MKL_NUM_THREADS: 1
+2026-12-06T06:16:42.8745514Z   SHARD: core
+2026-12-06T06:16:42.8745978Z ##[endgroup]
+2026-12-06T06:16:43.4394594Z Syncing repository: pwdel/autonomous-crawler-lab
+2026-12-06T06:16:43.4396849Z ##[group]Getting Git version info
+2026-12-06T06:16:43.4398211Z Working directory is '/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab'
+2026-12-06T06:16:43.4399593Z [command]/usr/bin/git version
+2026-12-06T06:16:43.4484929Z git version 2.56.1
+2026-12-06T06:16:43.4615262Z ##[endgroup]
+2026-12-06T06:16:43.4628296Z Temporarily overriding HOME='/home/runner/work/_temp/e3ab8948-bd32-4d72-9bd7-8cc0ad16e9e6' before making global git config changes
+2026-12-06T06:16:43.4629914Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T06:16:43.4631363Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+2026-12-06T06:16:43.4968800Z Deleting the contents of '/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab'
+2026-12-06T06:16:43.4970852Z ##[group]Determining repository object format
+2026-12-06T06:16:43.4971864Z ##[endgroup]
+2026-12-06T06:16:43.4972727Z ##[group]Initializing the repository
+2026-12-06T06:16:43.4978560Z [command]/usr/bin/git init /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+2026-12-06T06:16:43.5113947Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T06:16:43.5115955Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T06:16:43.5117964Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T06:16:43.5119328Z hint: call:
+2026-12-06T06:16:43.5120043Z hint:
+2026-12-06T06:16:43.5120931Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T06:16:43.5122013Z hint:
+2026-12-06T06:16:43.5123059Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T06:16:43.5124738Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T06:16:43.5126109Z hint:
+2026-12-06T06:16:43.5126822Z hint: 	git branch -m <name>
+2026-12-06T06:16:43.5127827Z hint:
+2026-12-06T06:16:43.5128937Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T06:16:43.5131110Z Initialized empty Git repository in /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/
+2026-12-06T06:16:43.5134748Z [command]/usr/bin/git remote add origin https://github.com/pwdel/autonomous-crawler-lab
+2026-12-06T06:16:43.5202130Z ##[endgroup]
+2026-12-06T06:16:43.5204018Z ##[group]Disabling automatic garbage collection
+2026-12-06T06:16:43.5206106Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T06:16:43.5254876Z ##[endgroup]
+2026-12-06T06:16:43.5256582Z ##[group]Setting up auth
+2026-12-06T06:16:43.5258101Z Removing SSH command configuration
+2026-12-06T06:16:43.5264503Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T06:16:43.5327146Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T06:16:43.5727299Z Removing HTTP extra header
+2026-12-06T06:16:43.5734004Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T06:16:43.5781760Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T06:16:43.6030760Z Removing includeIf entries pointing to credentials config files
+2026-12-06T06:16:43.6038679Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T06:16:43.6096614Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T06:16:43.6361439Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T06:16:43.6419567Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path /home/runner/work/_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config
+2026-12-06T06:16:43.6469976Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config
+2026-12-06T06:16:43.6527322Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config
+2026-12-06T06:16:43.6583191Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config
+2026-12-06T06:16:43.6629232Z ##[endgroup]
+2026-12-06T06:16:43.6630183Z ##[group]Fetching the repository
+2026-12-06T06:16:43.6636447Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:06.4500515Z From https://github.com/pwdel/autonomous-crawler-lab
+2026-12-06T06:17:06.4501500Z  * branch            eea2bd399004cbd0d8715f96a84a1cbf0f180a35 -> FETCH_HEAD
+2026-12-06T06:17:06.4510933Z [command]/usr/bin/git rev-parse --verify --quiet eea2bd399004cbd0d8715f96a84a1cbf0f180a35^{object}
+2026-12-06T06:17:06.4553806Z eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:06.4559640Z ##[endgroup]
+2026-12-06T06:17:06.4560479Z ##[group]Determining the checkout info
+2026-12-06T06:17:06.4561437Z ##[endgroup]
+2026-12-06T06:17:06.4567180Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T06:17:06.4644610Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T06:17:06.4696052Z ##[group]Checking out the ref
+2026-12-06T06:17:06.4700403Z [command]/usr/bin/git checkout --progress --force eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:07.5494325Z Updating files:  14% (1119/7674)
+2026-12-06T06:17:07.7894113Z Updating files:  15% (1152/7674)
+2026-12-06T06:17:08.0591791Z Updating files:  16% (1228/7674)
+2026-12-06T06:17:08.0726577Z Updating files:  17% (1305/7674)
+2026-12-06T06:17:08.0791670Z Updating files:  18% (1382/7674)
+2026-12-06T06:17:08.0971273Z Updating files:  19% (1459/7674)
+2026-12-06T06:17:08.1165009Z Updating files:  20% (1535/7674)
+2026-12-06T06:17:08.1293915Z Updating files:  21% (1612/7674)
+2026-12-06T06:17:08.2120866Z Updating files:  22% (1689/7674)
+2026-12-06T06:17:08.2733428Z Updating files:  23% (1766/7674)
+2026-12-06T06:17:08.4705474Z Updating files:  24% (1842/7674)
+2026-12-06T06:17:08.4819409Z Updating files:  25% (1919/7674)
+2026-12-06T06:17:08.5202149Z Updating files:  25% (1935/7674)
+2026-12-06T06:17:08.5448564Z Updating files:  26% (1996/7674)
+2026-12-06T06:17:08.6281354Z Updating files:  27% (2072/7674)
+2026-12-06T06:17:08.6681169Z Updating files:  28% (2149/7674)
+2026-12-06T06:17:08.7032551Z Updating files:  29% (2226/7674)
+2026-12-06T06:17:08.7370816Z Updating files:  30% (2303/7674)
+2026-12-06T06:17:08.7690171Z Updating files:  31% (2379/7674)
+2026-12-06T06:17:08.8013441Z Updating files:  32% (2456/7674)
+2026-12-06T06:17:08.8311008Z Updating files:  33% (2533/7674)
+2026-12-06T06:17:08.8590893Z Updating files:  34% (2610/7674)
+2026-12-06T06:17:08.8771808Z Updating files:  35% (2686/7674)
+2026-12-06T06:17:08.9005803Z Updating files:  36% (2763/7674)
+2026-12-06T06:17:08.9139688Z Updating files:  37% (2840/7674)
+2026-12-06T06:17:08.9265520Z Updating files:  38% (2917/7674)
+2026-12-06T06:17:09.1394016Z Updating files:  39% (2993/7674)
+2026-12-06T06:17:09.3754872Z Updating files:  40% (3070/7674)
+2026-12-06T06:17:09.4864072Z Updating files:  41% (3147/7674)
+2026-12-06T06:17:09.6289344Z Updating files:  41% (3180/7674)
+2026-12-06T06:17:09.8756429Z Updating files:  42% (3224/7674)
+2026-12-06T06:17:10.1271117Z Updating files:  43% (3300/7674)
+2026-12-06T06:17:10.3796423Z Updating files:  44% (3377/7674)
+2026-12-06T06:17:10.4839951Z Updating files:  45% (3454/7674)
+2026-12-06T06:17:10.6222644Z Updating files:  45% (3486/7674)
+2026-12-06T06:17:10.9118831Z Updating files:  46% (3531/7674)
+2026-12-06T06:17:11.1590574Z Updating files:  47% (3607/7674)
+2026-12-06T06:17:11.1877928Z Updating files:  48% (3684/7674)
+2026-12-06T06:17:11.2150162Z Updating files:  49% (3761/7674)
+2026-12-06T06:17:11.2681549Z Updating files:  50% (3837/7674)
+2026-12-06T06:17:11.3049213Z Updating files:  51% (3914/7674)
+2026-12-06T06:17:11.3313530Z Updating files:  52% (3991/7674)
+2026-12-06T06:17:11.3724038Z Updating files:  53% (4068/7674)
+2026-12-06T06:17:11.4301593Z Updating files:  54% (4144/7674)
+2026-12-06T06:17:11.4435744Z Updating files:  55% (4221/7674)
+2026-12-06T06:17:11.4589505Z Updating files:  56% (4298/7674)
+2026-12-06T06:17:11.4822622Z Updating files:  57% (4375/7674)
+2026-12-06T06:17:11.7596594Z Updating files:  57% (4383/7674)
+2026-12-06T06:17:11.9443611Z Updating files:  58% (4451/7674)
+2026-12-06T06:17:12.0943511Z Updating files:  59% (4528/7674)
+2026-12-06T06:17:12.1965619Z Updating files:  60% (4605/7674)
+2026-12-06T06:17:12.2023548Z Updating files:  61% (4682/7674)
+2026-12-06T06:17:12.2138585Z Updating files:  62% (4758/7674)
+2026-12-06T06:17:12.2178648Z Updating files:  63% (4835/7674)
+2026-12-06T06:17:12.2229341Z Updating files:  64% (4912/7674)
+2026-12-06T06:17:12.2323955Z Updating files:  65% (4989/7674)
+2026-12-06T06:17:12.2374265Z Updating files:  66% (5065/7674)
+2026-12-06T06:17:12.2467508Z Updating files:  67% (5142/7674)
+2026-12-06T06:17:12.3001732Z Updating files:  68% (5219/7674)
+2026-12-06T06:17:12.3650088Z Updating files:  69% (5296/7674)
+2026-12-06T06:17:12.4323847Z Updating files:  70% (5372/7674)
+2026-12-06T06:17:12.4812779Z Updating files:  71% (5449/7674)
+2026-12-06T06:17:12.5069715Z Updating files:  71% (5494/7674)
+2026-12-06T06:17:12.5740975Z Updating files:  72% (5526/7674)
+2026-12-06T06:17:12.6341620Z Updating files:  73% (5603/7674)
+2026-12-06T06:17:12.6772791Z Updating files:  74% (5679/7674)
+2026-12-06T06:17:12.7018302Z Updating files:  75% (5756/7674)
+2026-12-06T06:17:12.8221249Z Updating files:  76% (5833/7674)
+2026-12-06T06:17:12.8407126Z Updating files:  77% (5909/7674)
+2026-12-06T06:17:12.8578789Z Updating files:  78% (5986/7674)
+2026-12-06T06:17:12.9628757Z Updating files:  79% (6063/7674)
+2026-12-06T06:17:13.0508236Z Updating files:  80% (6140/7674)
+2026-12-06T06:17:13.1025389Z Updating files:  81% (6216/7674)
+2026-12-06T06:17:13.1704924Z Updating files:  82% (6293/7674)
+2026-12-06T06:17:13.2524906Z Updating files:  83% (6370/7674)
+2026-12-06T06:17:13.3354650Z Updating files:  84% (6447/7674)
+2026-12-06T06:17:13.3540838Z Updating files:  85% (6523/7674)
+2026-12-06T06:17:13.3722312Z Updating files:  86% (6600/7674)
+2026-12-06T06:17:13.3885616Z Updating files:  87% (6677/7674)
+2026-12-06T06:17:13.4053246Z Updating files:  88% (6754/7674)
+2026-12-06T06:17:13.4225590Z Updating files:  89% (6830/7674)
+2026-12-06T06:17:13.4840512Z Updating files:  90% (6907/7674)
+2026-12-06T06:17:13.5036608Z Updating files:  90% (6964/7674)
+2026-12-06T06:17:13.5479602Z Updating files:  91% (6984/7674)
+2026-12-06T06:17:13.5681716Z Updating files:  92% (7061/7674)
+2026-12-06T06:17:13.6375840Z Updating files:  93% (7137/7674)
+2026-12-06T06:17:13.6819360Z Updating files:  94% (7214/7674)
+2026-12-06T06:17:13.7015280Z Updating files:  95% (7291/7674)
+2026-12-06T06:17:13.7317888Z Updating files:  96% (7368/7674)
+2026-12-06T06:17:13.7711310Z Updating files:  97% (7444/7674)
+2026-12-06T06:17:13.7765566Z Updating files:  98% (7521/7674)
+2026-12-06T06:17:13.7965636Z Updating files:  99% (7598/7674)
+2026-12-06T06:17:13.7966264Z Updating files: 100% (7674/7674)
+2026-12-06T06:17:13.7966783Z Updating files: 100% (7674/7674), done.
+2026-12-06T06:17:13.8377197Z Note: switching to 'eea2bd399004cbd0d8715f96a84a1cbf0f180a35'.
+2026-12-06T06:17:13.8377703Z 
+2026-12-06T06:17:13.8378040Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-06T06:17:13.8378865Z changes and commit them, and you can discard any commits you make in this
+2026-12-06T06:17:13.8379668Z state without impacting any branches by switching back to a branch.
+2026-12-06T06:17:13.8380151Z 
+2026-12-06T06:17:13.8380513Z If you want to create a new branch to retain commits you create, you may
+2026-12-06T06:17:13.8381308Z do so (now or later) by using -c with the switch command. Example:
+2026-12-06T06:17:13.8382394Z 
+2026-12-06T06:17:13.8382594Z   git switch -c <new-branch-name>
+2026-12-06T06:17:13.8382875Z 
+2026-12-06T06:17:13.8383032Z Or undo this operation with:
+2026-12-06T06:17:13.8383299Z 
+2026-12-06T06:17:13.8383428Z   git switch -
+2026-12-06T06:17:13.8383612Z 
+2026-12-06T06:17:13.8383936Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-06T06:17:13.8384467Z 
+2026-12-06T06:17:13.8384846Z HEAD is now at eea2bd3 Execute registered guide construction study 055 run 01
+2026-12-06T06:17:13.8408174Z ##[endgroup]
+2026-12-06T06:17:13.8457839Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T06:17:13.8497590Z eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:13.8509333Z ##[group]Removing auth
+2026-12-06T06:17:13.8510169Z Removing SSH command configuration
+2026-12-06T06:17:13.8519544Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T06:17:13.8578912Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T06:17:13.8872439Z Removing HTTP extra header
+2026-12-06T06:17:13.8889843Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T06:17:13.8934037Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T06:17:13.9211752Z Removing includeIf entries pointing to credentials config files
+2026-12-06T06:17:13.9215522Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T06:17:13.9263871Z includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path
+2026-12-06T06:17:13.9264909Z includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path
+2026-12-06T06:17:13.9265515Z includeif.gitdir:/github/workspace/.git.path
+2026-12-06T06:17:13.9265886Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-06T06:17:13.9278861Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path
+2026-12-06T06:17:13.9317723Z /home/runner/work/_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config
+2026-12-06T06:17:13.9330329Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-a761407e\-9a12\-46cc\-9e74\-2d2e78fcddd7\.config
+2026-12-06T06:17:13.9390275Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path
+2026-12-06T06:17:13.9433489Z /home/runner/work/_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config
+2026-12-06T06:17:13.9443534Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-a761407e\-9a12\-46cc\-9e74\-2d2e78fcddd7\.config
+2026-12-06T06:17:13.9498235Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-06T06:17:13.9539828Z /github/runner_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config
+2026-12-06T06:17:13.9548602Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-a761407e\-9a12\-46cc\-9e74\-2d2e78fcddd7\.config
+2026-12-06T06:17:13.9602822Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-06T06:17:13.9641737Z /github/runner_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config
+2026-12-06T06:17:13.9650694Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-a761407e\-9a12\-46cc\-9e74\-2d2e78fcddd7\.config
+2026-12-06T06:17:13.9702819Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T06:17:13.9969364Z Removing credentials config '/home/runner/work/_temp/git-credentials-a761407e-9a12-46cc-9e74-2d2e78fcddd7.config'
+2026-12-06T06:17:13.9980959Z ##[endgroup]
+2026-12-06T06:17:14.0257903Z ##[group]Run actions/setup-python@v7.1.0
+2026-12-06T06:17:14.0258234Z with:
+2026-12-06T06:17:14.0258445Z   python-version: 3.11.15
+2026-12-06T06:17:14.0258691Z   check-latest: false
+2026-12-06T06:17:14.0261052Z   token: ***
+2026-12-06T06:17:14.0261385Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+2026-12-06T06:17:14.0261782Z   update-environment: true
+2026-12-06T06:17:14.0262024Z   allow-prereleases: false
+2026-12-06T06:17:14.0262252Z   freethreaded: false
+2026-12-06T06:17:14.0262472Z env:
+2026-12-06T06:17:14.0262707Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:14.0263125Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:14.0263504Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:14.0263719Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:14.0263927Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:14.0264140Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:14.0264332Z   SHARD: core
+2026-12-06T06:17:14.0264552Z ##[endgroup]
+2026-12-06T06:17:14.1491534Z ##[group]Installed versions
+2026-12-06T06:17:14.1509201Z Version 3.11.15 was not found in the local cache
+2026-12-06T06:17:15.3040489Z Version 3.11.15 is available for downloading
+2026-12-06T06:17:15.3041986Z Download from "https://github.com/actions/python-versions/releases/download/3.11.15-27649667267/python-3.11.15-linux-24.04-x64.tar.gz"
+2026-12-06T06:17:16.2839249Z Extract downloaded archive
+2026-12-06T06:17:16.3439848Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/a7ccb17a-e746-42e7-940d-d378ff17f172 -f /home/runner/work/_temp/7f51d6a4-a14a-46bd-99b6-471bcdbd9402
+2026-12-06T06:17:18.3023091Z Execute installation script
+2026-12-06T06:17:18.3144868Z Check if Python hostedtoolcache folder exist...
+2026-12-06T06:17:18.3145468Z Create Python 3.11.15 folder
+2026-12-06T06:17:18.3159054Z Copy Python binaries to hostedtoolcache folder
+2026-12-06T06:17:18.9490870Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+2026-12-06T06:17:18.9535978Z Upgrading pip...
+2026-12-06T06:17:20.8585329Z Collecting pip
+2026-12-06T06:17:20.9161421Z Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+2026-12-06T06:17:20.9309865Z Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+2026-12-06T06:17:20.9855462Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 38.9 MB/s eta 0:00:00
+2026-12-06T06:17:20.9855936Z 
+2026-12-06T06:17:21.0371524Z Installing collected packages: pip
+2026-12-06T06:17:21.0372190Z Attempting uninstall: pip
+2026-12-06T06:17:21.0394183Z Found existing installation: pip 24.0
+2026-12-06T06:17:21.0794459Z Uninstalling pip-24.0:
+2026-12-06T06:17:21.0853960Z Successfully uninstalled pip-24.0
+2026-12-06T06:17:21.9987375Z Successfully installed pip-26.3
+2026-12-06T06:17:22.0691099Z Create complete file
+2026-12-06T06:17:22.0730659Z Successfully set up CPython (3.11.15)
+2026-12-06T06:17:22.0731799Z ##[endgroup]
+2026-12-06T06:17:22.0920348Z ##[group]Run python -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt
+2026-12-06T06:17:22.0921047Z [36;1mpython -m pip install -r configs/mechanical-r2/cad-requirements-lock.txt[0m
+2026-12-06T06:17:22.0971453Z shell: /usr/bin/bash -e {0}
+2026-12-06T06:17:22.0971734Z env:
+2026-12-06T06:17:22.0971993Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:22.0972451Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:22.0972853Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:22.0973089Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:22.0973547Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:22.0973767Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:22.0973964Z   SHARD: core
+2026-12-06T06:17:22.0974223Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:22.0974675Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:17:22.0975141Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:22.0975533Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:22.0975916Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:22.0976304Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:17:22.0976628Z ##[endgroup]
+2026-12-06T06:17:22.4981704Z Collecting anytree==2.13.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 1))
+2026-12-06T06:17:22.5539959Z   Downloading anytree-2.13.0-py3-none-any.whl.metadata (8.0 kB)
+2026-12-06T06:17:22.5679883Z Collecting asttokens==3.0.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 2))
+2026-12-06T06:17:22.5718734Z   Downloading asttokens-3.0.2-py3-none-any.whl.metadata (5.7 kB)
+2026-12-06T06:17:22.5848120Z Collecting bd_materials==0.2.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 3))
+2026-12-06T06:17:22.5899248Z   Downloading bd_materials-0.2.6-py3-none-any.whl.metadata (33 kB)
+2026-12-06T06:17:22.6114107Z Collecting build123d==0.13.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 4))
+2026-12-06T06:17:22.6159008Z   Downloading build123d-0.13.0-py3-none-any.whl.metadata (14 kB)
+2026-12-06T06:17:22.6497293Z Collecting cadquery-ocp-novtk==8.0.1.1.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 5))
+2026-12-06T06:17:22.6543439Z   Downloading cadquery_ocp_novtk-8.0.1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (886 bytes)
+2026-12-06T06:17:22.6649845Z Collecting cadquery-ocp-proxy==8.0.1.1.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 6))
+2026-12-06T06:17:22.6684849Z   Downloading cadquery_ocp_proxy-8.0.1.1.0-py3-none-any.whl.metadata (4.7 kB)
+2026-12-06T06:17:22.6841258Z Collecting certifi==2026.11.20 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 7))
+2026-12-06T06:17:22.6880759Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+2026-12-06T06:17:22.8132571Z Collecting charset-normalizer==3.5.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 8))
+2026-12-06T06:17:22.8173980Z   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+2026-12-06T06:17:22.8355115Z Collecting cloudpickle==3.1.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 9))
+2026-12-06T06:17:22.8394943Z   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+2026-12-06T06:17:22.8583467Z Collecting dataclasses-json==0.6.7 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 10))
+2026-12-06T06:17:22.8622576Z   Downloading dataclasses_json-0.6.7-py3-none-any.whl.metadata (25 kB)
+2026-12-06T06:17:22.8763770Z Collecting Deprecated==1.3.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 11))
+2026-12-06T06:17:22.8799484Z   Downloading deprecated-1.3.1-py2.py3-none-any.whl.metadata (5.9 kB)
+2026-12-06T06:17:22.8933310Z Collecting executing==2.3.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 12))
+2026-12-06T06:17:22.8969458Z   Downloading executing-2.3.0-py3-none-any.whl.metadata (9.1 kB)
+2026-12-06T06:17:22.9894130Z Collecting ezdxf==1.4.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 13))
+2026-12-06T06:17:22.9935372Z   Downloading ezdxf-1.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (10 kB)
+2026-12-06T06:17:23.1260198Z Collecting fonttools==4.69.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 14))
+2026-12-06T06:17:23.1297339Z   Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+2026-12-06T06:17:23.1567616Z Collecting idna==3.21 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 15))
+2026-12-06T06:17:23.1604679Z   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+2026-12-06T06:17:23.1902765Z Collecting ipython==9.19.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 16))
+2026-12-06T06:17:23.1940587Z   Downloading ipython-9.19.1-py3-none-any.whl.metadata (4.6 kB)
+2026-12-06T06:17:23.2275045Z Collecting ipython_pygments_lexers==1.2.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 17))
+2026-12-06T06:17:23.2309186Z   Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl.metadata (1.5 kB)
+2026-12-06T06:17:23.2435516Z Collecting jedi==0.20.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 18))
+2026-12-06T06:17:23.2472416Z   Downloading jedi-0.20.1-py2.py3-none-any.whl.metadata (23 kB)
+2026-12-06T06:17:23.2697479Z Collecting joblib==1.6.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 19))
+2026-12-06T06:17:23.2733026Z   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+2026-12-06T06:17:23.2886048Z Collecting lib3mf==2.5.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 20))
+2026-12-06T06:17:23.2924429Z   Downloading lib3mf-2.5.0-py3-none-manylinux2014_x86_64.whl.metadata (6.2 kB)
+2026-12-06T06:17:23.3212111Z Collecting marshmallow==3.26.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 21))
+2026-12-06T06:17:23.3249558Z   Downloading marshmallow-3.26.2-py3-none-any.whl.metadata (7.3 kB)
+2026-12-06T06:17:23.3367825Z Collecting matplotlib-inline==0.2.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 22))
+2026-12-06T06:17:23.3412665Z   Downloading matplotlib_inline-0.2.2-py3-none-any.whl.metadata (2.4 kB)
+2026-12-06T06:17:23.3562994Z Collecting mpmath==1.3.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 23))
+2026-12-06T06:17:23.3597409Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+2026-12-06T06:17:23.3709606Z Collecting mypy_extensions==1.2.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 24))
+2026-12-06T06:17:23.3742405Z   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+2026-12-06T06:17:23.4099706Z Collecting narwhals==2.30.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 25))
+2026-12-06T06:17:23.4136624Z   Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+2026-12-06T06:17:23.6445188Z Collecting numpy==2.4.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 26))
+2026-12-06T06:17:23.6482656Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-06T06:17:23.6615999Z Collecting ocp_gordon==0.3.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 27))
+2026-12-06T06:17:23.6659034Z   Downloading ocp_gordon-0.3.1-py3-none-any.whl.metadata (5.2 kB)
+2026-12-06T06:17:23.6773839Z Collecting ocpsvg==0.7.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 28))
+2026-12-06T06:17:23.6820970Z   Downloading ocpsvg-0.7.0-py3-none-any.whl.metadata (918 bytes)
+2026-12-06T06:17:23.6961736Z Collecting packaging==26.4 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 29))
+2026-12-06T06:17:23.6998840Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+2026-12-06T06:17:23.7142658Z Collecting parso==0.8.7 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 30))
+2026-12-06T06:17:23.7177886Z   Downloading parso-0.8.7-py2.py3-none-any.whl.metadata (8.2 kB)
+2026-12-06T06:17:23.7298315Z Collecting pexpect==4.9.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 31))
+2026-12-06T06:17:23.7333731Z   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+2026-12-06T06:17:23.9114948Z Collecting pillow==13.0.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 32))
+2026-12-06T06:17:23.9154871Z   Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-06T06:17:23.9361414Z Collecting platformdirs==4.14.9 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 33))
+2026-12-06T06:17:23.9400782Z   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+2026-12-06T06:17:23.9634359Z Collecting prompt_toolkit==3.0.53 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 34))
+2026-12-06T06:17:23.9671734Z   Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+2026-12-06T06:17:24.0264920Z Collecting psutil==7.2.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 35))
+2026-12-06T06:17:24.0304826Z   Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+2026-12-06T06:17:24.0445245Z Collecting ptyprocess==0.7.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 36))
+2026-12-06T06:17:24.0481420Z   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+2026-12-06T06:17:24.0587500Z Collecting pure_eval==0.2.4 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 37))
+2026-12-06T06:17:24.0629597Z   Downloading pure_eval-0.2.4-py3-none-any.whl.metadata (6.4 kB)
+2026-12-06T06:17:24.0764817Z Collecting pygltflib==1.16.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 38))
+2026-12-06T06:17:24.0814546Z   Downloading pygltflib-1.16.5-py3-none-any.whl.metadata (33 kB)
+2026-12-06T06:17:24.0997180Z Collecting Pygments==2.21.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 39))
+2026-12-06T06:17:24.1039987Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-06T06:17:24.1248334Z Collecting pyparsing==3.3.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 40))
+2026-12-06T06:17:24.1284053Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+2026-12-06T06:17:24.1479368Z Collecting requests==2.34.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 41))
+2026-12-06T06:17:24.1515745Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+2026-12-06T06:17:24.2302745Z Collecting scikit-learn==1.9.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 42))
+2026-12-06T06:17:24.2341132Z   Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+2026-12-06T06:17:24.3516292Z Collecting scipy==1.17.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 43))
+2026-12-06T06:17:24.3555025Z   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-12-06T06:17:24.3775645Z Collecting stack-data==0.6.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 44))
+2026-12-06T06:17:24.3810916Z   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+2026-12-06T06:17:24.3983551Z Collecting svgelements==1.9.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 45))
+2026-12-06T06:17:24.4017533Z   Downloading svgelements-1.9.6-py2.py3-none-any.whl.metadata (44 kB)
+2026-12-06T06:17:24.4163781Z Collecting svgpathtools==1.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 46))
+2026-12-06T06:17:24.4195467Z   Downloading svgpathtools-1.8.0-py2.py3-none-any.whl.metadata (22 kB)
+2026-12-06T06:17:24.4336134Z Collecting svgwrite==1.4.3 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 47))
+2026-12-06T06:17:24.4371980Z   Downloading svgwrite-1.4.3-py3-none-any.whl.metadata (8.8 kB)
+2026-12-06T06:17:24.4530423Z Collecting sympy==1.14.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 48))
+2026-12-06T06:17:24.4567630Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+2026-12-06T06:17:24.4679579Z Collecting threadpoolctl==3.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 49))
+2026-12-06T06:17:24.4713674Z   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+2026-12-06T06:17:24.4844803Z Collecting threejs-materials==1.2.5 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 50))
+2026-12-06T06:17:24.4890580Z   Downloading threejs_materials-1.2.5-py3-none-any.whl.metadata (56 kB)
+2026-12-06T06:17:24.5063378Z Collecting traitlets==5.16.1 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 51))
+2026-12-06T06:17:24.5095628Z   Downloading traitlets-5.16.1-py3-none-any.whl.metadata (10 kB)
+2026-12-06T06:17:24.5218918Z Collecting trianglesolver==1.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 52))
+2026-12-06T06:17:24.5254924Z   Downloading trianglesolver-1.2-py3-none-any.whl.metadata (1.7 kB)
+2026-12-06T06:17:24.5373252Z Collecting typing-inspect==0.9.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 53))
+2026-12-06T06:17:24.5406583Z   Downloading typing_inspect-0.9.0-py3-none-any.whl.metadata (1.5 kB)
+2026-12-06T06:17:24.5553081Z Collecting typing_extensions==4.16.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 54))
+2026-12-06T06:17:24.5591789Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-06T06:17:24.5774492Z Collecting urllib3==2.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 55))
+2026-12-06T06:17:24.5807850Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+2026-12-06T06:17:24.6344612Z Collecting wcwidth==0.9.6 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 56))
+2026-12-06T06:17:24.6384414Z   Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+2026-12-06T06:17:24.6513981Z Collecting webcolors==24.8.0 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 57))
+2026-12-06T06:17:24.6545898Z   Downloading webcolors-24.8.0-py3-none-any.whl.metadata (2.6 kB)
+2026-12-06T06:17:24.9853668Z Collecting wrapt==2.5.2 (from -r configs/mechanical-r2/cad-requirements-lock.txt (line 58))
+2026-12-06T06:17:24.9895047Z   Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+2026-12-06T06:17:25.0582125Z Downloading anytree-2.13.0-py3-none-any.whl (45 kB)
+2026-12-06T06:17:25.0641339Z Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+2026-12-06T06:17:25.0694892Z Downloading bd_materials-0.2.6-py3-none-any.whl (79 kB)
+2026-12-06T06:17:25.0784221Z Downloading threejs_materials-1.2.5-py3-none-any.whl (89.8 MB)
+2026-12-06T06:17:25.6900129Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.8/89.8 MB 147.8 MB/s  0:00:00
+2026-12-06T06:17:25.6937503Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+2026-12-06T06:17:25.7490591Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 316.7 MB/s  0:00:00
+2026-12-06T06:17:25.7527861Z Downloading pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+2026-12-06T06:17:25.7753304Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 340.0 MB/s  0:00:00
+2026-12-06T06:17:25.7788411Z Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+2026-12-06T06:17:25.7845139Z Downloading pygltflib-1.16.5-py3-none-any.whl (27 kB)
+2026-12-06T06:17:25.7900390Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-12-06T06:17:25.7958107Z Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+2026-12-06T06:17:25.8016199Z Downloading idna-3.21-py3-none-any.whl (69 kB)
+2026-12-06T06:17:25.8076111Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+2026-12-06T06:17:25.8134059Z Downloading webcolors-24.8.0-py3-none-any.whl (15 kB)
+2026-12-06T06:17:25.8221856Z Downloading build123d-0.13.0-py3-none-any.whl (387 kB)
+2026-12-06T06:17:25.8294424Z Downloading cadquery_ocp_novtk-8.0.1.1.0-cp311-cp311-manylinux_2_28_x86_64.whl (66.6 MB)
+2026-12-06T06:17:26.4997820Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.6/66.6 MB 103.2 MB/s  0:00:00
+2026-12-06T06:17:26.5060445Z Downloading ezdxf-1.4.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.0 MB)
+2026-12-06T06:17:26.5298654Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 219.7 MB/s  0:00:00
+2026-12-06T06:17:26.5338047Z Downloading fonttools-4.69.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+2026-12-06T06:17:26.5767878Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 174.6 MB/s  0:00:00
+2026-12-06T06:17:26.5803986Z Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+2026-12-06T06:17:26.5857561Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 128.1 MB/s  0:00:00
+2026-12-06T06:17:26.5896492Z Downloading ocp_gordon-0.3.1-py3-none-any.whl (52 kB)
+2026-12-06T06:17:26.5953216Z Downloading cadquery_ocp_proxy-8.0.1.1.0-py3-none-any.whl (3.2 kB)
+2026-12-06T06:17:26.6004995Z Downloading ocpsvg-0.7.0-py3-none-any.whl (20 kB)
+2026-12-06T06:17:26.6061060Z Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+2026-12-06T06:17:26.6278011Z Downloading scikit_learn-1.9.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.3 MB)
+2026-12-06T06:17:26.6760698Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 198.1 MB/s  0:00:00
+2026-12-06T06:17:26.6798511Z Downloading svgelements-1.9.6-py2.py3-none-any.whl (137 kB)
+2026-12-06T06:17:26.6858633Z Downloading svgpathtools-1.8.0-py2.py3-none-any.whl (70 kB)
+2026-12-06T06:17:26.6913832Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-06T06:17:26.6994360Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+2026-12-06T06:17:26.7049949Z Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+2026-12-06T06:17:26.7103519Z Downloading dataclasses_json-0.6.7-py3-none-any.whl (28 kB)
+2026-12-06T06:17:26.7156056Z Downloading marshmallow-3.26.2-py3-none-any.whl (50 kB)
+2026-12-06T06:17:26.7210487Z Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
+2026-12-06T06:17:26.7260000Z Downloading deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
+2026-12-06T06:17:26.7312788Z Downloading wrapt-2.5.2-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (240 kB)
+2026-12-06T06:17:26.7370050Z Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+2026-12-06T06:17:26.7430462Z Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+2026-12-06T06:17:26.7482380Z Downloading jedi-0.20.1-py2.py3-none-any.whl (4.9 MB)
+2026-12-06T06:17:26.7648355Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 335.3 MB/s  0:00:00
+2026-12-06T06:17:26.7683332Z Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+2026-12-06T06:17:26.7739795Z Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+2026-12-06T06:17:26.7798535Z Downloading lib3mf-2.5.0-py3-none-manylinux2014_x86_64.whl (1.6 MB)
+2026-12-06T06:17:26.7900476Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 211.4 MB/s  0:00:00
+2026-12-06T06:17:26.7937489Z Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+2026-12-06T06:17:26.7991738Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+2026-12-06T06:17:26.8053980Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 66.8 MB/s  0:00:00
+2026-12-06T06:17:26.8090564Z Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+2026-12-06T06:17:26.8148887Z Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+2026-12-06T06:17:26.8215118Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+2026-12-06T06:17:26.8273928Z Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+2026-12-06T06:17:26.8333020Z Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+2026-12-06T06:17:26.8393705Z Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+2026-12-06T06:17:26.8448646Z Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+2026-12-06T06:17:26.8502296Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-06T06:17:26.8568319Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 228.0 MB/s  0:00:00
+2026-12-06T06:17:26.8605365Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+2026-12-06T06:17:26.8659876Z Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-12-06T06:17:26.9757580Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 327.5 MB/s  0:00:00
+2026-12-06T06:17:26.9795902Z Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+2026-12-06T06:17:26.9853524Z Downloading svgwrite-1.4.3-py3-none-any.whl (67 kB)
+2026-12-06T06:17:26.9908857Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+2026-12-06T06:17:27.0131514Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 308.7 MB/s  0:00:00
+2026-12-06T06:17:27.0171115Z Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+2026-12-06T06:17:27.0225049Z Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+2026-12-06T06:17:27.0307900Z Downloading trianglesolver-1.2-py3-none-any.whl (5.4 kB)
+2026-12-06T06:17:27.0362236Z Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+2026-12-06T06:17:27.0421743Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 153.5 MB/s  0:00:00
+2026-12-06T06:17:27.6158282Z Installing collected packages: trianglesolver, svgelements, pure_eval, ptyprocess, mpmath, lib3mf, wrapt, webcolors, wcwidth, urllib3, typing_extensions, traitlets, threadpoolctl, sympy, svgwrite, pyparsing, Pygments, psutil, platformdirs, pillow, pexpect, parso, packaging, numpy, narwhals, mypy_extensions, idna, fonttools, executing, cloudpickle, charset-normalizer, certifi, cadquery-ocp-proxy, asttokens, anytree, typing-inspect, stack-data, scipy, requests, prompt_toolkit, ocpsvg, matplotlib-inline, marshmallow, joblib, jedi, ipython_pygments_lexers, ezdxf, Deprecated, cadquery-ocp-novtk, svgpathtools, scikit-learn, ocp_gordon, ipython, dataclasses-json, pygltflib, threejs-materials, bd_materials, build123d
+2026-12-06T06:17:49.3635538Z 
+2026-12-06T06:17:49.3665089Z Successfully installed Deprecated-1.3.1 Pygments-2.21.0 anytree-2.13.0 asttokens-3.0.2 bd_materials-0.2.6 build123d-0.13.0 cadquery-ocp-novtk-8.0.1.1.0 cadquery-ocp-proxy-8.0.1.1.0 certifi-2026.11.20 charset-normalizer-3.5.3 cloudpickle-3.1.3 dataclasses-json-0.6.7 executing-2.3.0 ezdxf-1.4.5 fonttools-4.69.1 idna-3.21 ipython-9.19.1 ipython_pygments_lexers-1.2.0 jedi-0.20.1 joblib-1.6.0 lib3mf-2.5.0 marshmallow-3.26.2 matplotlib-inline-0.2.2 mpmath-1.3.0 mypy_extensions-1.2.0 narwhals-2.30.0 numpy-2.4.6 ocp_gordon-0.3.1 ocpsvg-0.7.0 packaging-26.4 parso-0.8.7 pexpect-4.9.0 pillow-13.0.0 platformdirs-4.14.9 prompt_toolkit-3.0.53 psutil-7.2.2 ptyprocess-0.7.0 pure_eval-0.2.4 pygltflib-1.16.5 pyparsing-3.3.3 requests-2.34.2 scikit-learn-1.9.1 scipy-1.17.1 stack-data-0.6.3 svgelements-1.9.6 svgpathtools-1.8.0 svgwrite-1.4.3 sympy-1.14.0 threadpoolctl-3.8.0 threejs-materials-1.2.5 traitlets-5.16.1 trianglesolver-1.2 typing-inspect-0.9.0 typing_extensions-4.16.0 urllib3-2.8.0 wcwidth-0.9.6 webcolors-24.8.0 wrapt-2.5.2
+2026-12-06T06:17:49.5864472Z ##[group]Run python - <<'PY'
+2026-12-06T06:17:49.5864835Z [36;1mpython - <<'PY'[0m
+2026-12-06T06:17:49.5865085Z [36;1mfrom hashlib import sha256[0m
+2026-12-06T06:17:49.5865444Z [36;1mfrom importlib.metadata import version[0m
+2026-12-06T06:17:49.5865746Z [36;1mimport json[0m
+2026-12-06T06:17:49.5865955Z [36;1mimport os[0m
+2026-12-06T06:17:49.5866162Z [36;1mimport platform[0m
+2026-12-06T06:17:49.5866402Z [36;1mfrom pathlib import Path[0m
+2026-12-06T06:17:49.5866660Z [36;1mimport subprocess[0m
+2026-12-06T06:17:49.5866879Z [36;1m[0m
+2026-12-06T06:17:49.5867693Z [36;1msource = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()[0m
+2026-12-06T06:17:49.5868174Z [36;1mif source != os.environ['SOURCE_SHA']:[0m
+2026-12-06T06:17:49.5868606Z [36;1m    raise SystemExit('Checkout does not match the exact requested source SHA')[0m
+2026-12-06T06:17:49.5869120Z [36;1mif platform.python_version() != os.environ['NATIVE_PYTHON']:[0m
+2026-12-06T06:17:49.5869603Z [36;1m    raise SystemExit('Python does not match the native pin')[0m
+2026-12-06T06:17:49.5870099Z [36;1mlock = Path('configs/mechanical-r2/cad-requirements-lock.txt').read_bytes()[0m
+2026-12-06T06:17:49.5870659Z [36;1mpins = dict(line.split('==', 1) for line in lock.decode().splitlines() if line)[0m
+2026-12-06T06:17:49.5871187Z [36;1m# The aggregate compares the committed lock against installed versions[0m
+2026-12-06T06:17:49.5871680Z [36;1m# reported by native jobs. It does not need CAD packages itself.[0m
+2026-12-06T06:17:49.5872111Z [36;1mif os.environ.get('COMPARE_LOCK_ONLY') != '1':[0m
+2026-12-06T06:17:49.5872519Z [36;1m    installed = {name: version(name) for name in pins}[0m
+2026-12-06T06:17:49.5872853Z [36;1m    if installed != pins:[0m
+2026-12-06T06:17:49.5873269Z [36;1m        raise SystemExit(f'Installed native tools differ from the lock: {installed}')[0m
+2026-12-06T06:17:49.5873685Z [36;1m[0m
+2026-12-06T06:17:49.5873869Z [36;1mcontext = dict([0m
+2026-12-06T06:17:49.5874105Z [36;1m    source_sha=source,[0m
+2026-12-06T06:17:49.5874373Z [36;1m    run_id=os.environ['GITHUB_RUN_ID'],[0m
+2026-12-06T06:17:49.5874718Z [36;1m    run_attempt=os.environ['GITHUB_RUN_ATTEMPT'],[0m
+2026-12-06T06:17:49.5875057Z [36;1m    python=platform.python_version(),[0m
+2026-12-06T06:17:49.5875374Z [36;1m    lock_sha256=sha256(lock).hexdigest(),[0m
+2026-12-06T06:17:49.5875664Z [36;1m    pins=pins,[0m
+2026-12-06T06:17:49.5875920Z [36;1m    threads={name: os.environ[name] for name in[0m
+2026-12-06T06:17:49.5876329Z [36;1m             ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS')},[0m
+2026-12-06T06:17:49.5876714Z [36;1m)[0m
+2026-12-06T06:17:49.5877159Z [36;1mwith open(os.environ['GITHUB_ENV'], 'a') as env:[0m
+2026-12-06T06:17:49.5877625Z [36;1m    env.write('NATIVE_CONTEXT=' + json.dumps(context, sort_keys=True) + '\n')[0m
+2026-12-06T06:17:49.5878022Z [36;1mPY[0m
+2026-12-06T06:17:49.5920605Z shell: /usr/bin/bash -e {0}
+2026-12-06T06:17:49.5920860Z env:
+2026-12-06T06:17:49.5921113Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:49.5921560Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:49.5921957Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:49.5922184Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:49.5922401Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:49.5922640Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:49.5922852Z   SHARD: core
+2026-12-06T06:17:49.5923116Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:49.5923551Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:17:49.5923985Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:49.5924388Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:49.5924795Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:49.5925186Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:17:49.5925507Z ##[endgroup]
+2026-12-06T06:17:49.6991571Z ##[group]Run actions/download-artifact@v8.0.2
+2026-12-06T06:17:49.6991900Z with:
+2026-12-06T06:17:49.6992279Z   name: mechanical-r2-corpus-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:49.6992758Z   path: .tools/mechanical-r2-corpus/
+2026-12-06T06:17:49.6993031Z   merge-multiple: false
+2026-12-06T06:17:49.6993285Z   repository: pwdel/autonomous-crawler-lab
+2026-12-06T06:17:49.6993567Z   run-id: 47616985741
+2026-12-06T06:17:49.6993786Z   skip-decompress: false
+2026-12-06T06:17:49.6994017Z   digest-mismatch: error
+2026-12-06T06:17:49.6994453Z env:
+2026-12-06T06:17:49.6994682Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:49.6995125Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:49.6995564Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:49.6995779Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:49.6995991Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:49.6996213Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:49.6996437Z   SHARD: core
+2026-12-06T06:17:49.6996755Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:49.6997530Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:17:49.6997972Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:49.6998356Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:49.6998733Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:49.6999115Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:17:49.7003892Z   NATIVE_CONTEXT: {"lock_sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b", "pins": {"Deprecated": "1.3.1", "Pygments": "2.21.0", "anytree": "2.13.0", "asttokens": "3.0.2", "bd_materials": "0.2.6", "build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0", "cadquery-ocp-proxy": "8.0.1.1.0", "certifi": "2026.11.20", "charset-normalizer": "3.5.3", "cloudpickle": "3.1.3", "dataclasses-json": "0.6.7", "executing": "2.3.0", "ezdxf": "1.4.5", "fonttools": "4.69.1", "idna": "3.21", "ipython": "9.19.1", "ipython_pygments_lexers": "1.2.0", "jedi": "0.20.1", "joblib": "1.6.0", "lib3mf": "2.5.0", "marshmallow": "3.26.2", "matplotlib-inline": "0.2.2", "mpmath": "1.3.0", "mypy_extensions": "1.2.0", "narwhals": "2.30.0", "numpy": "2.4.6", "ocp_gordon": "0.3.1", "ocpsvg": "0.7.0", "packaging": "26.4", "parso": "0.8.7", "pexpect": "4.9.0", "pillow": "13.0.0", "platformdirs": "4.14.9", "prompt_toolkit": "3.0.53", "psutil": "7.2.2", "ptyprocess": "0.7.0", "pure_eval": "0.2.4", "pygltflib": "1.16.5", "pyparsing": "3.3.3", "requests": "2.34.2", "scikit-learn": "1.9.1", "scipy": "1.17.1", "stack-data": "0.6.3", "svgelements": "1.9.6", "svgpathtools": "1.8.0", "svgwrite": "1.4.3", "sympy": "1.14.0", "threadpoolctl": "3.8.0", "threejs-materials": "1.2.5", "traitlets": "5.16.1", "trianglesolver": "1.2", "typing-inspect": "0.9.0", "typing_extensions": "4.16.0", "urllib3": "2.8.0", "wcwidth": "0.9.6", "webcolors": "24.8.0", "wrapt": "2.5.2"}, "python": "3.11.15", "run_attempt": "1", "run_id": "47616985741", "source_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35", "threads": {"MKL_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}}
+2026-12-06T06:17:49.7009006Z ##[endgroup]
+2026-12-06T06:17:49.8558098Z Downloading single artifact
+2026-12-06T06:17:50.1370184Z Preparing to download the following artifacts:
+2026-12-06T06:17:50.1371873Z - mechanical-r2-corpus-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1 (ID: 15974100816, Size: 14515, Expected Digest: sha256:228d3cc36cfff7181a91a7a2a154a41f94935dba4ec37a7c74c7ba916ea764e0)
+2026-12-06T06:17:50.6435553Z Redirecting to blob download url: https://productionresultssa16.blob.core.windows.net/actions-results/ad678e0e-c5b0-88d4-90f2-0081634af99a/workflow-job-run-293afe0f-29d7-5ca4-a8bb-0b42e8dd0cdb/artifacts/94b0392ca1459034f6676e78f7d4fa1a01532c93d3571f525c4c4cb8b9a52f59.zip
+2026-12-06T06:17:50.6438550Z Starting download of artifact to: /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab/.tools/mechanical-r2-corpus
+2026-12-06T06:17:50.8797519Z (node:2558) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-06T06:17:50.8799223Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-06T06:17:50.8863860Z SHA256 digest of downloaded artifact is 228d3cc36cfff7181a91a7a2a154a41f94935dba4ec37a7c74c7ba916ea764e0
+2026-12-06T06:17:50.8864930Z Artifact download completed successfully.
+2026-12-06T06:17:50.8865850Z Total of 1 artifact(s) downloaded
+2026-12-06T06:17:50.8870419Z Download artifact has finished successfully
+2026-12-06T06:17:50.9022751Z ##[group]Run mkdir -p .tools/mechanical-r2-runner
+2026-12-06T06:17:50.9023325Z [36;1mmkdir -p .tools/mechanical-r2-runner[0m
+2026-12-06T06:17:50.9023794Z [36;1mpython -u - <<'PY' 2>&1 | tee ".tools/mechanical-r2-runner/$SHARD-unittest.log"[0m
+2026-12-06T06:17:50.9024238Z [36;1mimport json[0m
+2026-12-06T06:17:50.9024455Z [36;1mimport os[0m
+2026-12-06T06:17:50.9024681Z [36;1mfrom pathlib import Path[0m
+2026-12-06T06:17:50.9024937Z [36;1mimport sys[0m
+2026-12-06T06:17:50.9025143Z [36;1mimport time[0m
+2026-12-06T06:17:50.9025360Z [36;1mimport unittest[0m
+2026-12-06T06:17:50.9025581Z [36;1m[0m
+2026-12-06T06:17:50.9025834Z [36;1mclass TrackingResult(unittest.TextTestResult):[0m
+2026-12-06T06:17:50.9026191Z [36;1m    def __init__(self, *args, **kwargs):[0m
+2026-12-06T06:17:50.9026517Z [36;1m        super().__init__(*args, **kwargs)[0m
+2026-12-06T06:17:50.9026831Z [36;1m        self.started_ids = [][0m
+2026-12-06T06:17:50.9027420Z [36;1m        self.success_ids = [][0m
+2026-12-06T06:17:50.9027677Z [36;1m[0m
+2026-12-06T06:17:50.9027871Z [36;1m    def startTest(self, test):[0m
+2026-12-06T06:17:50.9028148Z [36;1m        super().startTest(test)[0m
+2026-12-06T06:17:50.9028463Z [36;1m        self.started_ids.append(test.id())[0m
+2026-12-06T06:17:50.9028752Z [36;1m[0m
+2026-12-06T06:17:50.9028945Z [36;1m    def addSuccess(self, test):[0m
+2026-12-06T06:17:50.9029224Z [36;1m        super().addSuccess(test)[0m
+2026-12-06T06:17:50.9029537Z [36;1m        self.success_ids.append(test.id())[0m
+2026-12-06T06:17:50.9029815Z [36;1m[0m
+2026-12-06T06:17:50.9030008Z [36;1mshard = os.environ['SHARD'][0m
+2026-12-06T06:17:50.9030341Z [36;1mcontext = json.loads(os.environ['NATIVE_CONTEXT'])[0m
+2026-12-06T06:17:50.9030873Z [36;1mcorpus = json.loads(Path('.tools/mechanical-r2-corpus/native-corpus.json').read_text())[0m
+2026-12-06T06:17:50.9031356Z [36;1mif corpus['context'] != context:[0m
+2026-12-06T06:17:50.9031803Z [36;1m    raise SystemExit('Corpus belongs to a different source, attempt or toolchain')[0m
+2026-12-06T06:17:50.9032262Z [36;1mselected = corpus['shards'][shard][0m
+2026-12-06T06:17:50.9032621Z [36;1mif not selected or len(selected) != len(set(selected)):[0m
+2026-12-06T06:17:50.9033043Z [36;1m    raise SystemExit('Shard has zero tests or duplicate IDs')[0m
+2026-12-06T06:17:50.9033527Z [36;1mrecord = dict(context=context, shard=shard, all_ids=corpus['all_ids'],[0m
+2026-12-06T06:17:50.9033986Z [36;1m              selected_ids=selected, result=None)[0m
+2026-12-06T06:17:50.9034424Z [36;1mtarget = Path('.tools/mechanical-r2-runner') / f'{shard}-unittest.json'[0m
+2026-12-06T06:17:50.9034902Z [36;1mtarget.write_text(json.dumps(record, indent=2) + '\n')[0m
+2026-12-06T06:17:50.9035234Z [36;1m[0m
+2026-12-06T06:17:50.9035542Z [36;1m# Discovery uses tests/ as the top-level directory. Keep its names[0m
+2026-12-06T06:17:50.9035976Z [36;1m# and order when reconstructing these suites.[0m
+2026-12-06T06:17:50.9036354Z [36;1msys.path.insert(0, str(Path('tests').resolve()))[0m
+2026-12-06T06:17:50.9036701Z [36;1mloader = unittest.TestLoader()[0m
+2026-12-06T06:17:50.9037245Z [36;1msuite = loader.loadTestsFromNames(selected)[0m
+2026-12-06T06:17:50.9037658Z [36;1mif loader.errors or suite.countTestCases() != len(selected):[0m
+2026-12-06T06:17:50.9038173Z [36;1m    raise SystemExit(f'Could not load the exact selected tests: {loader.errors}')[0m
+2026-12-06T06:17:50.9038617Z [36;1mstarted = time.monotonic()[0m
+2026-12-06T06:17:50.9039065Z [36;1mresult = unittest.TextTestRunner(verbosity=2, resultclass=TrackingResult).run(suite)[0m
+2026-12-06T06:17:50.9039525Z [36;1mrecord['result'] = dict([0m
+2026-12-06T06:17:50.9039789Z [36;1m    tests_run=result.testsRun,[0m
+2026-12-06T06:17:50.9040087Z [36;1m    started_ids=result.started_ids,[0m
+2026-12-06T06:17:50.9040388Z [36;1m    success_ids=result.success_ids,[0m
+2026-12-06T06:17:50.9040956Z [36;1m    errors=[[test.id(), detail] for test, detail in result.errors],[0m
+2026-12-06T06:17:50.9041590Z [36;1m    failures=[[test.id(), detail] for test, detail in result.failures],[0m
+2026-12-06T06:17:50.9042090Z [36;1m    skipped=[[test.id(), detail] for test, detail in result.skipped],[0m
+2026-12-06T06:17:50.9042713Z [36;1m    expected_failures=[[test.id(), detail] for test, detail in result.expectedFailures],[0m
+2026-12-06T06:17:50.9043461Z [36;1m    unexpected_successes=[test.id() for test in result.unexpectedSuccesses],[0m
+2026-12-06T06:17:50.9044026Z [36;1m    was_successful=result.wasSuccessful(),[0m
+2026-12-06T06:17:50.9044629Z [36;1m    elapsed_seconds=time.monotonic() - started,[0m
+2026-12-06T06:17:50.9045078Z [36;1m)[0m
+2026-12-06T06:17:50.9045484Z [36;1mtarget.write_text(json.dumps(record, indent=2) + '\n')[0m
+2026-12-06T06:17:50.9046122Z [36;1mif not result.wasSuccessful() or result.testsRun != len(selected) or ([0m
+2026-12-06T06:17:50.9046726Z [36;1m        result.started_ids != selected or result.success_ids != selected):[0m
+2026-12-06T06:17:50.9047657Z [36;1m    raise SystemExit('Shard did not pass every selected test exactly once')[0m
+2026-12-06T06:17:50.9048198Z [36;1mPY[0m
+2026-12-06T06:17:50.9105954Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-06T06:17:50.9106337Z env:
+2026-12-06T06:17:50.9106645Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:17:50.9107390Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:17:50.9107817Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:17:50.9108066Z   OMP_NUM_THREADS: 1
+2026-12-06T06:17:50.9108290Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:17:50.9108524Z   MKL_NUM_THREADS: 1
+2026-12-06T06:17:50.9108735Z   SHARD: core
+2026-12-06T06:17:50.9109014Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:50.9109460Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:17:50.9109897Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:50.9110319Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:50.9110725Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:17:50.9111125Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:17:50.9115917Z   NATIVE_CONTEXT: {"lock_sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b", "pins": {"Deprecated": "1.3.1", "Pygments": "2.21.0", "anytree": "2.13.0", "asttokens": "3.0.2", "bd_materials": "0.2.6", "build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0", "cadquery-ocp-proxy": "8.0.1.1.0", "certifi": "2026.11.20", "charset-normalizer": "3.5.3", "cloudpickle": "3.1.3", "dataclasses-json": "0.6.7", "executing": "2.3.0", "ezdxf": "1.4.5", "fonttools": "4.69.1", "idna": "3.21", "ipython": "9.19.1", "ipython_pygments_lexers": "1.2.0", "jedi": "0.20.1", "joblib": "1.6.0", "lib3mf": "2.5.0", "marshmallow": "3.26.2", "matplotlib-inline": "0.2.2", "mpmath": "1.3.0", "mypy_extensions": "1.2.0", "narwhals": "2.30.0", "numpy": "2.4.6", "ocp_gordon": "0.3.1", "ocpsvg": "0.7.0", "packaging": "26.4", "parso": "0.8.7", "pexpect": "4.9.0", "pillow": "13.0.0", "platformdirs": "4.14.9", "prompt_toolkit": "3.0.53", "psutil": "7.2.2", "ptyprocess": "0.7.0", "pure_eval": "0.2.4", "pygltflib": "1.16.5", "pyparsing": "3.3.3", "requests": "2.34.2", "scikit-learn": "1.9.1", "scipy": "1.17.1", "stack-data": "0.6.3", "svgelements": "1.9.6", "svgpathtools": "1.8.0", "svgwrite": "1.4.3", "sympy": "1.14.0", "threadpoolctl": "3.8.0", "threejs-materials": "1.2.5", "traitlets": "5.16.1", "trianglesolver": "1.2", "typing-inspect": "0.9.0", "typing_extensions": "4.16.0", "urllib3": "2.8.0", "wcwidth": "0.9.6", "webcolors": "24.8.0", "wrapt": "2.5.2"}, "python": "3.11.15", "run_attempt": "1", "run_id": "47616985741", "source_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35", "threads": {"MKL_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}}
+2026-12-06T06:17:50.9121200Z   MECHANICAL_R2_REQUIRE_NATIVE: 1
+2026-12-06T06:17:50.9121461Z ##[endgroup]
+2026-12-06T06:17:51.3143795Z test_component_and_termination_bores_follow_placement (test_mechanical_r2_cad.BoardFixtures.test_component_and_termination_bores_follow_placement) ... ok
+2026-12-06T06:17:51.3145146Z test_custom_polygon_and_hash_extent (test_mechanical_r2_cad.BoardFixtures.test_custom_polygon_and_hash_extent) ... ok
+2026-12-06T06:17:51.3146870Z test_junction_retains_each_contact (test_mechanical_r2_cad.CrosswalkFixtures.test_junction_retains_each_contact) ... ok
+2026-12-06T06:17:51.3154460Z test_unknown_reference_is_reported (test_mechanical_r2_cad.CrosswalkFixtures.test_unknown_reference_is_reported) ... ok
+2026-12-06T06:17:51.3155736Z test_cap_lands_use_both_original_drill_positions (test_mechanical_r2_cad.FinishingTests.test_cap_lands_use_both_original_drill_positions) ... ok
+2026-12-06T06:17:51.3157348Z test_slot_retains_smallest_nut_and_accepts_largest_only_after_finishing (test_mechanical_r2_cad.FinishingTests.test_slot_retains_smallest_nut_and_accepts_largest_only_after_finishing) ... ok
+2026-12-06T06:17:54.1646219Z test_native_projection_has_frame_axes_and_ear (test_mechanical_r2_cad.FittedPod.test_native_projection_has_frame_axes_and_ear) ... ok
+2026-12-06T06:17:54.1652027Z test_smaller_head_adjusts_pocket_and_backing (test_mechanical_r2_cad.FittedPod.test_smaller_head_adjusts_pocket_and_backing) ... ok
+2026-12-06T06:18:02.6593488Z test_undersize_body_requires_refit (test_mechanical_r2_cad.FittedPod.test_undersize_body_requires_refit) ... ok
+2026-12-06T06:18:02.6598294Z test_molex_front_heights_are_separate_from_fitted_stock (test_mechanical_r2_cad.HousingSections.test_molex_front_heights_are_separate_from_fitted_stock) ... ok
+2026-12-06T06:18:02.6600471Z test_raw_and_protected_lands_separated (test_mechanical_r2_cad.InsulationTests.test_raw_and_protected_lands_separated) ... ok
+2026-12-06T06:18:02.6602224Z test_solder_tail_under_wire_land (test_mechanical_r2_cad.InsulationTests.test_solder_tail_under_wire_land) ... ok
+2026-12-06T06:18:02.6604298Z test_battery_tolerance_resizes_pocket (test_mechanical_r2_cad.Layout.test_battery_tolerance_resizes_pocket) ... ok
+2026-12-06T06:18:02.6605673Z test_missing_required_station_or_reference_fails (test_mechanical_r2_cad.Layout.test_missing_required_station_or_reference_fails) ... ok
+2026-12-06T06:18:02.6607347Z test_rotated_pad_outside_courtyard_controls_size (test_mechanical_r2_cad.Layout.test_rotated_pad_outside_courtyard_controls_size) ... ok
+2026-12-06T06:18:02.6608905Z test_shelf_grows_and_keeps_each_land_inside (test_mechanical_r2_cad.Layout.test_shelf_grows_and_keeps_each_land_inside) ... ok
+2026-12-06T06:18:02.6611713Z test_wire_terminations_preserve_both_ends_and_multiplicity (test_mechanical_r2_cad.Layout.test_wire_terminations_preserve_both_ends_and_multiplicity) ... ok
+2026-12-06T06:18:02.6995544Z test_export_preserves_native_frame_and_instances (test_mechanical_r2_cad.MeshEncoding.test_export_preserves_native_frame_and_instances) ... ok
+2026-12-06T06:18:02.6997664Z test_gzip_is_stable_without_timestamp_or_filename (test_mechanical_r2_cad.MeshEncoding.test_gzip_is_stable_without_timestamp_or_filename) ... ok
+2026-12-06T06:18:02.8926344Z test_axes_pass_through_board_and_tray (test_mechanical_r2_cad.Native.test_axes_pass_through_board_and_tray) ... ok
+2026-12-06T06:18:03.5841180Z test_battery_travel_detects_obstacle (test_mechanical_r2_cad.Native.test_battery_travel_detects_obstacle) ... ok
+2026-12-06T06:18:03.5913383Z test_drilled_volume (test_mechanical_r2_cad.Native.test_drilled_volume) ... ok
+2026-12-06T06:18:03.6211284Z test_export_and_import (test_mechanical_r2_cad.Native.test_export_and_import) ... ok
+2026-12-06T06:18:03.6343844Z test_region_exempts_only_allowed_overlap (test_mechanical_r2_cad.Native.test_region_exempts_only_allowed_overlap) ... ok
+2026-12-06T06:18:08.9571446Z test_gap_and_deleted_keeper_fail_capture (test_mechanical_r2_cad.NativeCaptureAndMotion.test_gap_and_deleted_keeper_fail_capture) ... ok
+2026-12-06T06:18:43.9677385Z test_pack_and_cell_sensors_cannot_escape_but_removal_is_possible (test_mechanical_r2_cad.NativeCaptureAndMotion.test_pack_and_cell_sensors_cannot_escape_but_removal_is_possible) ... ok
+2026-12-06T06:18:44.9396536Z test_regulator_and_esc_nominal_seats (test_mechanical_r2_cad.NativeCaptureAndMotion.test_regulator_and_esc_nominal_seats) ... ok
+2026-12-06T06:20:03.4527678Z test_staged_motion_fails_on_intermediate_blocker (test_mechanical_r2_cad.NativeCaptureAndMotion.test_staged_motion_fails_on_intermediate_blocker) ... ok
+2026-12-06T06:20:17.4041086Z test_cell_lips_fully_retain_eight_bodies (test_mechanical_r2_cad.RetentionFixtures.test_cell_lips_fully_retain_eight_bodies) ... ok
+2026-12-06T06:20:17.6163715Z test_junction_can_lift_after_removing_clip (test_mechanical_r2_cad.RetentionFixtures.test_junction_can_lift_after_removing_clip) ... ok
+2026-12-06T06:20:26.2895714Z test_mated_header_shield_keeps_all_terminals (test_mechanical_r2_cad.RetentionFixtures.test_mated_header_shield_keeps_all_terminals) ... ok
+2026-12-06T06:20:26.2899240Z test_mated_exit_datums (test_mechanical_r2_cad.RetentionMetadata.test_mated_exit_datums) ... ok
+2026-12-06T06:20:26.2901009Z test_missing_all_bores_rejected (test_mechanical_r2_cad.RetentionMetadata.test_missing_all_bores_rejected) ... ok
+2026-12-06T06:20:26.2906794Z test_regulator_has_five_terminal_lands_on_host (test_mechanical_r2_cad.RetentionMetadata.test_regulator_has_five_terminal_lands_on_host) ... ok
+2026-12-06T06:20:26.2933196Z test_service_lists_include_actual_required_movements (test_mechanical_r2_cad.RetentionMetadata.test_service_lists_include_actual_required_movements) ... ok
+2026-12-06T06:20:26.2935030Z test_installed_static_moving_and_virtual_bounds (test_mechanical_r2_cad.ServiceEnvelope.test_installed_static_moving_and_virtual_bounds) ... ok
+2026-12-06T06:20:26.4712994Z test_attachment_paths_terminate_in_real_parts (test_mechanical_r2_exterior.Exterior.test_attachment_paths_terminate_in_real_parts) ... ok
+2026-12-06T06:20:26.7202324Z test_bonded_mast_sources_and_stock (test_mechanical_r2_exterior.Exterior.test_bonded_mast_sources_and_stock) ... ok
+2026-12-06T06:20:26.9760425Z test_fixed_console_solar_return (test_mechanical_r2_exterior.Exterior.test_fixed_console_solar_return) ... ok
+2026-12-06T06:20:27.1322258Z test_lengths_and_datum (test_mechanical_r2_exterior.Exterior.test_lengths_and_datum) ... ok
+2026-12-06T06:20:27.3911367Z test_preserve_ribbon_and_real_clearance_during_lift (test_mechanical_r2_exterior.Exterior.test_preserve_ribbon_and_real_clearance_during_lift) ... ok
+2026-12-06T06:20:27.5497465Z test_pv_factory_internal_is_material_not_just_allowance (test_mechanical_r2_exterior.Exterior.test_pv_factory_internal_is_material_not_just_allowance) ... ok
+2026-12-06T06:20:27.8016890Z test_source_panel_and_single_camera (test_mechanical_r2_exterior.Exterior.test_source_panel_and_single_camera) ... ok
+2026-12-06T06:20:28.0602456Z test_stationary_receiver_release (test_mechanical_r2_exterior.Exterior.test_stationary_receiver_release) ... ok
+2026-12-06T06:20:28.2218201Z test_suspension_and_service (test_mechanical_r2_exterior.Exterior.test_suspension_and_service) ... ok
+2026-12-06T06:20:28.4756219Z test_width_reservation_uses_local_tray_relief (test_mechanical_r2_exterior.Exterior.test_width_reservation_uses_local_tray_relief) ... ok
+2026-12-06T06:20:28.4988855Z test_fold_rejects_remote_block (test_mechanical_r2_exterior.Fixture.test_fold_rejects_remote_block) ... ok
+2026-12-06T06:20:28.5471222Z test_ribbon_keeps_volume_during_draw (test_mechanical_r2_exterior.Fixture.test_ribbon_keeps_volume_during_draw) ... ok
+2026-12-06T06:20:28.5535212Z test_ribbon_sweep_volume_and_width (test_mechanical_r2_exterior.Fixture.test_ribbon_sweep_volume_and_width) ... ok
+2026-12-06T06:20:31.4954016Z test_preserved_descriptor (test_mechanical_r2_frozen_bores.FrozenBoreDiagnostic.test_preserved_descriptor) ... Frozen bore diagnostic {"actual_054_pass": true, "actual_055_pass": true, "derived": 980, "guide_ids": ["retainer/1001", "retainer/1028", "retainer/1064", "retainer/1077", "retainer/1085", "retainer/11", "retainer/1100", "retainer/1102", "retainer/1120", "retainer/1129", "retainer/1146", "retainer/1148", "retainer/115", "retainer/121", "retainer/124", "retainer/128", "retainer/133", "retainer/139", "retainer/147", "retainer/151", "retainer/152", "retainer/159", "retainer/163", "retainer/164", "retainer/170", "retainer/200", "retainer/224", "retainer/227", "retainer/247", "retainer/255", "retainer/272", "retainer/28", "retainer/293", "retainer/311", "retainer/33", "retainer/334", "retainer/351", "retainer/352", "retainer/364", "retainer/369", "retainer/370", "retainer/386", "retainer/41", "retainer/421", "retainer/435", "retainer/453", "retainer/456", "retainer/460", "retainer/466", "retainer/513", "retainer/515", "retainer/55", "retainer/58", "retainer/78"], "hashes": {"configs/mechanical-r2/routing-retention-053.json": "92d72f5137f923e5f23a184c975cebbb34245aeeb00924a4d81ef15e7ffb78a6", "configs/mechanical-r2/system-placement-053-freeze.json": "c4e41202aa75f5488d0c18f2550fe996ceeb68bafc417c605751cf057f2114de", "configs/mechanical-r2/system-placement-054-freeze.json": "6e1419fb3e0bb34b2d8a3c7a703d709a50bf95b133871d3e1ea8d09c756836d3", "configs/mechanical-r2/system-placement-055-freeze.json": "b6790901cd051e741b01b738eb16b39fb3c097c951f76f87a17142d412be38ff"}, "libc": ["glibc", "2.39"], "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39", "projected_053_pass": true, "python": "3.11.15", "scope": "Pure comparison of historical 053, its projected cutter inputs and saved successors. No native geometry.", "summary": {"path.end_mm": {"count": 41, "max_abs_delta": 2.842170943040401e-14, "max_abs_ulp": 4.0}, "path.start_mm": {"count": 7, "max_abs_delta": 2.842170943040401e-14, "max_abs_ulp": 1.0}, "path.unit_tangent": {"count": 53, "max_abs_delta": 2.220446049250313e-16, "max_abs_ulp": 128.0}}, "total": 1678}
+2026-12-06T06:20:31.4967614Z ok
+2026-12-06T06:20:31.4968730Z test_empty_differences_cover_substrate_and_every_post (test_mechanical_r2_fusion.FusionBoundary.test_empty_differences_cover_substrate_and_every_post) ... ok
+2026-12-06T06:20:31.4979302Z test_existing_volume_tolerance_boundary_is_accepted (test_mechanical_r2_fusion.FusionBoundary.test_existing_volume_tolerance_boundary_is_accepted) ... ok
+2026-12-06T06:20:31.5007673Z test_invalid_native_operands_fail_closed (test_mechanical_r2_fusion.FusionBoundary.test_invalid_native_operands_fail_closed) ... ok
+2026-12-06T06:20:31.5029845Z test_invalid_or_unphysical_differences_fail_closed (test_mechanical_r2_fusion.FusionBoundary.test_invalid_or_unphysical_differences_fail_closed) ... ok
+2026-12-06T06:20:31.5040387Z test_query_failure_identifies_parent_and_member (test_mechanical_r2_fusion.FusionBoundary.test_query_failure_identifies_parent_and_member) ... ok
+2026-12-06T06:20:31.5054035Z test_query_must_leave_both_native_inputs_unchanged (test_mechanical_r2_fusion.FusionBoundary.test_query_must_leave_both_native_inputs_unchanged) ... ok
+2026-12-06T06:20:31.5065750Z test_valid_fuse_cannot_silently_omit_a_source_post (test_mechanical_r2_fusion.FusionBoundary.test_valid_fuse_cannot_silently_omit_a_source_post) ... ok
+2026-12-06T06:20:31.5071134Z test_applies_manufacturing_expansion_on_each_face (test_mechanical_r2_geometry.BoundsTests.test_applies_manufacturing_expansion_on_each_face) ... ok
+2026-12-06T06:20:31.5075833Z test_rejects_invalid_origins_sizes_and_tolerances (test_mechanical_r2_geometry.BoundsTests.test_rejects_invalid_origins_sizes_and_tolerances) ... ok
+2026-12-06T06:20:31.5080756Z test_rounds_expanded_faces_outward_to_preserve_interference (test_mechanical_r2_geometry.BoundsTests.test_rounds_expanded_faces_outward_to_preserve_interference) ... ok
+2026-12-06T06:20:31.5083462Z test_containment_is_asymmetric_and_checks_both_walls (test_mechanical_r2_geometry.FitTests.test_containment_is_asymmetric_and_checks_both_walls) ... ok
+2026-12-06T06:20:31.5098533Z test_margin_must_hold_at_each_wall_without_rounding (test_mechanical_r2_geometry.FitTests.test_margin_must_hold_at_each_wall_without_rounding) ... ok
+2026-12-06T06:20:31.5099799Z test_positive_intersection_reports_symmetric_cubic_mm (test_mechanical_r2_geometry.FitTests.test_positive_intersection_reports_symmetric_cubic_mm) ... ok
+2026-12-06T06:20:31.5101731Z test_rejects_an_overlap_volume_outside_the_float_range (test_mechanical_r2_geometry.FitTests.test_rejects_an_overlap_volume_outside_the_float_range) ... ok
+2026-12-06T06:20:31.5102973Z test_rejects_negative_or_nonfinite_containment_margin (test_mechanical_r2_geometry.FitTests.test_rejects_negative_or_nonfinite_containment_margin) ... ok
+2026-12-06T06:20:31.5104116Z test_rejects_nonpositive_or_nonfinite_bounds (test_mechanical_r2_geometry.FitTests.test_rejects_nonpositive_or_nonfinite_bounds) ... ok
+2026-12-06T06:20:31.5105270Z test_rejects_wall_margin_deficit_below_a_rounding_step (test_mechanical_r2_geometry.FitTests.test_rejects_wall_margin_deficit_below_a_rounding_step) ... ok
+2026-12-06T06:20:31.5106316Z test_separate_boxes_do_not_overlap (test_mechanical_r2_geometry.FitTests.test_separate_boxes_do_not_overlap) ... ok
+2026-12-06T06:20:31.5107902Z test_touching_faces_edges_and_corners_have_zero_overlap (test_mechanical_r2_geometry.FitTests.test_touching_faces_edges_and_corners_have_zero_overlap) ... ok
+2026-12-06T06:20:31.5109484Z test_axis_aligned_segments_keep_exact_budget_after_cancellation (test_mechanical_r2_geometry.RouteBudgetTests.test_axis_aligned_segments_keep_exact_budget_after_cancellation) ... ok
+2026-12-06T06:20:31.5111104Z test_closed_service_loop_has_positive_length (test_mechanical_r2_geometry.RouteBudgetTests.test_closed_service_loop_has_positive_length) ... ok
+2026-12-06T06:20:31.5112347Z test_rejects_malformed_points_and_budget (test_mechanical_r2_geometry.RouteBudgetTests.test_rejects_malformed_points_and_budget) ... ok
+2026-12-06T06:20:31.5114006Z test_rejects_routes_without_a_nonzero_segment_between_each_point (test_mechanical_r2_geometry.RouteBudgetTests.test_rejects_routes_without_a_nonzero_segment_between_each_point) ... ok
+2026-12-06T06:20:31.5115924Z test_slightly_diagonal_segment_cannot_pass_an_axis_aligned_budget (test_mechanical_r2_geometry.RouteBudgetTests.test_slightly_diagonal_segment_cannot_pass_an_axis_aligned_budget) ... ok
+2026-12-06T06:20:31.5117907Z test_small_slack_is_charged_to_an_exactly_used_budget (test_mechanical_r2_geometry.RouteBudgetTests.test_small_slack_is_charged_to_an_exactly_used_budget) ... ok
+2026-12-06T06:20:31.5119045Z test_sums_3d_euclidean_segments_and_slack_in_mm (test_mechanical_r2_geometry.RouteBudgetTests.test_sums_3d_euclidean_segments_and_slack_in_mm) ... ok
+2026-12-06T06:20:31.5120659Z test_too_short_cable_fails_without_rounding (test_mechanical_r2_geometry.RouteBudgetTests.test_too_short_cable_fails_without_rounding) ... ok
+2026-12-06T06:20:31.5122453Z test_accepts_a_positive_thread_bottom_gap_below_a_rounding_step (test_mechanical_r2_geometry.ScrewStackTests.test_accepts_a_positive_thread_bottom_gap_below_a_rounding_step) ... ok
+2026-12-06T06:20:31.5123630Z test_exact_positive_tip_gap_and_engagement_limits_pass (test_mechanical_r2_geometry.ScrewStackTests.test_exact_positive_tip_gap_and_engagement_limits_pass) ... ok
+2026-12-06T06:20:31.5124724Z test_insufficient_engagement_on_either_end_fails (test_mechanical_r2_geometry.ScrewStackTests.test_insufficient_engagement_on_either_end_fails) ... ok
+2026-12-06T06:20:31.5125788Z test_opposing_tip_contact_and_interpenetration_fail (test_mechanical_r2_geometry.ScrewStackTests.test_opposing_tip_contact_and_interpenetration_fail) ... ok
+2026-12-06T06:20:31.5126871Z test_reaching_or_exceeding_blind_thread_depth_fails (test_mechanical_r2_geometry.ScrewStackTests.test_reaching_or_exceeding_blind_thread_depth_fails) ... ok
+2026-12-06T06:20:31.5128960Z test_rejects_malformed_or_impossible_stack_dimensions (test_mechanical_r2_geometry.ScrewStackTests.test_rejects_malformed_or_impossible_stack_dimensions) ... ok
+2026-12-06T06:20:31.5130303Z test_reports_engagement_deficit_below_a_rounding_step (test_mechanical_r2_geometry.ScrewStackTests.test_reports_engagement_deficit_below_a_rounding_step) ... ok
+2026-12-06T06:20:31.5132373Z test_reports_opposing_tip_gap_deficit_below_a_rounding_step (test_mechanical_r2_geometry.ScrewStackTests.test_reports_opposing_tip_gap_deficit_below_a_rounding_step) ... ok
+2026-12-06T06:20:31.5134866Z test_screw_that_does_not_reach_spacer_has_zero_engagement (test_mechanical_r2_geometry.ScrewStackTests.test_screw_that_does_not_reach_spacer_has_zero_engagement) ... ok
+2026-12-06T06:20:31.5136697Z test_subtracts_asymmetric_stack_thicknesses_from_screw_lengths (test_mechanical_r2_geometry.ScrewStackTests.test_subtracts_asymmetric_stack_thicknesses_from_screw_lengths) ... ok
+2026-12-06T06:20:31.5138852Z test_one_ulp_or_malformed_input_fails (test_mechanical_r2_guide_population.CanonicalBoreTests.test_one_ulp_or_malformed_input_fails) ... ok
+2026-12-06T06:20:31.5140820Z test_bore_has_centerline_endpoints_and_tangent_in_print_datum (test_mechanical_r2_guide_population.GuidePopulation.test_bore_has_centerline_endpoints_and_tangent_in_print_datum) ... ok
+2026-12-06T06:20:31.5142948Z test_guide_is_dimensioned_relative_to_printed_parent (test_mechanical_r2_guide_population.GuidePopulation.test_guide_is_dimensioned_relative_to_printed_parent) ... ok
+2026-12-06T06:20:31.5144848Z test_missing_misplaced_or_duplicate_guide (test_mechanical_r2_guide_population.GuidePopulation.test_missing_misplaced_or_duplicate_guide) ... ok
+2026-12-06T06:20:31.5146591Z test_missing_seat_and_misassociated_tack (test_mechanical_r2_guide_population.GuidePopulation.test_missing_seat_and_misassociated_tack) ... ok
+2026-12-06T06:20:31.5148487Z test_native_parent_must_have_all_features (test_mechanical_r2_guide_population.GuidePopulation.test_native_parent_must_have_all_features) ... ok
+2026-12-06T06:20:31.5150174Z test_sourced_sites_determine_kit_and_member_population (test_mechanical_r2_guide_population.GuidePopulation.test_sourced_sites_determine_kit_and_member_population) ... ok
+2026-12-06T06:20:32.5812896Z test_all_guide_stock_members_and_features_present (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_all_guide_stock_members_and_features_present) ... ok
+2026-12-06T06:20:33.6015991Z test_all_round_wire_diameters_and_route_specs_bound (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_all_round_wire_diameters_and_route_specs_bound) ... ok
+2026-12-06T06:20:34.3545127Z test_compensating_change_to_wire_and_bore_is_detected (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_compensating_change_to_wire_and_bore_is_detected) ... ok
+2026-12-06T06:20:35.2193281Z test_coordinated_wire_and_bore_diameter_change_fails (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_coordinated_wire_and_bore_diameter_change_fails) ... ok
+2026-12-06T06:20:35.8586032Z test_erasing_tack_purchase_and_all_candidate_records_still_fails (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_erasing_tack_purchase_and_all_candidate_records_still_fails) ... ok
+2026-12-06T06:20:36.6718427Z test_execution_copy_must_match_printed_parent (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_execution_copy_must_match_printed_parent) ... ok
+2026-12-06T06:20:36.6733804Z test_input_has_only_the_five_canonical_fields (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_input_has_only_the_five_canonical_fields) ... ok
+2026-12-06T06:20:37.3518284Z test_prepared_tree_equals_all_preserved_canonical_inputs (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_prepared_tree_equals_all_preserved_canonical_inputs) ... ok
+2026-12-06T06:20:37.3532960Z test_print_feature_links_to_exact_wire_and_arc (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_print_feature_links_to_exact_wire_and_arc) ... ok
+2026-12-06T06:20:37.9085802Z test_sourced_bore_extent_and_membership (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_sourced_bore_extent_and_membership) ... ok
+2026-12-06T06:20:37.9364704Z test_unavailable_or_altered_reference_rejected (test_mechanical_r2_guide_population.IntegratedGuidePopulation.test_unavailable_or_altered_reference_rejected) ... ok
+2026-12-06T06:20:37.9369863Z test_accepts_a_shared_family_source_explicitly_verified_for_the_new_part (test_mechanical_r2_inventory.InventoryTests.test_accepts_a_shared_family_source_explicitly_verified_for_the_new_part) ... ok
+2026-12-06T06:20:37.9373265Z test_accounting_checks_the_installed_mass_of_each_matching_endpoint (test_mechanical_r2_inventory.InventoryTests.test_accounting_checks_the_installed_mass_of_each_matching_endpoint) ... ok
+2026-12-06T06:20:37.9375072Z test_can_explicitly_clear_the_previous_product_source (test_mechanical_r2_inventory.InventoryTests.test_can_explicitly_clear_the_previous_product_source) ... ok
+2026-12-06T06:20:38.0084009Z test_canonical_local_paths_resolve_from_repository_root (test_mechanical_r2_inventory.InventoryTests.test_canonical_local_paths_resolve_from_repository_root) ... ok
+2026-12-06T06:20:38.0085687Z test_copies_unmodified_fields_and_replacement_fields_deeply (test_mechanical_r2_inventory.InventoryTests.test_copies_unmodified_fields_and_replacement_fields_deeply) ... ok
+2026-12-06T06:20:38.1417959Z test_load_selection_verifies_all_six_declared_baseline_files (test_mechanical_r2_inventory.InventoryTests.test_load_selection_verifies_all_six_declared_baseline_files) ... ok
+2026-12-06T06:20:38.3858558Z test_preflight_rejects_an_additional_installed_battery (test_mechanical_r2_inventory.InventoryTests.test_preflight_rejects_an_additional_installed_battery) ... ok
+2026-12-06T06:20:39.1125291Z test_preflight_rejects_charge_and_pack_accounting_drift (test_mechanical_r2_inventory.InventoryTests.test_preflight_rejects_charge_and_pack_accounting_drift) ... ok
+2026-12-06T06:20:39.2891098Z test_preflight_rejects_manufacturer_evidence_reported_as_measurement (test_mechanical_r2_inventory.InventoryTests.test_preflight_rejects_manufacturer_evidence_reported_as_measurement) ... ok
+2026-12-06T06:20:39.6209642Z test_preflight_rejects_parallel_mass_with_conflicting_values (test_mechanical_r2_inventory.InventoryTests.test_preflight_rejects_parallel_mass_with_conflicting_values) ... ok
+2026-12-06T06:20:39.7725435Z test_preflight_requires_both_population_roles_and_off_vehicle_comparators (test_mechanical_r2_inventory.InventoryTests.test_preflight_requires_both_population_roles_and_off_vehicle_comparators) ... ok
+2026-12-06T06:20:40.2501429Z test_preflight_verifies_nested_source_hashes (test_mechanical_r2_inventory.InventoryTests.test_preflight_verifies_nested_source_hashes) ... ok
+2026-12-06T06:20:40.3159897Z test_refuses_wrong_baseline_digest (test_mechanical_r2_inventory.InventoryTests.test_refuses_wrong_baseline_digest) ... ok
+2026-12-06T06:20:40.3161656Z test_rejects_a_cycle_of_included_children (test_mechanical_r2_inventory.InventoryTests.test_rejects_a_cycle_of_included_children) ... ok
+2026-12-06T06:20:40.3163738Z test_rejects_copying_old_sourced_mass_without_an_embedded_mpn (test_mechanical_r2_inventory.InventoryTests.test_rejects_copying_old_sourced_mass_without_an_embedded_mpn) ... ok
+2026-12-06T06:20:40.3165742Z test_rejects_deleting_a_part_number (test_mechanical_r2_inventory.InventoryTests.test_rejects_deleting_a_part_number) ... ok
+2026-12-06T06:20:40.3167913Z test_rejects_deleting_a_reference_with_null_replacement (test_mechanical_r2_inventory.InventoryTests.test_rejects_deleting_a_reference_with_null_replacement) ... ok
+2026-12-06T06:20:40.3169948Z test_rejects_duplicate_baseline_reference (test_mechanical_r2_inventory.InventoryTests.test_rejects_duplicate_baseline_reference) ... ok
+2026-12-06T06:20:40.3172051Z test_rejects_edits_to_reference_quantity_units_and_included_parent (test_mechanical_r2_inventory.InventoryTests.test_rejects_edits_to_reference_quantity_units_and_included_parent) ... ok
+2026-12-06T06:20:40.5272169Z test_rejects_missing_and_stale_sources_for_each_frozen_pack_population (test_mechanical_r2_inventory.InventoryTests.test_rejects_missing_and_stale_sources_for_each_frozen_pack_population) ... ok
+2026-12-06T06:20:40.5274369Z test_rejects_missing_included_parent (test_mechanical_r2_inventory.InventoryTests.test_rejects_missing_included_parent) ... ok
+2026-12-06T06:20:40.5277437Z test_rejects_missing_malformed_nonfinite_and_negative_quantities (test_mechanical_r2_inventory.InventoryTests.test_rejects_missing_malformed_nonfinite_and_negative_quantities) ... ok
+2026-12-06T06:20:40.5280105Z test_rejects_outdated_attribution_even_when_the_source_url_changes (test_mechanical_r2_inventory.InventoryTests.test_rejects_outdated_attribution_even_when_the_source_url_changes) ... ok
+2026-12-06T06:20:40.5282204Z test_rejects_unknown_replacement_reference (test_mechanical_r2_inventory.InventoryTests.test_rejects_unknown_replacement_reference) ... ok
+2026-12-06T06:20:40.5287072Z test_rejects_unreplaced_mass_price_and_price_provenance_on_mpn_change (test_mechanical_r2_inventory.InventoryTests.test_rejects_unreplaced_mass_price_and_price_provenance_on_mpn_change) ... ok
+2026-12-06T06:20:40.5289648Z test_replaces_an_unresolved_source_when_evidence_is_supplied_later (test_mechanical_r2_inventory.InventoryTests.test_replaces_an_unresolved_source_when_evidence_is_supplied_later) ... ok
+2026-12-06T06:20:40.5298540Z test_replaces_exactly_one_pack_without_removing_other_references (test_mechanical_r2_inventory.InventoryTests.test_replaces_exactly_one_pack_without_removing_other_references) ... ok
+2026-12-06T06:20:40.5300143Z test_reports_explicitly_cleared_mass_and_cost_when_mpn_changes (test_mechanical_r2_inventory.InventoryTests.test_reports_explicitly_cleared_mass_and_cost_when_mpn_changes) ... ok
+2026-12-06T06:20:40.5301489Z test_retains_included_child_and_parent_mass_boundary (test_mechanical_r2_inventory.InventoryTests.test_retains_included_child_and_parent_mass_boundary) ... ok
+2026-12-06T06:20:40.5966258Z test_selection_carries_exact_manufacturer_evidence_and_charge_boundary (test_mechanical_r2_inventory.InventoryTests.test_selection_carries_exact_manufacturer_evidence_and_charge_boundary) ... ok
+2026-12-06T06:20:40.7043168Z test_source_populations_reconcile_to_one_pack_with_every_reference (test_mechanical_r2_inventory.InventoryTests.test_source_populations_reconcile_to_one_pack_with_every_reference) ... ok
+2026-12-06T06:20:40.9119327Z test_validates_edited_accounting_before_reconciling (test_mechanical_r2_inventory.InventoryTests.test_validates_edited_accounting_before_reconciling) ... ok
+2026-12-06T06:20:40.9132583Z test_native_query_errors_and_operand_mutations_fail_closed (test_mechanical_r2_jacket_ownership.JacketBoundary.test_native_query_errors_and_operand_mutations_fail_closed) ... ok
+2026-12-06T06:20:40.9147852Z test_source_owned_queries_never_choose_the_neighbor (test_mechanical_r2_jacket_ownership.JacketBoundary.test_source_owned_queries_never_choose_the_neighbor) ... ok
+2026-12-06T06:20:40.9161061Z test_sum_of_small_sector_deficits_must_meet_original_total_limit (test_mechanical_r2_jacket_ownership.JacketBoundary.test_sum_of_small_sector_deficits_must_meet_original_total_limit) ... ok
+2026-12-06T06:20:42.1567490Z test_actual_source_join_uses_both_owning_children (test_mechanical_r2_jacket_ownership.JacketOwnership.test_actual_source_join_uses_both_owning_children) ... ok
+2026-12-06T06:20:43.3835908Z test_curved_owned_inner_probe_initialization_preserves_exact_query_state (test_mechanical_r2_jacket_ownership.JacketOwnership.test_curved_owned_inner_probe_initialization_preserves_exact_query_state) ... ok
+2026-12-06T06:20:43.5207618Z test_wrong_order_duplicate_and_removed_actual_children_fail (test_mechanical_r2_jacket_ownership.JacketOwnership.test_wrong_order_duplicate_and_removed_actual_children_fail) ... ok
+2026-12-06T06:20:43.5212185Z test_arc_closest_point_at_ends_and_middle (test_mechanical_r2_ligaments.Ligament.test_arc_closest_point_at_ends_and_middle) ... ok
+2026-12-06T06:20:49.7926010Z test_each_source_branch_has_a_neck_to_each_eye (test_mechanical_r2_ligaments.Ligament.test_each_source_branch_has_a_neck_to_each_eye) ... ok
+2026-12-06T06:20:49.8012251Z test_hairline_and_severed_post_fail (test_mechanical_r2_ligaments.Ligament.test_hairline_and_severed_post_fail) ... ok
+2026-12-06T06:20:49.8061236Z test_joint_crossing_only_on_a_line_is_not_a_core (test_mechanical_r2_ligaments.Ligament.test_joint_crossing_only_on_a_line_is_not_a_core) ... ok
+2026-12-06T06:20:49.9039208Z test_root_may_use_another_site_within_the_same_connected_core (test_mechanical_r2_ligaments.Ligament.test_root_may_use_another_site_within_the_same_connected_core) ... ok
+2026-12-06T06:20:49.9173041Z test_roots_need_actual_material_beneath_them (test_mechanical_r2_ligaments.Ligament.test_roots_need_actual_material_beneath_them) ... ok
+2026-12-06T06:20:49.9200826Z test_wide_core_reaches_eye (test_mechanical_r2_ligaments.Ligament.test_wide_core_reaches_eye) ... ok
+2026-12-06T06:20:51.2124998Z test_all_individual_source_sleeves (test_mechanical_r2_ligaments.SleeveCertificate.test_all_individual_source_sleeves) ... ok
+2026-12-06T06:20:51.2143291Z test_large_radius_feature_and_thin_slot (test_mechanical_r2_ligaments.SleeveCertificate.test_large_radius_feature_and_thin_slot) ... ok
+2026-12-06T06:20:51.2817943Z test_missing_or_oversized_local_bore_fails (test_mechanical_r2_ligaments.SleeveCertificate.test_missing_or_oversized_local_bore_fails) ... ok
+2026-12-06T06:20:51.2819516Z test_undersized_stock_fails (test_mechanical_r2_ligaments.SleeveCertificate.test_undersized_stock_fails) ... ok
+2026-12-06T06:20:51.2978499Z test_synthetic_load_transfer_has_correct_sign_and_origin (test_mechanical_r2_loads.LoadDirection.test_synthetic_load_transfer_has_correct_sign_and_origin) ... ok
+2026-12-06T06:20:51.2980574Z test_transfer_includes_force_lever_and_free_couple (test_mechanical_r2_loads.LoadDirection.test_transfer_includes_force_lever_and_free_couple) ... ok
+2026-12-06T06:20:51.2987175Z test_conditional_result_requires_a_verified_material_path (test_mechanical_r2_loads.LoadRecord.test_conditional_result_requires_a_verified_material_path) ... ok
+2026-12-06T06:20:51.2994193Z test_coverage_requires_exact_members (test_mechanical_r2_loads.LoadRecord.test_coverage_requires_exact_members) ... ok
+2026-12-06T06:20:52.3721504Z test_covers_each_revised_source_site (test_mechanical_r2_loads.LoadRecord.test_covers_each_revised_source_site) ... ok
+2026-12-06T06:20:52.3722911Z test_exterior_point_matters_at_root (test_mechanical_r2_loads.LoadRecord.test_exterior_point_matters_at_root) ... ok
+2026-12-06T06:20:52.3728876Z test_manifested_loads_include_parent_accounting_and_keep_scenario (test_mechanical_r2_loads.LoadRecord.test_manifested_loads_include_parent_accounting_and_keep_scenario) ... ok
+2026-12-06T06:20:52.3731524Z test_nonfinite_or_incomplete_reactions_fail (test_mechanical_r2_loads.LoadRecord.test_nonfinite_or_incomplete_reactions_fail) ... ok
+2026-12-06T06:20:52.3738328Z test_source_axis_sign_and_terminal_link (test_mechanical_r2_loads.LoadRecord.test_source_axis_sign_and_terminal_link) ... ok
+2026-12-06T06:20:52.3739311Z test_synthetic_unavailable_is_explicit (test_mechanical_r2_loads.LoadRecord.test_synthetic_unavailable_is_explicit) ... ok
+2026-12-06T06:20:53.4889196Z test_all_materials_fit_blanks_and_nominal_parts (test_mechanical_r2_material_plan.Stock.test_all_materials_fit_blanks_and_nominal_parts) ... ok
+2026-12-06T06:20:53.5659527Z test_lap_tin_envelope_has_continuity_and_resin_cover (test_mechanical_r2_material_plan.Stock.test_lap_tin_envelope_has_continuity_and_resin_cover) ... ok
+2026-12-06T06:20:53.5867700Z test_overlapping_or_missized_stock_fails (test_mechanical_r2_material_plan.Stock.test_overlapping_or_missized_stock_fails) ... ok
+2026-12-06T06:20:53.7341376Z test_sensor_cap_nested_in_socket_recess_without_overlap (test_mechanical_r2_material_plan.Stock.test_sensor_cap_nested_in_socket_recess_without_overlap) ... ok
+2026-12-06T06:20:53.7343193Z test_sensor_joint_stops_on_the_removable_cap (test_mechanical_r2_material_plan.Stock.test_sensor_joint_stops_on_the_removable_cap) ... ok
+2026-12-06T06:20:53.7348416Z test_three_small_inserts_use_oversized_workholding_coupons (test_mechanical_r2_material_plan.Stock.test_three_small_inserts_use_oversized_workholding_coupons) ... ok
+2026-12-06T06:20:53.7370113Z test_bounds_ignore_mesh_and_preserve_empty_semantics (test_mechanical_r2_native_bounds.NativeBounds.test_bounds_ignore_mesh_and_preserve_empty_semantics) ... ok
+2026-12-06T06:20:54.2419466Z test_retainer_494_placement_and_stock_enclosure (test_mechanical_r2_native_bounds.NativeBounds.test_retainer_494_placement_and_stock_enclosure) ... ok
+2026-12-06T06:20:56.0738341Z test_bad_included_parent (test_mechanical_r2_retention.Closure.test_bad_included_parent) ... ok
+2026-12-06T06:20:56.0740444Z test_current_source_separate_from_inherited (test_mechanical_r2_retention.Closure.test_current_source_separate_from_inherited) ... ok
+2026-12-06T06:20:57.5903353Z test_custom_row_alone_and_together_with_shape (test_mechanical_r2_retention.Closure.test_custom_row_alone_and_together_with_shape) ... ok
+2026-12-06T06:20:58.5407300Z test_two_ribbon_guides_required_independently (test_mechanical_r2_retention.Closure.test_two_ribbon_guides_required_independently) ... ok
+2026-12-06T06:20:59.3255864Z test_wrong_custom_quantity (test_mechanical_r2_retention.Closure.test_wrong_custom_quantity) ... ok
+2026-12-06T06:20:59.3257673Z test_drill_parallel_to_y_has_datum_relative_xz_axis (test_mechanical_r2_retention.DrawingDatums.test_drill_parallel_to_y_has_datum_relative_xz_axis) ... ok
+2026-12-06T06:20:59.3262563Z test_each_supplied_datum_is_visible_on_both_drawings (test_mechanical_r2_retention.DrawingDatums.test_each_supplied_datum_is_visible_on_both_drawings) ... ok
+2026-12-06T06:21:00.3876466Z test_free_regulator_nut_and_unfinished_donor_are_not_fictitious_raw_print_pockets (test_mechanical_r2_retention.DrawingDatums.test_free_regulator_nut_and_unfinished_donor_are_not_fictitious_raw_print_pockets) ... ok
+2026-12-06T06:21:00.5820483Z test_j1402_blocks_original_shaft_at_fixture_origin (test_mechanical_r2_retention.DriverFixture.test_j1402_blocks_original_shaft_at_fixture_origin) ... ok
+2026-12-06T06:21:01.7336439Z test_tool_access_recomputed_from_remaining_solids (test_mechanical_r2_retention.DriverFixture.test_tool_access_recomputed_from_remaining_solids) ... ok
+2026-12-06T06:21:01.8816272Z test_both_ends_of_raw_barrier_are_rooted_beyond_slot (test_mechanical_r2_retention.Geometry.test_both_ends_of_raw_barrier_are_rooted_beyond_slot) ... ok
+2026-12-06T06:21:01.8818831Z test_comparison_has_independent_provenance (test_mechanical_r2_retention.Geometry.test_comparison_has_independent_provenance) ... ok
+2026-12-06T06:21:01.9266627Z test_driver_can_enter_but_head_hits_high_obstruction (test_mechanical_r2_retention.Geometry.test_driver_can_enter_but_head_hits_high_obstruction) ... ok
+2026-12-06T06:21:01.9268786Z test_esp_axis_shift_avoids_j1402_on_full_head_radius (test_mechanical_r2_retention.Geometry.test_esp_axis_shift_avoids_j1402_on_full_head_radius) ... ok
+2026-12-06T06:21:01.9270802Z test_feature_schedule_reports_relative_axis_and_hex_af (test_mechanical_r2_retention.Geometry.test_feature_schedule_reports_relative_axis_and_hex_af) ... ok
+2026-12-06T06:21:01.9272232Z test_new_stage (test_mechanical_r2_retention.Geometry.test_new_stage) ... ok
+2026-12-06T06:21:01.9712133Z test_raw_barrier_solid_guard_rejects_unsupported_slot (test_mechanical_r2_retention.Geometry.test_raw_barrier_solid_guard_rejects_unsupported_slot) ... ok
+2026-12-06T06:21:01.9973005Z test_raw_tolerance_verdict_responds_to_both_actual_dimensions (test_mechanical_r2_retention.Geometry.test_raw_tolerance_verdict_responds_to_both_actual_dimensions) ... ok
+2026-12-06T06:21:04.0420370Z test_physical_reference_must_agree_with_independent_row_membership (test_mechanical_r2_retention.IdentityContracts.test_physical_reference_must_agree_with_independent_row_membership) ... ok
+2026-12-06T06:21:04.1172387Z test_prior_population_snapshot_hash (test_mechanical_r2_retention.IdentityContracts.test_prior_population_snapshot_hash) ... ok
+2026-12-06T06:21:06.6086691Z test_stock_coverage_rejects_unit_and_part_mapping_mismatch (test_mechanical_r2_retention.IdentityContracts.test_stock_coverage_rejects_unit_and_part_mapping_mismatch) ... ok
+2026-12-06T06:21:07.6240883Z test_all_cut_materials_have_independent_stock_and_geometry (test_mechanical_r2_retention.ProductReporting.test_all_cut_materials_have_independent_stock_and_geometry) ... ok
+2026-12-06T06:21:09.2576344Z test_missing_stock_fails_even_after_candidate_erasure (test_mechanical_r2_retention.ProductReporting.test_missing_stock_fails_even_after_candidate_erasure) ... ok
+2026-12-06T06:21:09.2578479Z test_outer_envelope_includes_external_ears_and_hardware (test_mechanical_r2_retention.ProductReporting.test_outer_envelope_includes_external_ears_and_hardware) ... ok
+2026-12-06T06:21:11.0483442Z test_source_derived_individual_changed_parts_at_fixture_origin (test_mechanical_r2_retention.ProductReporting.test_source_derived_individual_changed_parts_at_fixture_origin) ... ok
+2026-12-06T06:21:11.2006449Z test_servo_tab_extends_from_body_to_final_hole_with_full_ring (test_mechanical_r2_retention.ServoStrip.test_servo_tab_extends_from_body_to_final_hole_with_full_ring) ... ok
+2026-12-06T06:21:11.2406533Z test_severed_servo_strip_negative_and_repaired_volume (test_mechanical_r2_retention.ServoStrip.test_severed_servo_strip_negative_and_repaired_volume) ... ok
+2026-12-06T06:21:12.2247328Z test_installed_solder_deposit_budget_and_exact_spool (test_mechanical_r2_retention.SolderStock.test_installed_solder_deposit_budget_and_exact_spool) ... ok
+2026-12-06T06:21:14.0421140Z test_wrong_alloy_or_spool_procurement_fails (test_mechanical_r2_retention.SolderStock.test_wrong_alloy_or_spool_procurement_fails) ... ok
+2026-12-06T06:21:14.1101242Z test_lateral_dogleg_avoids_console_after_undocking (test_mechanical_r2_retention.StagedRemoval.test_lateral_dogleg_avoids_console_after_undocking) ... ok
+2026-12-06T06:21:14.1103689Z test_pi_and_endpoint_report_three_actual_axes (test_mechanical_r2_retention.StagedRemoval.test_pi_and_endpoint_report_three_actual_axes) ... ok
+2026-12-06T06:21:14.2676026Z test_all_removable_branch_ends_have_docks (test_mechanical_r2_routing.Branches.test_all_removable_branch_ends_have_docks) ... ok
+2026-12-06T06:21:14.2681290Z test_provenance_matches_frozen_route_coordinates (test_mechanical_r2_routing.Branches.test_provenance_matches_frozen_route_coordinates) ... ok
+2026-12-06T06:21:14.2682716Z test_receiver_group_complete (test_mechanical_r2_routing.Branches.test_receiver_group_complete) ... ok
+2026-12-06T06:21:14.7036597Z test_sensor_replacement_uses_local_short_piece (test_mechanical_r2_routing.Branches.test_sensor_replacement_uses_local_short_piece) ... ok
+2026-12-06T06:21:14.7038261Z test_servo_tail_alignment (test_mechanical_r2_routing.Branches.test_servo_tail_alignment) ... ok
+2026-12-06T06:21:15.7590139Z test_supplementary_pair_deletion_fails_independent_coverage (test_mechanical_r2_routing.Branches.test_supplementary_pair_deletion_fails_independent_coverage) ... ok
+2026-12-06T06:21:15.7592588Z test_dock_replaces_terminal_and_recalculates_cut (test_mechanical_r2_routing.DockTests.test_dock_replaces_terminal_and_recalculates_cut) ... ok
+2026-12-06T06:21:15.7593976Z test_factory_lead_deducts_docked_insertion (test_mechanical_r2_routing.DockTests.test_factory_lead_deducts_docked_insertion) ... ok
+2026-12-06T06:21:15.7595112Z test_guide_packing_uses_actual_occupied_cross_section (test_mechanical_r2_routing.DockTests.test_guide_packing_uses_actual_occupied_cross_section) ... ok
+2026-12-06T06:21:16.1539979Z test_terminal_ledger_accounts_both_finished_sides (test_mechanical_r2_routing.DockTests.test_terminal_ledger_accounts_both_finished_sides) ... ok
+2026-12-06T06:21:16.1630887Z test_line_torus_sleeve_roundtrip_properties (test_mechanical_r2_routing.Native.test_line_torus_sleeve_roundtrip_properties) ... ok
+2026-12-06T06:21:16.1727715Z test_synthetic_advanced_pose_interference (test_mechanical_r2_routing.Native.test_synthetic_advanced_pose_interference) ... ok
+2026-12-06T06:21:17.2228227Z test_receiver_is_one_included_assembly (test_mechanical_r2_routing.RetainedAssembly.test_receiver_is_one_included_assembly) ... ok
+2026-12-06T06:21:17.2230025Z test_release_soldered_pi_assembly_as_a_unit (test_mechanical_r2_routing.RetainedAssembly.test_release_soldered_pi_assembly_as_a_unit) ... ok
+2026-12-06T06:21:17.2231957Z test_both_deletions_fail_and_endpoint_multiplicity (test_mechanical_r2_routing.RoutingTests.test_both_deletions_fail_and_endpoint_multiplicity) ... ok
+2026-12-06T06:21:17.2234611Z test_bundle_cannot_be_smaller_than_two_conductors_side_by_side (test_mechanical_r2_routing.RoutingTests.test_bundle_cannot_be_smaller_than_two_conductors_side_by_side) ... ok
+2026-12-06T06:21:17.2238687Z test_cut_and_stock (test_mechanical_r2_routing.RoutingTests.test_cut_and_stock) ... ok
+2026-12-06T06:21:17.6910397Z test_design_fixtures (test_mechanical_r2_routing.RoutingTests.test_design_fixtures) ... ok
+2026-12-06T06:21:17.6911859Z test_donor_boundary_is_not_terminal_reach (test_mechanical_r2_routing.RoutingTests.test_donor_boundary_is_not_terminal_reach) ... ok
+2026-12-06T06:21:17.6918411Z test_invalid_geometry (test_mechanical_r2_routing.RoutingTests.test_invalid_geometry) ... ok
+2026-12-06T06:21:17.6919844Z test_mass_is_per_length_of_replacement (test_mechanical_r2_routing.RoutingTests.test_mass_is_per_length_of_replacement) ... ok
+2026-12-06T06:21:17.6921238Z test_native_api_exists (test_mechanical_r2_routing.RoutingTests.test_native_api_exists) ... ok
+2026-12-06T06:21:17.6922749Z test_pack_stage_preserves_both_fixed_lengths (test_mechanical_r2_routing.RoutingTests.test_pack_stage_preserves_both_fixed_lengths) ... ok
+2026-12-06T06:21:17.7723937Z test_pack_tangency_bend_and_exact_length_during_unplug (test_mechanical_r2_routing.RoutingTests.test_pack_tangency_bend_and_exact_length_during_unplug) ... ok
+2026-12-06T06:21:17.7725811Z test_quarter_circle_length_radius_tangent (test_mechanical_r2_routing.RoutingTests.test_quarter_circle_length_radius_tangent) ... ok
+2026-12-06T06:21:18.1718184Z test_real_schedule_coverage_and_purchases (test_mechanical_r2_routing.RoutingTests.test_real_schedule_coverage_and_purchases) ... ok
+2026-12-06T06:21:18.1719944Z test_rejects_bend_inside_free_exit (test_mechanical_r2_routing.RoutingTests.test_rejects_bend_inside_free_exit) ... ok
+2026-12-06T06:21:18.1721847Z test_repeated_pin_does_not_collapse_positions (test_mechanical_r2_routing.RoutingTests.test_repeated_pin_does_not_collapse_positions) ... ok
+2026-12-06T06:21:18.1723796Z test_shape_budget_and_negative_controls (test_mechanical_r2_routing.RoutingTests.test_shape_budget_and_negative_controls) ... ok
+2026-12-06T06:21:18.1738900Z test_sleeve_uses_exact_path_segment (test_mechanical_r2_routing.RoutingTests.test_sleeve_uses_exact_path_segment) ... ok
+2026-12-06T06:21:18.1740496Z test_torus_segment_centroid_and_volume (test_mechanical_r2_routing.RoutingTests.test_torus_segment_centroid_and_volume) ... ok
+2026-12-06T06:21:19.2730071Z test_band_identity_excludes_geometric_and_topological_changes (test_mechanical_r2_routing_support.CurvedShellFixtures.test_band_identity_excludes_geometric_and_topological_changes) ... ok
+2026-12-06T06:21:19.2731925Z test_band_phase_trace (test_mechanical_r2_routing_support.CurvedShellFixtures.test_band_phase_trace)
+2026-12-06T06:21:42.5029840Z Diagnostics for object state and coincident surface operations. ... Band phase trace {"radius": 17.416, "split": false, "baseline": {"volume_mm3": 0.5358300429962866, "valid": true, "centre_mm": [238.68909918552555, 109.30382488869769, 120.91051824672864], "bounds_mm": [[237.63694330248708, 108.21823835233168, 119.82771404745822], [239.76279750016585, 110.38876884583097, 121.99309706718374]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "05262217799aed0bb83379a0aea3a8b05d32edede1eb98106c9b21c6cb9a6d2c", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.53583004299626}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": true, "sha256": "44cc7d1505b1eb2165b5c91e90267e6f2a500fd9b14ed29f42d3881c929452aa", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.5358300429962373}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+2026-12-06T06:22:04.8337457Z Band phase trace {"radius": 175.525, "split": false, "baseline": {"volume_mm3": 0.5358300429963476, "valid": true, "centre_mm": [235.9830259528825, 107.4587140083116, 129.11086206190595], "bounds_mm": [[234.94565959247512, 106.3691331685912, 128.12259093399004], [237.02015621492126, 108.54872852206692, 130.09496864969563]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "2045abf793b4e9313bbb9566db768ab19fe1e6b16dfc109ec3b28f37663ee7fc", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429963657}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": true, "sha256": "b79ff342d73cb5004ac8e41a1cb04920458139e643c1ddc47d7c49b907941176", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.5358300429963216}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.5358300429963657, "direct_diagnostic_errors": [], "direct_agrees": true}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+2026-12-06T06:22:24.6994810Z Band phase trace {"radius": 5155.256, "split": false, "baseline": {"volume_mm3": 0.5358300429961618, "valid": true, "centre_mm": [235.9545614410097, 107.04553965496532, 129.98465162171883], "bounds_mm": [[234.91989336910405, 105.95682543332283, 128.9584649529046], [236.98922922535252, 108.13427809988215, 131.01071952099835]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.0000000000000002e-07, 1e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["1100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": true, "original_sha256": "4f43ac580bdee75b884f5edd67f6c1f372ac8498be40a6cb4d0c73f7d0386996", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429963707}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "0 direct cut", "changed": true, "sha256": "784cfb9abec6fc5bbe91dd1c1c39c8ce6b25dfeecda1ef1ebcd696f296a74e9c", "bytes": 3042, "normalized_equal": true, "changes": {"flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101"]}, "byte_changes": 1}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "source_index": 0, "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true, "separate_probes": {"radial_outer": 0.0, "radial_inner": 0.0, "axial": 0.535830042996364}, "canonical_membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "filled_minus_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "source_index": 0, "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}, "filled_minus_extended_hole": {"membership": {"infinity_out": true, "axis_inside": false, "hole_hits": 0, "annular_hits": 4, "exterior_hits": 0}, "nested": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "source_index": 0, "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}, "negatives": {"shift": false, "short": false, "move": false, "thin": false, "slit": false}}}
+2026-12-06T06:22:25.0455769Z Band phase trace {"radius": 0, "split": true, "baseline": {"volume_mm3": 0.5358300429962732, "valid": true, "centre_mm": [20.00668757917411, 20.100074401427012, -0.008025915283761014], "bounds_mm": [[19.100617350501103, 19.4516269822769, -0.8928000999999999], [20.89280010000001, 20.75719814029266, 0.9053526528288178]], "tolerances_mm": {"vertices": [1.0000000000000002e-07, 1.000000055388892e-07, 1e-07, 1.0000000000000002e-07, 1.0000000558189902e-07, 1e-07], "edges": [1.0000000000000002e-07, 1e-07, 1.000000055388892e-07, 1e-07, 1.0000000000000002e-07, 1e-07, 1e-07, 1.0000000547087672e-07, 1e-07, 1e-07], "faces": [1e-07, 1e-07, 1e-07, 1e-07, 1e-07, 1e-07]}, "flags": ["0100000", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101100", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101000", "0101101", "0101101", "0101101", "0101101", "0101101", "0101101"]}, "canonical_initial_equal": true, "raw_initial_equal": false, "original_sha256": "9e4ab2846e6206097634c7a79acf3d5d3cf8827bc57936c69d86d00b98cc9e49", "phases": [{"phase": "serialize and baseline only", "changed": false}, {"phase": "validity", "changed": false, "result": true}, {"phase": "checked_volume", "changed": false, "result": 0.5358300429962746}, {"phase": "0 outer common", "changed": false}, {"phase": "0 outer volume", "changed": false, "result": 0.0}, {"phase": "0 inner common", "changed": false}, {"phase": "0 inner volume", "changed": false, "result": 0.0}, {"phase": "0 direct cut", "changed": false}, {"phase": "0 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}, {"phase": "1 outer common", "changed": false}, {"phase": "1 outer volume", "changed": false, "result": 0.31078142493783734}, {"phase": "1 inner common", "changed": false}, {"phase": "1 inner volume", "changed": false, "result": 0.0}, {"phase": "1 direct cut", "changed": false}, {"phase": "1 direct volume", "changed": false, "result": {"error": "ValueError('Invalid native volume operand or result')"}}], "copied_nested": {"pass": false, "errors": [], "missing_mm3": 0.2250486180584379, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.31078142493783734, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result", "Invalid native volume operand or result"], "direct_agrees": false}, "reference_after_copy_equal": true}
+2026-12-06T06:22:25.0471150Z ok
+2026-12-06T06:22:53.9565243Z test_canonical_identity_on_all_isolated_source_bands (test_mechanical_r2_routing_support.CurvedShellFixtures.test_canonical_identity_on_all_isolated_source_bands) ... Isolated band certificate {"counts": {"1": 575, "2": 28}, "max_error": {"volume_mm3": 2.319255898441952e-13, "area_mm2": 5.094591415399918e-12, "centre_mm": 1.0252028626881633e-11}, "failures": []}
+2026-12-06T06:22:53.9627395Z ok
+2026-12-06T06:23:01.4788368Z test_nested_filled_sweeps_cover_curved_annulus (test_mechanical_r2_routing_support.CurvedShellFixtures.test_nested_filled_sweeps_cover_curved_annulus) ... Curved retention diagnostic {"radius": 17.416, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "parent_datum_mm": null, "original_equal": true, "flags_equal": true, "installed_sha256": "99e898db32c57d81ac6ecaabd94181ef5575b8bec13f5428a5d6e67fabba1b34", "reference_sha256": "99e898db32c57d81ac6ecaabd94181ef5575b8bec13f5428a5d6e67fabba1b34", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [238.6890991855255, 109.30382488869779, 120.91051824672859]}, "installed": {"volume_mm3": 0.53583004299626, "area_mm2": 14.253079143700589, "centre_mm": [238.6890991855254, 109.30382488869769, 120.91051824672856]}, "reference": {"volume_mm3": 0.53583004299626, "area_mm2": 14.253079143700589, "centre_mm": [238.6890991855254, 109.30382488869769, 120.91051824672856]}, "residual": {"volume_mm3": 1.4654943925052066e-14, "area_mm2": 3.304023721284466e-13, "centre_mm": 1.3406493525361332e-13}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.53583004299626, "direct_diagnostic_errors": [], "direct_agrees": true}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 5.062616992290714e-14, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.594342292979132, "inner_common_mm3": 2.284973956416928, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true, "ownership": {"child_count": 1, "source_sections": 1, "sectors": [{"source_index": 0, "start_mm": 18.14, "stop_mm": 19.39, "outer_mm3": 2.594342292979188, "inner_mm3": 2.284973956416933, "outer_common_mm3": 2.594342292979132, "inner_common_mm3": 2.284973956416928, "missing_mm3": 5.062616992290714e-14}], "source_unchanged": true, "children_unchanged": true}}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+2026-12-06T06:23:09.2841660Z Curved retention diagnostic {"radius": 175.525, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "parent_datum_mm": null, "original_equal": true, "flags_equal": true, "installed_sha256": "6d1b502597a4ec2cbed944cc7da35859825d616b5e0f12ee5f7043d6403786b8", "reference_sha256": "6d1b502597a4ec2cbed944cc7da35859825d616b5e0f12ee5f7043d6403786b8", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [235.9830259528826, 107.45871400831159, 129.1108620619058]}, "installed": {"volume_mm3": 0.5358300429963657, "area_mm2": 14.253079143701175, "centre_mm": [235.98302595288254, 107.45871400831159, 129.11086206190583]}, "reference": {"volume_mm3": 0.5358300429963657, "area_mm2": 14.253079143701175, "centre_mm": [235.98302595288254, 107.45871400831159, 129.11086206190583]}, "residual": {"volume_mm3": 9.103828801926284e-14, "area_mm2": 2.5579538487363607e-13, "centre_mm": 6.355287432313019e-14}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [], "missing_mm3": 0.5358300429962748, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 4.884981308350689e-14, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.5943422929791793, "inner_common_mm3": 2.284973956416973, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true, "ownership": {"child_count": 1, "source_sections": 1, "sectors": [{"source_index": 0, "start_mm": 18.14, "stop_mm": 19.39, "outer_mm3": 2.594342292979188, "inner_mm3": 2.284973956416933, "outer_common_mm3": 2.5943422929791793, "inner_common_mm3": 2.284973956416973, "missing_mm3": 4.884981308350689e-14}], "source_unchanged": true, "children_unchanged": true}}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+2026-12-06T06:23:16.7353133Z Curved retention diagnostic {"radius": 5155.256, "band": {"pass": true, "byte_equal": true, "method": "Exact canonical resin solid", "normalized_flag": "Free on root only", "tolerance_comparison": "Exact raw vertex, edge and face values", "limits": {"volume_mm3": 1e-07, "area_mm2": 1e-06, "centre_mm": 1e-06}, "parent_datum_mm": null, "original_equal": true, "flags_equal": true, "installed_sha256": "942c5ba20161313e6f944894b9ca535a656586934492973cfe5aa06c79965b78", "reference_sha256": "942c5ba20161313e6f944894b9ca535a656586934492973cfe5aa06c79965b78", "analytic": {"volume_mm3": 0.5358300429962747, "area_mm2": 14.25307914370092, "centre_mm": [235.9545614410097, 107.04553965496507, 129.98465162172033]}, "installed": {"volume_mm3": 0.5358300429963707, "area_mm2": 14.253079143704099, "centre_mm": [235.95456144100953, 107.04553965496505, 129.98465162171956]}, "reference": {"volume_mm3": 0.5358300429963707, "area_mm2": 14.253079143704099, "centre_mm": [235.95456144100953, 107.04553965496505, 129.98465162171956]}, "residual": {"volume_mm3": 9.603429163007604e-14, "area_mm2": 3.1796787425264483e-12, "centre_mm": 7.862340790792958e-13}, "radial_classification": true, "source_unchanged": true, "nested_diagnostic": {"pass": false, "errors": [{"reason": "Invalid native volume operand or result", "source_index": 0, "start_mm": 18.14, "stop_mm": 19.39, "outer": 3.130172335975463, "inner": 2.594342292979188, "outer_common": null, "inner_common": null}], "missing_mm3": null, "expected_mm3": 0.5358300429962747, "outer_common_mm3": 0.0, "inner_common_mm3": 0.0, "length_mm": 1.25, "thickness_mm": 0.07999999999999996, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": null, "direct_diagnostic_errors": ["Invalid native volume operand or result"], "direct_agrees": false}}, "jacket": {"pass": true, "errors": [], "missing_mm3": 0.0, "expected_mm3": 0.30936833656225515, "outer_common_mm3": 2.5943422929799738, "inner_common_mm3": 2.2849739564176774, "length_mm": 1.25, "thickness_mm": 0.050000000000000044, "volume_tolerance_mm3": 1e-07, "method": "Filled nested sweeps with shared source radius, axis and interval. Gate validity, analytic volumes, bounds and monotonicity. Sum positive deficits across each segment.", "direct_cut_mm3": 0.0, "direct_diagnostic_errors": [], "direct_agrees": true, "ownership": {"child_count": 1, "source_sections": 1, "sectors": [{"source_index": 0, "start_mm": 18.14, "stop_mm": 19.39, "outer_mm3": 2.594342292979188, "inner_mm3": 2.284973956416933, "outer_common_mm3": 2.5943422929799738, "inner_common_mm3": 2.2849739564176774, "missing_mm3": 0.0}], "source_unchanged": true, "children_unchanged": true}}, "band_unchanged": true, "wire_unchanged": true, "canonical_byte_equal": true, "wire_byte_equal": true, "band_bytes": 3042, "symmetric_missing": "Invalid native volume operand or result", "symmetric_excess": "Invalid native volume operand or result"}
+2026-12-06T06:23:17.2522961Z ok
+2026-12-06T06:23:17.2591806Z test_raw_tolerance_below_native_serialization_floor (test_mechanical_r2_routing_support.CurvedShellFixtures.test_raw_tolerance_below_native_serialization_floor) ... ok
+2026-12-06T06:23:17.2593888Z test_nonpositive_and_nonfinite_rejected (test_mechanical_r2_routing_support.ElasticFixtures.test_nonpositive_and_nonfinite_rejected) ... ok
+2026-12-06T06:23:17.2814849Z test_post_mesh_and_couple_refinement (test_mechanical_r2_routing_support.ElasticFixtures.test_post_mesh_and_couple_refinement) ... ok
+2026-12-06T06:23:17.2882383Z test_reaction_export_conserves_force_and_moment (test_mechanical_r2_routing_support.ElasticFixtures.test_reaction_export_conserves_force_and_moment) ... ok
+2026-12-06T06:23:17.2980241Z test_refinement_gates_change_in_support_and_proof (test_mechanical_r2_routing_support.ElasticFixtures.test_refinement_gates_change_in_support_and_proof) ... ok
+2026-12-06T06:23:17.3185440Z test_reject_zero_sparse_solve (test_mechanical_r2_routing_support.ElasticFixtures.test_reject_zero_sparse_solve) ... ok
+2026-12-06T06:23:17.3204654Z test_rolling_restraint_cannot_replace_bond (test_mechanical_r2_routing_support.ElasticFixtures.test_rolling_restraint_cannot_replace_bond) ... ok
+2026-12-06T06:23:17.3356614Z test_spatial_curve_matches_independent_complementary_energy (test_mechanical_r2_routing_support.ElasticFixtures.test_spatial_curve_matches_independent_complementary_energy) ... ok
+2026-12-06T06:23:17.3473832Z test_split_refined_and_reactions_reported (test_mechanical_r2_routing_support.ElasticFixtures.test_split_refined_and_reactions_reported) ... ok
+2026-12-06T06:23:17.3542955Z test_static_balance_and_straight_beam_analytic_peak (test_mechanical_r2_routing_support.ElasticFixtures.test_static_balance_and_straight_beam_analytic_peak) ... ok
+2026-12-06T06:23:17.3576847Z test_unbored_receiver_is_considered (test_mechanical_r2_routing_support.ElasticFixtures.test_unbored_receiver_is_considered) ... ok
+2026-12-06T06:23:17.4251344Z test_actual_band_and_jacket_must_cover_bond_length (test_mechanical_r2_routing_support.EngagementFixtures.test_actual_band_and_jacket_must_cover_bond_length) ... ok
+2026-12-06T06:23:17.5490010Z test_reject_detached_slit_and_short_engagement (test_mechanical_r2_routing_support.EngagementFixtures.test_reject_detached_slit_and_short_engagement) ... ok
+2026-12-06T06:23:17.5617466Z test_unbored_receiver_collision_and_remote_bearing (test_mechanical_r2_routing_support.EngagementFixtures.test_unbored_receiver_collision_and_remote_bearing) ... ok
+2026-12-06T06:23:17.5619192Z test_common_volumes_must_be_consistent (test_mechanical_r2_routing_support.NestedMeasureFixtures.test_common_volumes_must_be_consistent) ... ok
+2026-12-06T06:23:17.5620914Z test_interval_retains_parent_radius_and_axis (test_mechanical_r2_routing_support.NestedMeasureFixtures.test_interval_retains_parent_radius_and_axis) ... ok
+2026-12-06T06:23:18.6649979Z test_curved_beam_solver_straight_reference (test_mechanical_r2_routing_support.Retention053.test_curved_beam_solver_straight_reference) ... ok
+2026-12-06T06:23:18.6651532Z test_floor_split_retains_both_main_leads (test_mechanical_r2_routing_support.Retention053.test_floor_split_retains_both_main_leads) ... ok
+2026-12-06T06:23:18.6652763Z test_intermediate_spans_and_single_procurement (test_mechanical_r2_routing_support.Retention053.test_intermediate_spans_and_single_procurement) ... ok
+2026-12-06T06:23:18.9236485Z test_missing_support_is_not_a_valid_span (test_mechanical_r2_routing_support.Retention053.test_missing_support_is_not_a_valid_span) ... ok
+2026-12-06T06:23:18.9238243Z test_receiver_corner_clearance (test_mechanical_r2_routing_support.Retention053.test_receiver_corner_clearance) ... ok
+2026-12-06T06:23:18.9247587Z test_unrelated_apertures_are_distinct_from_tacked_eyes (test_mechanical_r2_routing_support.Retention053.test_unrelated_apertures_are_distinct_from_tacked_eyes) ... ok
+2026-12-06T06:23:18.9333479Z test_boring_through_a_root_rejects_both_disconnected_pieces (test_mechanical_r2_routing_support.RetentionNative053.test_boring_through_a_root_rejects_both_disconnected_pieces) ... ok
+2026-12-06T06:23:18.9361059Z test_disconnected_extension_is_rejected (test_mechanical_r2_routing_support.RetentionNative053.test_disconnected_extension_is_rejected) ... ok
+2026-12-06T06:23:18.9462472Z test_loaded_jacket_hits_neighbor_despite_nominal_gap (test_mechanical_r2_routing_support.RetentionNative053.test_loaded_jacket_hits_neighbor_despite_nominal_gap) ... ok
+2026-12-06T06:29:06.2054293Z test_root_features_on_synthetic_planar_plates (test_mechanical_r2_routing_support.RetentionNative053.test_root_features_on_synthetic_planar_plates) ... ok
+2026-12-06T06:29:06.2447783Z test_synthetic_cast_captures_wire_and_contacts_root (test_mechanical_r2_routing_support.RetentionNative053.test_synthetic_cast_captures_wire_and_contacts_root) ... ok
+2026-12-06T06:29:06.2449736Z test_required_motion_and_bearing_not_optional (test_mechanical_r2_subassembly_run.ActualCoverage.test_required_motion_and_bearing_not_optional) ... ok
+2026-12-06T06:29:06.2452861Z test_runtime_checks_built_instance_names (test_mechanical_r2_subassembly_run.ActualCoverage.test_runtime_checks_built_instance_names) ... ok
+2026-12-06T06:29:06.2455011Z test_runtime_does_not_trust_saved_summary_or_ledger (test_mechanical_r2_subassembly_run.ActualCoverage.test_runtime_does_not_trust_saved_summary_or_ledger) ... ok
+2026-12-06T06:29:06.2457418Z test_runtime_requires_exact_instance_quantity_and_ledger (test_mechanical_r2_subassembly_run.ActualCoverage.test_runtime_requires_exact_instance_quantity_and_ledger) ... ok
+2026-12-06T06:29:06.2674654Z test_committed_freeze_and_input_digest (test_mechanical_r2_subassembly_run.Freeze.test_committed_freeze_and_input_digest) ... ok
+2026-12-06T06:29:06.2956008Z test_committed_wrong_digest_is_rejected (test_mechanical_r2_subassembly_run.Freeze.test_committed_wrong_digest_is_rejected) ... ok
+2026-12-06T06:29:06.3090785Z test_draft_is_rejected_before_native_import (test_mechanical_r2_subassembly_run.Freeze.test_draft_is_rejected_before_native_import) ... ok
+2026-12-06T06:29:06.3272515Z test_edited_source_is_rejected (test_mechanical_r2_subassembly_run.Freeze.test_edited_source_is_rejected) ... ok
+2026-12-06T06:29:06.4988819Z test_body_clearance_and_wall_allowance (test_mechanical_r2_system.Frame.test_body_clearance_and_wall_allowance) ... ok
+2026-12-06T06:29:07.0387540Z test_frame_alone_fails_exterior_and_harness_coverage (test_mechanical_r2_system.Frame.test_frame_alone_fails_exterior_and_harness_coverage) ... ok
+2026-12-06T06:29:07.1997158Z test_inverted_lower_deck_for_pack_exchange (test_mechanical_r2_system.Frame.test_inverted_lower_deck_for_pack_exchange) ... ok
+2026-12-06T06:29:07.3810575Z test_one_selected_battery_and_independent_orphan_detection (test_mechanical_r2_system.Frame.test_one_selected_battery_and_independent_orphan_detection) ... ok
+2026-12-06T06:29:07.5675290Z test_preserves_all_31_cassettes (test_mechanical_r2_system.Frame.test_preserves_all_31_cassettes) ... ok
+2026-12-06T06:29:07.7364075Z test_station_attachment_engagement (test_mechanical_r2_system.Frame.test_station_attachment_engagement) ... ok
+2026-12-06T06:29:08.4591022Z test_deleting_candidate_expectations_too_does_not_erase_original (test_mechanical_r2_system.IndependentPopulation.test_deleting_candidate_expectations_too_does_not_erase_original) ... ok
+2026-12-06T06:29:08.4816879Z test_bounded_pair_allows_only_its_own_volume (test_mechanical_r2_system.Native.test_bounded_pair_allows_only_its_own_volume) ... ok
+2026-12-06T06:29:08.5274952Z test_independent_step_identity_and_interference_recheck (test_mechanical_r2_system.Native.test_independent_step_identity_and_interference_recheck) ... ok
+2026-12-06T06:29:08.5286474Z test_mass_tensor_uses_true_solid_centre (test_mechanical_r2_system.Native.test_mass_tensor_uses_true_solid_centre) ... ok
+2026-12-06T06:29:08.5517304Z test_motion_detects_mid_travel_barrier (test_mechanical_r2_system.Native.test_motion_detects_mid_travel_barrier) ... ok
+2026-12-06T06:29:08.7002610Z test_support_and_seating_from_native_solids (test_mechanical_r2_system.Native.test_support_and_seating_from_native_solids) ... ok
+2026-12-06T06:29:09.2169995Z test_cut_quantity_is_separate_from_sheet_purchase (test_mechanical_r2_system.NewSheetStock.test_cut_quantity_is_separate_from_sheet_purchase) ... ok
+2026-12-06T06:29:09.4104578Z test_opening_tolerance_and_unfinished_pockets (test_mechanical_r2_system.PairChecks.test_opening_tolerance_and_unfinished_pockets) ... ok
+2026-12-06T06:29:09.4127861Z test_sweep_line_matches_exhaustive (test_mechanical_r2_system.PairChecks.test_sweep_line_matches_exhaustive) ... ok
+2026-12-06T06:29:09.4138407Z test_drawings_dimension_projected_axes (test_mechanical_r2_system.ServiceExports.test_drawings_dimension_projected_axes) ... ok
+2026-12-06T06:29:09.4188588Z test_export_fresh_root_and_reimport_on_artificial_parts (test_mechanical_r2_system.ServiceExports.test_export_fresh_root_and_reimport_on_artificial_parts) ... Exporting installed native geometry
+2026-12-06T06:29:09.4474453Z Matching STEP reimported solids and rechecking all candidate pairs
+2026-12-06T06:29:09.4735015Z ok
+2026-12-06T06:29:09.4736258Z test_field_files_partition_every_native_key (test_mechanical_r2_system.ServiceExports.test_field_files_partition_every_native_key) ... ok
+2026-12-06T06:29:09.6296205Z test_driver_and_moving_wire_assignment (test_mechanical_r2_system_docking.Dock.test_driver_and_moving_wire_assignment) ... ok
+2026-12-06T06:29:09.7956517Z test_independent_field_service_population (test_mechanical_r2_system_docking.Dock.test_independent_field_service_population) ... ok
+2026-12-06T06:29:09.9601213Z test_native_depth_uses_geometry_and_rejects_eccentricity (test_mechanical_r2_system_docking.Dock.test_native_depth_uses_geometry_and_rejects_eccentricity) ... ok
+2026-12-06T06:29:10.4556798Z test_plates_have_positive_attachment_and_both_contact_sides (test_mechanical_r2_system_docking.Dock.test_plates_have_positive_attachment_and_both_contact_sides) ... ok
+2026-12-06T06:29:10.6222679Z test_provisional_pin_does_not_silently_qualify (test_mechanical_r2_system_docking.Dock.test_provisional_pin_does_not_silently_qualify) ... ok
+2026-12-06T06:29:10.7878514Z test_solder_rows_become_stationary_terminals (test_mechanical_r2_system_docking.Dock.test_solder_rows_become_stationary_terminals) ... ok
+2026-12-06T06:29:10.8315341Z test_duplicate_inputs_rejected (test_mechanical_r2_system_run.Freeze.test_duplicate_inputs_rejected) ... ok
+2026-12-06T06:29:10.8629221Z test_edited_source_rejected (test_mechanical_r2_system_run.Freeze.test_edited_source_rejected) ... ok
+2026-12-06T06:29:10.8631999Z test_existing_output_rejected_before_preflight (test_mechanical_r2_system_run.Freeze.test_existing_output_rejected_before_preflight) ... ok
+2026-12-06T06:29:11.0804311Z test_mismatched_stage_or_case_rejected (test_mechanical_r2_system_run.Freeze.test_mismatched_stage_or_case_rejected) ... ok
+2026-12-06T06:29:11.1910387Z test_terminal_stage_cannot_execute (test_mechanical_r2_system_run.Freeze.test_terminal_stage_cannot_execute) ... ok
+2026-12-06T06:29:11.2251435Z test_unfrozen_rejected (test_mechanical_r2_system_run.Freeze.test_unfrozen_rejected) ... ok
+2026-12-06T06:29:11.3345941Z test_unlisted_design_dependency_rejected (test_mechanical_r2_system_run.Freeze.test_unlisted_design_dependency_rejected) ... ok
+2026-12-06T06:29:11.4332668Z test_valid_committed_freeze (test_mechanical_r2_system_run.Freeze.test_valid_committed_freeze) ... ok
+2026-12-06T06:29:11.5416627Z test_direct_data_cannot_be_removed_from_both_source_lists (test_mechanical_r2_system_run.NewSourceClosure.test_direct_data_cannot_be_removed_from_both_source_lists) ... ok
+2026-12-06T06:29:11.7323464Z test_new_execution_modules_cannot_be_omitted (test_mechanical_r2_system_run.NewSourceClosure.test_new_execution_modules_cannot_be_omitted) ... ok
+2026-12-06T06:29:11.8408617Z test_declared_case_omission_is_rejected (test_mechanical_r2_system_run.Orchestration.test_declared_case_omission_is_rejected) ... ok
+2026-12-06T06:29:11.9490306Z test_duplicate_descriptor_dependencies_rejected (test_mechanical_r2_system_run.Orchestration.test_duplicate_descriptor_dependencies_rejected) ... ok
+2026-12-06T06:29:12.0479072Z test_existing_start_is_never_overwritten (test_mechanical_r2_system_run.Orchestration.test_existing_start_is_never_overwritten) ... ok
+2026-12-06T06:29:12.0841564Z test_omitted_registry_does_not_accept_dirty_planned_state (test_mechanical_r2_system_run.Orchestration.test_omitted_registry_does_not_accept_dirty_planned_state) ... ok
+2026-12-06T06:29:12.1086758Z test_wrong_cwd_rejected_before_start (test_mechanical_r2_system_run.Orchestration.test_wrong_cwd_rejected_before_start) ... ok
+2026-12-06T06:29:12.3113115Z test_build_and_partial_export_failures_are_retained (test_mechanical_r2_system_run.Pipeline.test_build_and_partial_export_failures_are_retained) ... ok
+2026-12-06T06:29:13.2446100Z test_case_mismatches_and_missing_case_file_preserve_failure (test_mechanical_r2_system_run.Pipeline.test_case_mismatches_and_missing_case_file_preserve_failure) ... ok
+2026-12-06T06:29:13.3449629Z test_competing_output_created_after_preflight_is_preserved (test_mechanical_r2_system_run.Pipeline.test_competing_output_created_after_preflight_is_preserved) ... ok
+2026-12-06T06:29:13.5441965Z test_coverage_failures_block_next_phase_and_keep_audit (test_mechanical_r2_system_run.Pipeline.test_coverage_failures_block_next_phase_and_keep_audit) ... ok
+2026-12-06T06:29:13.6403876Z test_exact_frozen_input_call_order_negative_outcomes_and_output_digests (test_mechanical_r2_system_run.Pipeline.test_exact_frozen_input_call_order_negative_outcomes_and_output_digests) ... {"stage_id": "mechanical-system-cad-052", "source_commit": "3ca755014f9081a3d05ee88c3690cef12c514596", "selected_static_pass": false, "wired_service_pass": true}
+2026-12-06T06:29:13.6466244Z ok
+2026-12-06T06:29:13.7869534Z test_missing_mandatory_module_and_wrong_committed_digest (test_mechanical_r2_system_run.Pipeline.test_missing_mandatory_module_and_wrong_committed_digest) ... ok
+2026-12-06T06:29:15.0122029Z test_missing_or_changed_persisted_descriptor_copies_are_rejected (test_mechanical_r2_system_run.Pipeline.test_missing_or_changed_persisted_descriptor_copies_are_rejected) ... ok
+2026-12-06T06:29:15.4166315Z test_shared_design_mutation_is_rejected (test_mechanical_r2_system_run.Pipeline.test_shared_design_mutation_is_rejected) ... ok
+2026-12-06T06:29:15.5151090Z test_tool_mismatch_blocks_start_and_build (test_mechanical_r2_system_run.Pipeline.test_tool_mismatch_blocks_start_and_build) ... ok
+2026-12-06T06:29:15.5152019Z 
+2026-12-06T06:29:15.5152296Z ----------------------------------------------------------------------
+2026-12-06T06:29:15.5152891Z Ran 321 tests in 684.202s
+2026-12-06T06:29:15.5153148Z 
+2026-12-06T06:29:15.5153277Z OK
+2026-12-06T06:29:16.8065671Z ##[group]Run python - <<'PY'
+2026-12-06T06:29:16.8066034Z [36;1mpython - <<'PY'[0m
+2026-12-06T06:29:16.8066304Z [36;1mimport build123d as b[0m
+2026-12-06T06:29:16.8066561Z [36;1mimport importlib.metadata[0m
+2026-12-06T06:29:16.8066838Z [36;1mimport json[0m
+2026-12-06T06:29:16.8067329Z [36;1mfrom pathlib import Path[0m
+2026-12-06T06:29:16.8067645Z [36;1mtarget = Path('.tools/mechanical-r2-runner')[0m
+2026-12-06T06:29:16.8067965Z [36;1mshape = b.Box(10, 20, 30)[0m
+2026-12-06T06:29:16.8068231Z [36;1massert shape.is_valid[0m
+2026-12-06T06:29:16.8068507Z [36;1massert abs(shape.volume - 6000) < 1e-8[0m
+2026-12-06T06:29:16.8068926Z [36;1mb.export_step(shape, target / 'synthetic-toolchain-probe.step')[0m
+2026-12-06T06:29:16.8069438Z [36;1mloaded = b.import_step(target / 'synthetic-toolchain-probe.step')[0m
+2026-12-06T06:29:16.8069842Z [36;1massert loaded.is_valid[0m
+2026-12-06T06:29:16.8070124Z [36;1massert abs(loaded.volume - 6000) < 1e-6[0m
+2026-12-06T06:29:16.8070460Z [36;1mresult = {[0m
+2026-12-06T06:29:16.8070793Z [36;1m    'scope': 'Synthetic CAD toolchain check; not a rover fit result',[0m
+2026-12-06T06:29:16.8071449Z [36;1m    'tools': {name: importlib.metadata.version(name)[0m
+2026-12-06T06:29:16.8071857Z [36;1m              for name in ['build123d', 'cadquery-ocp-novtk']},[0m
+2026-12-06T06:29:16.8072215Z [36;1m    'expected_volume_mm3': 6000,[0m
+2026-12-06T06:29:16.8072525Z [36;1m    'round_trip_volume_mm3': loaded.volume,[0m
+2026-12-06T06:29:16.8072823Z [36;1m}[0m
+2026-12-06T06:29:16.8073194Z [36;1m(target / 'toolchain-check.json').write_text(json.dumps(result, indent=2) + '\n')[0m
+2026-12-06T06:29:16.8073647Z [36;1mprint(json.dumps(result))[0m
+2026-12-06T06:29:16.8073898Z [36;1mPY[0m
+2026-12-06T06:29:16.8116082Z shell: /usr/bin/bash -e {0}
+2026-12-06T06:29:16.8116346Z env:
+2026-12-06T06:29:16.8116604Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:29:16.8117283Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:29:16.8117712Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:29:16.8117955Z   OMP_NUM_THREADS: 1
+2026-12-06T06:29:16.8118171Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:29:16.8118398Z   MKL_NUM_THREADS: 1
+2026-12-06T06:29:16.8118610Z   SHARD: core
+2026-12-06T06:29:16.8118880Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:29:16.8119318Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:29:16.8119763Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:29:16.8120160Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:29:16.8120552Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:29:16.8120947Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:29:16.8126012Z   NATIVE_CONTEXT: {"lock_sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b", "pins": {"Deprecated": "1.3.1", "Pygments": "2.21.0", "anytree": "2.13.0", "asttokens": "3.0.2", "bd_materials": "0.2.6", "build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0", "cadquery-ocp-proxy": "8.0.1.1.0", "certifi": "2026.11.20", "charset-normalizer": "3.5.3", "cloudpickle": "3.1.3", "dataclasses-json": "0.6.7", "executing": "2.3.0", "ezdxf": "1.4.5", "fonttools": "4.69.1", "idna": "3.21", "ipython": "9.19.1", "ipython_pygments_lexers": "1.2.0", "jedi": "0.20.1", "joblib": "1.6.0", "lib3mf": "2.5.0", "marshmallow": "3.26.2", "matplotlib-inline": "0.2.2", "mpmath": "1.3.0", "mypy_extensions": "1.2.0", "narwhals": "2.30.0", "numpy": "2.4.6", "ocp_gordon": "0.3.1", "ocpsvg": "0.7.0", "packaging": "26.4", "parso": "0.8.7", "pexpect": "4.9.0", "pillow": "13.0.0", "platformdirs": "4.14.9", "prompt_toolkit": "3.0.53", "psutil": "7.2.2", "ptyprocess": "0.7.0", "pure_eval": "0.2.4", "pygltflib": "1.16.5", "pyparsing": "3.3.3", "requests": "2.34.2", "scikit-learn": "1.9.1", "scipy": "1.17.1", "stack-data": "0.6.3", "svgelements": "1.9.6", "svgpathtools": "1.8.0", "svgwrite": "1.4.3", "sympy": "1.14.0", "threadpoolctl": "3.8.0", "threejs-materials": "1.2.5", "traitlets": "5.16.1", "trianglesolver": "1.2", "typing-inspect": "0.9.0", "typing_extensions": "4.16.0", "urllib3": "2.8.0", "wcwidth": "0.9.6", "webcolors": "24.8.0", "wrapt": "2.5.2"}, "python": "3.11.15", "run_attempt": "1", "run_id": "47616985741", "source_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35", "threads": {"MKL_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}}
+2026-12-06T06:29:16.8131179Z ##[endgroup]
+2026-12-06T06:29:18.8692838Z {"scope": "Synthetic CAD toolchain check; not a rover fit result", "tools": {"build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0"}, "expected_volume_mm3": 6000, "round_trip_volume_mm3": 6000.0}
+2026-12-06T06:29:19.3258186Z ##[group]Run actions/upload-artifact@v7.0.2
+2026-12-06T06:29:19.3258518Z with:
+2026-12-06T06:29:19.3258905Z   name: mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-core
+2026-12-06T06:29:19.3259403Z   path: .tools/mechanical-r2-runner/
+2026-12-06T06:29:19.3259685Z   include-hidden-files: true
+2026-12-06T06:29:19.3260120Z   if-no-files-found: error
+2026-12-06T06:29:19.3260348Z   retention-days: 14
+2026-12-06T06:29:19.3260561Z   compression-level: 6
+2026-12-06T06:29:19.3260775Z   overwrite: false
+2026-12-06T06:29:19.3260970Z   archive: true
+2026-12-06T06:29:19.3261167Z env:
+2026-12-06T06:29:19.3261395Z   SOURCE_SHA: eea2bd399004cbd0d8715f96a84a1cbf0f180a35
+2026-12-06T06:29:19.3261816Z   EVIDENCE_SUFFIX: eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1
+2026-12-06T06:29:19.3262201Z   NATIVE_PYTHON: 3.11.15
+2026-12-06T06:29:19.3262426Z   OMP_NUM_THREADS: 1
+2026-12-06T06:29:19.3262633Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T06:29:19.3262887Z   MKL_NUM_THREADS: 1
+2026-12-06T06:29:19.3263084Z   SHARD: core
+2026-12-06T06:29:19.3263343Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:29:19.3263777Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib/pkgconfig
+2026-12-06T06:29:19.3264209Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:29:19.3264605Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:29:19.3265006Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.15/x64
+2026-12-06T06:29:19.3265404Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.15/x64/lib
+2026-12-06T06:29:19.3270460Z   NATIVE_CONTEXT: {"lock_sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b", "pins": {"Deprecated": "1.3.1", "Pygments": "2.21.0", "anytree": "2.13.0", "asttokens": "3.0.2", "bd_materials": "0.2.6", "build123d": "0.13.0", "cadquery-ocp-novtk": "8.0.1.1.0", "cadquery-ocp-proxy": "8.0.1.1.0", "certifi": "2026.11.20", "charset-normalizer": "3.5.3", "cloudpickle": "3.1.3", "dataclasses-json": "0.6.7", "executing": "2.3.0", "ezdxf": "1.4.5", "fonttools": "4.69.1", "idna": "3.21", "ipython": "9.19.1", "ipython_pygments_lexers": "1.2.0", "jedi": "0.20.1", "joblib": "1.6.0", "lib3mf": "2.5.0", "marshmallow": "3.26.2", "matplotlib-inline": "0.2.2", "mpmath": "1.3.0", "mypy_extensions": "1.2.0", "narwhals": "2.30.0", "numpy": "2.4.6", "ocp_gordon": "0.3.1", "ocpsvg": "0.7.0", "packaging": "26.4", "parso": "0.8.7", "pexpect": "4.9.0", "pillow": "13.0.0", "platformdirs": "4.14.9", "prompt_toolkit": "3.0.53", "psutil": "7.2.2", "ptyprocess": "0.7.0", "pure_eval": "0.2.4", "pygltflib": "1.16.5", "pyparsing": "3.3.3", "requests": "2.34.2", "scikit-learn": "1.9.1", "scipy": "1.17.1", "stack-data": "0.6.3", "svgelements": "1.9.6", "svgpathtools": "1.8.0", "svgwrite": "1.4.3", "sympy": "1.14.0", "threadpoolctl": "3.8.0", "threejs-materials": "1.2.5", "traitlets": "5.16.1", "trianglesolver": "1.2", "typing-inspect": "0.9.0", "typing_extensions": "4.16.0", "urllib3": "2.8.0", "wcwidth": "0.9.6", "webcolors": "24.8.0", "wrapt": "2.5.2"}, "python": "3.11.15", "run_attempt": "1", "run_id": "47616985741", "source_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35", "threads": {"MKL_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"}}
+2026-12-06T06:29:19.3275369Z ##[endgroup]
+2026-12-06T06:29:19.4852804Z With the provided path, there will be 8 files uploaded
+2026-12-06T06:29:19.4859526Z Artifact name is valid!
+2026-12-06T06:29:19.4860195Z Root directory input is valid!
+2026-12-06T06:29:19.8253488Z Uploading artifact: mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-core.zip
+2026-12-06T06:29:19.8296041Z Beginning upload of artifact content to blob storage
+2026-12-06T06:29:20.2297676Z Uploaded bytes 42442
+2026-12-06T06:29:20.2938788Z Finished uploading artifact content to blob storage!
+2026-12-06T06:29:20.2939805Z SHA256 digest of uploaded artifact is b2d3e0ceea9045861f710459a2b6ea49b2d210402b56572e83a16fd9f1254be6
+2026-12-06T06:29:20.2940991Z Finalizing artifact upload
+2026-12-06T06:29:20.7929722Z Artifact mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-core successfully finalized. Artifact ID 15974023751
+2026-12-06T06:29:20.7931859Z Artifact mechanical-r2-unit-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1-core has been successfully uploaded! Final size is 42442 bytes. Artifact ID is 15974023751
+2026-12-06T06:29:20.7934123Z Artifact download URL: https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47616985741/artifacts/15974023751
+2026-12-06T06:29:20.8131109Z Post job cleanup.
+2026-12-06T06:29:20.9556321Z Post job cleanup.
+2026-12-06T06:29:21.0547770Z [command]/usr/bin/git version
+2026-12-06T06:29:21.0590858Z git version 2.56.1
+2026-12-06T06:29:21.0631207Z Temporarily overriding HOME='/home/runner/work/_temp/a4fc8a24-3c8d-414f-b55a-a331066402ca' before making global git config changes
+2026-12-06T06:29:21.0632610Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T06:29:21.0636596Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/autonomous-crawler-lab/autonomous-crawler-lab
+2026-12-06T06:29:21.0680472Z Removing SSH command configuration
+2026-12-06T06:29:21.0687947Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T06:29:21.0734521Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T06:29:21.1043584Z Removing HTTP extra header
+2026-12-06T06:29:21.1051902Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T06:29:21.1100468Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T06:29:21.1521885Z Removing includeIf entries pointing to credentials config files
+2026-12-06T06:29:21.1549508Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T06:29:21.1670696Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T06:29:21.2067701Z Cleaning up orphan processes

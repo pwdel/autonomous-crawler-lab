@@ -1,0 +1,9 @@
+{
+  "scope": "Synthetic CAD toolchain check; not a rover fit result",
+  "tools": {
+    "build123d": "0.13.0",
+    "cadquery-ocp-novtk": "8.0.1.1.0"
+  },
+  "expected_volume_mm3": 6000,
+  "round_trip_volume_mm3": 6000.0
+}

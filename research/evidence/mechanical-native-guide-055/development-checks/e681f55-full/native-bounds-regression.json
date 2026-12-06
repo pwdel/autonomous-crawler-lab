@@ -1,0 +1,279 @@
+{
+  "placement": {
+    "datum_mm": [
+      0,
+      0,
+      71
+    ],
+    "exact_inverse": true,
+    "limits": {
+      "bounds_mm": 1e-06,
+      "centre_mm": 1e-06,
+      "inertia_mm5": 6.414306947675996e-05,
+      "volume_mm3": 1e-07
+    },
+    "pass": true,
+    "requested_translation": true,
+    "residual": {
+      "bounds_mm": 0.0,
+      "centre_mm": 1.1368683772161603e-13,
+      "inertia_mm5": 4.306548776286766e-08,
+      "volume_mm3": 0.0
+    },
+    "shared_topology": true,
+    "valid": true
+  },
+  "rows": {
+    "inverse_restored": {
+      "bounds_mm": [
+        [
+          271.9101601443018,
+          83.73510062281544,
+          43.1459051249697
+        ],
+        [
+          308.000001,
+          87.23510262742012,
+          46.645907128957006
+        ]
+      ],
+      "stock_outer_mm": [
+        [
+          271.9101611462895,
+          83.73510162494459,
+          43.1459061249697
+        ],
+        [
+          308.0,
+          87.23510162494459,
+          46.6459061249697
+        ]
+      ],
+      "support": {
+        "bounds_mm": [
+          [
+            271.9101611443018,
+            83.73510162281544,
+            43.1459061249697
+          ],
+          [
+            308.0,
+            87.23510162742014,
+            46.64590612895701
+          ]
+        ],
+        "edge_types": {
+          "GeomAbs_CurveType.GeomAbs_BSplineCurve": 8,
+          "GeomAbs_CurveType.GeomAbs_Circle": 1,
+          "GeomAbs_CurveType.GeomAbs_Line": 15
+        },
+        "limitation": "Interior face extrema not established; absence of support outside bounds does not prove no underbound.",
+        "points": 64,
+        "unsupported": [
+          {
+            "edge": 2,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 7,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 11,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 12,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 13,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 15,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 21,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 22,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          }
+        ],
+        "vertices": 16
+      },
+      "unchanged": true
+    },
+    "local": {
+      "bounds_mm": [
+        [
+          271.9101601443018,
+          83.73510062281544,
+          43.1459051249697
+        ],
+        [
+          308.000001,
+          87.23510262742012,
+          46.645907128957006
+        ]
+      ],
+      "stock_outer_mm": [
+        [
+          271.9101611462895,
+          83.73510162494459,
+          43.1459061249697
+        ],
+        [
+          308.0,
+          87.23510162494459,
+          46.6459061249697
+        ]
+      ],
+      "support": {
+        "bounds_mm": [
+          [
+            271.9101611443018,
+            83.73510162281544,
+            43.1459061249697
+          ],
+          [
+            308.0,
+            87.23510162742014,
+            46.64590612895701
+          ]
+        ],
+        "edge_types": {
+          "GeomAbs_CurveType.GeomAbs_BSplineCurve": 8,
+          "GeomAbs_CurveType.GeomAbs_Circle": 1,
+          "GeomAbs_CurveType.GeomAbs_Line": 15
+        },
+        "limitation": "Interior face extrema not established; absence of support outside bounds does not prove no underbound.",
+        "points": 64,
+        "unsupported": [
+          {
+            "edge": 2,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 7,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 11,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 12,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 13,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 15,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 21,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 22,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          }
+        ],
+        "vertices": 16
+      },
+      "unchanged": true
+    },
+    "world": {
+      "bounds_mm": [
+        [
+          271.9101601443018,
+          83.73510062281544,
+          114.1459051249697
+        ],
+        [
+          308.000001,
+          87.23510262742012,
+          117.645907128957
+        ]
+      ],
+      "stock_outer_mm": [
+        [
+          271.9101611462895,
+          83.73510162494459,
+          114.1459061249697
+        ],
+        [
+          308.0,
+          87.23510162494459,
+          117.6459061249697
+        ]
+      ],
+      "support": {
+        "bounds_mm": [
+          [
+            271.9101611443018,
+            83.73510162281544,
+            114.1459061249697
+          ],
+          [
+            308.0,
+            87.23510162742014,
+            117.64590612895701
+          ]
+        ],
+        "edge_types": {
+          "GeomAbs_CurveType.GeomAbs_BSplineCurve": 8,
+          "GeomAbs_CurveType.GeomAbs_Circle": 1,
+          "GeomAbs_CurveType.GeomAbs_Line": 15
+        },
+        "limitation": "Interior face extrema not established; absence of support outside bounds does not prove no underbound.",
+        "points": 64,
+        "unsupported": [
+          {
+            "edge": 2,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 7,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 11,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 12,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 13,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 15,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 21,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          },
+          {
+            "edge": 22,
+            "type": "GeomAbs_CurveType.GeomAbs_BSplineCurve"
+          }
+        ],
+        "vertices": 16
+      },
+      "unchanged": true
+    }
+  },
+  "sha256": "b6790901cd051e741b01b738eb16b39fb3c097c951f76f87a17142d412be38ff",
+  "source": "configs/mechanical-r2/system-placement-055-freeze.json"
+}

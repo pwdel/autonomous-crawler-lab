@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "inspected_at": "2026-12-05T18:38:28.193474+00:00",
+  "method": "PDF pages rasterized with pdftoppm and visually inspected; source drawings, not experiment screenshots",
+  "renderer": "pdftoppm 26.11.0",
+  "files": [
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/semitec-at-manufacturer.pdf",
+      "sha256": "389dc527ed8d783cbbf94db460504e26d17993020d8d3627056499a9264b3262",
+      "bytes": 102736
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-manufacturer.png",
+      "sha256": "deb04968d14343f29deb21552b16b295bc349e36d6cc675669428c0bf3ac5fb7",
+      "bytes": 409796
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-cautions.png",
+      "sha256": "fc607246619014437a128b7ca1c5a29d6d271e65a4dd9127a66e24b76b8012c7",
+      "bytes": 402890
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43020-family-via-rapid.pdf",
+      "sha256": "454158390397aeb24de76b3b0a1cbb35ca53dd00f7a6f32257e36ecbb20e186d",
+      "bytes": 595911
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43020-family-via-rapid.png",
+      "sha256": "e3f48b0767e6c5ad496f50023a0e10b21d6f785c112227390a250247b119091d",
+      "bytes": 468061
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43025-family-via-rapid.pdf",
+      "sha256": "6b849a244c4d52b75411878e0b1ffc1f34fe1660b2d3551a52f6f6ee6edaf767",
+      "bytes": 646106
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43025-family-via-rapid.png",
+      "sha256": "a5b9fb30559129eacdb4e9e6b492f1f945762bfc49ae695b7fa5fdf32ac3b5ef",
+      "bytes": 322318
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "job_id": 47567990319,
+  "artifact_id": 15953247315,
+  "zip_bytes": 22718419,
+  "zip_sha256": "185dd2d09a6950968725bed371ce22a800e6d704c49d2a0fd7c817c8179ab498",
+  "source_commit": "ed665dc16c6b91c9a9619502ea1856c31746be51",
+  "retained": "Only052-run-01 raw outputs and producing environment; duplicate048/051 results not extracted.",
+  "verified": {
+    "input_hashes": 227,
+    "output_files": 3,
+    "method": "All227 input hashes independently checked against producing Git objects, all3 retained output sizes/digests checked against producer manifest."
+  },
+  "figure": {
+    "path": "construction-failure.svg",
+    "basis": "Actual retained runtime manifest, descriptor audit and exception; not native geometry",
+    "sha256": "d03c14a3690765e074d60b7fc80707f4263b4435bfa3a1ebff8a852be89f2aa5"
+  }
+}

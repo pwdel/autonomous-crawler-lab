@@ -1,0 +1,1 @@
+Isolated artificial-origin unit fixtures only. No installed assembly, project solve or registered study.

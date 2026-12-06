@@ -1,0 +1,59 @@
+{
+  "acquired_at": "2026-12-06T01:50:14.285155+00:00",
+  "artifact": {
+    "id": 15964002863,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk2NDAwMjg2Mw==",
+    "name": "mechanical-r2-toolchain-ed31e0e960c112d75b6cf6d2f11b14a23084271f",
+    "size_in_bytes": 22841773,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15964002863",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15964002863/zip",
+    "expired": false,
+    "digest": "sha256:c805fee279043cac7dc873afbe7325059dc09faa13f2b17a042c4e859b52335b",
+    "created_at": "2026-12-06T01:48:47Z",
+    "updated_at": "2026-12-06T01:48:47Z",
+    "expires_at": "2026-12-20T01:48:43Z",
+    "workflow_run": {
+      "id": 47593226410,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "ed31e0e960c112d75b6cf6d2f11b14a23084271f"
+    }
+  },
+  "archive_sha256": "c805fee279043cac7dc873afbe7325059dc09faa13f2b17a042c4e859b52335b",
+  "archive_bytes": 22841773,
+  "archive_entries": 608,
+  "source_commit": "ed31e0e960c112d75b6cf6d2f11b14a23084271f",
+  "result_files": [
+    {
+      "path": "results/mechanical-r2/054-run-01/execution-failure.json",
+      "bytes": 2230,
+      "sha256": "c1cbe53e56b755029a835c85ba8b415068d6b3cfbebc5a318a4139f6c706860f",
+      "git_blob": "c712599a0357190552b370100e181a8c1779dff2",
+      "working_copy": "hydrated"
+    },
+    {
+      "path": "results/mechanical-r2/054-run-01/manifest.json",
+      "bytes": 92171,
+      "sha256": "01562b159ec77d6a6f7b291c7d5febfaa5ee7431a731cdbbcc7199c0efa10f80",
+      "git_blob": "d7caa7c79e372befe0b7bff1eb1dbdcb057535cc",
+      "working_copy": "hydrated"
+    },
+    {
+      "path": "results/mechanical-r2/054-run-01/runtime-coverage.json",
+      "bytes": 600,
+      "sha256": "b75993707febb76d8b66f685152d3830ac53a4342d5c9f6bc01c7c6543d213b1",
+      "git_blob": "2b7705100c7b762f6d752d863f6dc64c682da546",
+      "working_copy": "hydrated"
+    },
+    {
+      "path": "results/mechanical-r2/054-run-01/runtime.json",
+      "bytes": 91639,
+      "sha256": "46bb1094ba1e70a1e2086770de9c8412a18e9a8c20cee2cb5f72c80f081a15bc",
+      "git_blob": "b15a585f1f0618ae7a42e88e0f37b95b1c48baea",
+      "working_copy": "hydrated"
+    }
+  ],
+  "native_storage": "Every exact file stored in Git. Only metadata/meshes hydrated to limit disk. No raw evidence changed. Archive verified in RAM.",
+  "manifest_status": "execution_failed"
+}

@@ -1,0 +1,2717 @@
+{
+  "actual_054": {
+    "canonical_trees_unchanged": true,
+    "coverage": {
+      "actual_shapes": 3402,
+      "bad_labels": [],
+      "baseline_population": 520,
+      "battery_error": false,
+      "cut_count": 159,
+      "cut_errors": [],
+      "extra_cuts": [],
+      "functional_errors": [],
+      "hardware_count_errors": [],
+      "identity_errors": [],
+      "missing_cuts": [],
+      "missing_native": [],
+      "missing_rows": [],
+      "original_native_count": 1524,
+      "parent_errors": [],
+      "pass": true,
+      "placement_errors": {},
+      "quantity_errors": {},
+      "required_count": 3402,
+      "unexpected_native": [],
+      "unexpected_rows": [],
+      "unplaced": []
+    },
+    "pass": true,
+    "stage": "mechanical-system-portability-054"
+  },
+  "audit_errors": [],
+  "derived": 980,
+  "differences": [
+    {
+      "bore_index": 3,
+      "delta": -1.4210854715202004e-14,
+      "extent": [
+        19.041381836,
+        29.041381836
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 89.86792803617098,
+      "frozen_hex": "0x1.6778c2208a8b2p+6",
+      "id": "retainer/513",
+      "parent": "J1506/J1506-tray",
+      "recomputed": 89.86792803617097,
+      "recomputed_hex": "0x1.6778c2208a8b1p+6",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-083"
+    },
+    {
+      "bore_index": 3,
+      "delta": -2.842170943040401e-14,
+      "extent": [
+        19.041381836,
+        29.041381836
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 142.71332150991114,
+      "frozen_hex": "0x1.1d6d387a19341p+7",
+      "id": "retainer/513",
+      "parent": "J1506/J1506-tray",
+      "recomputed": 142.7133215099111,
+      "recomputed_hex": "0x1.1d6d387a19340p+7",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-083"
+    },
+    {
+      "bore_index": 4,
+      "delta": -1.4210854715202004e-14,
+      "extent": [
+        29.041381836,
+        51.66561756
+      ],
+      "field": [
+        "path",
+        0,
+        0,
+        0
+      ],
+      "frozen": 89.86792803617098,
+      "frozen_hex": "0x1.6778c2208a8b2p+6",
+      "id": "retainer/513",
+      "parent": "J1506/J1506-tray",
+      "recomputed": 89.86792803617097,
+      "recomputed_hex": "0x1.6778c2208a8b1p+6",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-083"
+    },
+    {
+      "bore_index": 4,
+      "delta": -2.842170943040401e-14,
+      "extent": [
+        29.041381836,
+        51.66561756
+      ],
+      "field": [
+        "path",
+        0,
+        0,
+        1
+      ],
+      "frozen": 142.71332150991114,
+      "frozen_hex": "0x1.1d6d387a19341p+7",
+      "id": "retainer/513",
+      "parent": "J1506/J1506-tray",
+      "recomputed": 142.7133215099111,
+      "recomputed_hex": "0x1.1d6d387a19340p+7",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-083"
+    },
+    {
+      "bore_index": 4,
+      "delta": -5.551115123125783e-17,
+      "extent": [
+        29.041381836,
+        51.66561756
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.4116111236090283,
+      "frozen_hex": "0x1.a57d62ea4848cp-2",
+      "id": "retainer/513",
+      "parent": "J1506/J1506-tray",
+      "recomputed": 0.41161112360902824,
+      "recomputed_hex": "0x1.a57d62ea4848bp-2",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-083"
+    },
+    {
+      "bore_index": 4,
+      "delta": -3.469446951953614e-18,
+      "extent": [
+        29.041381836,
+        51.66561756
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.016593596410885227,
+      "frozen_hex": "-0x1.0fde967a18fc7p-6",
+      "id": "retainer/513",
+      "parent": "J1506/J1506-tray",
+      "recomputed": -0.01659359641088523,
+      "recomputed_hex": "-0x1.0fde967a18fc8p-6",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-083"
+    },
+    {
+      "bore_index": 0,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        21.323767077,
+        31.323767077
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": 0.6210285669864544,
+      "frozen_hex": "0x1.3df774d22d58ap-1",
+      "id": "retainer/55",
+      "parent": "J1515/J1515-tray",
+      "recomputed": 0.6210285669864543,
+      "recomputed_hex": "0x1.3df774d22d589p-1",
+      "section": 2,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-012"
+    },
+    {
+      "bore_index": 1,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        100.956666406,
+        110.956666406
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 103.95454131623595,
+      "frozen_hex": "0x1.9fd173475fa82p+6",
+      "id": "retainer/170",
+      "parent": "J1515/J1515-tray",
+      "recomputed": 103.95454131623596,
+      "recomputed_hex": "0x1.9fd173475fa83p+6",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-013"
+    },
+    {
+      "bore_index": 1,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        100.956666406,
+        110.956666406
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 107.00891646028896,
+      "frozen_hex": "0x1.ac09216585594p+6",
+      "id": "retainer/170",
+      "parent": "J1515/J1515-tray",
+      "recomputed": 107.00891646028897,
+      "recomputed_hex": "0x1.ac09216585595p+6",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-013"
+    },
+    {
+      "bore_index": 7,
+      "delta": -2.7755575615628914e-17,
+      "extent": [
+        28.963928733,
+        38.963928733
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.2386174329168412,
+      "frozen_hex": "-0x1.e8b041b511033p-3",
+      "id": "retainer/1120",
+      "parent": "J1518/J1518-tray",
+      "recomputed": -0.23861743291684123,
+      "recomputed_hex": "-0x1.e8b041b511034p-3",
+      "section": 5,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-129"
+    },
+    {
+      "bore_index": 7,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        28.963928733,
+        38.963928733
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.9633039718589603,
+      "frozen_hex": "-0x1.ed362d9e7b769p-1",
+      "id": "retainer/1120",
+      "parent": "J1518/J1518-tray",
+      "recomputed": -0.9633039718589602,
+      "recomputed_hex": "-0x1.ed362d9e7b768p-1",
+      "section": 5,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-129"
+    },
+    {
+      "bore_index": 7,
+      "delta": -2.7755575615628914e-17,
+      "extent": [
+        28.963928733,
+        38.963928733
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.12291126274238823,
+      "frozen_hex": "-0x1.f771ccdc9e30cp-4",
+      "id": "retainer/1120",
+      "parent": "J1518/J1518-tray",
+      "recomputed": -0.12291126274238826,
+      "recomputed_hex": "-0x1.f771ccdc9e30ep-4",
+      "section": 5,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-129"
+    },
+    {
+      "bore_index": 2,
+      "delta": -1.4210854715202004e-14,
+      "extent": [
+        0,
+        47.010518972
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 112.58025449518108,
+      "frozen_hex": "0x1.c2522e3c00a39p+6",
+      "id": "retainer/364",
+      "parent": "J1521/J1521-tray",
+      "recomputed": 112.58025449518107,
+      "recomputed_hex": "0x1.c2522e3c00a38p+6",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-086"
+    },
+    {
+      "bore_index": 2,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        0,
+        47.010518972
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 103.81622654792041,
+      "frozen_hex": "0x1.9f43d0e465c7dp+6",
+      "id": "retainer/364",
+      "parent": "J1521/J1521-tray",
+      "recomputed": 103.81622654792042,
+      "recomputed_hex": "0x1.9f43d0e465c7ep+6",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-086"
+    },
+    {
+      "bore_index": 3,
+      "delta": -1.4210854715202004e-14,
+      "extent": [
+        47.010518972,
+        57.010518972
+      ],
+      "field": [
+        "path",
+        0,
+        0,
+        0
+      ],
+      "frozen": 112.58025449518108,
+      "frozen_hex": "0x1.c2522e3c00a39p+6",
+      "id": "retainer/364",
+      "parent": "J1521/J1521-tray",
+      "recomputed": 112.58025449518107,
+      "recomputed_hex": "0x1.c2522e3c00a38p+6",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-086"
+    },
+    {
+      "bore_index": 3,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        47.010518972,
+        57.010518972
+      ],
+      "field": [
+        "path",
+        0,
+        0,
+        2
+      ],
+      "frozen": 103.81622654792041,
+      "frozen_hex": "0x1.9f43d0e465c7dp+6",
+      "id": "retainer/364",
+      "parent": "J1521/J1521-tray",
+      "recomputed": 103.81622654792042,
+      "recomputed_hex": "0x1.9f43d0e465c7ep+6",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-086"
+    },
+    {
+      "bore_index": 2,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        8.779943304,
+        18.779943304
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.8187279671678224,
+      "frozen_hex": "-0x1.a3304fe69cdb1p-1",
+      "id": "retainer/128",
+      "parent": "J1524/J1524-tray",
+      "recomputed": -0.8187279671678225,
+      "recomputed_hex": "-0x1.a3304fe69cdb2p-1",
+      "section": 6,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-076"
+    },
+    {
+      "bore_index": 2,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        8.779943304,
+        18.779943304
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.5580649911555419,
+      "frozen_hex": "-0x1.1dbab1cc1c753p-1",
+      "id": "retainer/128",
+      "parent": "J1524/J1524-tray",
+      "recomputed": -0.558064991155542,
+      "recomputed_hex": "-0x1.1dbab1cc1c754p-1",
+      "section": 6,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-076"
+    },
+    {
+      "bore_index": 2,
+      "delta": -5.551115123125783e-17,
+      "extent": [
+        8.779943304,
+        18.779943304
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.13508508956879706,
+      "frozen_hex": "-0x1.14a77dcf00704p-3",
+      "id": "retainer/128",
+      "parent": "J1524/J1524-tray",
+      "recomputed": -0.1350850895687971,
+      "recomputed_hex": "-0x1.14a77dcf00706p-3",
+      "section": 6,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-076"
+    },
+    {
+      "bore_index": 0,
+      "delta": -2.842170943040401e-14,
+      "extent": [
+        39.494628785,
+        44.494628785
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 248.18075324881127,
+      "frozen_hex": "0x1.f05c8bb098949p+7",
+      "id": "retainer/139",
+      "parent": "J1524/J1524-tray",
+      "recomputed": 248.18075324881124,
+      "recomputed_hex": "0x1.f05c8bb098948p+7",
+      "section": 0,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-029"
+    },
+    {
+      "bore_index": 1,
+      "delta": -5.551115123125783e-17,
+      "extent": [
+        13.838732056,
+        54.800138747
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.4445828197260796,
+      "frozen_hex": "-0x1.c740b7fc59102p-2",
+      "id": "retainer/334",
+      "parent": "J1524/J1524-tray",
+      "recomputed": -0.44458281972607966,
+      "recomputed_hex": "-0x1.c740b7fc59103p-2",
+      "section": 4,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-078"
+    },
+    {
+      "bore_index": 1,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        13.838732056,
+        54.800138747
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.285144849251286,
+      "frozen_hex": "-0x1.23fd02e8a0e50p-2",
+      "id": "retainer/334",
+      "parent": "J1524/J1524-tray",
+      "recomputed": -0.28514484925128597,
+      "recomputed_hex": "-0x1.23fd02e8a0e4fp-2",
+      "section": 4,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-078"
+    },
+    {
+      "bore_index": 2,
+      "delta": -2.842170943040401e-14,
+      "extent": [
+        35.836513758,
+        45.836513758
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 206.11518942301385,
+      "frozen_hex": "0x1.9c3afa1ba9611p+7",
+      "id": "retainer/200",
+      "parent": "J1527/J1527-tray",
+      "recomputed": 206.11518942301382,
+      "recomputed_hex": "0x1.9c3afa1ba9610p+7",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-065"
+    },
+    {
+      "bore_index": 5,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        72.134236386,
+        90.101211992
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 93.87123761459515,
+      "frozen_hex": "0x1.777c25b696eccp+6",
+      "id": "retainer/386",
+      "parent": "J1527/J1527-tray",
+      "recomputed": 93.87123761459516,
+      "recomputed_hex": "0x1.777c25b696ecdp+6",
+      "section": 4,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-097"
+    },
+    {
+      "bore_index": 4,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        19.13352345,
+        90.101211992
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 93.87123761459515,
+      "frozen_hex": "0x1.777c25b696eccp+6",
+      "id": "retainer/163",
+      "parent": "J1530/J1530-tray",
+      "recomputed": 93.87123761459516,
+      "recomputed_hex": "0x1.777c25b696ecdp+6",
+      "section": 4,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-097"
+    },
+    {
+      "bore_index": 1,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        34.801503959,
+        35.941739296
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.4932824266045902,
+      "frozen_hex": "-0x1.f91f0747d53bap-2",
+      "id": "retainer/124",
+      "parent": "frame/deck-0",
+      "recomputed": -0.49328242660459015,
+      "recomputed_hex": "-0x1.f91f0747d53b9p-2",
+      "section": 1,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-026"
+    },
+    {
+      "bore_index": 2,
+      "delta": -1.4210854715202004e-14,
+      "extent": [
+        9.034350264,
+        19.034350264
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 108.76741920213225,
+      "frozen_hex": "0x1.b311d656ddebfp+6",
+      "id": "retainer/255",
+      "parent": "frame/deck-0",
+      "recomputed": 108.76741920213223,
+      "recomputed_hex": "0x1.b311d656ddebep+6",
+      "section": 4,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-054"
+    },
+    {
+      "bore_index": 8,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        14.020494617,
+        24.020494617
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 100.53077550495387,
+      "frozen_hex": "0x1.921f839d2d2ddp+6",
+      "id": "retainer/311",
+      "parent": "frame/deck-0",
+      "recomputed": 100.53077550495388,
+      "recomputed_hex": "0x1.921f839d2d2dep+6",
+      "section": 4,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-065"
+    },
+    {
+      "bore_index": 9,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        24.020494617,
+        49.444645966
+      ],
+      "field": [
+        "path",
+        0,
+        0,
+        2
+      ],
+      "frozen": 100.53077550495387,
+      "frozen_hex": "0x1.921f839d2d2ddp+6",
+      "id": "retainer/311",
+      "parent": "frame/deck-0",
+      "recomputed": 100.53077550495388,
+      "recomputed_hex": "0x1.921f839d2d2dep+6",
+      "section": 4,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-065"
+    },
+    {
+      "bore_index": 10,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        47.521892945,
+        52.521892945
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.9881562965723193,
+      "frozen_hex": "-0x1.f9ef9f423aab5p-1",
+      "id": "retainer/311",
+      "parent": "frame/deck-0",
+      "recomputed": -0.9881562965723192,
+      "recomputed_hex": "-0x1.f9ef9f423aab4p-1",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-071"
+    },
+    {
+      "bore_index": 0,
+      "delta": 3.552713678800501e-15,
+      "extent": [
+        36.248904465,
+        46.248904465
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 5.293874644974965,
+      "frozen_hex": "0x1.52ced79952a12p+2",
+      "id": "retainer/369",
+      "parent": "frame/deck-0",
+      "recomputed": 5.293874644974968,
+      "recomputed_hex": "0x1.52ced79952a16p+2",
+      "section": 4,
+      "ulp_delta": 4.0,
+      "wire": "harness/cut-087"
+    },
+    {
+      "bore_index": 0,
+      "delta": 7.105427357601002e-15,
+      "extent": [
+        36.248904465,
+        46.248904465
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 60.61984143454554,
+      "frozen_hex": "0x1.e4f56f6d10a17p+5",
+      "id": "retainer/369",
+      "parent": "frame/deck-0",
+      "recomputed": 60.61984143454555,
+      "recomputed_hex": "0x1.e4f56f6d10a18p+5",
+      "section": 4,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-087"
+    },
+    {
+      "bore_index": 1,
+      "delta": 2.842170943040401e-14,
+      "extent": [
+        15.774264552,
+        161.613968278
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 44.373791734627645,
+      "frozen_hex": "0x1.62fd86855ded4p+5",
+      "id": "retainer/370",
+      "parent": "frame/deck-0",
+      "recomputed": 44.37379173462767,
+      "recomputed_hex": "0x1.62fd86855ded8p+5",
+      "section": 3,
+      "ulp_delta": 4.0,
+      "wire": "harness/cut-088"
+    },
+    {
+      "bore_index": 1,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        15.774264552,
+        161.613968278
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 44.11495751224142,
+      "frozen_hex": "0x1.60eb6ed81c0d2p+5",
+      "id": "retainer/370",
+      "parent": "frame/deck-0",
+      "recomputed": 44.11495751224143,
+      "recomputed_hex": "0x1.60eb6ed81c0d4p+5",
+      "section": 3,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-088"
+    },
+    {
+      "bore_index": 1,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        12.942471416,
+        22.942471416
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": 0.1948318723700596,
+      "frozen_hex": "0x1.8f04034062004p-3",
+      "id": "retainer/466",
+      "parent": "frame/deck-0",
+      "recomputed": 0.1948318723700595,
+      "recomputed_hex": "0x1.8f04034062000p-3",
+      "section": 1,
+      "ulp_delta": -4.0,
+      "wire": "harness/cut-126"
+    },
+    {
+      "bore_index": 1,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        12.942471416,
+        22.942471416
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.978919077636536,
+      "frozen_hex": "0x1.f534e19fc241ap-1",
+      "id": "retainer/466",
+      "parent": "frame/deck-0",
+      "recomputed": 0.9789190776365359,
+      "recomputed_hex": "0x1.f534e19fc2419p-1",
+      "section": 1,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-126"
+    },
+    {
+      "bore_index": 1,
+      "delta": 2.7755575615628914e-17,
+      "extent": [
+        12.942471416,
+        22.942471416
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.06130237310260134,
+      "frozen_hex": "0x1.f63064f492550p-5",
+      "id": "retainer/466",
+      "parent": "frame/deck-0",
+      "recomputed": 0.061302373102601365,
+      "recomputed_hex": "0x1.f63064f492554p-5",
+      "section": 1,
+      "ulp_delta": 4.0,
+      "wire": "harness/cut-126"
+    },
+    {
+      "bore_index": 7,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        37.110893726,
+        57.206590332
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 109.5350321589813,
+      "frozen_hex": "0x1.b623df7864882p+6",
+      "id": "retainer/1100",
+      "parent": "frame/deck-0",
+      "recomputed": 109.53503215898131,
+      "recomputed_hex": "0x1.b623df7864883p+6",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-155"
+    },
+    {
+      "bore_index": 1,
+      "delta": -5.551115123125783e-17,
+      "extent": [
+        85.759542895,
+        95.759542895
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.27974973491112703,
+      "frozen_hex": "-0x1.1e76b6ea0826bp-2",
+      "id": "retainer/1102",
+      "parent": "frame/deck-0",
+      "recomputed": -0.2797497349111271,
+      "recomputed_hex": "-0x1.1e76b6ea0826cp-2",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/servo/1"
+    },
+    {
+      "bore_index": 1,
+      "delta": -5.551115123125783e-17,
+      "extent": [
+        85.759542895,
+        95.759542895
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.06777502771453206,
+      "frozen_hex": "0x1.159b44784f7fap-4",
+      "id": "retainer/1102",
+      "parent": "frame/deck-0",
+      "recomputed": 0.067775027714532,
+      "recomputed_hex": "0x1.159b44784f7f6p-4",
+      "section": 3,
+      "ulp_delta": -4.0,
+      "wire": "harness/servo/1"
+    },
+    {
+      "bore_index": 1,
+      "delta": 2.220446049250313e-16,
+      "extent": [
+        85.759542895,
+        95.759542895
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.9576777283801938,
+      "frozen_hex": "-0x1.ea54bc3700420p-1",
+      "id": "retainer/1102",
+      "parent": "frame/deck-0",
+      "recomputed": -0.9576777283801936,
+      "recomputed_hex": "-0x1.ea54bc370041ep-1",
+      "section": 3,
+      "ulp_delta": 2.0,
+      "wire": "harness/servo/1"
+    },
+    {
+      "bore_index": 0,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        15.6,
+        20.266635283
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.7015864811936774,
+      "frozen_hex": "0x1.673657e015caep-1",
+      "id": "retainer/1129",
+      "parent": "frame/deck-0",
+      "recomputed": 0.7015864811936775,
+      "recomputed_hex": "0x1.673657e015cafp-1",
+      "section": 0,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-077"
+    },
+    {
+      "bore_index": 0,
+      "delta": 3.552713678800501e-15,
+      "extent": [
+        19.859751172,
+        29.859751172
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 10.518489291335033,
+      "frozen_hex": "0x1.509776dab386ap+3",
+      "id": "retainer/41",
+      "parent": "frame/deck-1",
+      "recomputed": 10.518489291335037,
+      "recomputed_hex": "0x1.509776dab386cp+3",
+      "section": 10,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-009"
+    },
+    {
+      "bore_index": 0,
+      "delta": -8.881784197001252e-16,
+      "extent": [
+        1.405475815,
+        9.608213722
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 4.63155175215035,
+      "frozen_hex": "0x1.286b580a4de77p+2",
+      "id": "retainer/58",
+      "parent": "frame/deck-1",
+      "recomputed": 4.631551752150349,
+      "recomputed_hex": "0x1.286b580a4de76p+2",
+      "section": 6,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-012"
+    },
+    {
+      "bore_index": 0,
+      "delta": -2.842170943040401e-14,
+      "extent": [
+        46.340013181,
+        56.340013181
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 253.085048526329,
+      "frozen_hex": "0x1.fa2b8b7afe4fep+7",
+      "id": "retainer/78",
+      "parent": "frame/deck-1",
+      "recomputed": 253.08504852632896,
+      "recomputed_hex": "0x1.fa2b8b7afe4fdp+7",
+      "section": 6,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-017"
+    },
+    {
+      "bore_index": 1,
+      "delta": -3.552713678800501e-15,
+      "extent": [
+        12.76903679,
+        22.76903679
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 28.549494313752508,
+      "frozen_hex": "0x1.c8caba8cae7adp+4",
+      "id": "retainer/147",
+      "parent": "frame/deck-1",
+      "recomputed": 28.549494313752504,
+      "recomputed_hex": "0x1.c8caba8cae7acp+4",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-031"
+    },
+    {
+      "bore_index": 1,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        11.997568107,
+        40.236016615
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.8075095178733714,
+      "frozen_hex": "-0x1.9d71e334f3209p-1",
+      "id": "retainer/272",
+      "parent": "frame/deck-1",
+      "recomputed": -0.8075095178733713,
+      "recomputed_hex": "-0x1.9d71e334f3208p-1",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-060"
+    },
+    {
+      "bore_index": 0,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        79.28358021,
+        89.28358021
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.07620923671025126,
+      "frozen_hex": "0x1.38272d352dad8p-4",
+      "id": "retainer/293",
+      "parent": "frame/deck-1",
+      "recomputed": 0.07620923671025132,
+      "recomputed_hex": "0x1.38272d352dadcp-4",
+      "section": 3,
+      "ulp_delta": 4.0,
+      "wire": "harness/cut-066"
+    },
+    {
+      "bore_index": 0,
+      "delta": -5.551115123125783e-17,
+      "extent": [
+        79.28358021,
+        89.28358021
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.15190614729064084,
+      "frozen_hex": "0x1.371a91f565b4ep-3",
+      "id": "retainer/293",
+      "parent": "frame/deck-1",
+      "recomputed": 0.15190614729064078,
+      "recomputed_hex": "0x1.371a91f565b4cp-3",
+      "section": 3,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-066"
+    },
+    {
+      "bore_index": 0,
+      "delta": 3.552713678800501e-15,
+      "extent": [
+        21.85175219,
+        31.85175219
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 10.016424989682797,
+      "frozen_hex": "0x1.40868db330cacp+3",
+      "id": "retainer/352",
+      "parent": "frame/deck-1",
+      "recomputed": 10.0164249896828,
+      "recomputed_hex": "0x1.40868db330caep+3",
+      "section": 7,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-082"
+    },
+    {
+      "bore_index": 0,
+      "delta": -1.3877787807814457e-17,
+      "extent": [
+        22.975906288,
+        32.975906288
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.02537216215727521,
+      "frozen_hex": "0x1.9fb28fac6f81cp-6",
+      "id": "retainer/453",
+      "parent": "frame/deck-1",
+      "recomputed": 0.025372162157275197,
+      "recomputed_hex": "0x1.9fb28fac6f818p-6",
+      "section": 1,
+      "ulp_delta": -4.0,
+      "wire": "harness/cut-120"
+    },
+    {
+      "bore_index": 0,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        22.975906288,
+        32.975906288
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.5683206890155981,
+      "frozen_hex": "0x1.22faede9eca2ep-1",
+      "id": "retainer/453",
+      "parent": "frame/deck-1",
+      "recomputed": 0.5683206890155982,
+      "recomputed_hex": "0x1.22faede9eca2fp-1",
+      "section": 1,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-120"
+    },
+    {
+      "bore_index": 1,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        11.745278449,
+        16.745278449
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": 0.7737714383514152,
+      "frozen_hex": "0x1.8c2bc51c98aecp-1",
+      "id": "retainer/456",
+      "parent": "frame/deck-1",
+      "recomputed": 0.7737714383514153,
+      "recomputed_hex": "0x1.8c2bc51c98aedp-1",
+      "section": 5,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-122"
+    },
+    {
+      "bore_index": 1,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        11.745278449,
+        16.745278449
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.5806814694386405,
+      "frozen_hex": "0x1.294f14e143adbp-1",
+      "id": "retainer/456",
+      "parent": "frame/deck-1",
+      "recomputed": 0.5806814694386406,
+      "recomputed_hex": "0x1.294f14e143adcp-1",
+      "section": 5,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-122"
+    },
+    {
+      "bore_index": 1,
+      "delta": 2.220446049250313e-16,
+      "extent": [
+        9.059295442,
+        19.059295442
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.5998138786833638,
+      "frozen_hex": "-0x1.331ace0143902p-1",
+      "id": "retainer/1028",
+      "parent": "frame/deck-1",
+      "recomputed": -0.5998138786833636,
+      "recomputed_hex": "-0x1.331ace0143900p-1",
+      "section": 4,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-043"
+    },
+    {
+      "bore_index": 1,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        9.059295442,
+        19.059295442
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.004115483754948301,
+      "frozen_hex": "0x1.0db65c227d280p-8",
+      "id": "retainer/1028",
+      "parent": "frame/deck-1",
+      "recomputed": 0.00411548375494819,
+      "recomputed_hex": "0x1.0db65c227d200p-8",
+      "section": 4,
+      "ulp_delta": -128.0,
+      "wire": "harness/cut-043"
+    },
+    {
+      "bore_index": 5,
+      "delta": 3.552713678800501e-15,
+      "extent": [
+        5.705725457,
+        25.879372798
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 16.872489427749283,
+      "frozen_hex": "0x1.0df5b779649f7p+4",
+      "id": "retainer/1064",
+      "parent": "frame/deck-1",
+      "recomputed": 16.872489427749287,
+      "recomputed_hex": "0x1.0df5b779649f8p+4",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-100"
+    },
+    {
+      "bore_index": 0,
+      "delta": 2.220446049250313e-16,
+      "extent": [
+        26.401363579,
+        36.401363579
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": 0.8548374238652197,
+      "frozen_hex": "0x1.b5ad4035cbc7cp-1",
+      "id": "retainer/1077",
+      "parent": "frame/deck-1",
+      "recomputed": 0.8548374238652199,
+      "recomputed_hex": "0x1.b5ad4035cbc7ep-1",
+      "section": 4,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-119"
+    },
+    {
+      "bore_index": 0,
+      "delta": -5.551115123125783e-17,
+      "extent": [
+        26.401363579,
+        36.401363579
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.22579303563635156,
+      "frozen_hex": "0x1.ce6c943dc8130p-3",
+      "id": "retainer/1077",
+      "parent": "frame/deck-1",
+      "recomputed": 0.2257930356363515,
+      "recomputed_hex": "0x1.ce6c943dc812ep-3",
+      "section": 4,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-119"
+    },
+    {
+      "bore_index": 0,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        26.401363579,
+        36.401363579
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.46719426774907646,
+      "frozen_hex": "-0x1.de682c93719d2p-2",
+      "id": "retainer/1077",
+      "parent": "frame/deck-1",
+      "recomputed": -0.4671942677490764,
+      "recomputed_hex": "-0x1.de682c93719d1p-2",
+      "section": 4,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-119"
+    },
+    {
+      "bore_index": 3,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        36.428204309,
+        46.428204309
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.07429827970360231,
+      "frozen_hex": "-0x1.305364979dd44p-4",
+      "id": "retainer/1085",
+      "parent": "frame/deck-1",
+      "recomputed": -0.07429827970360225,
+      "recomputed_hex": "-0x1.305364979dd40p-4",
+      "section": 3,
+      "ulp_delta": 4.0,
+      "wire": "harness/cut-135"
+    },
+    {
+      "bore_index": 7,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        15.505894646,
+        25.163579082
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.3579194940504555,
+      "frozen_hex": "-0x1.6e8272a630b6fp-2",
+      "id": "retainer/1148",
+      "parent": "frame/deck-1",
+      "recomputed": -0.3579194940504556,
+      "recomputed_hex": "-0x1.6e8272a630b71p-2",
+      "section": 3,
+      "ulp_delta": -2.0,
+      "wire": "harness/pigtail/return"
+    },
+    {
+      "bore_index": 7,
+      "delta": -2.7755575615628914e-17,
+      "extent": [
+        15.505894646,
+        25.163579082
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.007437895930974797,
+      "frozen_hex": "0x1.e7732fc64b6a0p-8",
+      "id": "retainer/1148",
+      "parent": "frame/deck-1",
+      "recomputed": 0.007437895930974769,
+      "recomputed_hex": "0x1.e7732fc64b680p-8",
+      "section": 3,
+      "ulp_delta": -32.0,
+      "wire": "harness/pigtail/return"
+    },
+    {
+      "bore_index": 1,
+      "delta": 2.220446049250313e-16,
+      "extent": [
+        18.108987122,
+        28.108987122
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.5719931201310298,
+      "frozen_hex": "-0x1.24dc4840ffe22p-1",
+      "id": "retainer/11",
+      "parent": "frame/deck-2",
+      "recomputed": -0.5719931201310295,
+      "recomputed_hex": "-0x1.24dc4840ffe20p-1",
+      "section": 3,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-003"
+    },
+    {
+      "bore_index": 1,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        18.108987122,
+        28.108987122
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.695556541536844,
+      "frozen_hex": "-0x1.641ffcacd6d73p-1",
+      "id": "retainer/11",
+      "parent": "frame/deck-2",
+      "recomputed": -0.6955565415368439,
+      "recomputed_hex": "-0x1.641ffcacd6d72p-1",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-003"
+    },
+    {
+      "bore_index": 1,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        18.108987122,
+        28.108987122
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.43477001742079024,
+      "frozen_hex": "0x1.bd3459f86a21cp-2",
+      "id": "retainer/11",
+      "parent": "frame/deck-2",
+      "recomputed": 0.43477001742079013,
+      "recomputed_hex": "0x1.bd3459f86a21ap-2",
+      "section": 3,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-003"
+    },
+    {
+      "bore_index": 0,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        79.547537238,
+        89.547537238
+      ],
+      "field": [
+        "path",
+        0,
+        0,
+        1
+      ],
+      "frozen": 116.47903422345713,
+      "frozen_hex": "0x1.d1ea87f28da71p+6",
+      "id": "retainer/28",
+      "parent": "frame/deck-2",
+      "recomputed": 116.47903422345715,
+      "recomputed_hex": "0x1.d1ea87f28da72p+6",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-007"
+    },
+    {
+      "bore_index": 5,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        27.234935539,
+        37.234935539
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.31167423102838104,
+      "frozen_hex": "-0x1.3f2787951764bp-2",
+      "id": "retainer/33",
+      "parent": "frame/deck-2",
+      "recomputed": -0.311674231028381,
+      "recomputed_hex": "-0x1.3f2787951764ap-2",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-149"
+    },
+    {
+      "bore_index": 5,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        27.234935539,
+        37.234935539
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.9390999909726888,
+      "frozen_hex": "-0x1.e0d1b6c9cd9dbp-1",
+      "id": "retainer/33",
+      "parent": "frame/deck-2",
+      "recomputed": -0.9390999909726889,
+      "recomputed_hex": "-0x1.e0d1b6c9cd9dcp-1",
+      "section": 2,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-149"
+    },
+    {
+      "bore_index": 0,
+      "delta": -7.105427357601002e-15,
+      "extent": [
+        52.139659327,
+        53.570847966
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 47.177429472893756,
+      "frozen_hex": "0x1.796b6024bb66dp+5",
+      "id": "retainer/115",
+      "parent": "frame/deck-2",
+      "recomputed": 47.17742947289375,
+      "recomputed_hex": "0x1.796b6024bb66cp+5",
+      "section": 14,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-023"
+    },
+    {
+      "bore_index": 3,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        22.518694115,
+        29.781779996
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.8651916906544179,
+      "frozen_hex": "-0x1.bafa67c0436acp-1",
+      "id": "retainer/121",
+      "parent": "frame/deck-2",
+      "recomputed": -0.865191690654418,
+      "recomputed_hex": "-0x1.bafa67c0436adp-1",
+      "section": 2,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-045"
+    },
+    {
+      "bore_index": 3,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        22.518694115,
+        29.781779996
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.4963057307827062,
+      "frozen_hex": "-0x1.fc3791ca1dcd5p-2",
+      "id": "retainer/121",
+      "parent": "frame/deck-2",
+      "recomputed": -0.4963057307827061,
+      "recomputed_hex": "-0x1.fc3791ca1dcd4p-2",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-045"
+    },
+    {
+      "bore_index": 3,
+      "delta": -2.7755575615628914e-17,
+      "extent": [
+        22.518694115,
+        29.781779996
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.07158184137610604,
+      "frozen_hex": "0x1.2533003b2a552p-4",
+      "id": "retainer/121",
+      "parent": "frame/deck-2",
+      "recomputed": 0.07158184137610601,
+      "recomputed_hex": "0x1.2533003b2a550p-4",
+      "section": 2,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-045"
+    },
+    {
+      "bore_index": 8,
+      "delta": 2.842170943040401e-14,
+      "extent": [
+        139.762744276,
+        161.613968278
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 44.373791734627645,
+      "frozen_hex": "0x1.62fd86855ded4p+5",
+      "id": "retainer/133",
+      "parent": "frame/deck-2",
+      "recomputed": 44.37379173462767,
+      "recomputed_hex": "0x1.62fd86855ded8p+5",
+      "section": 3,
+      "ulp_delta": 4.0,
+      "wire": "harness/cut-088"
+    },
+    {
+      "bore_index": 8,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        139.762744276,
+        161.613968278
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 44.11495751224142,
+      "frozen_hex": "0x1.60eb6ed81c0d2p+5",
+      "id": "retainer/133",
+      "parent": "frame/deck-2",
+      "recomputed": 44.11495751224143,
+      "recomputed_hex": "0x1.60eb6ed81c0d4p+5",
+      "section": 3,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-088"
+    },
+    {
+      "bore_index": 1,
+      "delta": -2.842170943040401e-14,
+      "extent": [
+        61.356666406,
+        71.356666406
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 143.14589024019443,
+      "frozen_hex": "0x1.1e4ab22024e1ap+7",
+      "id": "retainer/151",
+      "parent": "frame/deck-2",
+      "recomputed": 143.1458902401944,
+      "recomputed_hex": "0x1.1e4ab22024e19p+7",
+      "section": 3,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-013"
+    },
+    {
+      "bore_index": 4,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        103.498992966,
+        113.498992966
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        0
+      ],
+      "frozen": -0.9875267592155303,
+      "frozen_hex": "-0x1.f99d1b7d82da0p-1",
+      "id": "retainer/151",
+      "parent": "frame/deck-2",
+      "recomputed": -0.9875267592155302,
+      "recomputed_hex": "-0x1.f99d1b7d82d9fp-1",
+      "section": 1,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-025"
+    },
+    {
+      "bore_index": 4,
+      "delta": -1.3877787807814457e-17,
+      "extent": [
+        103.498992966,
+        113.498992966
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.024354851427130272,
+      "frozen_hex": "0x1.8f07a69838becp-6",
+      "id": "retainer/151",
+      "parent": "frame/deck-2",
+      "recomputed": 0.02435485142713026,
+      "recomputed_hex": "0x1.8f07a69838be8p-6",
+      "section": 1,
+      "ulp_delta": -4.0,
+      "wire": "harness/cut-025"
+    },
+    {
+      "bore_index": 14,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        99.518369102,
+        144.452601835
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.25888786398499625,
+      "frozen_hex": "0x1.0919e67496613p-2",
+      "id": "retainer/151",
+      "parent": "frame/deck-2",
+      "recomputed": 0.25888786398499614,
+      "recomputed_hex": "0x1.0919e67496611p-2",
+      "section": 4,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-153"
+    },
+    {
+      "bore_index": 14,
+      "delta": 2.7755575615628914e-17,
+      "extent": [
+        99.518369102,
+        144.452601835
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.046981475754155844,
+      "frozen_hex": "0x1.80df4bbc38a88p-5",
+      "id": "retainer/151",
+      "parent": "frame/deck-2",
+      "recomputed": 0.04698147575415587,
+      "recomputed_hex": "0x1.80df4bbc38a8cp-5",
+      "section": 4,
+      "ulp_delta": 4.0,
+      "wire": "harness/cut-153"
+    },
+    {
+      "bore_index": 2,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        33.640730262,
+        43.640730262
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 118.68906556214691,
+      "frozen_hex": "0x1.dac19a6718e22p+6",
+      "id": "retainer/152",
+      "parent": "frame/deck-2",
+      "recomputed": 118.68906556214692,
+      "recomputed_hex": "0x1.dac19a6718e23p+6",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-034"
+    },
+    {
+      "bore_index": 2,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        33.640730262,
+        43.640730262
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 99.12245722751383,
+      "frozen_hex": "0x1.8c7d656d6d52bp+6",
+      "id": "retainer/152",
+      "parent": "frame/deck-2",
+      "recomputed": 99.12245722751385,
+      "recomputed_hex": "0x1.8c7d656d6d52cp+6",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-034"
+    },
+    {
+      "bore_index": 1,
+      "delta": 2.842170943040401e-14,
+      "extent": [
+        39.396231995,
+        49.396231995
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 159.8839161106387,
+      "frozen_hex": "0x1.3fc490a707339p+7",
+      "id": "retainer/159",
+      "parent": "frame/deck-2",
+      "recomputed": 159.88391611063872,
+      "recomputed_hex": "0x1.3fc490a70733ap+7",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-034"
+    },
+    {
+      "bore_index": 1,
+      "delta": -2.842170943040401e-14,
+      "extent": [
+        39.396231995,
+        49.396231995
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 133.57970525781863,
+      "frozen_hex": "0x1.0b28cf20a74cfp+7",
+      "id": "retainer/159",
+      "parent": "frame/deck-2",
+      "recomputed": 133.5797052578186,
+      "recomputed_hex": "0x1.0b28cf20a74cep+7",
+      "section": 2,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-034"
+    },
+    {
+      "bore_index": 6,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        45.503638919,
+        70.441111164
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": 0.2123675710277621,
+      "frozen_hex": "0x1.b2edc4e25c8f6p-3",
+      "id": "retainer/164",
+      "parent": "frame/deck-2",
+      "recomputed": 0.21236757102776216,
+      "recomputed_hex": "0x1.b2edc4e25c8f8p-3",
+      "section": 3,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-138"
+    },
+    {
+      "bore_index": 6,
+      "delta": 5.551115123125783e-17,
+      "extent": [
+        45.503638919,
+        70.441111164
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.03407028538251461,
+      "frozen_hex": "-0x1.171a912f77168p-5",
+      "id": "retainer/164",
+      "parent": "frame/deck-2",
+      "recomputed": -0.034070285382514554,
+      "recomputed_hex": "-0x1.171a912f77160p-5",
+      "section": 3,
+      "ulp_delta": 8.0,
+      "wire": "harness/cut-138"
+    },
+    {
+      "bore_index": 0,
+      "delta": -1.1102230246251565e-16,
+      "extent": [
+        41.597476609,
+        51.597476609
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.31261755311617195,
+      "frozen_hex": "-0x1.401ed0db28731p-2",
+      "id": "retainer/224",
+      "parent": "frame/deck-2",
+      "recomputed": -0.31261755311617206,
+      "recomputed_hex": "-0x1.401ed0db28733p-2",
+      "section": 3,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-048"
+    },
+    {
+      "bore_index": 0,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        41.597476609,
+        51.597476609
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": 0.6049551047838215,
+      "frozen_hex": "0x1.35bcaced30854p-1",
+      "id": "retainer/224",
+      "parent": "frame/deck-2",
+      "recomputed": 0.6049551047838216,
+      "recomputed_hex": "0x1.35bcaced30855p-1",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-048"
+    },
+    {
+      "bore_index": 0,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        70.26619852,
+        80.26619852
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 45.76234440812395,
+      "frozen_hex": "0x1.6e19480669726p+5",
+      "id": "retainer/227",
+      "parent": "frame/deck-2",
+      "recomputed": 45.762344408123965,
+      "recomputed_hex": "0x1.6e19480669728p+5",
+      "section": 4,
+      "ulp_delta": 2.0,
+      "wire": "harness/cut-048"
+    },
+    {
+      "bore_index": 1,
+      "delta": 2.842170943040401e-14,
+      "extent": [
+        65.600201802,
+        90.900302703
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 166.85154071594008,
+      "frozen_hex": "0x1.4db3fd250c59ap+7",
+      "id": "retainer/247",
+      "parent": "frame/deck-2",
+      "recomputed": 166.8515407159401,
+      "recomputed_hex": "0x1.4db3fd250c59bp+7",
+      "section": 3,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-053"
+    },
+    {
+      "bore_index": 3,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        32.608289739,
+        42.608289739
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        1
+      ],
+      "frozen": -0.6146907810855835,
+      "frozen_hex": "-0x1.3ab8c003d49f2p-1",
+      "id": "retainer/351",
+      "parent": "frame/deck-2",
+      "recomputed": -0.6146907810855834,
+      "recomputed_hex": "-0x1.3ab8c003d49f1p-1",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-141"
+    },
+    {
+      "bore_index": 3,
+      "delta": 1.1102230246251565e-16,
+      "extent": [
+        32.608289739,
+        42.608289739
+      ],
+      "field": [
+        "path",
+        0,
+        1,
+        2
+      ],
+      "frozen": -0.5893342128364176,
+      "frozen_hex": "-0x1.2dbd36c517b6ep-1",
+      "id": "retainer/351",
+      "parent": "frame/deck-2",
+      "recomputed": -0.5893342128364175,
+      "recomputed_hex": "-0x1.2dbd36c517b6dp-1",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-141"
+    },
+    {
+      "bore_index": 3,
+      "delta": 2.842170943040401e-14,
+      "extent": [
+        67.752928597,
+        77.752928597
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 130.5276693402019,
+      "frozen_hex": "0x1.050e2aacfe89cp+7",
+      "id": "retainer/421",
+      "parent": "frame/deck-2",
+      "recomputed": 130.52766934020192,
+      "recomputed_hex": "0x1.050e2aacfe89dp+7",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-108"
+    },
+    {
+      "bore_index": 1,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        36.166904862,
+        41.166904862
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 117.6132656874441,
+      "frozen_hex": "0x1.d673fbeb9d535p+6",
+      "id": "retainer/435",
+      "parent": "frame/deck-2",
+      "recomputed": 117.61326568744411,
+      "recomputed_hex": "0x1.d673fbeb9d536p+6",
+      "section": 2,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-113"
+    },
+    {
+      "bore_index": 1,
+      "delta": -2.842170943040401e-14,
+      "extent": [
+        36.166904862,
+        41.166904862
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 119.86254166316292,
+      "frozen_hex": "0x1.df733e1f2ae38p+6",
+      "id": "retainer/435",
+      "parent": "frame/deck-2",
+      "recomputed": 119.86254166316289,
+      "recomputed_hex": "0x1.df733e1f2ae36p+6",
+      "section": 2,
+      "ulp_delta": -2.0,
+      "wire": "harness/cut-113"
+    },
+    {
+      "bore_index": 4,
+      "delta": -7.105427357601002e-15,
+      "extent": [
+        66.527753995,
+        76.527753995
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 56.542546458360675,
+      "frozen_hex": "0x1.c4572298f9c20p+5",
+      "id": "retainer/460",
+      "parent": "frame/deck-2",
+      "recomputed": 56.54254645836067,
+      "recomputed_hex": "0x1.c4572298f9c1fp+5",
+      "section": 6,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-129"
+    },
+    {
+      "bore_index": 5,
+      "delta": -7.105427357601002e-15,
+      "extent": [
+        76.527753995,
+        109.079824842
+      ],
+      "field": [
+        "path",
+        0,
+        0,
+        1
+      ],
+      "frozen": 56.542546458360675,
+      "frozen_hex": "0x1.c4572298f9c20p+5",
+      "id": "retainer/460",
+      "parent": "frame/deck-2",
+      "recomputed": 56.54254645836067,
+      "recomputed_hex": "0x1.c4572298f9c1fp+5",
+      "section": 6,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-129"
+    },
+    {
+      "bore_index": 2,
+      "delta": -7.105427357601002e-15,
+      "extent": [
+        29.306026264,
+        34.722894662
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        1
+      ],
+      "frozen": 51.73635747532263,
+      "frozen_hex": "0x1.9de40f6355681p+5",
+      "id": "retainer/515",
+      "parent": "frame/deck-2",
+      "recomputed": 51.73635747532262,
+      "recomputed_hex": "0x1.9de40f6355680p+5",
+      "section": 6,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-142"
+    },
+    {
+      "bore_index": 2,
+      "delta": 1.4210854715202004e-14,
+      "extent": [
+        29.306026264,
+        34.722894662
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 124.53807839748742,
+      "frozen_hex": "0x1.f226fe05ff920p+6",
+      "id": "retainer/515",
+      "parent": "frame/deck-2",
+      "recomputed": 124.53807839748744,
+      "recomputed_hex": "0x1.f226fe05ff921p+6",
+      "section": 6,
+      "ulp_delta": 1.0,
+      "wire": "harness/cut-142"
+    },
+    {
+      "bore_index": 4,
+      "delta": -7.105427357601002e-15,
+      "extent": [
+        2.149170572,
+        53.570847966
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        0
+      ],
+      "frozen": 47.177429472893756,
+      "frozen_hex": "0x1.796b6024bb66dp+5",
+      "id": "retainer/1001",
+      "parent": "frame/deck-2",
+      "recomputed": 47.17742947289375,
+      "recomputed_hex": "0x1.796b6024bb66cp+5",
+      "section": 14,
+      "ulp_delta": -1.0,
+      "wire": "harness/cut-023"
+    },
+    {
+      "bore_index": 1,
+      "delta": 2.842170943040401e-14,
+      "extent": [
+        21.702464056,
+        47.799460884
+      ],
+      "field": [
+        "path",
+        0,
+        2,
+        2
+      ],
+      "frozen": 191.4850832818372,
+      "frozen_hex": "0x1.7ef85cd5fea78p+7",
+      "id": "retainer/1146",
+      "parent": "frame/deck-2",
+      "recomputed": 191.48508328183723,
+      "recomputed_hex": "0x1.7ef85cd5fea79p+7",
+      "section": 4,
+      "ulp_delta": 1.0,
+      "wire": "harness/pigtail/positive"
+    }
+  ],
+  "guide_ids": [
+    "retainer/1001",
+    "retainer/1028",
+    "retainer/1064",
+    "retainer/1077",
+    "retainer/1085",
+    "retainer/11",
+    "retainer/1100",
+    "retainer/1102",
+    "retainer/1120",
+    "retainer/1129",
+    "retainer/1146",
+    "retainer/1148",
+    "retainer/115",
+    "retainer/121",
+    "retainer/124",
+    "retainer/128",
+    "retainer/133",
+    "retainer/139",
+    "retainer/147",
+    "retainer/151",
+    "retainer/152",
+    "retainer/159",
+    "retainer/163",
+    "retainer/164",
+    "retainer/170",
+    "retainer/200",
+    "retainer/224",
+    "retainer/227",
+    "retainer/247",
+    "retainer/255",
+    "retainer/272",
+    "retainer/28",
+    "retainer/293",
+    "retainer/311",
+    "retainer/33",
+    "retainer/334",
+    "retainer/351",
+    "retainer/352",
+    "retainer/364",
+    "retainer/369",
+    "retainer/370",
+    "retainer/386",
+    "retainer/41",
+    "retainer/421",
+    "retainer/435",
+    "retainer/453",
+    "retainer/456",
+    "retainer/460",
+    "retainer/466",
+    "retainer/513",
+    "retainer/515",
+    "retainer/55",
+    "retainer/58",
+    "retainer/78"
+  ],
+  "hashes": {
+    "configs/mechanical-r2/routing-retention-053.json": "92d72f5137f923e5f23a184c975cebbb34245aeeb00924a4d81ef15e7ffb78a6",
+    "configs/mechanical-r2/system-placement-053-freeze.json": "c4e41202aa75f5488d0c18f2550fe996ceeb68bafc417c605751cf057f2114de",
+    "configs/mechanical-r2/system-placement-054-freeze.json": "6e1419fb3e0bb34b2d8a3c7a703d709a50bf95b133871d3e1ea8d09c756836d3"
+  },
+  "legacy_bore_errors": [
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/513",
+      "parent": "J1506/J1506-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/55",
+      "parent": "J1515/J1515-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/170",
+      "parent": "J1515/J1515-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1120",
+      "parent": "J1518/J1518-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/364",
+      "parent": "J1521/J1521-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/128",
+      "parent": "J1524/J1524-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/139",
+      "parent": "J1524/J1524-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/334",
+      "parent": "J1524/J1524-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/200",
+      "parent": "J1527/J1527-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/386",
+      "parent": "J1527/J1527-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/163",
+      "parent": "J1530/J1530-tray"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/124",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/255",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/311",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/369",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/370",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/466",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1100",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1102",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1129",
+      "parent": "frame/deck-0"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/41",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/58",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/78",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/147",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/272",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/293",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/352",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/453",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/456",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1028",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1064",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1077",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1085",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1148",
+      "parent": "frame/deck-1"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/11",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/28",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/33",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/115",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/121",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/133",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/151",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/152",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/159",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/164",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/224",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/227",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/247",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/351",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/421",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/435",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/460",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/515",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1001",
+      "parent": "frame/deck-2"
+    },
+    {
+      "error": "wrong_bore_schedule",
+      "id": "retainer/1146",
+      "parent": "frame/deck-2"
+    }
+  ],
+  "libc": [
+    "glibc",
+    "2.39"
+  ],
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "projected_053_pass": true,
+  "python": "3.11.15",
+  "scope": "Pure comparison of historical 053, its projected cutter inputs and the 054 freeze when supplied. No native geometry.",
+  "summary": {
+    "path.end_mm": {
+      "count": 41,
+      "max_abs_delta": 2.842170943040401e-14,
+      "max_abs_ulp": 4.0
+    },
+    "path.start_mm": {
+      "count": 7,
+      "max_abs_delta": 2.842170943040401e-14,
+      "max_abs_ulp": 1.0
+    },
+    "path.unit_tangent": {
+      "count": 53,
+      "max_abs_delta": 2.220446049250313e-16,
+      "max_abs_ulp": 128.0
+    }
+  },
+  "total": 1678
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "inspected_at": "2026-12-05T15:44:57.476810+00:00",
+  "preview_tool": {
+    "name": "pdftoppm",
+    "version": "26.11.0"
+  },
+  "files": [
+    {
+      "path": "raw/espressif-devkitc1-v1-dimensions.pdf",
+      "bytes": 251632,
+      "sha256": "5cae10183739d8221ad51a12332585b94b3079ad3fe2231a48c07aa1f51eeef3",
+      "kind": "manufacturer-source"
+    },
+    {
+      "path": "raw/hammond-1554VAPL.pdf",
+      "bytes": 79175,
+      "sha256": "1e6ed4ba7565f12bdf9b42c70c4c1586a958668a7e29967c0233754b5816b875",
+      "kind": "manufacturer-source"
+    },
+    {
+      "path": "raw/hammond-1554VB2GY.pdf",
+      "bytes": 691280,
+      "sha256": "912b26604ae70d3fc4b021dc60ad4e3b82ba2ef102bfeaee1036fda5c76e1986",
+      "kind": "manufacturer-source"
+    },
+    {
+      "path": "raw/rpi-camera3-standard.pdf",
+      "bytes": 949985,
+      "sha256": "bde27f5ab38dd46aa05713bbb17c6e8acc4cb1d48ff9109df511256f6fbc66ac",
+      "kind": "manufacturer-source"
+    },
+    {
+      "path": "raw/sparkfun-max-m10s-board-dimensions.png",
+      "bytes": 54933,
+      "sha256": "b741e4da55c205a83a9871a2390fa6dadd3eed5ef5669f216fabdc717d5bf1d1",
+      "kind": "manufacturer-source"
+    },
+    {
+      "path": "raw/sparkfun-max-m10s-board-v10.zip",
+      "bytes": 254330,
+      "sha256": "a2330e5eaa0945a5bfe16160c63b43e876352cc9355e43339d73bfdc1f57306d",
+      "kind": "manufacturer-source"
+    },
+    {
+      "path": "raw/vector-fr4-catalog.pdf",
+      "bytes": 1538970,
+      "sha256": "115ad5dc53a32e0f07222c05443644d8197e4a9a8401978f44927698e661d87b",
+      "kind": "manufacturer-source"
+    },
+    {
+      "path": "previews/hammond-1554VB2GY.png",
+      "bytes": 268649,
+      "sha256": "623e88e0a514fabfde92377cad9ae6c8857fc5f9db039d849aa5f69565a280d0",
+      "kind": "rendered-source-preview-not-experiment-screenshot"
+    },
+    {
+      "path": "previews/rpi-camera3-standard.png",
+      "bytes": 61122,
+      "sha256": "7826a0465af33b532e7a4a68cbe763a72d1c0895b194705c6ee8e9cf605cd46d",
+      "kind": "rendered-source-preview-not-experiment-screenshot"
+    }
+  ],
+  "scope": "Source document and native design-file inspection only; no new CAD/model trial"
+}

@@ -1,0 +1,1932 @@
+{
+  "frozen_descriptor_canonical_sha256": "201ad776440c6e9bb10d64d9735d5e4021250a3caa7ab93f126035e19cae0a1f",
+  "stage_id": "mechanical-native-guide-055",
+  "run_id": "055-run-01",
+  "cases": [
+    "nominal-selected",
+    "worst-supplier-print-tolerance",
+    "service-extraction",
+    "old-box-negative-control",
+    "commercial-comparator",
+    "larger-pack-adverse"
+  ],
+  "source_repository": "https://github.com/pwdel/autonomous-crawler-lab",
+  "source_commit": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35",
+  "inputs": [
+    {
+      "path": ".github/workflows/mechanical-r2-probe.yml",
+      "sha256": "e419dca4b8768770755a14a28ccf78ff3ea5a6f71ac7d910a8f340af825bd843"
+    },
+    {
+      "path": ".github/workflows/mechanical-r2.yml",
+      "sha256": "be8aa636b747d9e01e5b93c5d5530fe89da3353ad0baa65e0a9a1d75d1df9031"
+    },
+    {
+      "path": "configs/interconnect/construction.json",
+      "sha256": "ec1e0904056f95337a1706d7e2d276c77be314f28889834e2165bbc740d9b785"
+    },
+    {
+      "path": "configs/interconnect/model.json",
+      "sha256": "a9acc605d2efb88696ac7d017ede786c8063fc16db719d9a51ca42e005db235c"
+    },
+    {
+      "path": "configs/mechanical-r2/assemblies.json",
+      "sha256": "ffb955aed87ced5dfc6fb0a5916d2173f7eb72920225bcfd00e7755f56d31aa1"
+    },
+    {
+      "path": "configs/mechanical-r2/cad-requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "configs/mechanical-r2/comparator-source.json",
+      "sha256": "80f43e155a856d02932e5cffc2e0115a7cf7e31c9b130b677e81b25b22555fb1"
+    },
+    {
+      "path": "configs/mechanical-r2/protocol.json",
+      "sha256": "cdae0d931234e4aa11eb1356aca0a609c96482f5c68b020461725811953d2173"
+    },
+    {
+      "path": "configs/mechanical-r2/retention-placement-freeze.json",
+      "sha256": "added5ed2542a1ba487bb43b91141900d8c734eff8039b43f8af5c200c2c4b70"
+    },
+    {
+      "path": "configs/mechanical-r2/retention-population.json",
+      "sha256": "a07824d009a3ff9fefdf75ced9ecc953fb4067efc723545040d82379305dac59"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-molex-application.json",
+      "sha256": "60ff9e0bc8f928a0d50f371652426758160489a235859e3405563f1cd1db9c77"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-paths.json",
+      "sha256": "b1527d804f49841431fac4c0c70d64c2f6d7bde366f9883085fd9c000493701a"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-placement.json",
+      "sha256": "47b867c5062b8d322364f8b118dddaa3dab9c7e06d5d51eb9ba082791e177abd"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-planning-provenance.json",
+      "sha256": "0e36b4b59d4ff6c9d4915130e63e6026528cd0890f27ca48f201bb09acb24c3f"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-retention-053.json",
+      "sha256": "92d72f5137f923e5f23a184c975cebbb34245aeeb00924a4d81ef15e7ffb78a6"
+    },
+    {
+      "path": "configs/mechanical-r2/selection.json",
+      "sha256": "e65e5b15cde9cc340c14b61206f3526ee077e30a70ef49be94d8cb2f8e696620"
+    },
+    {
+      "path": "configs/mechanical-r2/system-docking-pin.json",
+      "sha256": "5d37ba143658e0e4abf6ab425d49556d02791d63ba48474b0e56c457b1177214"
+    },
+    {
+      "path": "configs/mechanical-r2/system-placement-053-freeze.json",
+      "sha256": "c4e41202aa75f5488d0c18f2550fe996ceeb68bafc417c605751cf057f2114de"
+    },
+    {
+      "path": "configs/mechanical-r2/system-placement-054-freeze.json",
+      "sha256": "6e1419fb3e0bb34b2d8a3c7a703d709a50bf95b133871d3e1ea8d09c756836d3"
+    },
+    {
+      "path": "configs/mechanical-r2/system-placement-055-freeze.json",
+      "sha256": "b6790901cd051e741b01b738eb16b39fb3c097c951f76f87a17142d412be38ff"
+    },
+    {
+      "path": "configs/mechanical-r2/system-placement-freeze.json",
+      "sha256": "0d1695a608bf0d55083897f70a118b8cab0f725e176b0b691b3c791735d5e5d6"
+    },
+    {
+      "path": "configs/solar/revision-cad-protocol.json",
+      "sha256": "f0daa9c832ec53676b53ead709fccb54796ae6388dcbcfc47ea25dfaab44c2c8"
+    },
+    {
+      "path": "configs/solar/revision-inventory.json",
+      "sha256": "b31bb5c90bf1e9bc3c8fbfe4b6cb483ed389da2f917461138029999c50264da1"
+    },
+    {
+      "path": "configs/solar/source-cad/P126_3D.stp",
+      "sha256": "a6aee577dab9c66c5f679ad6f324bc2c45dc0b6d53e6f80dd59b7176f5d505b9"
+    },
+    {
+      "path": "experiments/mechanical_r2_boolean.py",
+      "sha256": "ac6921e3e540862207f0e4df64b48b113e4db5aa8a57a12db8807be0fff0e62b"
+    },
+    {
+      "path": "experiments/mechanical_r2_cad.py",
+      "sha256": "4b68e80f293b57b718834b342df89efd8b122471b336434e8a7fd08f76b3e17d"
+    },
+    {
+      "path": "experiments/mechanical_r2_docking.py",
+      "sha256": "983c9a32e2932878c2d09d8144019ea539aed08dc99e86ab94e8d5da8d062352"
+    },
+    {
+      "path": "experiments/mechanical_r2_exterior.py",
+      "sha256": "917610b911ad547288284109db5a9dbe685a5cbb7882996ea72a2ecd6b5eb70c"
+    },
+    {
+      "path": "experiments/mechanical_r2_features.py",
+      "sha256": "0d1f06351882ecb40cbd7d24229fea9ef38f59412458bdcd364dd8da3765d0a0"
+    },
+    {
+      "path": "experiments/mechanical_r2_geometry.py",
+      "sha256": "b72093478c9fc8530b57cc708dc90f6da8aa1249100b2061b7970df3a2459462"
+    },
+    {
+      "path": "experiments/mechanical_r2_inventory.py",
+      "sha256": "16cfa8e62a99dec9053d7fa40303d5d846ccde8bbdce998c34260cc285059307"
+    },
+    {
+      "path": "experiments/mechanical_r2_ligaments.py",
+      "sha256": "9e8d71d34cd96e1dde4a5b4865af05acc4285bf200422d15cfe6a31245c76f9b"
+    },
+    {
+      "path": "experiments/mechanical_r2_loads.py",
+      "sha256": "71134ccceb119d27b1ebead7ab441ddfe29739ea1d7b386a3db6956806e26d36"
+    },
+    {
+      "path": "experiments/mechanical_r2_material_plan.py",
+      "sha256": "7d21b289c5eeaa061d98b56016b296423ecb14b91f531a39df1c5c473a6f32d0"
+    },
+    {
+      "path": "experiments/mechanical_r2_population.py",
+      "sha256": "16ed16facc6fe79df191f41d673790ba9c594a1bab8f20c576ecf8d2aaacf2dd"
+    },
+    {
+      "path": "experiments/mechanical_r2_routing.py",
+      "sha256": "1808e4ee1e384dde9d1dcf8fda50d452c8fe2518a8480900aa4f81a8455553dc"
+    },
+    {
+      "path": "experiments/mechanical_r2_routing_support.py",
+      "sha256": "e642405e831508ee67bc2ad961d85daad109e03d9387236c4644de0eb7c6ce6c"
+    },
+    {
+      "path": "experiments/mechanical_r2_study.py",
+      "sha256": "5b51de3e16b5383c186c283ec862fb20eac8beea945d2f967e665692200589a2"
+    },
+    {
+      "path": "experiments/mechanical_r2_subassembly_run.py",
+      "sha256": "42453a530056359312fabeded5e7c5c1574e2fa421e12a5c97bbfeed3a6dabda"
+    },
+    {
+      "path": "experiments/mechanical_r2_system_cad.py",
+      "sha256": "ed7c7ca05e401cbdc4333734ab3a1e8245ac9f1be8addfb6436ac94d6c314af2"
+    },
+    {
+      "path": "experiments/mechanical_r2_system_run.py",
+      "sha256": "809c60134808a16702af3705680834a76079e568b3b206b371d388ff5d89f185"
+    },
+    {
+      "path": "experiments/mechanics.py",
+      "sha256": "6f96ca661220a7cb92de8a6abc55fe1989af1ea0224f73b8af2aa7851fde4364"
+    },
+    {
+      "path": "experiments/packaging_cad.py",
+      "sha256": "82d828020e95623f580cfe1a498dbd572fe14a472396d4022272661207e3838e"
+    },
+    {
+      "path": "experiments/solar_packaging.py",
+      "sha256": "cd9e30dc75fc8ea9b9b520b8eb66ab0204ad6dd8b971d1fa0e5fdf96e82eee67"
+    },
+    {
+      "path": "experiments/solar_revision.py",
+      "sha256": "d8356e77e979f89f2abbc0a16b705ed78e5e9b1f5f4329b07be86558d2b78807"
+    },
+    {
+      "path": "notes/mechanical-r2.md",
+      "sha256": "021f8f2a893955db5d29598093877f403dfd60c4bea2c161d8846333a940e28e"
+    },
+    {
+      "path": "pcb/export_glb.py",
+      "sha256": "7213804efdcc6d8772d985f50358c6638248802731125ca201025a460c66d9e2"
+    },
+    {
+      "path": "research/events.jsonl",
+      "sha256": "b8bc220efc1583a912c3e822720cd0117cc2b1c735066543618c248dc03396fd"
+    },
+    {
+      "path": "research/evidence/mechanical-subassemblies-048/independent-design-review.md",
+      "sha256": "3db6174c29d2035b877e4dbfb8eb38616d44600dfb727d541bb91a99af093241"
+    },
+    {
+      "path": "research/evidence/mechanical-system-cad-052/pre-execution-guard-review.md",
+      "sha256": "1776146d6ad2cfe8484bff6acfe00efd381992f96d93cbb345a2f1871ec3992b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/acquisition.json",
+      "sha256": "fe9401643c991f6dd184bc5046d8a1bf09e1f859c108c9bfb18d2bcbee1c2713"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/frozen-bore-diagnostic.json",
+      "sha256": "65d0cfaa795a6cc4614e6e52e47d13e88ef1001837ad3371b80b119abd0b690b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/probe-scope.txt",
+      "sha256": "bc5ed6a590a3ae349784d4f90631fbcae039bb3f776a70c26870d5163d2ee07b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/source-commit.txt",
+      "sha256": "77c20f004cdb34013a44445715de93b092045e3d9b48be87699714fb1ad95433"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/uname.txt",
+      "sha256": "2e3874d566314a9c6b249bda8a5df93d09581a9ac65fd37a60a6328e3f86a1e1"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-frozen/unit-transcript.txt",
+      "sha256": "f65420198d14b70f7ec0f153bf49f64708fe3326dd5f9cd52b69a98a4f74afee"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/acquisition.json",
+      "sha256": "963de8e8d45691b6615f4e40db53085a9307788db743f134d43446b1e67fb1cc"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/probe-scope.txt",
+      "sha256": "e55f3d16c43f908a4841df61cc40479000a02bc3d3afe52764387e5493a83fd7"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/quick-native.json",
+      "sha256": "4fe54661e9e5a184eb213c2b8fc709fc07429791fb2e2abb682f57883a155d33"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/source-commit.txt",
+      "sha256": "77c20f004cdb34013a44445715de93b092045e3d9b48be87699714fb1ad95433"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/uname.txt",
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0-probe/unit-transcript.txt",
+      "sha256": "efaea2e5f987d4973078e0cf51b9893b209a2b29cc34fc69c99fbcf3efce3383"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/acquisition.json",
+      "sha256": "963b94476c8a938836738b4e26986be12a49e0a846d4c397dc1aabd49f2d57d7"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/frozen-bore-diagnostic.json",
+      "sha256": "65d0cfaa795a6cc4614e6e52e47d13e88ef1001837ad3371b80b119abd0b690b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/isolated-guides.json",
+      "sha256": "3f3c59648416af76612436587534b7901cca95ba591125b11d4e8c253550b2cc"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/quick-native.json",
+      "sha256": "a9849b93f8f1feeca11dbd6e0234f3346a75e41cbf7edbe9aaa9b8b334338dde"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/source-commit.txt",
+      "sha256": "77c20f004cdb34013a44445715de93b092045e3d9b48be87699714fb1ad95433"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/synthetic-toolchain-probe.step",
+      "sha256": "39d082b739468aabacc180a27627ef58881c3225391310895fda9020114d9c71"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/uname.txt",
+      "sha256": "6cb1e43fc044c3b8f4e7059af22a07ae0583e2ede0336aa2a9de3cbd9cc4bcc8"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/3ed41c0/unit-transcript.txt",
+      "sha256": "4c7ac0ac57283b868516c3eb8d17f45a0037c757b555dc5303f09953dbcea19d"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/acquisition.json",
+      "sha256": "c0df762deb86666f1d81cdb8130a05f8e89f698f9a0bf398b7778ababe456d4e"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/frozen-bore-diagnostic.json",
+      "sha256": "5bab6f4f4ad7f933f9f97953198955a2725538a687a59bf18c3e02f1df464711"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/probe-scope.txt",
+      "sha256": "bc5ed6a590a3ae349784d4f90631fbcae039bb3f776a70c26870d5163d2ee07b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/source-commit.txt",
+      "sha256": "4c486e40ffc2e4c2e62ea9b2e9df40ade9b1153dc1010c235f52b7ee3a744bcc"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/uname.txt",
+      "sha256": "b29c7958bd4d5d9244da6ba73c1e6155d02ddd1c30a5466ca4b3998898a1bf56"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/development-checks/b819987-frozen/unit-transcript.txt",
+      "sha256": "c6b37614a0abdb43ea6066f8d6efe1aabd5fbe825c6c3a71c426d20314abb024"
+    },
+    {
+      "path": "research/evidence/mechanical-system-portability-054/pre-freeze-portability-review-05.md",
+      "sha256": "820cfac06b667f38d2783d1be3cbda0a519f7a00afd5fae5b54b6f5f9e2e0f55"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/artifact-acquisition.json",
+      "sha256": "eda0fa976e5127812900ed1c2eb1854605925f51a0ea3654d4765ab67cd20cae"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/capture-01/capture-audit.json",
+      "sha256": "67c5e58bebaf2e40e80b98e2d061a2bf336ac10f7e24aaf9f1caa24243cf492d"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/capture-01/descriptor-audit-failure-desktop.png",
+      "sha256": "e785dad59078735ee7833a52f83e93b24eff6284c098a6ed7be0a66f9745004b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/capture-01/descriptor-audit-failure-mobile.png",
+      "sha256": "4518aa074e2f524a56581041f49e73136073ac88d2407d2faef20733046eb504"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/descriptor-audit-failure.svg",
+      "sha256": "636f1c352baff5a1e0e054a2b81a2c6267b98b2edd6b91d667672630cb8a8de0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/acquisition.json",
+      "sha256": "edfefe09ad2eddf56a4aa95f2c86f8be59bbe13b81d7b409878e0242596f4abb"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/isolated-topology.json",
+      "sha256": "b386ccc117d40114199322b26d4a09a5a1b4decd63c6e192242b5b0cf0f0aecc"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/source-commit.txt",
+      "sha256": "424401f9cf5318c35d530f7fe9c7a538c982cd39cbfafc19f82b85e5d1106410"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/synthetic-toolchain-probe.step",
+      "sha256": "9b89bf5744d3480d44901eaeca852e556d7b9ca91354c402384d1613a12596b8"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/uname.txt",
+      "sha256": "8a0b04d68bc85f2ce2fd87a8163ccac39d9a094ed94bed4cca93b9ff0dd8e0cc"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/0d4704b/unit-transcript.txt",
+      "sha256": "b957564f4e2d7eba840fbe2826f221799c943afce251df5e4d8fbf9d8b0982e9"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/acquisition.json",
+      "sha256": "71bbf786f884083ace88c307fa86e0fa63833d96ca97650d9abafda7cabad8f9"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/failure-transcript.txt",
+      "sha256": "a168cecb9a2d79149e69065c08d7ed9e6e547bd6336c01f53bf753c15da20df9"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/probe-scope.txt",
+      "sha256": "e55f3d16c43f908a4841df61cc40479000a02bc3d3afe52764387e5493a83fd7"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/quick-native.json",
+      "sha256": "d4751134053710654b52a70e5fbe07a54284b597cf52e000edc65ad0c8448510"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/source-commit.txt",
+      "sha256": "537fd8e557c8966112c26833b1119ff2cbb8c7f1e47be045d9f33e496fb70eaa"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7-probe/uname.txt",
+      "sha256": "5d3c788a54dfc46e9c25555eddfa4bbe7cd52f9e910ea8eaac066cf9a5e32c47"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/acquisition.json",
+      "sha256": "463b873c43d5c8fec98191db33ceea55068d00542fb9277d843064ac519c266c"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/failure-transcript.txt",
+      "sha256": "4806d796f45af9d11a6371b29cd340e7fd93e886fbdd711c64d4adda19011b48"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/isolated-guides.json",
+      "sha256": "411b54fe915565ab4d67d0e1934b1ad9da0562be428d934a8203013414e0c1ee"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/quick-native.json",
+      "sha256": "ce3c92aa0ad2e447a12af4628854f9a77c2d5e5ab6105b4abe77a2f905b6afbf"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/source-commit.txt",
+      "sha256": "537fd8e557c8966112c26833b1119ff2cbb8c7f1e47be045d9f33e496fb70eaa"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/synthetic-toolchain-probe.step",
+      "sha256": "31a405667f40969bfd6cb1f65fa039fe0d925bf61dad6f10cf031ec1aff2687e"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/16dc8d7/uname.txt",
+      "sha256": "3a751ae70b1bc4a31d244baa700a0863ee04ddaaf1fa26575c8489281655c707"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/acquisition.json",
+      "sha256": "0cd69da1742ee2c52826cb6047d9595bdace4b8c2ac30cd96a1abe66ec7a6ed3"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/failure-transcript.txt",
+      "sha256": "5b24b8598d1d8a6c4720f9fe628b4ae416e7a434c9c287855f3cadb70660c6ec"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/isolated-guides.json",
+      "sha256": "bae4faf5504cde0c1661e12399c11b24a51cf21214e4a87b4442896bb0ded018"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/source-commit.txt",
+      "sha256": "261064b851e4d9816726eba9f8ba14cc85c06c5ef707e29c8b731cf0eb7b700e"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/synthetic-toolchain-probe.step",
+      "sha256": "6e35485b5438771e1c09d9ed3681cb7330d92c0e3cef8dad5ef2c98d20b5168a"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/61f089f/uname.txt",
+      "sha256": "8f49e70c9b757763c7b7a10d07f613a646f50c06eeea6a61d5908698391c4638"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/acquisition.json",
+      "sha256": "ff55caea363258a5e1894a849fd8d2484403c7399f20884cd188ff80bec096fd"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/native-band-summary.json",
+      "sha256": "b889936f90c1b185345267f406a94fea153c39865a4fee49897cc516834e71df"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/probe-scope.txt",
+      "sha256": "e55f3d16c43f908a4841df61cc40479000a02bc3d3afe52764387e5493a83fd7"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/quick-native.json",
+      "sha256": "31e07dccfaae580ee1339921b83afa2cbf85d5c6210eec4eac4e7e1f1ea02c40"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/source-commit.txt",
+      "sha256": "04d462335af72791624f1eb4fbf11e717e035493dc136528b9acd1bcfb988fdb"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/uname.txt",
+      "sha256": "c15571e0b718cff0a9e1420d7c553c664e600c73a1af5c4343c6eeccd2b7594d"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210-probe/unit-transcript.txt",
+      "sha256": "0c2d0983b10c629578d895a342f60dffcb613ca643ffdf7232b9938b5e5cc31a"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/acquisition.json",
+      "sha256": "65b7d24dd51b27d3c0dbc4a643172f62554516706e27dfb4bfef0915c3543578"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/isolated-guides.json",
+      "sha256": "4dbfcbe625a381a74ec94cd0d14244a0a799de755f55785ea02a87ad7fb15cb4"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/quick-native.json",
+      "sha256": "fba0bfb7e9e0fd0dcf69f45188e0edbf5bf97ab3db8858c062b13431f8a5dcc9"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/source-commit.txt",
+      "sha256": "04d462335af72791624f1eb4fbf11e717e035493dc136528b9acd1bcfb988fdb"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/synthetic-toolchain-probe.step",
+      "sha256": "d209d9033b824dc870f9a07418a1583c2b6ab6d0927153489ef4548728b62e3f"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/uname.txt",
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/952a210/unit-transcript.txt",
+      "sha256": "f937129a94e32d3e5d4e7c02bb05bfebd900d39b6f08f6ceca22a96ccecd0757"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/acquisition.json",
+      "sha256": "18609f095a804bef96f3e7e37b5cf3f6729a5f419ef10a09276ae5b839f9e428"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/failure-transcript.txt",
+      "sha256": "4ecc810024a04c6d70b1ab7a36aa8fb9da793e6ba09efb76c7218e0db1b2a6b3"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/isolated-guides.json",
+      "sha256": "6863bd48ab906c57af103941d310eba17020ca7b98c79e58e3b2bd7a9a58c7f5"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/source-commit.txt",
+      "sha256": "84231c10de943a454a24ff06f7e174cf3f34f28cb79a0267ca264ebb157af5ec"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/synthetic-toolchain-probe.step",
+      "sha256": "3d6447db64379fda0dcf647abbbf16763e88e7d84211f145137509303ee300c4"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/a187871/uname.txt",
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/acquisition.json",
+      "sha256": "6bca4255ac7665fd39f4f726fed567753dcd8285642c02ec8275a3ae4c19d994"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/failure-transcript.txt",
+      "sha256": "af8db97e8df5ea4af5cc9e3e895705e427045483c4ea4f0e3bad9a20816ef5dd"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/isolated-guides.json",
+      "sha256": "37c0c8374d065bbf13d153c0074cbe505b859d0a0412e8a29e10e52cb44dd908"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/source-commit.txt",
+      "sha256": "7b292e0b7e8a61d88501d8148f7ede6d1a9ea45b3d9708f8a2ba21fcbc6d5b90"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/synthetic-toolchain-probe.step",
+      "sha256": "8db84d6e35b3c30e894b2bd79bdc3f6518004728a7256f9876742862268680cc"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/b91a141/uname.txt",
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/acquisition.json",
+      "sha256": "d110ec735760d69dde976402826d36734e2f1af73e35cd383d24135c0decefe8"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/failure-transcript.txt",
+      "sha256": "5bdbda099ec9d5072e1afa35e8185d225c4c9cf40f727ff51d6c0f0d5f5571d2"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/isolated-topology.json",
+      "sha256": "2ce893b912d572fb4998d6696a2c2cf5e01207ccd31ad0b0a9ca992b26a81457"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/source-commit.txt",
+      "sha256": "4663109e080ae88615ad909ba8e5550df0eb7cf5502d8850d1552b227b8fbb74"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/synthetic-toolchain-probe.step",
+      "sha256": "7b7b9c6a050438470d35d2b6d1b145dc122a0a9eee737a658e2f4756b9264f7e"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c834385/uname.txt",
+      "sha256": "1bb3291e4f5747f8b5587731f4158bd52f7a662cb10c85ef104fc9e3a5a355ae"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/acquisition.json",
+      "sha256": "c39c98240a2c42b2fa82db547c7db49191c79651c070a24c5ad3468a51d33370"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/failure-transcript.txt",
+      "sha256": "e4147fb450a7097659dce27f2f164076a657105f72006814160d137428ca9369"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/phase-records.json",
+      "sha256": "3185d8017b2a294573089caa0476b819a2574e1e7e3688ebf650659cad4e7229"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/probe-scope.txt",
+      "sha256": "e55f3d16c43f908a4841df61cc40479000a02bc3d3afe52764387e5493a83fd7"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/quick-native.json",
+      "sha256": "18afd48aec53a0562874df925268d134514b4d3bb3629ba4ae59f053f69845d2"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/source-commit.txt",
+      "sha256": "1bef77be32fd0d34dc64824258cd14c33bb30b636ecc26d440d2e9111b43c5bf"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/uname.txt",
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/acquisition.json",
+      "sha256": "28864794cbd1f319ddf87f063d182e6cf6714577ab9efd4d2e6251d4d65760a0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/failure-transcript.txt",
+      "sha256": "b1b004401e3eeca5f1294ae4a5f53ab6fc122d1e26d255270dfc2515db3527ff"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/isolated-guides.json",
+      "sha256": "243bc9dd40fec42fb79eab2b50f1381919123662d0d386e0265ee9017973deb6"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/quick-native.json",
+      "sha256": "453d55cfaa97c56d07ad1f11cfe5632008190ffee4fa3d3638d9318a9994c307"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/source-commit.txt",
+      "sha256": "1bef77be32fd0d34dc64824258cd14c33bb30b636ecc26d440d2e9111b43c5bf"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/synthetic-toolchain-probe.step",
+      "sha256": "5708d6f8d04f646f4a4b2ca9eedb1fd29b5b3119771cbd35d0004df74f129922"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352/uname.txt",
+      "sha256": "d194a1d9c6c246debe61e2ed3cc9d707007571169fe252937f7e162c8bb35e1a"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/acquisition.json",
+      "sha256": "e1fc436a903856b6e8d8d7eda9da09415bc1d9ff3b8c3347be03393aae11fef0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/failure-transcript.txt",
+      "sha256": "9507de58800d316eac6e1922b6a34b0be791c4b3e282a0c47baddf81b27d08d8"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/isolated-guides.json",
+      "sha256": "38b4cfe71e6e854d5f6242e0763dbc63bffca04528e4114a0dd955324128bffe"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/source-commit.txt",
+      "sha256": "3000341a7017b286d464d88fb26eac28d7b95ac674fa0577ed747fc809592e0f"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/synthetic-toolchain-probe.step",
+      "sha256": "420a71164be9257a97b69332f35fe654c56675d0cd940f5791a971ed6ccc533f"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/uname.txt",
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/acquisition.json",
+      "sha256": "ebed29ed1bf7862d726286a5cad9daa4c7dad1570998f8fcede6ba8f9b5862c6"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/failure-transcript.txt",
+      "sha256": "7921d799fb97bf5f90769ee3aaa42c43cd9a937d56236cf07f50459ed15074ac"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/isolated-guides.json",
+      "sha256": "adcd45c3decad1a2070dd264b01b7d8314bcd1314e6879bb08119af9471655ee"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/isolated-topology.json",
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/os-release.txt",
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/source-commit.txt",
+      "sha256": "ce76bd13e5535cd4da700b76e3adc5b2c8e4faf0d856b184fa4cd70f131fcdcb"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/synthetic-toolchain-probe.step",
+      "sha256": "c51c5ff4a2cf4b9146ca1ef98e1343e47deca29546421a7d76df107d5ef0e30d"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/f28a37c/uname.txt",
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/input-git-audit.json",
+      "sha256": "8d48ee4514f78c34e5a31508122db916839ef519690f70fee44afafab5b40f7f"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/pre-execution-guard-review-02.md",
+      "sha256": "ecb05c04f7819af0707b1170d02cd24962a9c21bdd3e529f20b3a011469428df"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/pre-freeze-integration-review-02.md",
+      "sha256": "92238f8ab3052c6185c5949dbbc34f9b78930c94be83d8731a8139596d7b4774"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/pre-freeze-integration-review-03.md",
+      "sha256": "cb11465435ec56b02f200149c95538abf1944763725feef374fe7b1a28947aa8"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/pre-freeze-support-review-01.md",
+      "sha256": "6b4ceb6dd5b6934c8938c022b46815b0bbc0c6b927493ef610e7a120919fa43a"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/pre-freeze-support-review-02.md",
+      "sha256": "691b0c5771f0fab9e8033e9b751e95d8d0c7a428bef16e2d36433fe6a30db6ef"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/pre-freeze-support-review-03.md",
+      "sha256": "584d5b3bc817ffb1a0aec95a09e1583f409b51255ec416f4111b95180fa5543b"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/pre-freeze-support-review-04.md",
+      "sha256": "6337bb52cbd7bf834fae7136e91c93a5ea72d3f43fb6eee9675bc9f5a4487c1d"
+    },
+    {
+      "path": "research/notebooks/mechanical-native-guide-055.md",
+      "sha256": "074aaa90e30ee681a5e01796797c6053e3553d9357abdc540c92c7f5df790eca"
+    },
+    {
+      "path": "research/notebooks/mechanical-subassemblies-retention-051.md",
+      "sha256": "ade1b56e76cd837fdd07d1a60f92a678003bb3ecb56919945916b40624f00014"
+    },
+    {
+      "path": "research/notebooks/mechanical-system-cad-052.md",
+      "sha256": "39dea0a821cb429a287c46aad0110b886d4908a3e9d8a13751024a45f9310ea5"
+    },
+    {
+      "path": "research/notebooks/mechanical-system-portability-054.md",
+      "sha256": "08a8f392b7220ad4b53e19ce1f28dd10cbc1712fe3e15f614bbd3e2d27b9a389"
+    },
+    {
+      "path": "research/notebooks/mechanical-system-retention-053.md",
+      "sha256": "deb165d233b9eda6185ce19be97b333777498cc88083e0413b8b1ab80cdfbae9"
+    },
+    {
+      "path": "research/registry.json",
+      "sha256": "b0bc083e762f2d4336fb39c37e106868118b586c2cd015747dec397f9786ddf4"
+    },
+    {
+      "path": "research/source-map.json",
+      "sha256": "1c75e53bc67a5552a79f68e30b18026cab8db8f2bc93e33d0d0a5bcf5d64acd4"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/970250354-product-confirmation.json",
+      "sha256": "1b52c443437e0aa3f8523e4b7250b2896646059032b403e1a92891ea699870b8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json",
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json",
+      "sha256": "ed43aef5f438a4206594cce61331a406d4f2d4dfed8fb79fa61b70a619698dbc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv",
+      "sha256": "63284c70fc614c22e08ff8bc182073b741ab70b82f4a2c2f1f71dc6317d5af6b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-decision.md",
+      "sha256": "4e1c4b94f3d2a8d58b4fa1351d785dff6fbb6970b10e4609f34f74aed7673a76"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf",
+      "sha256": "9a6d5ceab1fcdbf72611490cc443c6f0150c23629592ae0fd28c43005ae35cce"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html",
+      "sha256": "a4682cced28201648a1d9c841d7c33611ce0b2de02339a5d4ecf98cb5d415be0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html",
+      "sha256": "3c6f5ac66ee109e48151c382041abb550949f4503cdb89006479eb4e47cef59d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html",
+      "sha256": "6f7bdff62b51a3e0bb2d7856d2e29c9c647d76d8206bf5a1e89502ba09f6c03d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea50002s14nv-manufacturer.html",
+      "sha256": "ee351348cc112db2965e784c6352a13c5e55063265ad844af971c5e80e5a4cdd"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+      "sha256": "22311e89785514b84dabc58fd1e92b4c50e6b49673928c0bc6450cf467046f95"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/component-dimension-observations.json",
+      "sha256": "62f31cac64debe12d05e5dc7277a6ffbf9928d27eecf48066822b7a45af123e2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/component-dimension-source-manifest.json",
+      "sha256": "546b0c9245e2596511b33938af46b5540081ba42b65d3054d3b701a69397b904"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/findings.md",
+      "sha256": "2865a7520c05e0ab26e0eca7c4ed0d8757ef0d342cd75c936e0c80e11a0edf36"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprint-source-manifest.json",
+      "sha256": "cf33532704cb0acafc71d3c2742186180a5f1e600c6967dbffec75d6c02ee8c4"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Button_Switch_SMD--SW_SPST_PTS645Sx43SMTR92.kicad_mod",
+      "sha256": "7a6668d9d0ba101aca22818a7f7d2affbb011885091ef61c36638eff94875214"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0402_1005Metric.kicad_mod",
+      "sha256": "0403382fc4583ed510b461b1fa4a36dfaec6f4c0d9b1a67e6b0027837a54e1b5"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0603_1608Metric.kicad_mod",
+      "sha256": "fe0dbfefbb181a0466f93a8de52d84ba7b00fcd9acdbb69575f4128a0af4e405"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0805_2012Metric.kicad_mod",
+      "sha256": "62775a51fe74ba7f1b572de327bdbd3fc92582721b2abcaa47787865590d89cb"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1206_3216Metric.kicad_mod",
+      "sha256": "b2e4a08e3aaf40bc587090190c0e3969e962d7ae962c172cce0581ae8327651c"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1210_3225Metric.kicad_mod",
+      "sha256": "e1dae516e079b70c4736d001fb81bfb4ef5f9c2a37c8175223a44f83a04ff75f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_THT--CP_Radial_D10.0mm_P5.00mm.kicad_mod",
+      "sha256": "9d9997d54ed746a52e212af51c3c6a4e3e3e7eba9696d8b5cf606ca29ff429b0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_JST--JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.kicad_mod",
+      "sha256": "e8603dd6c4d08fd8a1c2ff4ffb097ee573fb5a888488c0981b64b013e9f15d9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_Molex--Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal.kicad_mod",
+      "sha256": "b0a5b9ae879fad87f0d4e2e9aaad172e945fb05057c1dd249af52bd3786e2b22"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "sha256": "5301303268f72ba9cc94b7fdbac355951933e6854272ce8d300b679b86b5d45d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x03_P2.54mm_Vertical.kicad_mod",
+      "sha256": "e5f24b6fea852f86171042806da48490229c9c8025b6d266b8cad6485b26e79f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_2x20_P2.54mm_Vertical.kicad_mod",
+      "sha256": "0d860de8c4c7b7413ad8b13cf4f1aa389bafeec053f4004834c98c1b95582cd0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_1x22_P2.54mm_Vertical.kicad_mod",
+      "sha256": "ab3f457e80d07e56bc73db6ae81d4b524d05bca757cc95012f28bdd0393951bb"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_2x20_P2.54mm_Vertical.kicad_mod",
+      "sha256": "a48bc586f3c2cad420273c1ae750874fd9604c47ea97d22f20fddf1f4d6b810b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-323.kicad_mod",
+      "sha256": "03669ee95335b8ad49c3458e5262e7c2fd7ace6fe481bfd00f46b6f2f32abc8a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-523.kicad_mod",
+      "sha256": "0ccbea121afcb4fdc50836ac0020ab8f2a6d958cc722d7179f7079ae38be5825"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Fuse--Fuse_Littelfuse-NANO2-451_453.kicad_mod",
+      "sha256": "4d7971c5346420f32946d8f6f19189db0074a717fa4ad9566c72a60c7c21cb84"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XAL5030-XXX.kicad_mod",
+      "sha256": "92ff22d3cd6d396cb55a5be65cf4ba1d5ef45247dc673c5ec2fcde91794871ad"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XxL4020.kicad_mod",
+      "sha256": "58bbe508cee2d928b1645cec09fc191db48328b3f9f47dd75cecaea5e746ffb1"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm.kicad_mod",
+      "sha256": "83c140e990da83313c39642a345e5aaa8d57f33ddb8a0351fa13eeb6d1556e0c"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_VQFN-HR-12_2x2.5mm_P0.5mm.kicad_mod",
+      "sha256": "0c853fb0cbb9d34ea7cdbb803ed170612e87f921dcc21cc9526d75d0c96ffc60"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--WQFN-38-1EP_5x7mm_P0.5mm_EP3.15x5.15mm.kicad_mod",
+      "sha256": "a25782e49f707d681857536058c170bb42d99e4e38ef46ea7faa687619fb85ec"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DIP--DIP-14_W7.62mm.kicad_mod",
+      "sha256": "45cf0d69e6038dc3015e395a519a24069fcfff2d70340934683d4241b2098762"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--MSOP-10_3x3mm_P0.5mm.kicad_mod",
+      "sha256": "c179dbee33613027667b07b4dba02648f193fc65f63616c9d73d6f1162c6bb9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--SOIC-14_3.9x8.7mm_P1.27mm.kicad_mod",
+      "sha256": "a885b619b22880c9559522d2bf865b059d80453b95a98defc9e6ceef284da1fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_2.3x2mm_P0.5mm.kicad_mod",
+      "sha256": "dca72da69de3263affb64fd1abd218db3cf30ff727c784b3f02c8c588a2875a8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+      "sha256": "0911222e671ec47304eb415d513b11545ee599b21052df7b00eb070f21d0911b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--Vishay_PowerPAK_1212-8_Single.kicad_mod",
+      "sha256": "fc1c7002790fc35206eb7709e2835934cfde6213c6ff2b79be3eef7feb23ee36"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SON--Texas_S-PVSON-N8.kicad_mod",
+      "sha256": "568abb4f5f5643db3614283f76f75777fa47d862e093e6fdf54374b7974745dc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-5.kicad_mod",
+      "sha256": "455a3f7c3e5eb5b8847eaa5df23e18651e78ab9f75afd09a0883758a0d901761"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-6.kicad_mod",
+      "sha256": "f341c73aac9dcb553456f68bf3fee3d26eb14acf6d8a1cae82b50418fe1d71ca"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23.kicad_mod",
+      "sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-563.kicad_mod",
+      "sha256": "787def5a43a0ae8e456265448f63b3b2e1390516eb2fda17b955a431fa722047"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_THT--TO-92_Inline.kicad_mod",
+      "sha256": "19731cf8b8c297aa1405bb1441d8b9e1828eddbe919b0084f9dbfac29c9a36fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_0603_1608Metric.kicad_mod",
+      "sha256": "7190ac4a00125b807e54129ef0d87d87f2a658eeb74d025a7028203419b09f23"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2010_5025Metric.kicad_mod",
+      "sha256": "5bcbaf3a7798d3d1b8dd2bf0293dad98ef606efa5787149a542c5661c3a59725"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2512_6332Metric.kicad_mod",
+      "sha256": "abab4bf8eeb3ed03061d8eeb56b542cdac074ce8a0ace0f9b06e933c0b48f297"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.kicad_mod",
+      "sha256": "49f6162b76753dfe22cff076fe37c57282fa7e65118d7a5970436cbd59b78275"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm.kicad_mod",
+      "sha256": "7505ff54c1f0d454dd36b05cd091d8127d796d953ca41a9913794c2add0f3182"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Bourns_SRN5040.kicad_mod",
+      "sha256": "a599d0d31c9bf7ed7188cba3fade67b06134101e9dd9901e0f8457242f465856"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Carrier_Wire_Lands_044.kicad_mod",
+      "sha256": "dc2e88d47c197c952567669137e37ae2aa329d8d51339eca7d5aaf9225b792a3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Drive_Splitter_Lands_044.kicad_mod",
+      "sha256": "f9f7e06f402bb62afef4fc872f96936c492ff3b96980bcc47cd80b06a6909288"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--ESP_Fanout_Lands_044.kicad_mod",
+      "sha256": "0f22d81e059d0544bf3fb15ffdfe5800591e1dd33cbe4c8b4a6b21d2fc21145b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Infineon_TSDSON8.kicad_mod",
+      "sha256": "f8bf5cbf66675b8c4c72959c4748ed37822c31b5069e1c406392898db0de1b57"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DNH0008A.kicad_mod",
+      "sha256": "1e42b02d8e03ed5480eb9bda2991913399f07430f3cf23d94b3bbc78b32f6c59"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DRZ0012A.kicad_mod",
+      "sha256": "46342648bc4789a691ee6080b727e52ef4d04bacfedac7fb11f05d72f32f98e9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RNM0015A.kicad_mod",
+      "sha256": "191827c47f75798a2db9b6315344a4fab49646bb7ed16cd2dcd2705d90b76fb2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RPW0010A.kicad_mod",
+      "sha256": "4d13b0278caabc17c3b8dc084956782fb9d89ec4f422b1831ce124f3221f5eaf"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-inspection-manifest.json",
+      "sha256": "dc6122b4f8d3201cde2aadc989493864abdee7817449d54858971586f8484741"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-observations.json",
+      "sha256": "514cdbbf3ffcefbdf09495f9d6b338ee013985eb428d476c2853bf47dba2a56a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-source-manifest.json",
+      "sha256": "af2d0f534d042c4ae633e68e8119a295f69345c5b3c214f656e845de98f8e476"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe.json",
+      "sha256": "a4b03a2f2f963bf812c35f83a107fe0eb059f2162554431b7b661987d97eb703"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/source-commit.txt",
+      "sha256": "8ac6d26e35ece5a8f0858689b7c21316b0bdb5f431a022e3ded21ddebc1dee98"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/synthetic-toolchain-probe.step",
+      "sha256": "00eb26eb8b4aa7dd1d19c5b9c899765c39db9f4b8d1bd71475ecf0757c2ea09b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/original-user-goal.txt",
+      "sha256": "39f4c6e64653a40a41b54e60553ccd4806ec47d6752aeefe60315ada4eec3e4f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/ck-7000-dpdt.png",
+      "sha256": "76cb87ec29275584340c41670b6d2313b1761bdbe7ba57720a9cfb478008f1f2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/esp32-v1.1-outline.png",
+      "sha256": "4d7719650377fddff45925731f6ea9c8be93ee53c000b041e6e2082649e7c3f6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-610.png",
+      "sha256": "60ea9d61b9c2d003f6e9fd5269dc2d14c632ad2ecec565b65256b0a13be3e87f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-976.png",
+      "sha256": "7573ec451fe65288095d9905b2669920c49601f4beeb53316edb057c3b90fdd8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43020-family-via-rapid.png",
+      "sha256": "e3f48b0767e6c5ad496f50023a0e10b21d6f785c112227390a250247b119091d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43025-family-via-rapid.png",
+      "sha256": "a5b9fb30559129eacdb4e9e6b492f1f945762bfc49ae695b7fa5fdf32ac3b5ef"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m-detail.png",
+      "sha256": "84ad418c899979e6e5fb7df95ad778bdf3ae00d7f214620ff1368f6dd31e8bb9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m.png",
+      "sha256": "6f4a73bbfea733baf3c923cc3bda0b225297383b0e752d2cf245debcc0cca85e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-onepiece.png",
+      "sha256": "45478eb0b9517378cb2a524a13cd62f4c64d0c78ae1e1cbd6cc641967144f881"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-switch-blocks.png",
+      "sha256": "9d0259ec84fb38a1929c1eab0e761a9a322ff40dffddf41d2d9d79c9f4b56ba2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/prusament-petg-properties.png",
+      "sha256": "c3329447f176b3cd4ee6f2647efd1addbffe5d00186ebd0a24d3a03389eaea35"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/samtec-ssw.png",
+      "sha256": "697f71834723eb44ed624eafd9da0d4f34c4a5a40d4706d8d25874a1fb7a6bd6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-cautions.png",
+      "sha256": "fc607246619014437a128b7ca1c5a29d6d271e65a4dd9127a66e24b76b8012c7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-manufacturer.png",
+      "sha256": "deb04968d14343f29deb21552b16b295bc349e36d6cc675669428c0bf3ac5fb7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/hammond-1554VB2GY.png",
+      "sha256": "623e88e0a514fabfde92377cad9ae6c8857fc5f9db039d849aa5f69565a280d0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-camera3-standard.png",
+      "sha256": "7826a0465af33b532e7a4a68cbe763a72d1c0895b194705c6ee8e9cf605cd46d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-mechanical.png",
+      "sha256": "7d468cd2191ef0e71dc42e55a31bcf8b3d30d0360012cc12025ec8b68474f7c4"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-physical-spec.png",
+      "sha256": "461bf568386db1ba39af1704ab688505e37c35469dcdc2e09b8ca5d666bd757f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw-source-manifest.json",
+      "sha256": "8ea55c7f90924040a81c26cdafb00f56931c10f3b549a1075214128d8b437319"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-manufacturer-page.html",
+      "sha256": "6a1b2613811b2ab7803008d0472fcd34e4a84e7fb1863ba71acbeb3ef50c22e8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-spec.pdf",
+      "sha256": "f9bbf62f1ea4a59c0fae963f145071bf12f469b0bb59de90920bb08296650594"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/bourns-srn5040.pdf",
+      "sha256": "7f56bd887b5ac0f9b6af9b9e466ddee5b1773e175e641debd83fbf6722a219de"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/ck-7000-manufacturer-via-rs.pdf",
+      "sha256": "769d1fb2d3346d8ca221124168589acb6ef3b0abc06a6c95cb6296bee79a8098"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xal5000-dimensions.gif",
+      "sha256": "97b4af0cfe2a6ef61ac8b465a2e88e00f7c904d8a1b28917238a06c312c7894a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xfl4020.pdf",
+      "sha256": "6dca915ac1daa47210f7708a7540221ffef4f34a88a8621c94bd50cdf48647e6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-outline.dxf",
+      "sha256": "02c88dea5acf89ef20c8073acd19f1c5fd1ac908fc57a5c0fd005cd021304983"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-pcb.pdf",
+      "sha256": "3f67160841a5a730297b754befab33344c8fce5318950d688717dfc999dca562"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/espressif-devkitc1-v1-dimensions.pdf",
+      "sha256": "5cae10183739d8221ad51a12332585b94b3079ad3fe2231a48c07aa1f51eeef3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VAPL.pdf",
+      "sha256": "1e6ed4ba7565f12bdf9b42c70c4c1586a958668a7e29967c0233754b5816b875"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf",
+      "sha256": "912b26604ae70d3fc4b021dc60ad4e3b82ba2ef102bfeaee1036fda5c76e1986"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-610.pdf",
+      "sha256": "5ee523aa0a77faa692a0ecdb3c9a639f1d66df21d93ac76a67dfeabd5fbdee88"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-976.pdf",
+      "sha256": "16212ab5256bfe0ec8c4181a9a967ddff583c2c0cabd7fa20d2dc6d28780d048"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43020-family-via-rapid.pdf",
+      "sha256": "454158390397aeb24de76b3b0a1cbb35ca53dd00f7a6f32257e36ecbb20e186d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43025-family-via-rapid.pdf",
+      "sha256": "6b849a244c4d52b75411878e0b1ffc1f34fe1660b2d3551a52f6f6ee6edaf767"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+      "sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-dimensions.jpg",
+      "sha256": "320ea26be93a80a4ae22ec172906562cf010d03b332fbfff34ec68ec40f2953d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-product.html",
+      "sha256": "2375c6b3a3cd0612aa793e9c0072890a03e32db4a5632cffc2256afa44f8bfbe"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-specs.html",
+      "sha256": "25d7eb09c0e3f6d6f59c4ade2265ce895c47fa0c1de69f3636297104ec7b37c3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-product.html",
+      "sha256": "c1af11c58353b9c9f476ab955b12d0245cff1dfa6062b6ac072bb8484984e02b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf",
+      "sha256": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-camera3-standard.pdf",
+      "sha256": "bde27f5ab38dd46aa05713bbb17c6e8acc4cb1d48ff9109df511256f6fbc66ac"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-mechanical.pdf",
+      "sha256": "58a9cb559ec2747af2581b0e0a95890fabc3d2c627c8192b7b485f612345692d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-product-brief.pdf",
+      "sha256": "503f348880c00c543e99383ca8759a0b60c1b511cc3c27f216720866159a2bff"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/samtec-ssw-series-drawing.pdf",
+      "sha256": "890f20796637b7947c7655aabf919d055b56988a01c20338b635f2daf35b051f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/semitec-at-manufacturer.pdf",
+      "sha256": "389dc527ed8d783cbbf94db460504e26d17993020d8d3627056499a9264b3262"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-dimensions.png",
+      "sha256": "b741e4da55c205a83a9871a2390fa6dadd3eed5ef5669f216fabdc717d5bf1d1"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-v10.zip",
+      "sha256": "a2330e5eaa0945a5bfe16160c63b43e876352cc9355e43339d73bfdc1f57306d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/vector-fr4-catalog.pdf",
+      "sha256": "115ad5dc53a32e0f07222c05443644d8197e4a9a8401978f44927698e661d87b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-inspection-manifest.json",
+      "sha256": "6cca5ca68297f0e9ad479a2261751d0ff395363ffa972d181b2482502f8cde0e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-observations.json",
+      "sha256": "47be1be514a385a191d601d1fa7c47d2310b3d13690a17fe3826924876d006b5"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-source-manifest.json",
+      "sha256": "e5864b61315b70afdc546a20da7af76a46ad9c53cc0beb99c5e6430184b27a0b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/rpi-zero2-source.json",
+      "sha256": "488f17f350079f608b4febeb9711e8cd10e886c8bfc651e8c0a1d2433592fa1b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/signal-wire-candidate.json",
+      "sha256": "c185074304126e712c43c9770aed140f4ebea9c4a68dd790468542b2a62084cc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/source-inspection-manifest.json",
+      "sha256": "6cbfe8bba1f4228a702ee606e145dc40d2c3a3950cfb4072bc852d4711cbbe9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json",
+      "sha256": "912dc6b20813f0bb3eba83bfe493dc5075c6881ffa32d222a5a53a5330cd7cc9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sparkfun-native-mechanical-evidence.json",
+      "sha256": "5259da497857352d6ed1dd63633a943af77645da21c7f277bd04a145cfbf9b94"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/integration-observations.json",
+      "sha256": "038a7e947fd171fc4ddf427c46af88f2fd1cb75273cd259add1506a611302762"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/alpha-3053.png",
+      "sha256": "25f18d67c9f7981bb387b77a06af40a44d5c8530790080c51b2e10ae08f18db8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/easycomposites-pultrusions.png",
+      "sha256": "570a4dde474c367cc0ede058099f7799c2f48073ddebf18eaf766ebe98b25d38"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page1.png",
+      "sha256": "f5e47ee1bac00b14b2080c97c7ad24e2077527034135f6641c2683b473fcfef7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page2.png",
+      "sha256": "b5c08f86057dbbbab95a8cc6ec36c73d8aa6e96aa0c014efdc0fa820f7bd99a7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-14.png",
+      "sha256": "cd119aeaecc4a68036eea3c2354eedd6a59c436a104f4cb74b681864de25292b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-page23.png",
+      "sha256": "0ecff3e460bdef06f86f9043a55db65f19d40ff4dbcf830bd8742843e8e75f1a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page4.png",
+      "sha256": "e9cc77d15934156950c6dee6d6797fe04c2cdbba15640d7edab9d6ad7dcd1248"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page5.png",
+      "sha256": "bd38f8ec7201edbd382653e3cce5bcba663b863e8b06f4538ebb4c8666f6738a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page1.png",
+      "sha256": "36d25d670830f98c4f4f64f7be6deef3deef5695f832abe82d2dae5fc5587668"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page2.png",
+      "sha256": "2d71e6362a2ccf6e3b0b961353f60c7a4d5422d559dee6d316bbddefd11ad9aa"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-54-00060-page1.png",
+      "sha256": "80d9828fe0264ded05f9e8e87a0dd36a8d16e80cd514ef4e93138fa22d36daf9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/alpha-3053.pdf",
+      "sha256": "a434a0fbbbbd96df37c7feae07d35874e4cd86ec87feda7434f9769e8e18d537"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/easycomposites-pultrusions.pdf",
+      "sha256": "d8f0272ba3babca19eb0a342048111f59d373c7654f0c67ba162313eb729fa5b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-6116-drawing.pdf",
+      "sha256": "092937bfc9d9ec99f46f89fb6eb234bba2e9df7bc988509857bfb1a7e142efd8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pin-catalog.pdf",
+      "sha256": "5ad66d275f130650f22fd86a6afb956497788cb4ce24207a80cfb3ee22e8e9f7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pins-catalog-page23.pdf",
+      "sha256": "a3b7fc78d4bfdf7c6ee8b3b8e288c1a94e101d52c8c2753fcd36f43f57d8b47a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/rpi-camera-cables-pcn36.pdf",
+      "sha256": "b036e74dff1b2328a365e074620af38b0503e988fae27e24d93779daba311dc6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-10-02875-revA.pdf",
+      "sha256": "4e93a18764e61b384b76e21b62eec5bd629e88b4976531b74ff34c0667040194"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-54-00060-revA2.pdf",
+      "sha256": "660ca24ef2a009203e7551a00bc009af53bab87fd5cdd829463912295a2ad48e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/root-source-inspection.json",
+      "sha256": "de7b90db06ce76bc067399c6f194f6523cb94c32d8d96f1bd85da97846f5a3fa"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/root-source-manifest.json",
+      "sha256": "3f2d47a102f7d23a119e4ec208faf7c4fab5aa0e8fd2653a10170f40f6f97fa7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/manifest.json",
+      "sha256": "93161f82f9e04246637338f686debc9115a8aa47b7d17a06ec15dc45c161e8bc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/materials.json",
+      "sha256": "6a5de2136b7039025594f0541700bc26366a93cb8ac584159b47dca7053285e0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/clad.html.gz",
+      "sha256": "81fd0985c24f0e36627c6c3a29269f3abe48f8e546d4dc792333d1a4b5d85358"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/fortex.html.gz",
+      "sha256": "079aa37529390ab271070bd41634372885c6bc3108aa6019097fff1f2c9481ac"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/jlc.html.gz",
+      "sha256": "306fc8d33f184b153b28a82abf799049381c3ff61cd34f5e464f202ebc5f489f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-275.pdf",
+      "sha256": "29475f3401a7cf423725dfa7bbb37c06f65c36ffc3785c1588592545950cad64"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-index.html.gz",
+      "sha256": "8029ad19e4dc8450f94e67ce3180f80ddbfe7de2a2e53f09be1b019f011342c8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-rohs-2022.pdf",
+      "sha256": "db39ffe49132cadcc541f4962c86bb5c2ad417731ff02c85dda02c9831089b58"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-sac305.pdf",
+      "sha256": "f5e90e0ee1a941a6f0847118801ac944c61daa508c6750c58ac71f9aa813aba3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/mg-832b.pdf",
+      "sha256": "89117cc0e69667b1515b966a32e5f2cd46672e608b4438439a9656e70d8b560e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/np130.pdf",
+      "sha256": "fd619fc33f78cc2a8496b1e4a82700979944999541f1b1207cbcf25ae801e494"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/rc02101.pdf",
+      "sha256": "56c68323686c885539325b7ef5e389b44bded59b89774a1a0c21df98af3a2488"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/rc0323-tran.pdf",
+      "sha256": "235e841553f07e6e917e7bd1a411bc1aaddbe7cc635a81726e2b8bfd668cac8b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/rc0323.pdf",
+      "sha256": "e3b207ec29a5430cda10213501b6a92679c500fac914bd9d8743beaf7e75a951"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/sizes.pdf",
+      "sha256": "43305f18e33f176303327af0bf42018d7a62798ebc5fbbdbe512bdeb1d285ed1"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/solid.html.gz",
+      "sha256": "bdd94a8bd21c4484eeff913bc0c38b4e3cb9ca07cc5a3c5909c0e6d1f652c1ca"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/sponge.html.gz",
+      "sha256": "3c9b30bc04608ec9bd27a481448f2fc70327a286dd708161877beae3dd2e6941"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/solder-stock.json",
+      "sha256": "a94b1177d9ee8834e1ddb2631e00e94e0dd8f96247f1ade9f59f243c40062ead"
+    },
+    {
+      "path": "research/sources/mechanical-r2-routing-053/routing-epotek-301.pdf",
+      "sha256": "e435b02ab4ea0af4112c7067397e32449a8d98e9f67984a7cd5f32d7cac7253d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-routing-053/routing-materials.json",
+      "sha256": "18993c36753234a3d8ebd75d5a1e5743f6189ae3c32f7b68327599b55ec00efe"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/aurubis-c11000.pdf",
+      "sha256": "f60cecde75dde2de568d8fc9cfffe03476ab4616e6b94453622d15112389aecd"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/component-links.json",
+      "sha256": "18bea93b111630e46e96cbc44ea6042b3323a3351e0a1d04f440af39052e0ddd"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/custominsul-sheet.html.gz",
+      "sha256": "2d8ba1b71a2bfca454a4f6b998dfa739fa6bc49898b768a16abe490633e188ed"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/manifest.json",
+      "sha256": "0b6fb5925690371abc076e4db32d7fca73fb45aa8c396154908f24f88ec9265e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/millmax-3305.pdf",
+      "sha256": "bf5f9fc7138dbb9ba3d830b2d420f8a7ae5b7c1532bb169ed1fb0221f1853a1a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/sheet-stock.json",
+      "sha256": "cddb8014bf7ad4b254edd5492bb3d0475231a5c121d3c5fb52f2d1b0dbd422ff"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/takachi-c-series.html.gz",
+      "sha256": "309b51386988b9fa8a76db70483d2b4a25efec2f380ee70fc340f31290c95b4a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/takachi-panel-catalog.pdf",
+      "sha256": "88383002dc2fe8b0beb54ed51b5c430a09b419ddd9557f8c4b451b9df59b6530"
+    },
+    {
+      "path": "research/sources/solar-2026-12-02/sources/P126_ds.pdf",
+      "sha256": "5d3b3f08d3aa388608cc335b44caf0ae2270fadeadc811807ae3f77f95c2be10"
+    },
+    {
+      "path": "research/sources/solar-revision-2026-12-02/maxtena-100-00028-07.pdf",
+      "sha256": "427623de6065df21064304b6dc9d846e623cd1e26f2c2e5ea08a08d16c45d1fb"
+    },
+    {
+      "path": "results/junction-carrier/run-05/carrier/complete-bom.json",
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e"
+    },
+    {
+      "path": "results/junction-carrier/run-05/harness/complete-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc"
+    },
+    {
+      "path": "results/junction-carrier/run-05/harness/wire-cut-list.csv",
+      "sha256": "9aaa22e09727bf51546af4fb39b2d02d3815ecef5eaa54c9691aafb0701fdf47"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/design.json",
+      "sha256": "added5ed2542a1ba487bb43b91141900d8c734eff8039b43f8af5c200c2c4b70"
+    },
+    {
+      "path": "results/mechanical-r2/053-run-01/execution-failure.json",
+      "sha256": "e93e2d7ea21ba28944526591a671214352b306cbb271dd552bcee4501d5a4c95"
+    },
+    {
+      "path": "results/mechanical-r2/053-run-01/manifest.json",
+      "sha256": "d66de5cda84698f7329b116995c2f0ae4e99687ce45db1792c766aa45eff0e0c"
+    },
+    {
+      "path": "results/mechanical-r2/053-run-01/runtime-coverage.json",
+      "sha256": "6875639587f8c7a3a6d70a8e3e72e94055d58323e5a9d8dc91df8916cada19bc"
+    },
+    {
+      "path": "results/mechanical-r2/053-run-01/runtime.json",
+      "sha256": "68fe09d08ec348a6462e309f9a85e5446cde60fd43568893b2b570ff906d1d59"
+    },
+    {
+      "path": "results/solar-routed-clearance/revision-P126-camera100-upright/base.step",
+      "sha256": "6e81b6d293b619df12eb2c7382e354369ab93a7a8aa444ceb070f75686e5ce45"
+    },
+    {
+      "path": "results/solar-routed-clearance/revision-P126-camera100-upright/lid.step",
+      "sha256": "79d03b6f442de89132ede60ffce9b9330313eb003e4a36d16fc698c3963e499a"
+    },
+    {
+      "path": "results/solar-routed-clearance/revision-P126-camera100-upright/report.json",
+      "sha256": "52f08633db27bb21b46ca4d4891ca4f05c6c40e38bc747207f5dae3dde6b388e"
+    },
+    {
+      "path": "results/solar-routed-clearance/revision-P126-camera100-upright/tray.step",
+      "sha256": "4e77ba0f6a0a4b08c42d4ad710795115c81446cdeb200a6e9fb99359c7b9f49f"
+    },
+    {
+      "path": "tests/test_mechanical_r2_cad.py",
+      "sha256": "f6539a3d0a82c5137b3c67d6cd2c3b4b36eec790222562a07c97f6dbdda6d568"
+    },
+    {
+      "path": "tests/test_mechanical_r2_exterior.py",
+      "sha256": "b787b5137386dc408006a2c0e6c34d39cd3e1460c10901e0ff78b7c4830108cb"
+    },
+    {
+      "path": "tests/test_mechanical_r2_frozen_bores.py",
+      "sha256": "7e2f947a6e2d6dfbf5a842c054903fdc5b538b53afb853c42e3ca6f27fa99234"
+    },
+    {
+      "path": "tests/test_mechanical_r2_fusion.py",
+      "sha256": "4d7b02988c4d0856dc3732e610928694e4e9753b57811d421daf436658544e5a"
+    },
+    {
+      "path": "tests/test_mechanical_r2_geometry.py",
+      "sha256": "628525840c30f66440d209dbef73f12ec1f5b93ec2c7ac38712fb9aeae1c51cf"
+    },
+    {
+      "path": "tests/test_mechanical_r2_guide_population.py",
+      "sha256": "4e80b876cf3b05c2d9b1422f271660c408ad016ee7ecd14606413c883a4c370c"
+    },
+    {
+      "path": "tests/test_mechanical_r2_inventory.py",
+      "sha256": "bc1a2446974f748d114bdc52e3cd0c236cd905e533487ffb6b6595859efa6ef7"
+    },
+    {
+      "path": "tests/test_mechanical_r2_isolated_guides.py",
+      "sha256": "5bd78d0fcd56b407f9e823a589928f38b9a5725621e021db990231ffabf72d26"
+    },
+    {
+      "path": "tests/test_mechanical_r2_isolated_topology.py",
+      "sha256": "671af452a9f9b317676539895a8edca8e240f2afcd277d11560ee4293791e978"
+    },
+    {
+      "path": "tests/test_mechanical_r2_jacket_ownership.py",
+      "sha256": "4656058646b6a3402e85fa8fd12814b6c911ba11c3e608f5cd85a833327f6c28"
+    },
+    {
+      "path": "tests/test_mechanical_r2_ligaments.py",
+      "sha256": "2bd725d1ad4c6388c512ea6343108abb9307b2f026db49744f6ce602f615eb14"
+    },
+    {
+      "path": "tests/test_mechanical_r2_loads.py",
+      "sha256": "aea51622470ce5f53b1bb2d08054f87c34781ba87d1830511e94075758665e49"
+    },
+    {
+      "path": "tests/test_mechanical_r2_material_plan.py",
+      "sha256": "09041e40487a67cd25f542af4046853301dc8208aa49250c477d531178da63e4"
+    },
+    {
+      "path": "tests/test_mechanical_r2_native_bounds.py",
+      "sha256": "f456d7312dfbbb9aa1b268e9bed626e0819dfae3d65c92dc74ce72513c98eee8"
+    },
+    {
+      "path": "tests/test_mechanical_r2_query_frames.py",
+      "sha256": "5117e78c8c779d39803e48a8ab31e30bc6d3e83d69bdf708ab481d6b49312819"
+    },
+    {
+      "path": "tests/test_mechanical_r2_retention.py",
+      "sha256": "2c20a9f39cd10c91fb54d644bd60be84c8d4c6a5d496eba3be05c6cbbde0addd"
+    },
+    {
+      "path": "tests/test_mechanical_r2_routing.py",
+      "sha256": "70cb6951667120bb25e8d1671b62dd3b2bfd59efe46b1438ca35eade34629a44"
+    },
+    {
+      "path": "tests/test_mechanical_r2_routing_support.py",
+      "sha256": "0ac677ea612fd3257cdc94564d51da9e24a3aa1bedaa465fb295ba729594a77e"
+    },
+    {
+      "path": "tests/test_mechanical_r2_subassembly_run.py",
+      "sha256": "5c046f29673a655182f233a8738ded1d57bcb2a4466d4da63b3a1fe554c07a4a"
+    },
+    {
+      "path": "tests/test_mechanical_r2_system.py",
+      "sha256": "acf10c3300a7e1e4fb228dc75f84bda7c24a94ba002e97d61050b4d7b94ebb7e"
+    },
+    {
+      "path": "tests/test_mechanical_r2_system_docking.py",
+      "sha256": "bb058dd6faa1c613e398b7b29879c44310301aabee465d7a5fb0456849c12f59"
+    },
+    {
+      "path": "tests/test_mechanical_r2_system_run.py",
+      "sha256": "f1e4b6167410d0439561917d06c7bf4fe16be531ff36477bd8d45b370e2f668e"
+    },
+    {
+      "path": "tests/test_mechanical_r2_world_guides.py",
+      "sha256": "4e2af6b42d0bd4c78b89be34960e0bd8730fe0c31e7bdea373d26f5a9d8dd3c1"
+    },
+    {
+      "path": "tools/capture_mechanical_r2_failed_run.cjs",
+      "sha256": "d3ddde86093a77b511136d3705d55a4e884dcc837855646cdf03901ec724079c"
+    },
+    {
+      "path": "tools/capture_mechanical_r2_system.cjs",
+      "sha256": "0d90d77641b306b20a06ff4a038a63d009ad124e6bbe96820ad201d26c11c009"
+    },
+    {
+      "path": "web/mechanical-r2/app.js",
+      "sha256": "9287f7c1f44efd1183ee994ad2cf664baeacb926e73c8d454783ae4d282a5807"
+    },
+    {
+      "path": "web/mechanical-r2/index.html",
+      "sha256": "5b8922f473651ff222ab72476d40f164c999dd8369fa1e5de7c4d34b3bfd5bf3"
+    },
+    {
+      "path": "web/mechanical-r2/style.css",
+      "sha256": "3d0f96306739a8f8f2b4c413736d86dcfaafd66046e8b3b9a0763fa1c4c8026a"
+    },
+    {
+      "path": "web/mechanical-r2/subassemblies.css",
+      "sha256": "8b875374c34fe8da0904aec270ffcead5593eafd1445fce4a77a5c7521220855"
+    },
+    {
+      "path": "web/mechanical-r2/subassemblies.html",
+      "sha256": "a1868d3a155c5c468031eab6dc7d3fc5237d71e157ea89cd01bf50aa9b2f23c4"
+    },
+    {
+      "path": "web/mechanical-r2/subassemblies.js",
+      "sha256": "d3c06438a0c32b318834813d3ef4a210ef6f72aa25dc456c48398c8ff420cc7c"
+    },
+    {
+      "path": "web/mechanical-r2/trials/053.html",
+      "sha256": "9a30cc898a6d182b34d3fd337887dfc8f76e2b415f53d44a730880a26589d2ad"
+    }
+  ],
+  "tools": {
+    "python": "3.11.15",
+    "build123d": "0.13.0",
+    "cadquery-ocp-novtk": "8.0.1.1.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "started_at": "2026-12-06T06:57:11.489085+00:00",
+  "seed": null,
+  "units": {
+    "length": "mm",
+    "volume": "mm3",
+    "central_volume_inertia": "mm5"
+  },
+  "scope": "Native modeled assembly and wired service screens; no physical qualification"
+}

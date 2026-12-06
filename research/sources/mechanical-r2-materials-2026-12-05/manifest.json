@@ -1,0 +1,131 @@
+{
+  "recorded": "2026-12-05T21:10:13.174268+00:00",
+  "method": "Supplier and manufacturer HTTPS captures using curl. HTML compressed with gzip -n. PDFs retained as delivered. PDF text inspected using pdftotext -layout. Fortex variation records read from raw HTML. No purchases or vendor correspondence.",
+  "inputs": [
+    {
+      "path": "configs/mechanical-r2/system-placement-freeze.json",
+      "bytes": 5707123,
+      "sha256": "0d1695a608bf0d55083897f70a118b8cab0f725e176b0b691b3c791735d5e5d6"
+    }
+  ],
+  "derived": [
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/materials.json",
+      "bytes": 110307,
+      "sha256": "6a5de2136b7039025594f0541700bc26366a93cb8ac584159b47dca7053285e0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/solder-stock.json",
+      "bytes": 7707,
+      "sha256": "a94b1177d9ee8834e1ddb2631e00e94e0dd8f96247f1ade9f59f243c40062ead"
+    }
+  ],
+  "raw": [
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/clad.html.gz",
+      "bytes": 27893,
+      "sha256": "81fd0985c24f0e36627c6c3a29269f3abe48f8e546d4dc792333d1a4b5d85358",
+      "url": "https://www.fortex.co.uk/product/fr4-uncoated-double-sided-copper-clad-pcb-laminate/",
+      "saved_utc": "2026-12-05T21:07:21.093144+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/fortex.html.gz",
+      "bytes": 27414,
+      "sha256": "079aa37529390ab271070bd41634372885c6bc3108aa6019097fff1f2c9481ac",
+      "url": "https://www.fortex.co.uk/product/fr4-plain-laminate-base-material/",
+      "saved_utc": "2026-12-05T21:06:35.338762+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/jlc.html.gz",
+      "bytes": 24928,
+      "sha256": "306fc8d33f184b153b28a82abf799049381c3ff61cd34f5e464f202ebc5f489f",
+      "url": "https://jlcpcb.com/capabilities/pcb-capabilities/",
+      "saved_utc": "2026-12-05T21:07:20.805184+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/mg-832b.pdf",
+      "bytes": 282760,
+      "sha256": "89117cc0e69667b1515b966a32e5f2cd46672e608b4438439a9656e70d8b560e",
+      "url": "https://mgchemicals.com/downloads/tds/tds-832b-2parts.pdf",
+      "saved_utc": "2026-12-05T21:06:56.558930+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/np130.pdf",
+      "bytes": 153667,
+      "sha256": "fd619fc33f78cc2a8496b1e4a82700979944999541f1b1207cbcf25ae801e494",
+      "url": "https://www.norplex-micarta.com/wp-content/uploads/2017/07/TDB_NP130.pdf",
+      "saved_utc": "2026-12-05T21:08:40.240971+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/rc02101.pdf",
+      "bytes": 360088,
+      "sha256": "56c68323686c885539325b7ef5e389b44bded59b89774a1a0c21df98af3a2488",
+      "url": "https://therubbercompany.com/wp-content/uploads/2026/02/RC02101-Silicone-Sponge-Sheeting-Datasheet-Rev-4.0.pdf",
+      "saved_utc": "2026-12-05T21:07:34.494054+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/rc0323-tran.pdf",
+      "bytes": 424963,
+      "sha256": "235e841553f07e6e917e7bd1a411bc1aaddbe7cc635a81726e2b8bfd668cac8b",
+      "url": "https://therubbercompany.com/wp-content/uploads/2024/04/Clear-Silicone-Sheeting-Data-Sheet-V2.pdf",
+      "saved_utc": "2026-12-05T21:08:17.704953+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/rc0323.pdf",
+      "bytes": 268497,
+      "sha256": "e3b207ec29a5430cda10213501b6a92679c500fac914bd9d8743beaf7e75a951",
+      "url": "https://therubbercompany.com/wp-content/uploads/2024/02/RC0323-Solid-Silicone-Sheeting-MDS-TRC20.pdf",
+      "saved_utc": "2026-12-05T21:07:34.493226+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/sizes.pdf",
+      "bytes": 241326,
+      "sha256": "43305f18e33f176303327af0bf42018d7a62798ebc5fbbdbe512bdeb1d285ed1",
+      "url": "https://therubbercompany.com/wp-content/uploads/2018/05/Solid-Silicone-Sheeting-Sizes.pdf",
+      "saved_utc": "2026-12-05T21:07:20.796723+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/solid.html.gz",
+      "bytes": 41438,
+      "sha256": "bdd94a8bd21c4484eeff913bc0c38b4e3cb9ca07cc5a3c5909c0e6d1f652c1ca",
+      "url": "https://therubbercompany.com/rubber-sheeting/food-quality-rubber-sheeting/fda-silicone-rubber-sheeting",
+      "saved_utc": "2026-12-05T21:08:18.141066+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/sponge.html.gz",
+      "bytes": 42530,
+      "sha256": "3c9b30bc04608ec9bd27a481448f2fc70327a286dd708161877beae3dd2e6941",
+      "url": "https://therubbercompany.com/sponge-foam/silicone-sponge/silicone-sponge-sheets",
+      "saved_utc": "2026-12-05T21:08:17.806556+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-275.pdf",
+      "bytes": 200207,
+      "sha256": "29475f3401a7cf423725dfa7bbb37c06f65c36ffc3785c1588592545950cad64",
+      "url": "https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?DownloadMethod=attachment&EntryId=45174&PortalId=0",
+      "saved_utc": "2026-12-05T21:46:07.594331+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-index.html.gz",
+      "bytes": 14770,
+      "sha256": "8029ad19e4dc8450f94e67ce3180f80ddbfe7de2a2e53f09be1b019f011342c8",
+      "url": "https://www.kester.com/downloads/solder-wire",
+      "saved_utc": "2026-12-05T21:45:53.122313+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-rohs-2022.pdf",
+      "bytes": 268157,
+      "sha256": "db39ffe49132cadcc541f4962c86bb5c2ad417731ff02c85dda02c9831089b58",
+      "url": "https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?DownloadMethod=attachment&EntryId=43033&PortalId=0",
+      "saved_utc": "2026-12-05T21:45:53.163975+00:00"
+    },
+    {
+      "path": "research/sources/mechanical-r2-materials-2026-12-05/raw/kester-sac305.pdf",
+      "bytes": 278470,
+      "sha256": "f5e90e0ee1a941a6f0847118801ac944c61daa508c6750c58ac71f9aa813aba3",
+      "url": "https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?DownloadMethod=attachment&EntryId=45147&PortalId=0",
+      "saved_utc": "2026-12-05T21:46:07.637735+00:00"
+    }
+  ],
+  "updated": "2026-12-05T21:47:42.650554+00:00"
+}

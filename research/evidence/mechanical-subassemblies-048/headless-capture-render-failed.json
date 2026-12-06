@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-12-05T18:11:50.972Z",
+  "browser": "149.0.7827.55",
+  "playwright": "1.65.2",
+  "mode": "Isolated Chromium headless shell; fresh temporary browser profile; no user Chrome profile or native app access",
+  "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?station=battery",
+  "status": "21 exported native solids · 28 native boolean pairs tested · volume threshold 0.000001 mm³.",
+  "page_errors": [],
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "3c5e1f8d26fc2c9b8132102e6f9e5bd63a760237",
+    "path": "web/mechanical-r2/subassemblies.html"
+  }
+}

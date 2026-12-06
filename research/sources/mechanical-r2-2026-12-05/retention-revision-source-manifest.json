@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "scope": "Additional source evidence for registered cassette retention revision051",
+  "files": [
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/semitec-at-manufacturer.pdf",
+      "url": "https://www.semitec-global.com/uploads/2022/01/P12-13-AT-Thermistor.pdf",
+      "retrieved_at": "2026-12-05T18:31:36.150239+00:00",
+      "bytes": 102736,
+      "sha256": "389dc527ed8d783cbbf94db460504e26d17993020d8d3627056499a9264b3262",
+      "source_kind": "manufacturer_specification"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43020-family-via-rapid.pdf",
+      "url": "https://static.rapidonline.com/pdf/22-3714e.pdf",
+      "retrieved_at": "2026-12-05T18:41:11.461457+00:00",
+      "bytes": 595911,
+      "sha256": "454158390397aeb24de76b3b0a1cbb35ca53dd00f7a6f32257e36ecbb20e186d",
+      "source_kind": "manufacturer_drawing_supplier_mirror"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43025-family-via-rapid.pdf",
+      "url": "https://static.rapidonline.com/pdf/22-3700e.pdf",
+      "retrieved_at": "2026-12-05T18:42:46.859545+00:00",
+      "bytes": 646106,
+      "sha256": "6b849a244c4d52b75411878e0b1ffc1f34fe1660b2d3551a52f6f6ee6edaf767",
+      "source_kind": "manufacturer_drawing_supplier_mirror"
+    }
+  ]
+}

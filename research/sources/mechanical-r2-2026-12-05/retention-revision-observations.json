@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "scope": "Manufacturer evidence for proposed retention revision051; no new native execution or delivered measurements",
+  "records": [
+    {
+      "manufacturer": "Semitec",
+      "mpn": "103AT-2",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/semitec-at-manufacturer.pdf",
+      "manual_url": "https://www.semitec-global.com/uploads/2022/01/P12-13-AT-Thermistor.pdf",
+      "drawing": "PDF page1 / printed12 Fig2 AT-2; cautions PDF page2 / printed13",
+      "supplier_body_max_mm": {
+        "transverse_width": 3.7,
+        "thickness": 2.4,
+        "axial_length": 4.0
+      },
+      "supplier_body_min_mm": null,
+      "overall_nose_to_lead_end_mm": {
+        "nominal": 17,
+        "plus_minus": 1.5
+      },
+      "lead_pitch_mm": {
+        "nominal": 2.54,
+        "plus_minus": 0.25
+      },
+      "lead_section_mm": {
+        "shape": "square",
+        "side": 0.5,
+        "material": "tin plated 42 alloy",
+        "tolerance": null
+      },
+      "marked_secondary_datum_mm": {
+        "nominal": 8.5,
+        "plus_minus": 1,
+        "basis": "Fig2 nose-to-lead-step depicted datum; not an instruction to cut here"
+      },
+      "handling": {
+        "minimum_bend_distance_from_sensor_head_mm": 3,
+        "maximum_depicted_lead_load_N": 2,
+        "maximum_depicted_lateral_variation_mm": 0.3,
+        "minimum_solder_distance_from_sensor_head_mm": 5,
+        "solder_iron_W": 50,
+        "solder_temperature_C": 340,
+        "maximum_solder_time_s": 7,
+        "cutting_boundary": "Manufacturer contact required for shorter than minimum solder distance; no such trimming selected."
+      },
+      "limitations": [
+        "No minimum body or lead-section tolerance specified. A max-body solid alone cannot prove capture of a smaller delivered sensor.",
+        "Limits concern supplier handling and do not qualify a rover restraint, thermal contact or adhesive.",
+        "AT-2 square short leads differ from AT-4 PVC cable and AT-5 round leads."
+      ]
+    },
+    {
+      "manufacturer": "Molex",
+      "mpn": "43020-0400",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43020-family-via-rapid.pdf",
+      "manual_url": "https://static.rapidonline.com/pdf/22-3714e.pdf",
+      "revision": "Supplier cover Revision A 04/07/2003; embedded manufacturer leaflet unmarked",
+      "observations": {
+        "A_nominal_mm": 6.85,
+        "B_pitch_mm": 3,
+        "axial_nominal_mm": 16.9,
+        "panel_opening_C_mm": {
+          "nominal": 7.09,
+          "plus_minus": 0.1
+        },
+        "panel_opening_D_mm": {
+          "nominal": 10.9,
+          "plus": 0.05,
+          "minus": 0.1
+        },
+        "recommended_panel_thickness_mm": 1.57
+      },
+      "limitations": [
+        "C/D are panel cutout dimensions, not free ear width. Uncompressed ear span and installed stop datum are unspecified.",
+        "Old leaflet axial16.90 differs from current family16.89REF rounding. Current1.4\u20132.54mm panel range differs from old recommended1.57mm. Preserve both; no inferred newer tolerance.",
+        "Old polyester body and5A family text do not replace current exact-part material/electrical specification."
+      ]
+    },
+    {
+      "manufacturer": "Molex",
+      "mpn": "43025-0400",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43025-family-via-rapid.pdf",
+      "manual_url": "https://static.rapidonline.com/pdf/22-3700e.pdf",
+      "revision": "Historical supplier wrapper, embedded manufacturer leaflet unmarked",
+      "observations": {
+        "A_nominal_mm": 6.85,
+        "B_pitch_mm": 3,
+        "front_height_nominal_mm": 6.86,
+        "axial_nominal_mm": 14
+      },
+      "limitations": [
+        "No minimum body, complete latch profile or matedlength given here. Current24.77mm family matedlength retained separately.",
+        "Historical family material/electrical text does not override exact-current-part specifications."
+      ]
+    }
+  ]
+}

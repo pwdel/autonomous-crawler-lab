@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "mpn": "5291 / Raspberry Pi Zero2W",
+  "source_url": "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008359-DS-1-raspberry-pi-zero-2-w-product-brief.pdf",
+  "document_id": "RP-008359-DS-1",
+  "published": "April2024",
+  "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-product-brief.pdf",
+  "sha256": "503f348880c00c543e99383ca8759a0b60c1b511cc3c27f216720866159a2bff",
+  "bytes": 1597167,
+  "scope": "Manufacturer source acquisition; no CAD case",
+  "nominal_board_mm": [
+    65,
+    30
+  ],
+  "mounting_center_offsets_from_each_edge_mm": 3.5,
+  "mounting_hole_diameter_status": "Not established by this product-brief drawing; obtain native design/drawing before freezing screw compatibility",
+  "mechanical_drawing": {
+    "url": "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf",
+    "document_id": "RP-008358-DS-1",
+    "source_page_updated": "2025-10-06",
+    "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-mechanical.pdf",
+    "sha256": "58a9cb559ec2747af2581b0e0a95890fabc3d2c627c8192b7b485f612345692d",
+    "bytes": 163618
+  }
+}

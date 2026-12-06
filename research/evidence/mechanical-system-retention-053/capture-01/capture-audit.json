@@ -1,0 +1,84 @@
+{
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "a4107246fb5182042b4aff634c48444f8df49ef2",
+    "path": "web/mechanical-r2/trials/053.html"
+  },
+  "started_at": "2026-12-06T01:12:50.467Z",
+  "mode": "Actual failed-execution record replay; no CAD assembly exported and no new native execution",
+  "isolation": "Fresh temporary profile; Chromium sandbox enabled; local-server network only; no user browser/profile access",
+  "status": "passed",
+  "finished_at": "2026-12-06T01:12:52.718Z",
+  "capture_script": {
+    "path": "tools/capture_mechanical_r2_failed_run.cjs",
+    "sha256": "d3ddde86093a77b511136d3705d55a4e884dcc837855646cdf03901ec724079c"
+  },
+  "tools": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "os_release": "25.6.0",
+    "node": "26.13.1",
+    "playwright": "1.65.2",
+    "browser": "149.0.7827.55"
+  },
+  "native_execution": {
+    "stage_id": "mechanical-system-retention-053",
+    "source_commit": "0d11830067916be61166e331cf806c9af8e5182d",
+    "started_at": "2026-12-06T00:29:06.419149+00:00",
+    "finished_at": "2026-12-06T00:29:06.639912+00:00",
+    "status": "execution_failed"
+  },
+  "captures": [
+    {
+      "path": "descriptor-audit-failure-desktop.png",
+      "sha256": "e785dad59078735ee7833a52f83e93b24eff6284c098a6ed7be0a66f9745004b",
+      "captured_at": "2026-12-06T01:12:52.675Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1240
+      },
+      "description": "Actual replay of the failed053 execution record; no native CAD was exported"
+    },
+    {
+      "path": "descriptor-audit-failure-mobile.png",
+      "sha256": "4518aa074e2f524a56581041f49e73136073ac88d2407d2faef20733046eb504",
+      "captured_at": "2026-12-06T01:12:52.718Z",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "description": "Actual retained failure record at390x844"
+    }
+  ],
+  "served_committed_bytes": [
+    {
+      "path": "web/mechanical-r2/trials/053.html",
+      "sha256": "9a30cc898a6d182b34d3fd337887dfc8f76e2b415f53d44a730880a26589d2ad"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/descriptor-audit-failure.svg",
+      "sha256": "636f1c352baff5a1e0e054a2b81a2c6267b98b2edd6b91d667672630cb8a8de0"
+    },
+    {
+      "path": "results/mechanical-r2/053-run-01/manifest.json",
+      "sha256": "d66de5cda84698f7329b116995c2f0ae4e99687ce45db1792c766aa45eff0e0c"
+    },
+    {
+      "path": "results/mechanical-r2/053-run-01/runtime-coverage.json",
+      "sha256": "6875639587f8c7a3a6d70a8e3e72e94055d58323e5a9d8dc91df8916cada19bc"
+    },
+    {
+      "path": "results/mechanical-r2/053-run-01/execution-failure.json",
+      "sha256": "e93e2d7ea21ba28944526591a671214352b306cbb271dd552bcee4501d5a4c95"
+    }
+  ],
+  "controls": {
+    "traceback_disclosure": true
+  },
+  "mobile": {
+    "width": 390,
+    "document": 390
+  },
+  "page_errors": [],
+  "bad_responses": []
+}

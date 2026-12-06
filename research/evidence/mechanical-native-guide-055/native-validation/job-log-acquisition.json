@@ -1,0 +1,49 @@
+{
+  "workflow_run": 47616985741,
+  "source_commit": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35",
+  "scope": "Unmodified completed validation job logs; no registered execution transcript yet",
+  "files": [
+    {
+      "group": "core",
+      "job_id": 145979603519,
+      "bytes": 162052,
+      "sha256": "0f78105b694f473773136bc503bdb83937c01cbda908a8b54166f9534c08674d",
+      "path": "research/evidence/mechanical-native-guide-055/native-validation/core/raw-job-log.txt"
+    },
+    {
+      "group": "query-frames",
+      "job_id": 145979603444,
+      "bytes": 75459,
+      "sha256": "3a56e201ee3f94f43343005af39bfc7391761a892cca0642a010e6faa88ed9a7",
+      "path": "research/evidence/mechanical-native-guide-055/native-validation/query-frames/raw-job-log.txt"
+    },
+    {
+      "group": "isolated-guides-topology",
+      "job_id": 145979603509,
+      "bytes": 77258,
+      "sha256": "6af8d994b85ebaf35f5fce04ea174c213a21d267d63ea84903561f50ec74b090",
+      "path": "research/evidence/mechanical-native-guide-055/native-validation/isolated-guides-topology/raw-job-log.txt"
+    },
+    {
+      "group": "world-guides",
+      "job_id": 145979603475,
+      "bytes": 75731,
+      "sha256": "d276e1da523f398baded8ebda38aa1e895baaaf712a7e8335ff7b67055a7528e",
+      "path": "research/evidence/mechanical-native-guide-055/native-validation/world-guides/raw-job-log.txt"
+    },
+    {
+      "group": "aggregate",
+      "job_id": 145989461081,
+      "bytes": 66641,
+      "sha256": "6d444b30d14c38f8d64bead9996e95711e00037998d11a8783965eb46a247f13",
+      "path": "research/evidence/mechanical-native-guide-055/native-validation/aggregate/raw-job-log.txt"
+    },
+    {
+      "group": "corpus",
+      "job_id": 145979253059,
+      "bytes": 65076,
+      "sha256": "1fb6b67709c9f7d90de0638a27d9cb21dcd66b3c4ec1d6c1d0025c0101530cfe",
+      "path": "research/evidence/mechanical-native-guide-055/native-validation/corpus/raw-job-log.txt"
+    }
+  ]
+}

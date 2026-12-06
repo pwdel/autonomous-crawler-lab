@@ -1,0 +1,84 @@
+{
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "77b2a0b587eba10b4b531bd7e5e6fad93dabf08b",
+    "path": "web/mechanical-r2/trials/052.html"
+  },
+  "started_at": "2026-12-05T21:12:43.243Z",
+  "mode": "Actual failed-execution record replay; no CAD assembly exported and no new native execution",
+  "isolation": "Fresh temporary profile; Chromium sandbox enabled; local-server network only; no user browser/profile access",
+  "status": "passed",
+  "finished_at": "2026-12-05T21:12:45.697Z",
+  "capture_script": {
+    "path": "tools/capture_mechanical_r2_failure.cjs",
+    "sha256": "22529f38b4402f70ad99ce2f8c4e1484f1bac992f81b3f11ddcd936794116ef1"
+  },
+  "tools": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "os_release": "25.6.0",
+    "node": "26.13.1",
+    "playwright": "1.65.2",
+    "browser": "149.0.7827.55"
+  },
+  "native_execution": {
+    "stage_id": "mechanical-system-cad-052",
+    "source_commit": "ed665dc16c6b91c9a9619502ea1856c31746be51",
+    "started_at": "2026-12-05T20:57:58.181303+00:00",
+    "finished_at": "2026-12-05T20:58:04.121997+00:00",
+    "status": "execution_failed"
+  },
+  "captures": [
+    {
+      "path": "construction-failure-desktop.png",
+      "sha256": "c303e179aa97b72cff0dd192ee0881ed327b644612007904372c1ef32b2f8d4e",
+      "captured_at": "2026-12-05T21:12:45.658Z",
+      "viewport": {
+        "width": 1440,
+        "height": 1240
+      },
+      "description": "Actual replay of the failed052 execution record; no native CAD was exported"
+    },
+    {
+      "path": "construction-failure-mobile.png",
+      "sha256": "01cb9995d04ecd875b1f15d64171ca696303f244fd73f2f0fa5e52a7d483dab2",
+      "captured_at": "2026-12-05T21:12:45.697Z",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "description": "Actual retained failure record at390x844"
+    }
+  ],
+  "served_committed_bytes": [
+    {
+      "path": "web/mechanical-r2/trials/052.html",
+      "sha256": "94b1944a5f33914891e7f252065e05dc0a75d5c98379ded25b9d9b9600ff4e27"
+    },
+    {
+      "path": "research/evidence/mechanical-system-cad-052/construction-failure.svg",
+      "sha256": "d03c14a3690765e074d60b7fc80707f4263b4435bfa3a1ebff8a852be89f2aa5"
+    },
+    {
+      "path": "results/mechanical-r2/052-run-01/execution-failure.json",
+      "sha256": "f050959a6a923ba0a4ddb5471b79179fea099fda00affbb2756c1f3df2498d29"
+    },
+    {
+      "path": "results/mechanical-r2/052-run-01/runtime-coverage.json",
+      "sha256": "24ad9b05a43735b51f31a0a9fd3694b3b46a35ac939eb6aebbc86803e07ee12f"
+    },
+    {
+      "path": "results/mechanical-r2/052-run-01/manifest.json",
+      "sha256": "0b964414d5fa77c871f4ab5a4ac69271bac9975f42960a6e6fd6b7797701d8e8"
+    }
+  ],
+  "controls": {
+    "traceback_disclosure": true
+  },
+  "mobile": {
+    "width": 390,
+    "document": 390
+  },
+  "page_errors": [],
+  "bad_responses": []
+}

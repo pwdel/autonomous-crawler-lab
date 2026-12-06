@@ -1,0 +1,2123 @@
+{
+  "stage_id": "mechanical-subassemblies-retention-051",
+  "run_id": "051-run-01",
+  "case": "nominal-selected",
+  "source_repository": "https://github.com/pwdel/autonomous-crawler-lab",
+  "source_commit": "856e82429ca4d898054d16ff6342e30bb44756a9",
+  "inputs": [
+    {
+      "path": ".github/workflows/mechanical-r2.yml",
+      "sha256": "90ec2c74c2e2454cdd2c1513b309c83e2d5511820eaa2ccb23f223b78e164223"
+    },
+    {
+      "path": "configs/interconnect/construction.json",
+      "sha256": "ec1e0904056f95337a1706d7e2d276c77be314f28889834e2165bbc740d9b785"
+    },
+    {
+      "path": "configs/interconnect/model.json",
+      "sha256": "a9acc605d2efb88696ac7d017ede786c8063fc16db719d9a51ca42e005db235c"
+    },
+    {
+      "path": "configs/mechanical-r2/assemblies.json",
+      "sha256": "ffb955aed87ced5dfc6fb0a5916d2173f7eb72920225bcfd00e7755f56d31aa1"
+    },
+    {
+      "path": "configs/mechanical-r2/cad-requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "configs/mechanical-r2/protocol.json",
+      "sha256": "7e1b17a897b65965a25d41a015dbaac9841bb05b916c9117d61e9d7d8b196cee"
+    },
+    {
+      "path": "configs/mechanical-r2/retention-placement-freeze.json",
+      "sha256": "added5ed2542a1ba487bb43b91141900d8c734eff8039b43f8af5c200c2c4b70"
+    },
+    {
+      "path": "configs/mechanical-r2/selection.json",
+      "sha256": "e65e5b15cde9cc340c14b61206f3526ee077e30a70ef49be94d8cb2f8e696620"
+    },
+    {
+      "path": "configs/solar/revision-cad-protocol.json",
+      "sha256": "f0daa9c832ec53676b53ead709fccb54796ae6388dcbcfc47ea25dfaab44c2c8"
+    },
+    {
+      "path": "configs/solar/revision-inventory.json",
+      "sha256": "b31bb5c90bf1e9bc3c8fbfe4b6cb483ed389da2f917461138029999c50264da1"
+    },
+    {
+      "path": "experiments/mechanical_r2_cad.py",
+      "sha256": "68b225928b128cf706c0c087cc40d2d968bac6df3308377bd17daee133453483"
+    },
+    {
+      "path": "experiments/mechanical_r2_geometry.py",
+      "sha256": "b72093478c9fc8530b57cc708dc90f6da8aa1249100b2061b7970df3a2459462"
+    },
+    {
+      "path": "experiments/mechanical_r2_inventory.py",
+      "sha256": "16cfa8e62a99dec9053d7fa40303d5d846ccde8bbdce998c34260cc285059307"
+    },
+    {
+      "path": "experiments/mechanical_r2_subassembly_run.py",
+      "sha256": "42453a530056359312fabeded5e7c5c1574e2fa421e12a5c97bbfeed3a6dabda"
+    },
+    {
+      "path": "experiments/packaging_cad.py",
+      "sha256": "82d828020e95623f580cfe1a498dbd572fe14a472396d4022272661207e3838e"
+    },
+    {
+      "path": "research/evidence/mechanical-subassemblies-048/independent-design-review.md",
+      "sha256": "3db6174c29d2035b877e4dbfb8eb38616d44600dfb727d541bb91a99af093241"
+    },
+    {
+      "path": "research/notebooks/mechanical-subassemblies-retention-051.md",
+      "sha256": "0d1ff1c07218c977c893137e03bc06557fe3c42b5d2de1fea15b4de34a873d8f"
+    },
+    {
+      "path": "research/registry.json",
+      "sha256": "7ea4c714a9a828c6ea5c917c3bf09e22b8be44f33ddcdba28ac03482bd42ce03"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/970250354-product-confirmation.json",
+      "sha256": "1b52c443437e0aa3f8523e4b7250b2896646059032b403e1a92891ea699870b8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json",
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json",
+      "sha256": "ed43aef5f438a4206594cce61331a406d4f2d4dfed8fb79fa61b70a619698dbc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv",
+      "sha256": "63284c70fc614c22e08ff8bc182073b741ab70b82f4a2c2f1f71dc6317d5af6b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-decision.md",
+      "sha256": "4e1c4b94f3d2a8d58b4fa1351d785dff6fbb6970b10e4609f34f74aed7673a76"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf",
+      "sha256": "9a6d5ceab1fcdbf72611490cc443c6f0150c23629592ae0fd28c43005ae35cce"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html",
+      "sha256": "a4682cced28201648a1d9c841d7c33611ce0b2de02339a5d4ecf98cb5d415be0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html",
+      "sha256": "3c6f5ac66ee109e48151c382041abb550949f4503cdb89006479eb4e47cef59d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html",
+      "sha256": "6f7bdff62b51a3e0bb2d7856d2e29c9c647d76d8206bf5a1e89502ba09f6c03d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea50002s14nv-manufacturer.html",
+      "sha256": "ee351348cc112db2965e784c6352a13c5e55063265ad844af971c5e80e5a4cdd"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+      "sha256": "22311e89785514b84dabc58fd1e92b4c50e6b49673928c0bc6450cf467046f95"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/component-dimension-observations.json",
+      "sha256": "62f31cac64debe12d05e5dc7277a6ffbf9928d27eecf48066822b7a45af123e2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/component-dimension-source-manifest.json",
+      "sha256": "546b0c9245e2596511b33938af46b5540081ba42b65d3054d3b701a69397b904"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/findings.md",
+      "sha256": "2865a7520c05e0ab26e0eca7c4ed0d8757ef0d342cd75c936e0c80e11a0edf36"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprint-source-manifest.json",
+      "sha256": "cf33532704cb0acafc71d3c2742186180a5f1e600c6967dbffec75d6c02ee8c4"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Button_Switch_SMD--SW_SPST_PTS645Sx43SMTR92.kicad_mod",
+      "sha256": "7a6668d9d0ba101aca22818a7f7d2affbb011885091ef61c36638eff94875214"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0402_1005Metric.kicad_mod",
+      "sha256": "0403382fc4583ed510b461b1fa4a36dfaec6f4c0d9b1a67e6b0027837a54e1b5"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0603_1608Metric.kicad_mod",
+      "sha256": "fe0dbfefbb181a0466f93a8de52d84ba7b00fcd9acdbb69575f4128a0af4e405"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0805_2012Metric.kicad_mod",
+      "sha256": "62775a51fe74ba7f1b572de327bdbd3fc92582721b2abcaa47787865590d89cb"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1206_3216Metric.kicad_mod",
+      "sha256": "b2e4a08e3aaf40bc587090190c0e3969e962d7ae962c172cce0581ae8327651c"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1210_3225Metric.kicad_mod",
+      "sha256": "e1dae516e079b70c4736d001fb81bfb4ef5f9c2a37c8175223a44f83a04ff75f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_THT--CP_Radial_D10.0mm_P5.00mm.kicad_mod",
+      "sha256": "9d9997d54ed746a52e212af51c3c6a4e3e3e7eba9696d8b5cf606ca29ff429b0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_JST--JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.kicad_mod",
+      "sha256": "e8603dd6c4d08fd8a1c2ff4ffb097ee573fb5a888488c0981b64b013e9f15d9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_Molex--Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal.kicad_mod",
+      "sha256": "b0a5b9ae879fad87f0d4e2e9aaad172e945fb05057c1dd249af52bd3786e2b22"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "sha256": "5301303268f72ba9cc94b7fdbac355951933e6854272ce8d300b679b86b5d45d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x03_P2.54mm_Vertical.kicad_mod",
+      "sha256": "e5f24b6fea852f86171042806da48490229c9c8025b6d266b8cad6485b26e79f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_2x20_P2.54mm_Vertical.kicad_mod",
+      "sha256": "0d860de8c4c7b7413ad8b13cf4f1aa389bafeec053f4004834c98c1b95582cd0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_1x22_P2.54mm_Vertical.kicad_mod",
+      "sha256": "ab3f457e80d07e56bc73db6ae81d4b524d05bca757cc95012f28bdd0393951bb"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_2x20_P2.54mm_Vertical.kicad_mod",
+      "sha256": "a48bc586f3c2cad420273c1ae750874fd9604c47ea97d22f20fddf1f4d6b810b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-323.kicad_mod",
+      "sha256": "03669ee95335b8ad49c3458e5262e7c2fd7ace6fe481bfd00f46b6f2f32abc8a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-523.kicad_mod",
+      "sha256": "0ccbea121afcb4fdc50836ac0020ab8f2a6d958cc722d7179f7079ae38be5825"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Fuse--Fuse_Littelfuse-NANO2-451_453.kicad_mod",
+      "sha256": "4d7971c5346420f32946d8f6f19189db0074a717fa4ad9566c72a60c7c21cb84"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XAL5030-XXX.kicad_mod",
+      "sha256": "92ff22d3cd6d396cb55a5be65cf4ba1d5ef45247dc673c5ec2fcde91794871ad"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XxL4020.kicad_mod",
+      "sha256": "58bbe508cee2d928b1645cec09fc191db48328b3f9f47dd75cecaea5e746ffb1"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm.kicad_mod",
+      "sha256": "83c140e990da83313c39642a345e5aaa8d57f33ddb8a0351fa13eeb6d1556e0c"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_VQFN-HR-12_2x2.5mm_P0.5mm.kicad_mod",
+      "sha256": "0c853fb0cbb9d34ea7cdbb803ed170612e87f921dcc21cc9526d75d0c96ffc60"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--WQFN-38-1EP_5x7mm_P0.5mm_EP3.15x5.15mm.kicad_mod",
+      "sha256": "a25782e49f707d681857536058c170bb42d99e4e38ef46ea7faa687619fb85ec"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DIP--DIP-14_W7.62mm.kicad_mod",
+      "sha256": "45cf0d69e6038dc3015e395a519a24069fcfff2d70340934683d4241b2098762"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--MSOP-10_3x3mm_P0.5mm.kicad_mod",
+      "sha256": "c179dbee33613027667b07b4dba02648f193fc65f63616c9d73d6f1162c6bb9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--SOIC-14_3.9x8.7mm_P1.27mm.kicad_mod",
+      "sha256": "a885b619b22880c9559522d2bf865b059d80453b95a98defc9e6ceef284da1fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_2.3x2mm_P0.5mm.kicad_mod",
+      "sha256": "dca72da69de3263affb64fd1abd218db3cf30ff727c784b3f02c8c588a2875a8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+      "sha256": "0911222e671ec47304eb415d513b11545ee599b21052df7b00eb070f21d0911b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--Vishay_PowerPAK_1212-8_Single.kicad_mod",
+      "sha256": "fc1c7002790fc35206eb7709e2835934cfde6213c6ff2b79be3eef7feb23ee36"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SON--Texas_S-PVSON-N8.kicad_mod",
+      "sha256": "568abb4f5f5643db3614283f76f75777fa47d862e093e6fdf54374b7974745dc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-5.kicad_mod",
+      "sha256": "455a3f7c3e5eb5b8847eaa5df23e18651e78ab9f75afd09a0883758a0d901761"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-6.kicad_mod",
+      "sha256": "f341c73aac9dcb553456f68bf3fee3d26eb14acf6d8a1cae82b50418fe1d71ca"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23.kicad_mod",
+      "sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-563.kicad_mod",
+      "sha256": "787def5a43a0ae8e456265448f63b3b2e1390516eb2fda17b955a431fa722047"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_THT--TO-92_Inline.kicad_mod",
+      "sha256": "19731cf8b8c297aa1405bb1441d8b9e1828eddbe919b0084f9dbfac29c9a36fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_0603_1608Metric.kicad_mod",
+      "sha256": "7190ac4a00125b807e54129ef0d87d87f2a658eeb74d025a7028203419b09f23"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2010_5025Metric.kicad_mod",
+      "sha256": "5bcbaf3a7798d3d1b8dd2bf0293dad98ef606efa5787149a542c5661c3a59725"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2512_6332Metric.kicad_mod",
+      "sha256": "abab4bf8eeb3ed03061d8eeb56b542cdac074ce8a0ace0f9b06e933c0b48f297"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.kicad_mod",
+      "sha256": "49f6162b76753dfe22cff076fe37c57282fa7e65118d7a5970436cbd59b78275"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm.kicad_mod",
+      "sha256": "7505ff54c1f0d454dd36b05cd091d8127d796d953ca41a9913794c2add0f3182"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Bourns_SRN5040.kicad_mod",
+      "sha256": "a599d0d31c9bf7ed7188cba3fade67b06134101e9dd9901e0f8457242f465856"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Carrier_Wire_Lands_044.kicad_mod",
+      "sha256": "dc2e88d47c197c952567669137e37ae2aa329d8d51339eca7d5aaf9225b792a3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Drive_Splitter_Lands_044.kicad_mod",
+      "sha256": "f9f7e06f402bb62afef4fc872f96936c492ff3b96980bcc47cd80b06a6909288"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--ESP_Fanout_Lands_044.kicad_mod",
+      "sha256": "0f22d81e059d0544bf3fb15ffdfe5800591e1dd33cbe4c8b4a6b21d2fc21145b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Infineon_TSDSON8.kicad_mod",
+      "sha256": "f8bf5cbf66675b8c4c72959c4748ed37822c31b5069e1c406392898db0de1b57"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DNH0008A.kicad_mod",
+      "sha256": "1e42b02d8e03ed5480eb9bda2991913399f07430f3cf23d94b3bbc78b32f6c59"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DRZ0012A.kicad_mod",
+      "sha256": "46342648bc4789a691ee6080b727e52ef4d04bacfedac7fb11f05d72f32f98e9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RNM0015A.kicad_mod",
+      "sha256": "191827c47f75798a2db9b6315344a4fab49646bb7ed16cd2dcd2705d90b76fb2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RPW0010A.kicad_mod",
+      "sha256": "4d13b0278caabc17c3b8dc084956782fb9d89ec4f422b1831ce124f3221f5eaf"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-inspection-manifest.json",
+      "sha256": "dc6122b4f8d3201cde2aadc989493864abdee7817449d54858971586f8484741"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-observations.json",
+      "sha256": "514cdbbf3ffcefbdf09495f9d6b338ee013985eb428d476c2853bf47dba2a56a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-source-manifest.json",
+      "sha256": "af2d0f534d042c4ae633e68e8119a295f69345c5b3c214f656e845de98f8e476"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe.json",
+      "sha256": "a4b03a2f2f963bf812c35f83a107fe0eb059f2162554431b7b661987d97eb703"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/source-commit.txt",
+      "sha256": "8ac6d26e35ece5a8f0858689b7c21316b0bdb5f431a022e3ded21ddebc1dee98"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/synthetic-toolchain-probe.step",
+      "sha256": "00eb26eb8b4aa7dd1d19c5b9c899765c39db9f4b8d1bd71475ecf0757c2ea09b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/original-user-goal.txt",
+      "sha256": "39f4c6e64653a40a41b54e60553ccd4806ec47d6752aeefe60315ada4eec3e4f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/ck-7000-dpdt.png",
+      "sha256": "76cb87ec29275584340c41670b6d2313b1761bdbe7ba57720a9cfb478008f1f2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/esp32-v1.1-outline.png",
+      "sha256": "4d7719650377fddff45925731f6ea9c8be93ee53c000b041e6e2082649e7c3f6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-610.png",
+      "sha256": "60ea9d61b9c2d003f6e9fd5269dc2d14c632ad2ecec565b65256b0a13be3e87f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-976.png",
+      "sha256": "7573ec451fe65288095d9905b2669920c49601f4beeb53316edb057c3b90fdd8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43020-family-via-rapid.png",
+      "sha256": "e3f48b0767e6c5ad496f50023a0e10b21d6f785c112227390a250247b119091d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43025-family-via-rapid.png",
+      "sha256": "a5b9fb30559129eacdb4e9e6b492f1f945762bfc49ae695b7fa5fdf32ac3b5ef"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m-detail.png",
+      "sha256": "84ad418c899979e6e5fb7df95ad778bdf3ae00d7f214620ff1368f6dd31e8bb9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m.png",
+      "sha256": "6f4a73bbfea733baf3c923cc3bda0b225297383b0e752d2cf245debcc0cca85e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-onepiece.png",
+      "sha256": "45478eb0b9517378cb2a524a13cd62f4c64d0c78ae1e1cbd6cc641967144f881"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-switch-blocks.png",
+      "sha256": "9d0259ec84fb38a1929c1eab0e761a9a322ff40dffddf41d2d9d79c9f4b56ba2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/prusament-petg-properties.png",
+      "sha256": "c3329447f176b3cd4ee6f2647efd1addbffe5d00186ebd0a24d3a03389eaea35"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/samtec-ssw.png",
+      "sha256": "697f71834723eb44ed624eafd9da0d4f34c4a5a40d4706d8d25874a1fb7a6bd6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-cautions.png",
+      "sha256": "fc607246619014437a128b7ca1c5a29d6d271e65a4dd9127a66e24b76b8012c7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-manufacturer.png",
+      "sha256": "deb04968d14343f29deb21552b16b295bc349e36d6cc675669428c0bf3ac5fb7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/hammond-1554VB2GY.png",
+      "sha256": "623e88e0a514fabfde92377cad9ae6c8857fc5f9db039d849aa5f69565a280d0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-camera3-standard.png",
+      "sha256": "7826a0465af33b532e7a4a68cbe763a72d1c0895b194705c6ee8e9cf605cd46d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-mechanical.png",
+      "sha256": "7d468cd2191ef0e71dc42e55a31bcf8b3d30d0360012cc12025ec8b68474f7c4"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-physical-spec.png",
+      "sha256": "461bf568386db1ba39af1704ab688505e37c35469dcdc2e09b8ca5d666bd757f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw-source-manifest.json",
+      "sha256": "8ea55c7f90924040a81c26cdafb00f56931c10f3b549a1075214128d8b437319"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-manufacturer-page.html",
+      "sha256": "6a1b2613811b2ab7803008d0472fcd34e4a84e7fb1863ba71acbeb3ef50c22e8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-spec.pdf",
+      "sha256": "f9bbf62f1ea4a59c0fae963f145071bf12f469b0bb59de90920bb08296650594"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/bourns-srn5040.pdf",
+      "sha256": "7f56bd887b5ac0f9b6af9b9e466ddee5b1773e175e641debd83fbf6722a219de"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/ck-7000-manufacturer-via-rs.pdf",
+      "sha256": "769d1fb2d3346d8ca221124168589acb6ef3b0abc06a6c95cb6296bee79a8098"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xal5000-dimensions.gif",
+      "sha256": "97b4af0cfe2a6ef61ac8b465a2e88e00f7c904d8a1b28917238a06c312c7894a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xfl4020.pdf",
+      "sha256": "6dca915ac1daa47210f7708a7540221ffef4f34a88a8621c94bd50cdf48647e6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-outline.dxf",
+      "sha256": "02c88dea5acf89ef20c8073acd19f1c5fd1ac908fc57a5c0fd005cd021304983"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-pcb.pdf",
+      "sha256": "3f67160841a5a730297b754befab33344c8fce5318950d688717dfc999dca562"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/espressif-devkitc1-v1-dimensions.pdf",
+      "sha256": "5cae10183739d8221ad51a12332585b94b3079ad3fe2231a48c07aa1f51eeef3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VAPL.pdf",
+      "sha256": "1e6ed4ba7565f12bdf9b42c70c4c1586a958668a7e29967c0233754b5816b875"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf",
+      "sha256": "912b26604ae70d3fc4b021dc60ad4e3b82ba2ef102bfeaee1036fda5c76e1986"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-610.pdf",
+      "sha256": "5ee523aa0a77faa692a0ecdb3c9a639f1d66df21d93ac76a67dfeabd5fbdee88"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-976.pdf",
+      "sha256": "16212ab5256bfe0ec8c4181a9a967ddff583c2c0cabd7fa20d2dc6d28780d048"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43020-family-via-rapid.pdf",
+      "sha256": "454158390397aeb24de76b3b0a1cbb35ca53dd00f7a6f32257e36ecbb20e186d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43025-family-via-rapid.pdf",
+      "sha256": "6b849a244c4d52b75411878e0b1ffc1f34fe1660b2d3551a52f6f6ee6edaf767"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+      "sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-dimensions.jpg",
+      "sha256": "320ea26be93a80a4ae22ec172906562cf010d03b332fbfff34ec68ec40f2953d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-product.html",
+      "sha256": "2375c6b3a3cd0612aa793e9c0072890a03e32db4a5632cffc2256afa44f8bfbe"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-specs.html",
+      "sha256": "25d7eb09c0e3f6d6f59c4ade2265ce895c47fa0c1de69f3636297104ec7b37c3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-product.html",
+      "sha256": "c1af11c58353b9c9f476ab955b12d0245cff1dfa6062b6ac072bb8484984e02b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf",
+      "sha256": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-camera3-standard.pdf",
+      "sha256": "bde27f5ab38dd46aa05713bbb17c6e8acc4cb1d48ff9109df511256f6fbc66ac"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-mechanical.pdf",
+      "sha256": "58a9cb559ec2747af2581b0e0a95890fabc3d2c627c8192b7b485f612345692d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-product-brief.pdf",
+      "sha256": "503f348880c00c543e99383ca8759a0b60c1b511cc3c27f216720866159a2bff"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/samtec-ssw-series-drawing.pdf",
+      "sha256": "890f20796637b7947c7655aabf919d055b56988a01c20338b635f2daf35b051f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/semitec-at-manufacturer.pdf",
+      "sha256": "389dc527ed8d783cbbf94db460504e26d17993020d8d3627056499a9264b3262"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-dimensions.png",
+      "sha256": "b741e4da55c205a83a9871a2390fa6dadd3eed5ef5669f216fabdc717d5bf1d1"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-v10.zip",
+      "sha256": "a2330e5eaa0945a5bfe16160c63b43e876352cc9355e43339d73bfdc1f57306d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/vector-fr4-catalog.pdf",
+      "sha256": "115ad5dc53a32e0f07222c05443644d8197e4a9a8401978f44927698e661d87b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-inspection-manifest.json",
+      "sha256": "6cca5ca68297f0e9ad479a2261751d0ff395363ffa972d181b2482502f8cde0e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-observations.json",
+      "sha256": "47be1be514a385a191d601d1fa7c47d2310b3d13690a17fe3826924876d006b5"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-source-manifest.json",
+      "sha256": "e5864b61315b70afdc546a20da7af76a46ad9c53cc0beb99c5e6430184b27a0b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/rpi-zero2-source.json",
+      "sha256": "488f17f350079f608b4febeb9711e8cd10e886c8bfc651e8c0a1d2433592fa1b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/signal-wire-candidate.json",
+      "sha256": "c185074304126e712c43c9770aed140f4ebea9c4a68dd790468542b2a62084cc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/source-inspection-manifest.json",
+      "sha256": "6cbfe8bba1f4228a702ee606e145dc40d2c3a3950cfb4072bc852d4711cbbe9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json",
+      "sha256": "912dc6b20813f0bb3eba83bfe493dc5075c6881ffa32d222a5a53a5330cd7cc9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sparkfun-native-mechanical-evidence.json",
+      "sha256": "5259da497857352d6ed1dd63633a943af77645da21c7f277bd04a145cfbf9b94"
+    },
+    {
+      "path": "results/junction-carrier/run-05/carrier/complete-bom.json",
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e"
+    },
+    {
+      "path": "results/junction-carrier/run-05/harness/complete-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc"
+    },
+    {
+      "path": "results/junction-carrier/run-05/harness/wire-cut-list.csv",
+      "sha256": "9aaa22e09727bf51546af4fb39b2d02d3815ecef5eaa54c9691aafb0701fdf47"
+    },
+    {
+      "path": "tests/test_mechanical_r2_cad.py",
+      "sha256": "f6539a3d0a82c5137b3c67d6cd2c3b4b36eec790222562a07c97f6dbdda6d568"
+    },
+    {
+      "path": "tests/test_mechanical_r2_subassembly_run.py",
+      "sha256": "5c046f29673a655182f233a8738ded1d57bcb2a4466d4da63b3a1fe554c07a4a"
+    }
+  ],
+  "tools": {
+    "python": "3.11.15",
+    "build123d": "0.13.0",
+    "cadquery-ocp-novtk": "8.0.1.1.0"
+  },
+  "started_at": "2026-12-05T18:59:33.230399+00:00",
+  "seed": null,
+  "units": {
+    "length": "mm",
+    "volume": "mm3"
+  },
+  "scope": "Native modeled subassemblies and declared envelopes; no physical qualification",
+  "status": "executed",
+  "station_screen_pass": true,
+  "finished_at": "2026-12-05T19:01:55.756548+00:00",
+  "outputs": [
+    {
+      "path": "descriptor-coverage.json",
+      "sha256": "c0e3467488814f9b8977639450c5c02d6e0e999345ee891b475cd40732b9c5fd",
+      "bytes": 575
+    },
+    {
+      "path": "design.json",
+      "sha256": "added5ed2542a1ba487bb43b91141900d8c734eff8039b43f8af5c200c2c4b70",
+      "bytes": 2552819
+    },
+    {
+      "path": "native-coverage.json",
+      "sha256": "c0e3467488814f9b8977639450c5c02d6e0e999345ee891b475cd40732b9c5fd",
+      "bytes": 575
+    },
+    {
+      "path": "runtime.json",
+      "sha256": "1d4ff07c2d0af3faf5ceb852b443693be0814b393c5bf5db696cfa43b5fb9122",
+      "bytes": 29939
+    },
+    {
+      "path": "subassemblies/ESC/ESC-tray.step",
+      "sha256": "af6be9f88c3864ddb71af68c0ad8db913fc16220b69c5daeae489c85790af925",
+      "bytes": 169822
+    },
+    {
+      "path": "subassemblies/ESC/ESC-tray.stl",
+      "sha256": "6b4f5ea22e0fc8a9a86a98b211bf77211b044592380ff0380087a3595ea71f14",
+      "bytes": 51884
+    },
+    {
+      "path": "subassemblies/ESC/assembly.glb",
+      "sha256": "a1038ca5f5b28bd7ce6b06968810fcef025b883504602ab3040d05736040a062",
+      "bytes": 184440
+    },
+    {
+      "path": "subassemblies/ESC/assembly.step",
+      "sha256": "d9af6aaaeb3a0ca67994033cbb1d89914e4499485a494d6f851c25814703c3b9",
+      "bytes": 488020
+    },
+    {
+      "path": "subassemblies/ESC/esc-bridge.step",
+      "sha256": "397bf7b54d738425bb801a49818bff4b8424f63c71d401a7041ac3537d59b79f",
+      "bytes": 25283
+    },
+    {
+      "path": "subassemblies/ESC/esc-bridge.stl",
+      "sha256": "57b405599dcf8f3368368478e114d32c4aec9f7baa1b5cba42061430be4c13b3",
+      "bytes": 15484
+    },
+    {
+      "path": "subassemblies/ESC/mesh.json.gz",
+      "sha256": "7707b0c812cf39363408b82bf69d95ffce5c0e305ce1299de9f21043219e33b1",
+      "bytes": 18293
+    },
+    {
+      "path": "subassemblies/ESC/plan.svg",
+      "sha256": "78f1daf6a2d4c67fbb3a453915a7a9bfe289fccacd004fb6b4bfd8c77ec0f4fd",
+      "bytes": 23742
+    },
+    {
+      "path": "subassemblies/ESC/report.json",
+      "sha256": "ed709ddfd6dfd5aff56c7a2ab2c3f339dd1ba04e7d0781d773b5b9be86cfe98e",
+      "bytes": 5785
+    },
+    {
+      "path": "subassemblies/GNSS/GNSS-tray.step",
+      "sha256": "8a3e0072836511e908f13d24fce594e1490a63407dee780a60b3a5abe403cb95",
+      "bytes": 151387
+    },
+    {
+      "path": "subassemblies/GNSS/GNSS-tray.stl",
+      "sha256": "0c1c8f6e8d7f49cc5717ebdaa2eb8e6b08659988b81c824713142eef150e995f",
+      "bytes": 78684
+    },
+    {
+      "path": "subassemblies/GNSS/MOD2.step",
+      "sha256": "ae2cc96034d781b8ae31b9c52d514c2a541148304670b18170dad74af02d4439",
+      "bytes": 70550
+    },
+    {
+      "path": "subassemblies/GNSS/assembly.glb",
+      "sha256": "a379552b4a036fec433e65d93b4fc43e7a08056bc1d7a7f3bfbe972e62f2fe81",
+      "bytes": 276420
+    },
+    {
+      "path": "subassemblies/GNSS/assembly.step",
+      "sha256": "0ebb55786ea5c72761dc08c6913bfac3930cb1dc3371d115b77538c13380a155",
+      "bytes": 475322
+    },
+    {
+      "path": "subassemblies/GNSS/mesh.json.gz",
+      "sha256": "1012195858c8e009c66fdbceecfe55b1083f26f0c332a5730368a72b5d22e9d4",
+      "bytes": 37868
+    },
+    {
+      "path": "subassemblies/GNSS/plan.svg",
+      "sha256": "305bfe50978c4bd1707ff7fb6a86dbd840a79af534e5734f75fcbc1185c9edef",
+      "bytes": 47171
+    },
+    {
+      "path": "subassemblies/GNSS/report.json",
+      "sha256": "90c525a2a3b700891ebfe324e4c7ed156f636812513e15153d365a2689a21dee",
+      "bytes": 3176
+    },
+    {
+      "path": "subassemblies/J1103/J1103-clip.step",
+      "sha256": "d36fde0553021b80795a8b23efed5e88e32fef184bb75a9a4c7b7c7d28818fa8",
+      "bytes": 25283
+    },
+    {
+      "path": "subassemblies/J1103/J1103-clip.stl",
+      "sha256": "c0f1d78da7957f6b93d7a394bdaedba5db4099b104ddd9e2d408aed6a57a72a9",
+      "bytes": 15484
+    },
+    {
+      "path": "subassemblies/J1103/J1103-tray.step",
+      "sha256": "0aa83b312789b0e5c1bf1c3be1a66327d1b3e0d0e03725ed541f40be12c1b995",
+      "bytes": 169646
+    },
+    {
+      "path": "subassemblies/J1103/J1103-tray.stl",
+      "sha256": "a25eb9a31f4b885d5f686d8a0f330c22084ffc5ce1b2608137e7fdca48dcf117",
+      "bytes": 51884
+    },
+    {
+      "path": "subassemblies/J1103/assembly.glb",
+      "sha256": "075c2a2827fb19755d4074edf500fe0ea732f90dd39b9cb7d04b9b2d1431a283",
+      "bytes": 144808
+    },
+    {
+      "path": "subassemblies/J1103/assembly.step",
+      "sha256": "bcc21ef5d04f9571bcff28671bb583dd579a0a24ad327fa8c23b1f1d14169254",
+      "bytes": 312284
+    },
+    {
+      "path": "subassemblies/J1103/mesh.json.gz",
+      "sha256": "2834198ca2ce64cfb6321c5db30431e20329c4161a84e2e4cf27941b92385e6a",
+      "bytes": 17499
+    },
+    {
+      "path": "subassemblies/J1103/plan.svg",
+      "sha256": "be2e4625f96fd409b23859435d50b869c41c86a41ff342c898ba63cb26974704",
+      "bytes": 22485
+    },
+    {
+      "path": "subassemblies/J1103/report.json",
+      "sha256": "83f6c1b61b6707cbd85fb98f8665b421552afcbc1d5d3cb02437120a255cca66",
+      "bytes": 2020
+    },
+    {
+      "path": "subassemblies/J1500/J1500-clip.step",
+      "sha256": "8c8fb5e00091342dede009bec41573c2dcf7417fd05ddfd740916166c817d28e",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1500/J1500-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1500/J1500-tray.step",
+      "sha256": "f8f092c8d40955bce3abc4e426ed7f65ce4787e2e2d33d646e9ad2552bdf03b4",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1500/J1500-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1500/assembly.glb",
+      "sha256": "14909c09ffaaa64d6833a76f5bc30c801a2cff21e9f672b23b99829473d83835",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1500/assembly.step",
+      "sha256": "72311ad610fb54d469fc5793e908f47492d02172610eaf3c2a18313c815f8535",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1500/mesh.json.gz",
+      "sha256": "878082c2eafad06c55f78ebdcffead251dc442c967b1ee9c84866fba0d61f64f",
+      "bytes": 22643
+    },
+    {
+      "path": "subassemblies/J1500/plan.svg",
+      "sha256": "f6d44c6a5d7406bbe98fdce0fa62ff819eda11588ab52e16dccf4eb57576f2aa",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1500/report.json",
+      "sha256": "6d891ca5b10946f4ef1d9a3dbc0cbf33b9dfe526e6f3b0f0ec2aa3088a538c26",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1503/J1503-clip.step",
+      "sha256": "cd35be9a6c783fed0fe58fc2d9d5bec8a3f1d2008db5d2b6777405cb5327e4bb",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1503/J1503-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1503/J1503-tray.step",
+      "sha256": "2471397c46f9d2a46d0f09b4b82f97dd03cce80ada2f78291378e413cbf082a4",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1503/J1503-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1503/assembly.glb",
+      "sha256": "48d12a3ac5bd28d1266d238c657f005df65a77768e6b98ba7e2e0e9631a58354",
+      "bytes": 265628
+    },
+    {
+      "path": "subassemblies/J1503/assembly.step",
+      "sha256": "ace6ad52cec6df645352c852a8d0890ea6981b321d00fa734e2f4f6763a133ac",
+      "bytes": 862038
+    },
+    {
+      "path": "subassemblies/J1503/mesh.json.gz",
+      "sha256": "43dfe9bf215a0ad8a923ebc9946a0e3581c44448a2557c9c5fabf5a0aa49a761",
+      "bytes": 22386
+    },
+    {
+      "path": "subassemblies/J1503/plan.svg",
+      "sha256": "78bbce4cffdb3207e7e13ea026fc56884dc6d34544a54d86b034b117494b526a",
+      "bytes": 26684
+    },
+    {
+      "path": "subassemblies/J1503/report.json",
+      "sha256": "a313db253351392573468084a2e0efea6a2044edb9d8295b3b5e46d61a2f2add",
+      "bytes": 10370
+    },
+    {
+      "path": "subassemblies/J1506/J1506-clip.step",
+      "sha256": "c1711adf407d2dcc408034c000fef502fec0c64cf338a8e458546582b6127a7b",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1506/J1506-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1506/J1506-tray.step",
+      "sha256": "433bab53ab77080260ef9fc7235ff519037bde62afcf78692d377801ca58fee8",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1506/J1506-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1506/assembly.glb",
+      "sha256": "04d8a5d78fd3dd869b280482f5acbb5f04c319dfb16029d61f2475a43c7a623f",
+      "bytes": 265576
+    },
+    {
+      "path": "subassemblies/J1506/assembly.step",
+      "sha256": "5890d91d04fd0c0f1bbe6114d7b3551865c77c5ce70a72d442ce22eafc9bc34d",
+      "bytes": 862036
+    },
+    {
+      "path": "subassemblies/J1506/mesh.json.gz",
+      "sha256": "d66b0a8759ef5b3080b1aa54bdf26d3c269125b6a48972c600a8e8e22a7085b3",
+      "bytes": 22380
+    },
+    {
+      "path": "subassemblies/J1506/plan.svg",
+      "sha256": "28d8fad122071f986f56d6d6f60376e11b85ce056274808869cc05e77f6c2bea",
+      "bytes": 26678
+    },
+    {
+      "path": "subassemblies/J1506/report.json",
+      "sha256": "daebfaa67a2f1c4263702474c9ac013d0f41eac735e8999c7d1719100402156b",
+      "bytes": 10366
+    },
+    {
+      "path": "subassemblies/J1509/J1509-clip.step",
+      "sha256": "026130f955375cc70283377d81862daee92b55e329f6f76cc5bb3c1d82086305",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1509/J1509-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1509/J1509-tray.step",
+      "sha256": "bf36b989968401a014aef82f98eb740f0cd958db5d2f5b903d6e03580e5a7732",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1509/J1509-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1509/assembly.glb",
+      "sha256": "72ed7da6d7104feb1596bc3f1180d36ef4af3577be33d5ee8d42dc6863772a2b",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1509/assembly.step",
+      "sha256": "f87e52a5a304f5f12da28537b0496ee5f33b09b2c33eb0e763a3def1accfce24",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1509/mesh.json.gz",
+      "sha256": "0451093cc582c412434085eb89133458d4af62368392c949bc46f8b3d28c1d49",
+      "bytes": 22642
+    },
+    {
+      "path": "subassemblies/J1509/plan.svg",
+      "sha256": "1943165eb047943d49eb93095c25b6164766f0d04240a732c199aee2f289fcae",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1509/report.json",
+      "sha256": "40cff59a7c8a9b55f41063619eb510873c7ea2252d28fe0b5c31f6a5dee8d78b",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1512/J1512-clip.step",
+      "sha256": "6ee3769c460077b72e9646b94476bacbed8c52556fbca68a5d49e38431c328f1",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1512/J1512-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1512/J1512-tray.step",
+      "sha256": "83cb08180e02d104bd738bde260034c317cd593444f8df4173c11ed755cd8f3b",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1512/J1512-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1512/assembly.glb",
+      "sha256": "d1f2bb5752e5ac50d6330b8267c23b1bb58abd8645117c58b011a4ae05276b22",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1512/assembly.step",
+      "sha256": "8a3ca75aed96d258b311800291dc614aa0d772e28f1916668e3361a4166c2057",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1512/mesh.json.gz",
+      "sha256": "bc93e8a28fe9b8c886bbc0539aecc0b8caebc7f033c0c7c4347941dc20d007db",
+      "bytes": 22642
+    },
+    {
+      "path": "subassemblies/J1512/plan.svg",
+      "sha256": "faf304e0ade0707aca9c1376c8f2352fb4a9af5d0f9a23d70d1634d178688cdd",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1512/report.json",
+      "sha256": "afa27b276f989b7d06b19c1d4b878ed19f0847c063ed56d76f65ba315f7024da",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1515/J1515-clip.step",
+      "sha256": "2fadd7b7c1f75666f849c4e2426a2aadd040a22b6c125aa457a788a6e617f76c",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1515/J1515-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1515/J1515-tray.step",
+      "sha256": "e83331d777aedd44f1f703261a653c740db766e22194c2f8dc949c03c84292f0",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1515/J1515-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1515/assembly.glb",
+      "sha256": "12131e68b6ab12b11f26961fcec1223ad3c913c3b99af4a90fe65acace854e12",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1515/assembly.step",
+      "sha256": "9c5b19219a54823890c9577f4e37003e36a93e5075357d37782e48642e62b4e9",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1515/mesh.json.gz",
+      "sha256": "35da2ab3b00d303f767fe96eb156fb78893e76435e1151925adffd052b062c72",
+      "bytes": 22642
+    },
+    {
+      "path": "subassemblies/J1515/plan.svg",
+      "sha256": "76e57b148b6851040835c6b0dfe1600447e6c97a8608b8e1f48d3535f32cdd88",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1515/report.json",
+      "sha256": "e6ce0fb31e5de1923a07aec9c2563e51540099077b61541debdf14242a66a75f",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1518/J1518-clip.step",
+      "sha256": "f8dd9c6fe59693f29fb3f5d0fdcfa60499fc386da955413ac3a0dcd1061a10bd",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1518/J1518-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1518/J1518-tray.step",
+      "sha256": "e183d6b08d51c74341adaacb58e980cfc42ecdbb5c21acc59f240475a391c7d5",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1518/J1518-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1518/assembly.glb",
+      "sha256": "75a26df38393ba98d6da7fc00ebe7da94b09e31eac4993a84cc430b226bd1aa6",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1518/assembly.step",
+      "sha256": "af32dfe732d5ce223fddb61a0113b793cf22b9f056e7786d0c2d702f0de83c84",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1518/mesh.json.gz",
+      "sha256": "7e5846dd51ccb9f599b4a0d427676903755e3c8908d8858354740513468e7bb3",
+      "bytes": 22642
+    },
+    {
+      "path": "subassemblies/J1518/plan.svg",
+      "sha256": "ec68febde52bd85067cf5530038a3c65de7b413e0da167fb6db75c021306f6af",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1518/report.json",
+      "sha256": "d32412fca02cf12259ed959b5cb0cab1803a7387a7125951a760690f4d2127e9",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1521/J1521-clip.step",
+      "sha256": "3caf822c8b22e1ae7aee7cdd4b9c82dab54df74e3d26e4b9134d19b52496b6fe",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1521/J1521-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1521/J1521-tray.step",
+      "sha256": "e7a096d8ee5cd05fe344042e245aaae1afc8f605f0bd5a341b61c78e92b6556d",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1521/J1521-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1521/assembly.glb",
+      "sha256": "29a122f4763ca1d91e5113e738eccbf4d1ba4cd421a9c333cdb33d4572c44365",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1521/assembly.step",
+      "sha256": "1dd8989dd27e13b692b25d6b64860c3a440f226937728b16304d74e858dd4432",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1521/mesh.json.gz",
+      "sha256": "11289c9366f83bb0d522d1fbc1cabbc182c7966ab9399f6f91f5e28e81cc3462",
+      "bytes": 22640
+    },
+    {
+      "path": "subassemblies/J1521/plan.svg",
+      "sha256": "940324c9fc456fc1031c0e13a145cedf2aa19f9d79dd5d660e84bba6d99ea92a",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1521/report.json",
+      "sha256": "d700ed4ad918587bad5e4adc1eb30c094659c69496d8c8fe98e0b7aeeb10d394",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1524/J1524-clip.step",
+      "sha256": "9b451f3479692a411116b93f8243673f426822c1fa22e33827a560c911eed44a",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1524/J1524-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1524/J1524-tray.step",
+      "sha256": "8240fee4dc3c9a6b789aad3ca757ff0dda0f8e9877953a4e9c213eaa112a251b",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1524/J1524-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1524/assembly.glb",
+      "sha256": "0d5b345d219c672840ffd5bb8da034b01a7113801403ab406301054040686afa",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1524/assembly.step",
+      "sha256": "37e54b32c1373c48800028bdc2f21938b81197653caa44e7f028bcf07e965f1b",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1524/mesh.json.gz",
+      "sha256": "bbac4c4f9e656cf0da22f0fedc2d90c677c5f8988ae84d6bd6416c332f6253e3",
+      "bytes": 22641
+    },
+    {
+      "path": "subassemblies/J1524/plan.svg",
+      "sha256": "3dcc320ddc7189b4d94379da9387118f6e3716242dd40bdd2bcec60b8cec9051",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1524/report.json",
+      "sha256": "591943f87dba883e94839ccf3dd4b2fc0967634d4cd56ac29f8503a2b282ac67",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1527/J1527-clip.step",
+      "sha256": "96b451b3ac4d77340aad8da608c58bf7932eaeb15a4fd6fc5172c6919a413725",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1527/J1527-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1527/J1527-tray.step",
+      "sha256": "7acd27e28c762a2ea08fa63a98fe60798eb149eafb63648e9c157d26cd13b4c9",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1527/J1527-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1527/assembly.glb",
+      "sha256": "5366f31e2a4b96baac7dc7f64f5b14a440236b377a99f3eca69b79117c93df09",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1527/assembly.step",
+      "sha256": "fc77b53aab7a8e059b67fa774b072834c934f5c72c683d11ef46e2f3b100769b",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1527/mesh.json.gz",
+      "sha256": "9811b4117aa2c7149aea82e9aefe7a6b9e2cac589482d2eb511736cbc15ab061",
+      "bytes": 22642
+    },
+    {
+      "path": "subassemblies/J1527/plan.svg",
+      "sha256": "86459b6683896ee297f4e8c56e0d542b2b4499537861e21d673b22d39fa19ceb",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1527/report.json",
+      "sha256": "29523ce58037ec0a64d49d22144bd40e72f8ad22666bb8ac1dc1ae3b7a3c578f",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1530/J1530-clip.step",
+      "sha256": "034bd5c009739aad3e39d90fde708dbc27ab3073d13ac097d08991afe52bccfd",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1530/J1530-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1530/J1530-tray.step",
+      "sha256": "5dd82118340c2bdaae7c85caae82d20be0e887b4c6b0e88d19a9a8684d3aa071",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1530/J1530-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1530/assembly.glb",
+      "sha256": "e6d51d3956d8c53396fc0a312a6b0c3067766623fc64cef2d298123842b730d8",
+      "bytes": 281556
+    },
+    {
+      "path": "subassemblies/J1530/assembly.step",
+      "sha256": "a8675463e1b295cf6ae971d01f87a5b062eab4490efa0ce3d5bd11426a5a65ea",
+      "bytes": 935057
+    },
+    {
+      "path": "subassemblies/J1530/mesh.json.gz",
+      "sha256": "40282d544328a5dcc0ebad9c2e6d877fe2a7472dfe3acd3c3faae50fd707bd37",
+      "bytes": 22642
+    },
+    {
+      "path": "subassemblies/J1530/plan.svg",
+      "sha256": "4e9c7cc3c75b793b8dad0be35be689073899c73535d9b46f499de566b234f39d",
+      "bytes": 27216
+    },
+    {
+      "path": "subassemblies/J1530/report.json",
+      "sha256": "67963c7aa2c3039d254b9e5ac14d77678a9ed64d06e6737d991f4cef555544b0",
+      "bytes": 11214
+    },
+    {
+      "path": "subassemblies/J1533/J1533-clip.step",
+      "sha256": "9d7e981ee8849698d402eda829002fa54529209e9ed7258d9b166ff265505f86",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1533/J1533-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1533/J1533-tray.step",
+      "sha256": "15e2ec98dfd635090fd3b404b195a1fc04d78745cb660eaf42b135208ca0a33c",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1533/J1533-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1533/assembly.glb",
+      "sha256": "c687250a2b023342a050c9fb5d2d827ca5129ecbbf694f76cfd1480f5d0bf4cc",
+      "bytes": 265628
+    },
+    {
+      "path": "subassemblies/J1533/assembly.step",
+      "sha256": "aa91d9754021a0e167f988455c7a9f51467e588540a125b448b6010472feca9f",
+      "bytes": 862038
+    },
+    {
+      "path": "subassemblies/J1533/mesh.json.gz",
+      "sha256": "c5a9361386346925f571e6bedc4b4338ee2fe09ea8aacbca8919a7881ff11367",
+      "bytes": 22386
+    },
+    {
+      "path": "subassemblies/J1533/plan.svg",
+      "sha256": "b173afc66ec4ec971c91f4ab34201ddc7c45c6a6b6e5a0a76f03fc66f8aea0eb",
+      "bytes": 26684
+    },
+    {
+      "path": "subassemblies/J1533/report.json",
+      "sha256": "ba041b498b1ab279e0c0c32688641a6d04026eac22e9d0f24139170677e40b27",
+      "bytes": 10370
+    },
+    {
+      "path": "subassemblies/J1536/J1536-clip.step",
+      "sha256": "9c8186f3b88a654e7650f037705277fe549cda1648dd1e55e876df6914b09da6",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1536/J1536-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1536/J1536-tray.step",
+      "sha256": "27395a18db10c5205caaffea5b1cc5a6e7dd74e8ee85ff998aaac7efae5b3ab3",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1536/J1536-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1536/assembly.glb",
+      "sha256": "7df64eb65f8f2104b43318760f8af638ff2c3ad05f89c60c13e7369580b3678a",
+      "bytes": 265628
+    },
+    {
+      "path": "subassemblies/J1536/assembly.step",
+      "sha256": "2e8cbb5a744bd8fcdb5bcf0b3e47c649e17043a9b7e0200bf31697e56a44a9f9",
+      "bytes": 862038
+    },
+    {
+      "path": "subassemblies/J1536/mesh.json.gz",
+      "sha256": "a4e5293ece5e3e76812f31df969ca9bc056358775f8d52f0baf403e7b5efb4dc",
+      "bytes": 22386
+    },
+    {
+      "path": "subassemblies/J1536/plan.svg",
+      "sha256": "f161f3a05ea7d41f66bbec4e8e6402a1f10657b23503e4a6cd347b5cc66b5d99",
+      "bytes": 26684
+    },
+    {
+      "path": "subassemblies/J1536/report.json",
+      "sha256": "5128f13489c468783e7ae194e83b460c1cd7185e723c1530ddf595757f1069e1",
+      "bytes": 10370
+    },
+    {
+      "path": "subassemblies/J1539/J1539-clip.step",
+      "sha256": "ebb5e97949076b47207852fc51daf33f4031cf591528696411475dacc7a7771a",
+      "bytes": 110904
+    },
+    {
+      "path": "subassemblies/J1539/J1539-clip.stl",
+      "sha256": "11eb2ed6516c64cfcd9ae54f0aca166580583c2e2d04bc4a8ca60075e63bfa6e",
+      "bytes": 20284
+    },
+    {
+      "path": "subassemblies/J1539/J1539-tray.step",
+      "sha256": "36f1368cf370480edc3c734713095c127c17df2610f53bce7fef45596a3ae7a6",
+      "bytes": 199327
+    },
+    {
+      "path": "subassemblies/J1539/J1539-tray.stl",
+      "sha256": "5470712f959501b1892d118e19bf4de1a749ee1a3f8126723bb279e6ed714d89",
+      "bytes": 53484
+    },
+    {
+      "path": "subassemblies/J1539/assembly.glb",
+      "sha256": "239c972daf2af183684a6522bc6a40114201dfbd907e1fe8fd84df7e44d3e325",
+      "bytes": 265628
+    },
+    {
+      "path": "subassemblies/J1539/assembly.step",
+      "sha256": "89f9170366d559e9cc985f84e15cb067b4b5574c833019126c2e0b6d77c7b769",
+      "bytes": 862038
+    },
+    {
+      "path": "subassemblies/J1539/mesh.json.gz",
+      "sha256": "cc4481c32711cffd4fc8f5c7f49031464161e5bfcd34e1dd20f3dbf31d8aa13f",
+      "bytes": 22386
+    },
+    {
+      "path": "subassemblies/J1539/plan.svg",
+      "sha256": "9dc2fe14de15237a2b7b6bf06983c87c3dd895129cdfb3e88815e6cada8d94cb",
+      "bytes": 26684
+    },
+    {
+      "path": "subassemblies/J1539/report.json",
+      "sha256": "958b6a98085c48a87cb37a628d327583050806326c41ab8e9152ecd7b576f73a",
+      "bytes": 10370
+    },
+    {
+      "path": "subassemblies/PCB1/PCB1-tray.step",
+      "sha256": "ac354f70fa64789324c2dad0d3da0dd62f080ba9a20f5b3bf70a4c2e5b4eb318",
+      "bytes": 151053
+    },
+    {
+      "path": "subassemblies/PCB1/PCB1-tray.stl",
+      "sha256": "e67635e3efa5feecf1d7c09bc2f38ea7e0da942fc47aa6c1078d0a5a03ad3940",
+      "bytes": 78684
+    },
+    {
+      "path": "subassemblies/PCB1/PCB1.step",
+      "sha256": "fa690135878face868d01dc632624381ab02d2d2525d11a4f230998e34833bf3",
+      "bytes": 96826
+    },
+    {
+      "path": "subassemblies/PCB1/assembly.glb",
+      "sha256": "0eda08d771a23d4a3661b39944bae1a75b8b96f02817b2fc624e63858c3ab97d",
+      "bytes": 712936
+    },
+    {
+      "path": "subassemblies/PCB1/assembly.step",
+      "sha256": "263706466c3572f6dd06087be7ba6f2e6fb434fb7cb272f114a2b45770605e3b",
+      "bytes": 1386837
+    },
+    {
+      "path": "subassemblies/PCB1/mesh.json.gz",
+      "sha256": "82397bd2713b6c5128c5bad672d33c8dd0fbfa1f12e550ad735f74d0a4cf73c6",
+      "bytes": 71820
+    },
+    {
+      "path": "subassemblies/PCB1/plan.svg",
+      "sha256": "e65d7d45fa5d579c475ef4c207afb03bb3eb7953993fc1dfec8bd5db4142b315",
+      "bytes": 136540
+    },
+    {
+      "path": "subassemblies/PCB1/report.json",
+      "sha256": "cf3bf4cadfca3ef9b517d7bd7c7a60df644bb5d0f2668df7d0249892ec080d3c",
+      "bytes": 11038
+    },
+    {
+      "path": "subassemblies/PCB10/PCB10-tray.step",
+      "sha256": "c97c08fd9c4bcd9c158542f9c50ac315d6a40c9cab39375a9566b7007e26a3d6",
+      "bytes": 151039
+    },
+    {
+      "path": "subassemblies/PCB10/PCB10-tray.stl",
+      "sha256": "294270e77fa1ab04537708c3325902001dbcbea039338462f6c5afb4b4c52fd2",
+      "bytes": 78684
+    },
+    {
+      "path": "subassemblies/PCB10/PCB10.step",
+      "sha256": "d32342d9c0dab314d1286256688d722af715385334d49b65eaebda78e9d0741f",
+      "bytes": 62653
+    },
+    {
+      "path": "subassemblies/PCB10/assembly.glb",
+      "sha256": "2b6208c290127cb6e1df9d356c4585f3bd6bb10eb4306c96b784acbef8a6de2a",
+      "bytes": 352260
+    },
+    {
+      "path": "subassemblies/PCB10/assembly.step",
+      "sha256": "42e86cf3b0ef9cdca234d6767fc3515389b9a89607a731a3399d8e52a3e2afd1",
+      "bytes": 516888
+    },
+    {
+      "path": "subassemblies/PCB10/mesh.json.gz",
+      "sha256": "4dd179cc8094de208e6ef2e746d43abbd8e78de8000ed838a51ea212c8d64771",
+      "bytes": 46748
+    },
+    {
+      "path": "subassemblies/PCB10/plan.svg",
+      "sha256": "4ad61b06b0c1515f6f3d1fe005c05f16dbd91186104b7f41e91419e60cc1973b",
+      "bytes": 66797
+    },
+    {
+      "path": "subassemblies/PCB10/report.json",
+      "sha256": "c5924391484806b2f222f0232a2100e18e4825d931900b30e9d6e474f7cff1c6",
+      "bytes": 4115
+    },
+    {
+      "path": "subassemblies/PCB11/MOD1.step",
+      "sha256": "d30566a0a2f683ac78743e659d42043ac8d88877a024982c9ddd0793db2a0bd4",
+      "bytes": 18091
+    },
+    {
+      "path": "subassemblies/PCB11/PCB11-tray.step",
+      "sha256": "bf4d7878ba6f9c5e3a5f840823466daa0d068d257cd923f8690c788822087409",
+      "bytes": 239379
+    },
+    {
+      "path": "subassemblies/PCB11/PCB11-tray.stl",
+      "sha256": "708ee68807a01081715bad146c7fdb1965ca032a61cbb7f86676d556015c3b79",
+      "bytes": 111884
+    },
+    {
+      "path": "subassemblies/PCB11/PCB11.step",
+      "sha256": "8f13cb72c9f4f394503a3b86e2134ccbce73f5cc6c1e1aa59cc7233f522208dc",
+      "bytes": 361530
+    },
+    {
+      "path": "subassemblies/PCB11/assembly.glb",
+      "sha256": "7a90adbf1badd9461789cac6745bb1d4f4b739201986a2d14c0cf58bcb44f9d5",
+      "bytes": 1851048
+    },
+    {
+      "path": "subassemblies/PCB11/assembly.step",
+      "sha256": "f3608abf4ce7d2262344ce170026758fbfdde999454c52f4807d5d11ad8b4350",
+      "bytes": 3253910
+    },
+    {
+      "path": "subassemblies/PCB11/esp-retainer.step",
+      "sha256": "676f88c710ea171d55578932c831be004048bc6c3508bb6a4a6b328adc17be6c",
+      "bytes": 25303
+    },
+    {
+      "path": "subassemblies/PCB11/esp-retainer.stl",
+      "sha256": "34a6de6dce63e795ec7df4051a1d42e2a3addb89351e2b75ed0eeb038d85bb8f",
+      "bytes": 15484
+    },
+    {
+      "path": "subassemblies/PCB11/mesh.json.gz",
+      "sha256": "f249dad886d83537c934c42cce5cd102491ac93691cadf4f7a9573ff09ab1ef6",
+      "bytes": 214343
+    },
+    {
+      "path": "subassemblies/PCB11/plan.svg",
+      "sha256": "c3088c67eef31f5c3c2fb3d21939f896d3c6b904cfaaa0bcdaedb3e6d00149ca",
+      "bytes": 380819
+    },
+    {
+      "path": "subassemblies/PCB11/report.json",
+      "sha256": "71f7d8823dfe02972b35c5e47075b00d30afda36251c9dc54cabd4c460f1a81b",
+      "bytes": 30484
+    },
+    {
+      "path": "subassemblies/PCB2/PCB2-tray.step",
+      "sha256": "fb5550cb7168dd350e093a43dbd33e7d7183d16d9cd05b436f9dc70c6505df10",
+      "bytes": 165413
+    },
+    {
+      "path": "subassemblies/PCB2/PCB2-tray.stl",
+      "sha256": "d49c85111e0faab710a4e48730df8ab417f44b43f3dc7aa61e56b60dc181294a",
+      "bytes": 79484
+    },
+    {
+      "path": "subassemblies/PCB2/PCB2.step",
+      "sha256": "aac29c147470937365bbd0f6213fe993a472f70a795bbebcc2524da676cca05b",
+      "bytes": 119935
+    },
+    {
+      "path": "subassemblies/PCB2/assembly.glb",
+      "sha256": "178211e99b114ef757783a8866815b0d154a06e9393bd30ef8bceb25ae8fdb2f",
+      "bytes": 721324
+    },
+    {
+      "path": "subassemblies/PCB2/assembly.step",
+      "sha256": "66eecaa91b106f0d185d9238f50dd4f0627df50d8d05cd2c76356e231c74298f",
+      "bytes": 1299832
+    },
+    {
+      "path": "subassemblies/PCB2/mesh.json.gz",
+      "sha256": "54734ceed1aaccb7b687986daac366ab3384374b028c75ceb2c2495c17a323ee",
+      "bytes": 76328
+    },
+    {
+      "path": "subassemblies/PCB2/plan.svg",
+      "sha256": "1defa502ef6e099bfa1c7cbea23c609b6dbef276696e1311334b8e6a855c3817",
+      "bytes": 144864
+    },
+    {
+      "path": "subassemblies/PCB2/report.json",
+      "sha256": "bbcb06d585976db72607a573553803bf7fae856d9104d63ed1b17592ef1bbbaa",
+      "bytes": 10395
+    },
+    {
+      "path": "subassemblies/PCB3/PCB3-tray.step",
+      "sha256": "83241ccbf0abd4182a01994e5e1b98dd09388e7fc7e15c8a7d12287dcbd11315",
+      "bytes": 151071
+    },
+    {
+      "path": "subassemblies/PCB3/PCB3-tray.stl",
+      "sha256": "2c8704e9229187d3ca432dfc21a366bd948aae6eb7b5bf0c39ece4cbebc42833",
+      "bytes": 78684
+    },
+    {
+      "path": "subassemblies/PCB3/PCB3.step",
+      "sha256": "3c132ac460eba2e8f6293b63b724f56f7bb4c42ba5c8aca83a4c894a5499dc82",
+      "bytes": 104399
+    },
+    {
+      "path": "subassemblies/PCB3/assembly.glb",
+      "sha256": "b447c1c0915dafaf1601ed193fda1b2de1024ef9c47b230b950f304b16507dae",
+      "bytes": 750140
+    },
+    {
+      "path": "subassemblies/PCB3/assembly.step",
+      "sha256": "95585e1e8c69b70cdc559f6e4e4c5483ceb413596b10da1a53bf0455c586dda5",
+      "bytes": 1354077
+    },
+    {
+      "path": "subassemblies/PCB3/mesh.json.gz",
+      "sha256": "6c9324a71d39dc80cae5ceb468bd7ed00ea64f2e6626e2003c561013c72394f7",
+      "bytes": 75324
+    },
+    {
+      "path": "subassemblies/PCB3/plan.svg",
+      "sha256": "218f9a62654dc96f17d51bb36ee3480cdaef70edddbe94da205626ddc97395fc",
+      "bytes": 153694
+    },
+    {
+      "path": "subassemblies/PCB3/report.json",
+      "sha256": "d8f21503a1f411db017e053c668b55b1b4478377df5a711ccb188f82fe355380",
+      "bytes": 10544
+    },
+    {
+      "path": "subassemblies/PCB4/PCB4-tray.step",
+      "sha256": "30a9500c117ce6685b43d954b955557ef6311cc460b2e72c213f56e97b310611",
+      "bytes": 151052
+    },
+    {
+      "path": "subassemblies/PCB4/PCB4-tray.stl",
+      "sha256": "ca4529836389fe4111f3cc3eae88c080faf16c4909ea30b12b6c41f3df3f38f7",
+      "bytes": 78684
+    },
+    {
+      "path": "subassemblies/PCB4/PCB4.step",
+      "sha256": "a9d7f1f9e96916654f4ae7ead0115fe4ba3d7e221c9cc114fd5920783beeda6e",
+      "bytes": 92977
+    },
+    {
+      "path": "subassemblies/PCB4/assembly.glb",
+      "sha256": "a5cd4e00be305e640c6eed062cf0099037b7bc3e3012b5f3010dd78d8b4705e4",
+      "bytes": 682704
+    },
+    {
+      "path": "subassemblies/PCB4/assembly.step",
+      "sha256": "228bd24274c77214f8fa19670902ad156dcd59ba58a9e4061a0f49836645760b",
+      "bytes": 1270438
+    },
+    {
+      "path": "subassemblies/PCB4/mesh.json.gz",
+      "sha256": "a45656db44f7c57d64cdef870828b68ddd44f83c4d055615ceae353bf65b323d",
+      "bytes": 68327
+    },
+    {
+      "path": "subassemblies/PCB4/plan.svg",
+      "sha256": "ce1687ba96495c9ae9b7721d7dddbd70983a2e807f67035c28157c9f65776f6a",
+      "bytes": 135761
+    },
+    {
+      "path": "subassemblies/PCB4/report.json",
+      "sha256": "f5151c36ce49834f68e9b480c9801353f7391495c8ab74384121c9166fd9f5cc",
+      "bytes": 10523
+    },
+    {
+      "path": "subassemblies/PCB5/PCB5-tray.step",
+      "sha256": "1e2b2495d7789d034bf720716684277e069fa096e21e452153cb87834da3e863",
+      "bytes": 151088
+    },
+    {
+      "path": "subassemblies/PCB5/PCB5-tray.stl",
+      "sha256": "53e3a2d608d852fc82c16224549832b20a229369b6c3d02cc03b5b9c0f9965b1",
+      "bytes": 78684
+    },
+    {
+      "path": "subassemblies/PCB5/PCB5.step",
+      "sha256": "5625a2a85827c4518e749befdc2fb132a0f49528071563de13b68be694fc9060",
+      "bytes": 173032
+    },
+    {
+      "path": "subassemblies/PCB5/assembly.glb",
+      "sha256": "e15c94397cc79fee5bb2f43255b0b3184260fb6dbb7ddf1838d4534a17f82c5f",
+      "bytes": 1433880
+    },
+    {
+      "path": "subassemblies/PCB5/assembly.step",
+      "sha256": "6211d89ab7930d930a2566cb98fc5edbda9914978fdf54e6dbc8109008665fc7",
+      "bytes": 3115881
+    },
+    {
+      "path": "subassemblies/PCB5/mesh.json.gz",
+      "sha256": "3fddaff7e13266f11c3f4e5a62636c18ef1ca3bdfa941e5c9f54246f145741f2",
+      "bytes": 121182
+    },
+    {
+      "path": "subassemblies/PCB5/plan.svg",
+      "sha256": "d6c056372769283b0c1b365d95ec04c7fb880d32ce39857fdf78725fcbae8d08",
+      "bytes": 269887
+    },
+    {
+      "path": "subassemblies/PCB5/report.json",
+      "sha256": "70148d66048fc3fa50fd2c9b0d4179fa85e44dea998a514ae3e0dd124ff34208",
+      "bytes": 28236
+    },
+    {
+      "path": "subassemblies/PCB6/PCB6-tray.step",
+      "sha256": "978430d4fd298903875bd1122c07df974dbc2b9d44bdacf716ba4007faa61eae",
+      "bytes": 151094
+    },
+    {
+      "path": "subassemblies/PCB6/PCB6-tray.stl",
+      "sha256": "df69bb33a4286979b59baf0fa8b6e481620009d7fb0089a461e9734355ac072e",
+      "bytes": 78684
+    },
+    {
+      "path": "subassemblies/PCB6/PCB6.step",
+      "sha256": "cdecbb99c191e4739701cfb6c9f93b2f4fe8319543147ae6ca3c81189018e2a4",
+      "bytes": 314987
+    },
+    {
+      "path": "subassemblies/PCB6/assembly.glb",
+      "sha256": "6b0d1a8e8d9890fabe399f2b91e44764d6d641bd881d05cfc667b81e42dc236d",
+      "bytes": 1824856
+    },
+    {
+      "path": "subassemblies/PCB6/assembly.step",
+      "sha256": "651e1f12193301c6634042472dad6d8fa942c8829bfda202ca8a31eb66e89975",
+      "bytes": 2917651
+    },
+    {
+      "path": "subassemblies/PCB6/mesh.json.gz",
+      "sha256": "d0cc1cbec14aeb1797db415d3c6ac7ce76c6c94fbc9bca9fed1d20ed22cd99c8",
+      "bytes": 209625
+    },
+    {
+      "path": "subassemblies/PCB6/plan.svg",
+      "sha256": "fb0ed99e9c9d28aa59a19e3da996a1da256c21dca216d1bd376edb22b8c7fce2",
+      "bytes": 375206
+    },
+    {
+      "path": "subassemblies/PCB6/regulator-frame.step",
+      "sha256": "f3ddae3b98e57476d8b94ba1d31a4658cf286a364fbee7e5c534d688cc80cedb",
+      "bytes": 69766
+    },
+    {
+      "path": "subassemblies/PCB6/regulator-frame.stl",
+      "sha256": "5b617571dc0fee956b542b8604b9eedfe8ba3b5bbc7eb175fc62aacc4928523b",
+      "bytes": 18084
+    },
+    {
+      "path": "subassemblies/PCB6/report.json",
+      "sha256": "4991cf9159ee53fe43245ac8183fdad45057e0fa321542caadfe04340cacd1cb",
+      "bytes": 26442
+    },
+    {
+      "path": "subassemblies/PCB7/PCB7-tray.step",
+      "sha256": "5cfe7391853b28bbbe3ebbf39605573dd21adc011333b79e90570d1f74aa5dbd",
+      "bytes": 151048
+    },
+    {
+      "path": "subassemblies/PCB7/PCB7-tray.stl",
+      "sha256": "1af773e5e22426ca44b116e53b9d1174b5388c0480420c93308d9463096680cc",
+      "bytes": 78684
+    },
+    {
+      "path": "subassemblies/PCB7/PCB7.step",
+      "sha256": "be7b369cb6bdfc79ed47c88a94f760faf159ba7c864ab6ab14f00da946c72617",
+      "bytes": 47280
+    },
+    {
+      "path": "subassemblies/PCB7/assembly.glb",
+      "sha256": "699179e43ad679ffdd075c9327694304160cb01a8c85fca885b40bc917cda5cd",
+      "bytes": 320180
+    },
+    {
+      "path": "subassemblies/PCB7/assembly.step",
+      "sha256": "ffeb18e7afe065ec18210d62dd86d502e07c023bb31799258567f16e3751bde9",
+      "bytes": 515631
+    },
+    {
+      "path": "subassemblies/PCB7/mesh.json.gz",
+      "sha256": "12575bd8e14f12a1fe929e909ce7665e99a490a67d9820980ab694cb207022b9",
+      "bytes": 37764
+    },
+    {
+      "path": "subassemblies/PCB7/plan.svg",
+      "sha256": "b2b8675edd7d0d3b47cf01ae9b2542a9a57908a8df6b3eb50ecfba1eeb2cee2d",
+      "bytes": 61514
+    },
+    {
+      "path": "subassemblies/PCB7/report.json",
+      "sha256": "23aab5c19ac0db206d2e2613b52b78fb586aea0a9358418a5f45eac2dbd733d4",
+      "bytes": 3619
+    },
+    {
+      "path": "subassemblies/PCB8/PCB8-tray.step",
+      "sha256": "586c24d49ff174b96639ddf22a874e25b8a5ccf3a73524db000841cea35882cd",
+      "bytes": 424881
+    },
+    {
+      "path": "subassemblies/PCB8/PCB8-tray.stl",
+      "sha256": "7fa64875b1ba79a72c70fd593d617222b7b62b1df4a27303ff5d31425d625640",
+      "bytes": 164484
+    },
+    {
+      "path": "subassemblies/PCB8/PCB8.step",
+      "sha256": "fac3266bea7ef0955467b2a3a716affbfb4e94e299badb2078efe30145ee264f",
+      "bytes": 127201
+    },
+    {
+      "path": "subassemblies/PCB8/TH301-cap.step",
+      "sha256": "811b9de36266cfe1a8e9a3e78bb59ae71889c87b194ac12b676210d649f69d80",
+      "bytes": 49374
+    },
+    {
+      "path": "subassemblies/PCB8/TH301-cap.stl",
+      "sha256": "460fb770a8b23c756e847aa4f3b7494ca73af91018c6c4a3b4fe82ae94c05b99",
+      "bytes": 9684
+    },
+    {
+      "path": "subassemblies/PCB8/TH301-pod.step",
+      "sha256": "82676091bb1517b8204cb658fd044006f9bc18977de5a828d8b8880dc33d8940",
+      "bytes": 139914
+    },
+    {
+      "path": "subassemblies/PCB8/TH301-pod.stl",
+      "sha256": "a5b9ece91296297ac3ecf5dac8aabc889936cfb2f816e080b7a5835b430c9856",
+      "bytes": 14884
+    },
+    {
+      "path": "subassemblies/PCB8/assembly.glb",
+      "sha256": "3cb0da27cf6392f4ab54c3c65d8ae866c1fe52ef6e922b439b4e098bf99f8f8b",
+      "bytes": 1519904
+    },
+    {
+      "path": "subassemblies/PCB8/assembly.step",
+      "sha256": "5e76ae0794d4518eeb783db96d324bc68ee07c88caf3550a66171d6588e42a91",
+      "bytes": 2399287
+    },
+    {
+      "path": "subassemblies/PCB8/bus-shield.step",
+      "sha256": "4458361cda6a3f7bbbadd8d071475094fbb77ba9e599a0ee7fef4da4f58e2a19",
+      "bytes": 110385
+    },
+    {
+      "path": "subassemblies/PCB8/bus-shield.stl",
+      "sha256": "f6681b6879b1455944f0ee8be922c8f218594e0c0452ef445110de3a296f4324",
+      "bytes": 49084
+    },
+    {
+      "path": "subassemblies/PCB8/cell-bed.step",
+      "sha256": "c318f4cfc064be86eaa1ec301498c3614b91b9eba93c9893b5ad127e7a92faec",
+      "bytes": 109979
+    },
+    {
+      "path": "subassemblies/PCB8/cell-bed.stl",
+      "sha256": "53097624df71d7fcf4eb39ca96bf5f0552cd9a241402900a4597750158cc87a8",
+      "bytes": 176684
+    },
+    {
+      "path": "subassemblies/PCB8/mesh.json.gz",
+      "sha256": "689f5efdc3115d1751abcc7f4201f2baef9fbdf38c0483f312ab6e0e597a5ed8",
+      "bytes": 198442
+    },
+    {
+      "path": "subassemblies/PCB8/plan.svg",
+      "sha256": "b097bdfadbac7d33a1111d659bd12861b88a3fe946ebbeada6f0ca8448a8e0a9",
+      "bytes": 291723
+    },
+    {
+      "path": "subassemblies/PCB8/report.json",
+      "sha256": "94a31ed8a44ca3e735379735e10601be9aae7ef0b6fd74bf30e890f621d201ee",
+      "bytes": 18031
+    },
+    {
+      "path": "subassemblies/PCB8/upper-collar.step",
+      "sha256": "1046ae6b53c185242d7f5c7cd51b45e514214db2206d6a71c15192953424caea",
+      "bytes": 205277
+    },
+    {
+      "path": "subassemblies/PCB8/upper-collar.stl",
+      "sha256": "9dc499b49891e7a8c5585587e1ca1967d7251683cbef3f3c01228da8880ea710",
+      "bytes": 153284
+    },
+    {
+      "path": "subassemblies/PCB9/MOD3.step",
+      "sha256": "7bd021ba1a4188105559cd3585d5e6b22175c0a8f7f370c1da8343fc9804abbb",
+      "bytes": 185351
+    },
+    {
+      "path": "subassemblies/PCB9/PCB9-tray.step",
+      "sha256": "1a82519b4863777292837a463f6df5000ed2acd892c352e13cac87b16bcfe4cb",
+      "bytes": 225235
+    },
+    {
+      "path": "subassemblies/PCB9/PCB9-tray.stl",
+      "sha256": "7303510c5575cfbf2d7d954daa564521dac49c96810ab0b63d90589afa73ee6c",
+      "bytes": 111084
+    },
+    {
+      "path": "subassemblies/PCB9/PCB9.step",
+      "sha256": "70d8582395b8ea09d1a2539e3eac6b3c166c5e2d17034b02598d30a20f3f5dee",
+      "bytes": 200279
+    },
+    {
+      "path": "subassemblies/PCB9/assembly.glb",
+      "sha256": "950935ba955f50b87221c0a00264ac5424e31bb926dc13b74fb5faf69d305d03",
+      "bytes": 1483548
+    },
+    {
+      "path": "subassemblies/PCB9/assembly.step",
+      "sha256": "135e21f959f353650d7de4f22c4a785de78c5d522ed8d600329d2a5d06aa283d",
+      "bytes": 3385448
+    },
+    {
+      "path": "subassemblies/PCB9/mesh.json.gz",
+      "sha256": "9cf1dd468fc88dd54469b9efaf662c3202ca962f83b0f849e99138d7fe2e176e",
+      "bytes": 187400
+    },
+    {
+      "path": "subassemblies/PCB9/plan.svg",
+      "sha256": "bb495d68bd90a705371d138a6a89ee91954272f7f26eeded7e08cb043997557f",
+      "bytes": 234649
+    },
+    {
+      "path": "subassemblies/PCB9/report.json",
+      "sha256": "36d8f99af0b303774b32062588f00de817940ce55ed5454a0ef709215b95133e",
+      "bytes": 29622
+    },
+    {
+      "path": "subassemblies/PCB9/tail-shroud.step",
+      "sha256": "452c9d479fb50d7036d628aacda10ea105930681e6e99baa0f3ba9f96831dab4",
+      "bytes": 53079
+    },
+    {
+      "path": "subassemblies/PCB9/tail-shroud.stl",
+      "sha256": "92567b195b2a078cb59c39f1f59c2ce828e27ed02d3d699d739649d8edbd7cae",
+      "bytes": 17084
+    },
+    {
+      "path": "subassemblies/battery/TH101-cap.step",
+      "sha256": "589c10998a145dcd75f6137a844b612328cb3c57e9aa02e8cbad7e538c36bdbc",
+      "bytes": 49373
+    },
+    {
+      "path": "subassemblies/battery/TH101-cap.stl",
+      "sha256": "a63961c6c61b75169d8778ee4f0c70168805660f37d6f412544fc8b8b5961076",
+      "bytes": 9684
+    },
+    {
+      "path": "subassemblies/battery/TH101-pod.step",
+      "sha256": "6179156067698e8aad7cad291257608d692c760353bc0bfbbf0d84ea9564fe85",
+      "bytes": 139914
+    },
+    {
+      "path": "subassemblies/battery/TH101-pod.stl",
+      "sha256": "f3eaad256622c950c43e4a9d4035f85b74b05097db56fe2c67d55cb337d468e8",
+      "bytes": 14884
+    },
+    {
+      "path": "subassemblies/battery/TH201-cap.step",
+      "sha256": "931ff66f1b02529c7b523ef9e74bac000b8e8e6566bcf81502675f9eba61e6bb",
+      "bytes": 49373
+    },
+    {
+      "path": "subassemblies/battery/TH201-cap.stl",
+      "sha256": "6a5ad5fa94331d147cf571b1faa4deba9aa3432cdd087afdbbd8a3a0a85c7dd5",
+      "bytes": 9684
+    },
+    {
+      "path": "subassemblies/battery/TH201-pod.step",
+      "sha256": "039f15d4c049c1a1a7df88d622e4ac854635a3a8840f8e3bac37efb5d55e638e",
+      "bytes": 139914
+    },
+    {
+      "path": "subassemblies/battery/TH201-pod.stl",
+      "sha256": "990e3daa685c8608094b3d5b26148477ba9eddc73dadd8a8eb3b19db1717cdcc",
+      "bytes": 14884
+    },
+    {
+      "path": "subassemblies/battery/assembly.glb",
+      "sha256": "874562561afc20bf0694f6658e562e8128dfb4c4877268bcfbe894a469f62ec1",
+      "bytes": 556996
+    },
+    {
+      "path": "subassemblies/battery/assembly.step",
+      "sha256": "cc7b88d3e98c5588fe7ef257cebc85a27c4c50c84ef56e1161647428da509e81",
+      "bytes": 1742800
+    },
+    {
+      "path": "subassemblies/battery/battery-bridge0.step",
+      "sha256": "8b242a7df6a284ca36baf1ecdc0a174381ae905cfdf1e726ef50379204829e2f",
+      "bytes": 25352
+    },
+    {
+      "path": "subassemblies/battery/battery-bridge0.stl",
+      "sha256": "dc98bd860c2fbf8081b5c27d38c7b82717244a98dfa1a1b97cc53916ff708fc1",
+      "bytes": 15484
+    },
+    {
+      "path": "subassemblies/battery/battery-bridge1.step",
+      "sha256": "7b5dc875c98d2ce8bbc21f82d7f28839afaef4eac98d2bfd5ab991020b6fdc9f",
+      "bytes": 25352
+    },
+    {
+      "path": "subassemblies/battery/battery-bridge1.stl",
+      "sha256": "1192a48f1ab6dd8d0818df468eff39e029b1d52784abdfb3ed9e612b8d31d41d",
+      "bytes": 15484
+    },
+    {
+      "path": "subassemblies/battery/battery-tray.step",
+      "sha256": "8aa9b98b4be5791fc2b4ab272ad7d9529b60c949afec62f93502a92e3b05b7bf",
+      "bytes": 366371
+    },
+    {
+      "path": "subassemblies/battery/battery-tray.stl",
+      "sha256": "4a088f551883d8eefe7c2f152e8150950d427091a31df7810c26c1b3542dd388",
+      "bytes": 91484
+    },
+    {
+      "path": "subassemblies/battery/mesh.json.gz",
+      "sha256": "2fa35b074b95ccd1c5ebc42ef4aa8ff0a6818ce885587f2ffd903840cbce76dd",
+      "bytes": 53267
+    },
+    {
+      "path": "subassemblies/battery/plan.svg",
+      "sha256": "a3c39fc4bb128c125890648b82e05e8e76656dd82f5c47e1d9c405043da7b2d5",
+      "bytes": 57319
+    },
+    {
+      "path": "subassemblies/battery/report.json",
+      "sha256": "04015016a227f926394b9c0a0366dbc70f9ca9be6b8f432ed8926a6be978ea2a",
+      "bytes": 15873
+    },
+    {
+      "path": "subassemblies/design.json",
+      "sha256": "3979e3af38ecfd1665c5caa8ec902f98e9257ebdf7818b77b301028adf4ade8d",
+      "bytes": 1146048
+    },
+    {
+      "path": "subassemblies/pv-switch/assembly.glb",
+      "sha256": "883fe44afe114518d671976c96648e585185f334207870fef1af93dcf016234b",
+      "bytes": 125888
+    },
+    {
+      "path": "subassemblies/pv-switch/assembly.step",
+      "sha256": "9ebd42c2931093e7dbd2003e2e71cdbaa323d953da41f1baa3c8df9ef0f58a0a",
+      "bytes": 253241
+    },
+    {
+      "path": "subassemblies/pv-switch/mesh.json.gz",
+      "sha256": "a15e167c0c8584e7ba692d7a6c20531b19a2eaf5c37e235581c600541f876a90",
+      "bytes": 16798
+    },
+    {
+      "path": "subassemblies/pv-switch/plan.svg",
+      "sha256": "d6e863b27035fb5a17b2d635088be186f89ee8d34461c651523a2a14cdcdacac",
+      "bytes": 20348
+    },
+    {
+      "path": "subassemblies/pv-switch/pv-switch-panel.step",
+      "sha256": "a81362082d682889d81bb9b75430cc8fd12dadf42990f14659c3a4d753a6e8e6",
+      "bytes": 32665
+    },
+    {
+      "path": "subassemblies/pv-switch/pv-switch-panel.stl",
+      "sha256": "a7f5f074d6b54dc83c4f0e6a1727bf2fe95ddb570d61998a70459b4b9f596cbb",
+      "bytes": 30284
+    },
+    {
+      "path": "subassemblies/pv-switch/report.json",
+      "sha256": "d5e739ea467c0dcfdaa08c8c419c2594cfd8a420962685ba873f0afe87e2a52f",
+      "bytes": 2962
+    },
+    {
+      "path": "subassemblies/report.json",
+      "sha256": "5df4777d0a8a50ed130667ebf04edfd0964ca1e2fa0a039b92b82e88986c2c13",
+      "bytes": 134194
+    },
+    {
+      "path": "subassemblies/stop/assembly.glb",
+      "sha256": "984231e8da8219dd1a02cd8ea31dae54da49947478611107dbe2b3d27871128f",
+      "bytes": 67092
+    },
+    {
+      "path": "subassemblies/stop/assembly.step",
+      "sha256": "c42e994e601b3bf9e71b0bf67273bbfe72c2912132d38699925aaf054fe2c10b",
+      "bytes": 135485
+    },
+    {
+      "path": "subassemblies/stop/mesh.json.gz",
+      "sha256": "4e77b23a5ace49b4392e82b50bb47c38b0fd6e657579eead025534c5d729bfb8",
+      "bytes": 9990
+    },
+    {
+      "path": "subassemblies/stop/plan.svg",
+      "sha256": "a6766553fe1b45bc1e5f5027e8147172bcd0e55e17b6f6072417cc24ee42d1a7",
+      "bytes": 11209
+    },
+    {
+      "path": "subassemblies/stop/report.json",
+      "sha256": "0883593e250170f7680b7854ead7219be05bb19e91fa3acdc86f0a43b2ac411b",
+      "bytes": 2067
+    },
+    {
+      "path": "subassemblies/stop/stop-panel.step",
+      "sha256": "0e23b8c8ac807435db4c4f9c932b15ce6bf12bb215f8b092c7b0cfac4f353e81",
+      "bytes": 41289
+    },
+    {
+      "path": "subassemblies/stop/stop-panel.stl",
+      "sha256": "74c43e616df03cfb003e06facf1b5a976b7a8d9dca1a7a2c8451650cd0943713",
+      "bytes": 23284
+    }
+  ]
+}

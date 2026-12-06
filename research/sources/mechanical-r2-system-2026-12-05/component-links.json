@@ -1,0 +1,381 @@
+{
+  "source_kind": "indexed supplier and manufacturer document links",
+  "observed_at": "2026-12-05 19:47:21 UTC",
+  "boundary": "Exact MPN supplier listings and technical document links. Indexed links are reference pointers only. No price, stock or delivered dimensions claimed.",
+  "items": {
+    "0451.500MRL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0451-500MRL/700814"
+    },
+    "0451002.MRL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0451002-MRL/700822"
+    },
+    "0451003.MRL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0451003-MRL/700824"
+    },
+    "0451005.MRL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0451005-MRL/700828"
+    },
+    "0451010.MRL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0451010-MRL/813069"
+    },
+    "103AT-2": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/semitec-usa-corp/103AT-2/16579059",
+      "manual_url": "https://www.semitec-global.com/uploads/2022/01/P12-13-AT-Thermistor.pdf"
+    },
+    "1N5819HW-7-F": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/diodes-incorporated/1N5819HW-7-F/1628526"
+    },
+    "2N3904G": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/onsemi/2N3904G/1475107"
+    },
+    "2N7002K-7": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/diodes-incorporated/2N7002K-7/3053305"
+    },
+    "7201SYZQE": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/littelfuse-c-k/7201SYZQE/7081"
+    },
+    "A22E-M-02": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/omron-automation-and-safety/A22E-M-02/549568"
+    },
+    "BQ25798RQMR": {
+      "manual_url": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+    },
+    "BQ28Z610DRZR-R1": {
+      "manual_url": "https://www.ti.com/lit/ds/symlink/bq28z610-r1.pdf"
+    },
+    "BSS84-7-F": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/diodes-incorporated/BSS84-7-F/717724"
+    },
+    "BZT52C12T-7": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/diodes-incorporated/BZT52C12T-7/1934481"
+    },
+    "CSD17581Q3A": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/CSD17581Q3A/8133103",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/csd17581q3a.pdf"
+    },
+    "GRM155R71H102KA01D": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM155R71H102KA01D/587936",
+      "manual_url": "https://www.mouser.com/datasheet/2/281/1/GRM155R71H102KA01_01A-1984376.pdf"
+    },
+    "GRM188R71C105KA12D": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71C105KA12D/965914",
+      "manual_url": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71C105KA12-01.pdf"
+    },
+    "GRM188R71H102KA01D": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71H102KA01D/587140",
+      "manual_url": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H102KA01-01.pdf"
+    },
+    "GRM188R71H103KA01D": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71H103KA01D/587151",
+      "manual_url": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R71H103KA01-01.pdf"
+    },
+    "GRM188R71H104KA93D": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71H104KA93D/587143",
+      "manual_url": "https://www.mouser.com/datasheet/2/281/1/GRM188R71H104KA93_01-3155748.pdf"
+    },
+    "GRM188R71H473KA61D": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71H473KA61D/702551"
+    },
+    "GRM188R71H682KA01D": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71H682KA01D/587171"
+    },
+    "GRM188R71H822KA01D": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM188R71H822KA01D/587160"
+    },
+    "GRM21BR71C225KA12L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71C225KA12L/965948",
+      "manual_url": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71C225KA12-01A.pdf"
+    },
+    "GRM21BR71C475KA73L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71C475KA73L/1033258",
+      "manual_url": "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71C475KA73-01.pdf"
+    },
+    "GRM31CR71E106KA12L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM31CR71E106KA12L/3845715"
+    },
+    "GRM32ER71C226KE18L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/murata-electronics/GRM32ER71C226KE18L/1033283"
+    },
+    "INA226AIDGSR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/INA226AIDGSR/2687118",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/ina226.pdf"
+    },
+    "LTC3350EUHF#PBF": {
+      "manual_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc3350.pdf"
+    },
+    "LTC6994IS6-1#TRMPBF": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/analog-devices-inc/LTC6994IS6-1-TRMPBF/2399242",
+      "manual_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LTC6994-1-6994-2.pdf"
+    },
+    "M20-6102045": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/harwin-inc/M20-6102045/3728184"
+    },
+    "M20-9762046": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/harwin-inc/M20-9762046/3727863"
+    },
+    "M20-9990246": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/harwin-inc/M20-9990246/3728226"
+    },
+    "M20-9990346": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/harwin-inc/M20-9990346/3728228"
+    },
+    "MM3Z5V6C": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/fairchild-semiconductor/MM3Z5V6C/13462439"
+    },
+    "PLT1M-M": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/panduit-corp/PLT1M-M/280034"
+    },
+    "RC0603FR-07100KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100KL/726889",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07100KL"
+    },
+    "RC0603FR-07100RL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07100RL/726888"
+    },
+    "RC0603FR-07107KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07107KL/726895"
+    },
+    "RC0603FR-0710KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710KL"
+    },
+    "RC0603FR-0710ML": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710ML/729828",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710ML"
+    },
+    "RC0603FR-0710RL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710RL/726879",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0710RL"
+    },
+    "RC0603FR-07110KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07110KL/726905",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07110KL"
+    },
+    "RC0603FR-07140KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07140KL/726947",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-07140KL"
+    },
+    "RC0603FR-071K1L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071K1L/726848",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071K1L"
+    },
+    "RC0603FR-071KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/726843",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL"
+    },
+    "RC0603FR-071M05L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071M05L/5918251",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071M05L"
+    },
+    "RC0603FR-071ML": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071ML/729791",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-071ML"
+    },
+    "RC0603FR-0721K5L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0721K5L/727050",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0721K5L"
+    },
+    "RC0603FR-07220RL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07220RL/727061",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-07220RL"
+    },
+    "RC0603FR-07237KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07237KL/730021",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-07237KL"
+    },
+    "RC0603FR-0723K2L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0723K2L/727068",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0723K2L"
+    },
+    "RC0603FR-0730K1L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0730K1L/730089",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0730K1L"
+    },
+    "RC0603FR-0733KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0733KL/727159",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0733KL"
+    },
+    "RC0603FR-0733RL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0733RL/727158",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0733RL"
+    },
+    "RC0603FR-07357KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07357KL/727177",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07357KL"
+    },
+    "RC0603FR-0739K2L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0739K2L/730144"
+    },
+    "RC0603FR-0743K2L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0743K2L/727235",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0743K2L"
+    },
+    "RC0603FR-0747KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0747KL/730200",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-0747KL"
+    },
+    "RC0603FR-07499RL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07499RL/727266",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-07499RL"
+    },
+    "RC0603FR-074K7L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-074K7L/727212",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-074K7L"
+    },
+    "RC0603FR-075K1L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K1L/727268",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-075K1L"
+    },
+    "RC0603FR-075K23L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K23L/730219",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-075K23L"
+    },
+    "RC0603FR-075R1L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-075R1L/5918386",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-075R1L"
+    },
+    "RC0603FR-076K04L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-076K04L/730264",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-076K04L"
+    },
+    "RC0603FR-07887KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07887KL/730364",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-07887KL"
+    },
+    "RC0603FR-079K09L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RC0603FR-079K09L/727418",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-079K09L"
+    },
+    "REF3325AIDBZR": {
+      "manual_url": "https://www.ti.com/lit/ds/symlink/ref33.pdf"
+    },
+    "RER21791": {
+      "vendor_url": "https://www.redcatracing.com/products/rer21791"
+    },
+    "RER30068": {
+      "vendor_url": "https://www.redcatracing.com/products/rer30068"
+    },
+    "RNF-100-1/8-0-SP": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/te-connectivity-raychem-cable-protection/RNF-100-1-8-0-SP/10461930"
+    },
+    "RT0603BRD07100KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RT0603BRD07100KL/1072187",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRD07100KL"
+    },
+    "RT0603BRD0710KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RT0603BRD0710KL/1072198",
+      "manual_url": "https://www.yageogroup.com/component-documentation/download/specsheet/RT0603BRD0710KL"
+    },
+    "RT0603BRD07316KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RT0603BRD07316KL/1072457"
+    },
+    "RT0603BRD073K2L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RT0603BRD073K2L/5927942"
+    },
+    "RT0603BRD0747K5L": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RT0603BRD0747K5L/6616718",
+      "manual_url": "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRD0747K5L"
+    },
+    "RT0603BRD07523KL": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/yageo/RT0603BRD07523KL/5927973"
+    },
+    "SN74AHCT125N": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74AHCT125N/375798",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+    },
+    "SN74HC74N": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74HC74N/277248",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/sn74hc74.pdf"
+    },
+    "SN74LVC08ADR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC08ADR/405000",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/sn74lvc08a.pdf"
+    },
+    "SN74LVC14ADR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC14ADR/377434",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/sn74lvc14a.pdf"
+    },
+    "SN74LVC2G125DCUR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC2G125DCUR/484831",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g125.pdf"
+    },
+    "SN74LVC32ADR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC32ADR/276878",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/sn74lvc32a.pdf"
+    },
+    "SN74LVC74ADR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC74ADR/276883",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/sn74lvc74a.pdf"
+    },
+    "SSW-122-01-G-S": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/samtec-inc/SSW-122-01-G-S/1112085"
+    },
+    "TCA9517DGKR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/TCA9517DGKR/3926681",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tca9517.pdf"
+    },
+    "TLV1702AIDGKR": {
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tlv1702.pdf"
+    },
+    "TMP390A2DRLR": {
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tmp390.pdf"
+    },
+    "TPS2121RUXR": {
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tps2121.pdf"
+    },
+    "TPS259470ARPWR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS259470ARPWR/14123984",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf"
+    },
+    "TPS3431SDRBR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS3431SDRBR/9597847",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tps3431.pdf"
+    },
+    "TPS3808G01DBVR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS3808G01DBVR/666713",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf"
+    },
+    "TPS3808G33DBVR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS3808G33DBVR/666727",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf"
+    },
+    "TPS63070RNMR": {
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tps63070.pdf"
+    },
+    "TPS70933DBVR": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/texas-instruments/TPS70933DBVR/3767568",
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tps709.pdf"
+    },
+    "WSK25122L000FEA": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/vishay-dale/WSK25122L000FEA/13237510"
+    },
+    "WSK2512R0100FEA": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/vishay-dale/WSK2512R0100FEA/12142494"
+    },
+    "WSL2010R1600FEA": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/vishay-dale/WSL2010R1600FEA/9753524"
+    },
+    "PTS645SK43SMTR92LFS": {
+      "vendor_url": "https://www.digikey.com/en/products/detail/c-k/PTS645SK43SMTR92-LFS/1162181",
+      "manual_url": "https://www.ckswitches.com/media/1471/pts645.pdf"
+    },
+    "B3B-XH-A(LF)(SN)": {
+      "vendor_url": "https://www.jst-mfg.com/product/index.php?search_product=B3B-XH-A&type=1",
+      "manual_url": "https://www.jst-mfg.com/product/index.php?series=277",
+      "catalog_url": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+    },
+    "SDSQQNR-032G-GN6IA": {
+      "vendor_url": "https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-high-endurance-uhs-i-microsd?sku=SDSQQNR-032G-GN6IA",
+      "manual_url": "https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-high-endurance-uhs-i-microsd?sku=SDSQQNR-032G-GN6IA"
+    },
+    "XT60-M": {
+      "vendor_url": "https://www.tme.eu/pl/details/xt60-m/zlacza-dc/amass/",
+      "manual_url": "https://www.electrokit.com/upload/quick/c1/89/6354_41023546-tds.pdf"
+    },
+    "SAC305-JOINT-EQUIVALENT": {
+      "manual_url": "https://www.kester.com/DesktopModules/Bring2mind/DMX/API/Entries/Download?DownloadMethod=attachment&EntryId=45147&PortalId=0",
+      "technical_scope": "Kester SAC-305 alloy reference. Deposit equivalents are mass allowances. Actual solder product and process have no selected SKU."
+    }
+  },
+  "updated_at": "2026-12-05 20:41:38 UTC"
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "status": "manufacturer source extraction; no CAD placement",
+  "units": "mm",
+  "source_zip": "raw/sparkfun-max-m10s-board-v10.zip",
+  "source_member": "SparkFun u-blox GNSS MAX-M10S.brd",
+  "source_member_sha256": "3f36447f1bff6d0deb22dd5970547d8b566c3cbcca35acead0b8bf54aee3fc85",
+  "board_nominal_xy_mm": [
+    38.1,
+    30.48
+  ],
+  "outline_wires": [
+    {
+      "x1": "38.1",
+      "y1": "0",
+      "x2": "0",
+      "y2": "0",
+      "width": "0.1524",
+      "layer": "20"
+    },
+    {
+      "x1": "0",
+      "y1": "0",
+      "x2": "0",
+      "y2": "30.48",
+      "width": "0.1524",
+      "layer": "20"
+    },
+    {
+      "x1": "0",
+      "y1": "30.48",
+      "x2": "38.1",
+      "y2": "30.48",
+      "width": "0.1524",
+      "layer": "20"
+    },
+    {
+      "x1": "38.1",
+      "y1": "19.558",
+      "x2": "36.576",
+      "y2": "19.558",
+      "width": "0.1524",
+      "layer": "20"
+    },
+    {
+      "x1": "36.576",
+      "y1": "19.558",
+      "x2": "36.576",
+      "y2": "10.922",
+      "width": "0.1524",
+      "layer": "20"
+    },
+    {
+      "x1": "36.576",
+      "y1": "10.922",
+      "x2": "38.1",
+      "y2": "10.922",
+      "width": "0.1524",
+      "layer": "20"
+    },
+    {
+      "x1": "38.1",
+      "y1": "0",
+      "x2": "38.1",
+      "y2": "10.922",
+      "width": "0.1524",
+      "layer": "20"
+    },
+    {
+      "x1": "38.1",
+      "y1": "19.558",
+      "x2": "38.1",
+      "y2": "30.48",
+      "width": "0.1524",
+      "layer": "20"
+    }
+  ],
+  "mounting_holes": [
+    {
+      "reference": "H1",
+      "xy_mm": [
+        35.56,
+        2.54
+      ],
+      "drill_mm": 3.302,
+      "source_package": "STAND-OFF",
+      "head_ring_radius_mm": 2.794
+    },
+    {
+      "reference": "H2",
+      "xy_mm": [
+        2.54,
+        2.54
+      ],
+      "drill_mm": 3.302,
+      "source_package": "STAND-OFF",
+      "head_ring_radius_mm": 2.794
+    },
+    {
+      "reference": "H3",
+      "xy_mm": [
+        2.54,
+        27.94
+      ],
+      "drill_mm": 3.302,
+      "source_package": "STAND-OFF",
+      "head_ring_radius_mm": 2.794
+    },
+    {
+      "reference": "H4",
+      "xy_mm": [
+        35.56,
+        27.94
+      ],
+      "drill_mm": 3.302,
+      "source_package": "STAND-OFF",
+      "head_ring_radius_mm": 2.794
+    }
+  ],
+  "approximate_sma_full_assembly_xy_mm": [
+    44.196,
+    30.48
+  ],
+  "note": "Native board has an SMA edge notch.38.1mm PCB length excludes SMA body overhang.3.302mm drilled holes do not establish a permissible screw head; inspect package copper/component clearance. XML coordinates are vendor-origin coordinates, not chassis coordinates.",
+  "vendor_file_eagle_format_version": "9.6.2",
+  "extraction_runtime": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "extraction_scope": "standard-library XML reading; no Eagle or CAD application execution"
+}

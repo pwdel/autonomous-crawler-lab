@@ -1,0 +1,937 @@
+{
+  "stage_id": "mechanical-system-cad-052",
+  "run_id": "052-run-01",
+  "cases": [
+    "nominal-selected",
+    "worst-supplier-print-tolerance",
+    "service-extraction",
+    "old-box-negative-control",
+    "commercial-comparator",
+    "larger-pack-adverse"
+  ],
+  "source_repository": "https://github.com/pwdel/autonomous-crawler-lab",
+  "source_commit": "ed665dc16c6b91c9a9619502ea1856c31746be51",
+  "inputs": [
+    {
+      "path": ".github/workflows/mechanical-r2.yml",
+      "sha256": "d10039ed82c0d0c58e8f3aee75e22e96486ac07821b887a05436e3b56c3fff8c"
+    },
+    {
+      "path": "configs/interconnect/construction.json",
+      "sha256": "ec1e0904056f95337a1706d7e2d276c77be314f28889834e2165bbc740d9b785"
+    },
+    {
+      "path": "configs/interconnect/model.json",
+      "sha256": "a9acc605d2efb88696ac7d017ede786c8063fc16db719d9a51ca42e005db235c"
+    },
+    {
+      "path": "configs/mechanical-r2/assemblies.json",
+      "sha256": "ffb955aed87ced5dfc6fb0a5916d2173f7eb72920225bcfd00e7755f56d31aa1"
+    },
+    {
+      "path": "configs/mechanical-r2/cad-requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "configs/mechanical-r2/comparator-source.json",
+      "sha256": "80f43e155a856d02932e5cffc2e0115a7cf7e31c9b130b677e81b25b22555fb1"
+    },
+    {
+      "path": "configs/mechanical-r2/protocol.json",
+      "sha256": "33098e8c242a184bb2934ad8ba458abb133d41a83fad480d699ebbaf2f6ec877"
+    },
+    {
+      "path": "configs/mechanical-r2/retention-placement-freeze.json",
+      "sha256": "added5ed2542a1ba487bb43b91141900d8c734eff8039b43f8af5c200c2c4b70"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-molex-application.json",
+      "sha256": "60ff9e0bc8f928a0d50f371652426758160489a235859e3405563f1cd1db9c77"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-paths.json",
+      "sha256": "b1527d804f49841431fac4c0c70d64c2f6d7bde366f9883085fd9c000493701a"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-placement.json",
+      "sha256": "47b867c5062b8d322364f8b118dddaa3dab9c7e06d5d51eb9ba082791e177abd"
+    },
+    {
+      "path": "configs/mechanical-r2/routing-planning-provenance.json",
+      "sha256": "0e36b4b59d4ff6c9d4915130e63e6026528cd0890f27ca48f201bb09acb24c3f"
+    },
+    {
+      "path": "configs/mechanical-r2/selection.json",
+      "sha256": "e65e5b15cde9cc340c14b61206f3526ee077e30a70ef49be94d8cb2f8e696620"
+    },
+    {
+      "path": "configs/mechanical-r2/system-docking-pin.json",
+      "sha256": "5d37ba143658e0e4abf6ab425d49556d02791d63ba48474b0e56c457b1177214"
+    },
+    {
+      "path": "configs/mechanical-r2/system-placement-freeze.json",
+      "sha256": "0d1695a608bf0d55083897f70a118b8cab0f725e176b0b691b3c791735d5e5d6"
+    },
+    {
+      "path": "configs/solar/revision-cad-protocol.json",
+      "sha256": "f0daa9c832ec53676b53ead709fccb54796ae6388dcbcfc47ea25dfaab44c2c8"
+    },
+    {
+      "path": "configs/solar/revision-inventory.json",
+      "sha256": "b31bb5c90bf1e9bc3c8fbfe4b6cb483ed389da2f917461138029999c50264da1"
+    },
+    {
+      "path": "configs/solar/source-cad/P126_3D.stp",
+      "sha256": "a6aee577dab9c66c5f679ad6f324bc2c45dc0b6d53e6f80dd59b7176f5d505b9"
+    },
+    {
+      "path": "experiments/mechanical_r2_cad.py",
+      "sha256": "68b225928b128cf706c0c087cc40d2d968bac6df3308377bd17daee133453483"
+    },
+    {
+      "path": "experiments/mechanical_r2_docking.py",
+      "sha256": "e45f56053ab08c3ff463e591ec4f6bf90d9d1e6ee12bf8068cea1bdf88f4373c"
+    },
+    {
+      "path": "experiments/mechanical_r2_exterior.py",
+      "sha256": "180ac6a6fcf48907543604f357398b1b0e77f750cc7f3f6352b3b042847c7eae"
+    },
+    {
+      "path": "experiments/mechanical_r2_geometry.py",
+      "sha256": "b72093478c9fc8530b57cc708dc90f6da8aa1249100b2061b7970df3a2459462"
+    },
+    {
+      "path": "experiments/mechanical_r2_inventory.py",
+      "sha256": "16cfa8e62a99dec9053d7fa40303d5d846ccde8bbdce998c34260cc285059307"
+    },
+    {
+      "path": "experiments/mechanical_r2_routing.py",
+      "sha256": "2bb5ac5890f6fc8c353653b6ac096c2196ff9b66934f29bcd05b31540388ef55"
+    },
+    {
+      "path": "experiments/mechanical_r2_study.py",
+      "sha256": "671dd10eda05ab46dc2c4c610000342604f7a3e38157abe58cb822193c8c7ff9"
+    },
+    {
+      "path": "experiments/mechanical_r2_subassembly_run.py",
+      "sha256": "42453a530056359312fabeded5e7c5c1574e2fa421e12a5c97bbfeed3a6dabda"
+    },
+    {
+      "path": "experiments/mechanical_r2_system_cad.py",
+      "sha256": "219d194182965096600e833024e39edc0ba0ec422c1994dd4381ccaead0f14c5"
+    },
+    {
+      "path": "experiments/mechanical_r2_system_run.py",
+      "sha256": "8648cefda4711558612a14ece6ab2dddc1809a9861d7c4e288f9447e00303a54"
+    },
+    {
+      "path": "experiments/mechanics.py",
+      "sha256": "6f96ca661220a7cb92de8a6abc55fe1989af1ea0224f73b8af2aa7851fde4364"
+    },
+    {
+      "path": "experiments/packaging_cad.py",
+      "sha256": "82d828020e95623f580cfe1a498dbd572fe14a472396d4022272661207e3838e"
+    },
+    {
+      "path": "experiments/solar_packaging.py",
+      "sha256": "cd9e30dc75fc8ea9b9b520b8eb66ab0204ad6dd8b971d1fa0e5fdf96e82eee67"
+    },
+    {
+      "path": "experiments/solar_revision.py",
+      "sha256": "d8356e77e979f89f2abbc0a16b705ed78e5e9b1f5f4329b07be86558d2b78807"
+    },
+    {
+      "path": "notes/mechanical-r2.md",
+      "sha256": "24c71d298ad684df32524a1394547a8087ce44452e9eaaae3d0bb4db43552144"
+    },
+    {
+      "path": "pcb/export_glb.py",
+      "sha256": "7213804efdcc6d8772d985f50358c6638248802731125ca201025a460c66d9e2"
+    },
+    {
+      "path": "research/events.jsonl",
+      "sha256": "42934e47698adcb22b8546718882ed9ef78b73e55b747955149a33e277f0d840"
+    },
+    {
+      "path": "research/evidence/mechanical-subassemblies-048/independent-design-review.md",
+      "sha256": "3db6174c29d2035b877e4dbfb8eb38616d44600dfb727d541bb91a99af093241"
+    },
+    {
+      "path": "research/evidence/mechanical-system-cad-052/pre-execution-guard-review.md",
+      "sha256": "1776146d6ad2cfe8484bff6acfe00efd381992f96d93cbb345a2f1871ec3992b"
+    },
+    {
+      "path": "research/notebooks/mechanical-subassemblies-retention-051.md",
+      "sha256": "ade1b56e76cd837fdd07d1a60f92a678003bb3ecb56919945916b40624f00014"
+    },
+    {
+      "path": "research/notebooks/mechanical-system-cad-052.md",
+      "sha256": "69bee90a15ac71819abafeaea72cf1f0e13ceb39a6b64ddc1cef0f638fc579e9"
+    },
+    {
+      "path": "research/registry.json",
+      "sha256": "1f14374d6032dbab8e99315d9d11aa09d75f4f566996d093dfb570b60ffcb4a8"
+    },
+    {
+      "path": "research/source-map.json",
+      "sha256": "a36ac7044c02b91308aa80e0bb1643cc10a6b053344345c15d007520d891d96e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/970250354-product-confirmation.json",
+      "sha256": "1b52c443437e0aa3f8523e4b7250b2896646059032b403e1a92891ea699870b8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-carrier-bom.json",
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-manifest.json",
+      "sha256": "ed43aef5f438a4206594cce61331a406d4f2d4dfed8fb79fa61b70a619698dbc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-placement-register.csv",
+      "sha256": "63284c70fc614c22e08ff8bc182073b741ab70b82f4a2c2f1f71dc6317d5af6b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-decision.md",
+      "sha256": "4e1c4b94f3d2a8d58b4fa1351d785dff6fbb6970b10e4609f34f74aed7673a76"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-family-operating-instructions.pdf",
+      "sha256": "9a6d5ceab1fcdbf72611490cc443c6f0150c23629592ae0fd28c43005ae35cce"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea222s60x76gt-manufacturer.html",
+      "sha256": "a4682cced28201648a1d9c841d7c33611ce0b2de02339a5d4ecf98cb5d415be0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html",
+      "sha256": "3c6f5ac66ee109e48151c382041abb550949f4503cdb89006479eb4e47cef59d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html",
+      "sha256": "6f7bdff62b51a3e0bb2d7856d2e29c9c647d76d8206bf5a1e89502ba09f6c03d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea50002s14nv-manufacturer.html",
+      "sha256": "ee351348cc112db2965e784c6352a13c5e55063265ad844af971c5e80e5a4cdd"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+      "sha256": "22311e89785514b84dabc58fd1e92b4c50e6b49673928c0bc6450cf467046f95"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/component-dimension-observations.json",
+      "sha256": "62f31cac64debe12d05e5dc7277a6ffbf9928d27eecf48066822b7a45af123e2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/component-dimension-source-manifest.json",
+      "sha256": "546b0c9245e2596511b33938af46b5540081ba42b65d3054d3b701a69397b904"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/findings.md",
+      "sha256": "2865a7520c05e0ab26e0eca7c4ed0d8757ef0d342cd75c936e0c80e11a0edf36"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprint-source-manifest.json",
+      "sha256": "cf33532704cb0acafc71d3c2742186180a5f1e600c6967dbffec75d6c02ee8c4"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Button_Switch_SMD--SW_SPST_PTS645Sx43SMTR92.kicad_mod",
+      "sha256": "7a6668d9d0ba101aca22818a7f7d2affbb011885091ef61c36638eff94875214"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0402_1005Metric.kicad_mod",
+      "sha256": "0403382fc4583ed510b461b1fa4a36dfaec6f4c0d9b1a67e6b0027837a54e1b5"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0603_1608Metric.kicad_mod",
+      "sha256": "fe0dbfefbb181a0466f93a8de52d84ba7b00fcd9acdbb69575f4128a0af4e405"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_0805_2012Metric.kicad_mod",
+      "sha256": "62775a51fe74ba7f1b572de327bdbd3fc92582721b2abcaa47787865590d89cb"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1206_3216Metric.kicad_mod",
+      "sha256": "b2e4a08e3aaf40bc587090190c0e3969e962d7ae962c172cce0581ae8327651c"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_SMD--C_1210_3225Metric.kicad_mod",
+      "sha256": "e1dae516e079b70c4736d001fb81bfb4ef5f9c2a37c8175223a44f83a04ff75f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Capacitor_THT--CP_Radial_D10.0mm_P5.00mm.kicad_mod",
+      "sha256": "9d9997d54ed746a52e212af51c3c6a4e3e3e7eba9696d8b5cf606ca29ff429b0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_JST--JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.kicad_mod",
+      "sha256": "e8603dd6c4d08fd8a1c2ff4ffb097ee573fb5a888488c0981b64b013e9f15d9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_Molex--Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal.kicad_mod",
+      "sha256": "b0a5b9ae879fad87f0d4e2e9aaad172e945fb05057c1dd249af52bd3786e2b22"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x02_P2.54mm_Vertical.kicad_mod",
+      "sha256": "5301303268f72ba9cc94b7fdbac355951933e6854272ce8d300b679b86b5d45d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_1x03_P2.54mm_Vertical.kicad_mod",
+      "sha256": "e5f24b6fea852f86171042806da48490229c9c8025b6d266b8cad6485b26e79f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinHeader_2.54mm--PinHeader_2x20_P2.54mm_Vertical.kicad_mod",
+      "sha256": "0d860de8c4c7b7413ad8b13cf4f1aa389bafeec053f4004834c98c1b95582cd0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_1x22_P2.54mm_Vertical.kicad_mod",
+      "sha256": "ab3f457e80d07e56bc73db6ae81d4b524d05bca757cc95012f28bdd0393951bb"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Connector_PinSocket_2.54mm--PinSocket_2x20_P2.54mm_Vertical.kicad_mod",
+      "sha256": "a48bc586f3c2cad420273c1ae750874fd9604c47ea97d22f20fddf1f4d6b810b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-323.kicad_mod",
+      "sha256": "03669ee95335b8ad49c3458e5262e7c2fd7ace6fe481bfd00f46b6f2f32abc8a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Diode_SMD--D_SOD-523.kicad_mod",
+      "sha256": "0ccbea121afcb4fdc50836ac0020ab8f2a6d958cc722d7179f7079ae38be5825"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Fuse--Fuse_Littelfuse-NANO2-451_453.kicad_mod",
+      "sha256": "4d7971c5346420f32946d8f6f19189db0074a717fa4ad9566c72a60c7c21cb84"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XAL5030-XXX.kicad_mod",
+      "sha256": "92ff22d3cd6d396cb55a5be65cf4ba1d5ef45247dc673c5ec2fcde91794871ad"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Inductor_SMD--L_Coilcraft_XxL4020.kicad_mod",
+      "sha256": "58bbe508cee2d928b1645cec09fc191db48328b3f9f47dd75cecaea5e746ffb1"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_RQM0029A_VQFN-29_4x4mm_P0.4mm.kicad_mod",
+      "sha256": "83c140e990da83313c39642a345e5aaa8d57f33ddb8a0351fa13eeb6d1556e0c"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--Texas_VQFN-HR-12_2x2.5mm_P0.5mm.kicad_mod",
+      "sha256": "0c853fb0cbb9d34ea7cdbb803ed170612e87f921dcc21cc9526d75d0c96ffc60"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DFN_QFN--WQFN-38-1EP_5x7mm_P0.5mm_EP3.15x5.15mm.kicad_mod",
+      "sha256": "a25782e49f707d681857536058c170bb42d99e4e38ef46ea7faa687619fb85ec"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_DIP--DIP-14_W7.62mm.kicad_mod",
+      "sha256": "45cf0d69e6038dc3015e395a519a24069fcfff2d70340934683d4241b2098762"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--MSOP-10_3x3mm_P0.5mm.kicad_mod",
+      "sha256": "c179dbee33613027667b07b4dba02648f193fc65f63616c9d73d6f1162c6bb9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--SOIC-14_3.9x8.7mm_P1.27mm.kicad_mod",
+      "sha256": "a885b619b22880c9559522d2bf865b059d80453b95a98defc9e6ceef284da1fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_2.3x2mm_P0.5mm.kicad_mod",
+      "sha256": "dca72da69de3263affb64fd1abd218db3cf30ff727c784b3f02c8c588a2875a8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--VSSOP-8_3x3mm_P0.65mm.kicad_mod",
+      "sha256": "0911222e671ec47304eb415d513b11545ee599b21052df7b00eb070f21d0911b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SO--Vishay_PowerPAK_1212-8_Single.kicad_mod",
+      "sha256": "fc1c7002790fc35206eb7709e2835934cfde6213c6ff2b79be3eef7feb23ee36"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_SON--Texas_S-PVSON-N8.kicad_mod",
+      "sha256": "568abb4f5f5643db3614283f76f75777fa47d862e093e6fdf54374b7974745dc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-5.kicad_mod",
+      "sha256": "455a3f7c3e5eb5b8847eaa5df23e18651e78ab9f75afd09a0883758a0d901761"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23-6.kicad_mod",
+      "sha256": "f341c73aac9dcb553456f68bf3fee3d26eb14acf6d8a1cae82b50418fe1d71ca"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-23.kicad_mod",
+      "sha256": "0d88c86c1b6d8c1aae4aa8c09386264c089d4451a128b6ccd63ed253f4300b15"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_SMD--SOT-563.kicad_mod",
+      "sha256": "787def5a43a0ae8e456265448f63b3b2e1390516eb2fda17b955a431fa722047"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Package_TO_SOT_THT--TO-92_Inline.kicad_mod",
+      "sha256": "19731cf8b8c297aa1405bb1441d8b9e1828eddbe919b0084f9dbfac29c9a36fc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_0603_1608Metric.kicad_mod",
+      "sha256": "7190ac4a00125b807e54129ef0d87d87f2a658eeb74d025a7028203419b09f23"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2010_5025Metric.kicad_mod",
+      "sha256": "5bcbaf3a7798d3d1b8dd2bf0293dad98ef606efa5787149a542c5661c3a59725"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_2512_6332Metric.kicad_mod",
+      "sha256": "abab4bf8eeb3ed03061d8eeb56b542cdac074ce8a0ace0f9b06e933c0b48f297"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.kicad_mod",
+      "sha256": "49f6162b76753dfe22cff076fe37c57282fa7e65118d7a5970436cbd59b78275"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Resistor_SMD--R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm.kicad_mod",
+      "sha256": "7505ff54c1f0d454dd36b05cd091d8127d796d953ca41a9913794c2add0f3182"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Bourns_SRN5040.kicad_mod",
+      "sha256": "a599d0d31c9bf7ed7188cba3fade67b06134101e9dd9901e0f8457242f465856"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Carrier_Wire_Lands_044.kicad_mod",
+      "sha256": "dc2e88d47c197c952567669137e37ae2aa329d8d51339eca7d5aaf9225b792a3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Drive_Splitter_Lands_044.kicad_mod",
+      "sha256": "f9f7e06f402bb62afef4fc872f96936c492ff3b96980bcc47cd80b06a6909288"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--ESP_Fanout_Lands_044.kicad_mod",
+      "sha256": "0f22d81e059d0544bf3fb15ffdfe5800591e1dd33cbe4c8b4a6b21d2fc21145b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--Infineon_TSDSON8.kicad_mod",
+      "sha256": "f8bf5cbf66675b8c4c72959c4748ed37822c31b5069e1c406392898db0de1b57"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DNH0008A.kicad_mod",
+      "sha256": "1e42b02d8e03ed5480eb9bda2991913399f07430f3cf23d94b3bbc78b32f6c59"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_DRZ0012A.kicad_mod",
+      "sha256": "46342648bc4789a691ee6080b727e52ef4d04bacfedac7fb11f05d72f32f98e9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RNM0015A.kicad_mod",
+      "sha256": "191827c47f75798a2db9b6315344a4fab49646bb7ed16cd2dcd2705d90b76fb2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/footprints/Rover--TI_RPW0010A.kicad_mod",
+      "sha256": "4d13b0278caabc17c3b8dc084956782fb9d89ec4f422b1831ce124f3221f5eaf"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-inspection-manifest.json",
+      "sha256": "dc6122b4f8d3201cde2aadc989493864abdee7817449d54858971586f8484741"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-observations.json",
+      "sha256": "514cdbbf3ffcefbdf09495f9d6b338ee013985eb428d476c2853bf47dba2a56a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-source-manifest.json",
+      "sha256": "af2d0f534d042c4ae633e68e8119a295f69345c5b3c214f656e845de98f8e476"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe.json",
+      "sha256": "a4b03a2f2f963bf812c35f83a107fe0eb059f2162554431b7b661987d97eb703"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/source-commit.txt",
+      "sha256": "8ac6d26e35ece5a8f0858689b7c21316b0bdb5f431a022e3ded21ddebc1dee98"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/synthetic-toolchain-probe.step",
+      "sha256": "00eb26eb8b4aa7dd1d19c5b9c899765c39db9f4b8d1bd71475ecf0757c2ea09b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/original-user-goal.txt",
+      "sha256": "39f4c6e64653a40a41b54e60553ccd4806ec47d6752aeefe60315ada4eec3e4f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/ck-7000-dpdt.png",
+      "sha256": "76cb87ec29275584340c41670b6d2313b1761bdbe7ba57720a9cfb478008f1f2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/esp32-v1.1-outline.png",
+      "sha256": "4d7719650377fddff45925731f6ea9c8be93ee53c000b041e6e2082649e7c3f6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-610.png",
+      "sha256": "60ea9d61b9c2d003f6e9fd5269dc2d14c632ad2ecec565b65256b0a13be3e87f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-976.png",
+      "sha256": "7573ec451fe65288095d9905b2669920c49601f4beeb53316edb057c3b90fdd8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43020-family-via-rapid.png",
+      "sha256": "e3f48b0767e6c5ad496f50023a0e10b21d6f785c112227390a250247b119091d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/molex-43025-family-via-rapid.png",
+      "sha256": "a5b9fb30559129eacdb4e9e6b492f1f945762bfc49ae695b7fa5fdf32ac3b5ef"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m-detail.png",
+      "sha256": "84ad418c899979e6e5fb7df95ad778bdf3ae00d7f214620ff1368f6dd31e8bb9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m.png",
+      "sha256": "6f4a73bbfea733baf3c923cc3bda0b225297383b0e752d2cf245debcc0cca85e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-onepiece.png",
+      "sha256": "45478eb0b9517378cb2a524a13cd62f4c64d0c78ae1e1cbd6cc641967144f881"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-switch-blocks.png",
+      "sha256": "9d0259ec84fb38a1929c1eab0e761a9a322ff40dffddf41d2d9d79c9f4b56ba2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/prusament-petg-properties.png",
+      "sha256": "c3329447f176b3cd4ee6f2647efd1addbffe5d00186ebd0a24d3a03389eaea35"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/samtec-ssw.png",
+      "sha256": "697f71834723eb44ed624eafd9da0d4f34c4a5a40d4706d8d25874a1fb7a6bd6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-cautions.png",
+      "sha256": "fc607246619014437a128b7ca1c5a29d6d271e65a4dd9127a66e24b76b8012c7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/semitec-at-manufacturer.png",
+      "sha256": "deb04968d14343f29deb21552b16b295bc349e36d6cc675669428c0bf3ac5fb7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/hammond-1554VB2GY.png",
+      "sha256": "623e88e0a514fabfde92377cad9ae6c8857fc5f9db039d849aa5f69565a280d0"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-camera3-standard.png",
+      "sha256": "7826a0465af33b532e7a4a68cbe763a72d1c0895b194705c6ee8e9cf605cd46d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-mechanical.png",
+      "sha256": "7d468cd2191ef0e71dc42e55a31bcf8b3d30d0360012cc12025ec8b68474f7c4"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/rpi-zero2-physical-spec.png",
+      "sha256": "461bf568386db1ba39af1704ab688505e37c35469dcdc2e09b8ca5d666bd757f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw-source-manifest.json",
+      "sha256": "8ea55c7f90924040a81c26cdafb00f56931c10f3b549a1075214128d8b437319"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-manufacturer-page.html",
+      "sha256": "6a1b2613811b2ab7803008d0472fcd34e4a84e7fb1863ba71acbeb3ef50c22e8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-spec.pdf",
+      "sha256": "f9bbf62f1ea4a59c0fae963f145071bf12f469b0bb59de90920bb08296650594"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/bourns-srn5040.pdf",
+      "sha256": "7f56bd887b5ac0f9b6af9b9e466ddee5b1773e175e641debd83fbf6722a219de"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/ck-7000-manufacturer-via-rs.pdf",
+      "sha256": "769d1fb2d3346d8ca221124168589acb6ef3b0abc06a6c95cb6296bee79a8098"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xal5000-dimensions.gif",
+      "sha256": "97b4af0cfe2a6ef61ac8b465a2e88e00f7c904d8a1b28917238a06c312c7894a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/coilcraft-xfl4020.pdf",
+      "sha256": "6dca915ac1daa47210f7708a7540221ffef4f34a88a8621c94bd50cdf48647e6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-outline.dxf",
+      "sha256": "02c88dea5acf89ef20c8073acd19f1c5fd1ac908fc57a5c0fd005cd021304983"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-pcb.pdf",
+      "sha256": "3f67160841a5a730297b754befab33344c8fce5318950d688717dfc999dca562"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/espressif-devkitc1-v1-dimensions.pdf",
+      "sha256": "5cae10183739d8221ad51a12332585b94b3079ad3fe2231a48c07aa1f51eeef3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VAPL.pdf",
+      "sha256": "1e6ed4ba7565f12bdf9b42c70c4c1586a958668a7e29967c0233754b5816b875"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf",
+      "sha256": "912b26604ae70d3fc4b021dc60ad4e3b82ba2ef102bfeaee1036fda5c76e1986"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-610.pdf",
+      "sha256": "5ee523aa0a77faa692a0ecdb3c9a639f1d66df21d93ac76a67dfeabd5fbdee88"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-976.pdf",
+      "sha256": "16212ab5256bfe0ec8c4181a9a967ddff583c2c0cabd7fa20d2dc6d28780d048"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43020-family-via-rapid.pdf",
+      "sha256": "454158390397aeb24de76b3b0a1cbb35ca53dd00f7a6f32257e36ecbb20e186d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/molex-43025-family-via-rapid.pdf",
+      "sha256": "6b849a244c4d52b75411878e0b1ffc1f34fe1660b2d3551a52f6f6ee6edaf767"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+      "sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-dimensions.jpg",
+      "sha256": "320ea26be93a80a4ae22ec172906562cf010d03b332fbfff34ec68ec40f2953d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-product.html",
+      "sha256": "2375c6b3a3cd0612aa793e9c0072890a03e32db4a5632cffc2256afa44f8bfbe"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/pololu-2850-specs.html",
+      "sha256": "25d7eb09c0e3f6d6f59c4ade2265ce895c47fa0c1de69f3636297104ec7b37c3"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-product.html",
+      "sha256": "c1af11c58353b9c9f476ab955b12d0245cff1dfa6062b6ac072bb8484984e02b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf",
+      "sha256": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-camera3-standard.pdf",
+      "sha256": "bde27f5ab38dd46aa05713bbb17c6e8acc4cb1d48ff9109df511256f6fbc66ac"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-mechanical.pdf",
+      "sha256": "58a9cb559ec2747af2581b0e0a95890fabc3d2c627c8192b7b485f612345692d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/rpi-zero2-product-brief.pdf",
+      "sha256": "503f348880c00c543e99383ca8759a0b60c1b511cc3c27f216720866159a2bff"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/samtec-ssw-series-drawing.pdf",
+      "sha256": "890f20796637b7947c7655aabf919d055b56988a01c20338b635f2daf35b051f"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/semitec-at-manufacturer.pdf",
+      "sha256": "389dc527ed8d783cbbf94db460504e26d17993020d8d3627056499a9264b3262"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-dimensions.png",
+      "sha256": "b741e4da55c205a83a9871a2390fa6dadd3eed5ef5669f216fabdc717d5bf1d1"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/sparkfun-max-m10s-board-v10.zip",
+      "sha256": "a2330e5eaa0945a5bfe16160c63b43e876352cc9355e43339d73bfdc1f57306d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/raw/vector-fr4-catalog.pdf",
+      "sha256": "115ad5dc53a32e0f07222c05443644d8197e4a9a8401978f44927698e661d87b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-inspection-manifest.json",
+      "sha256": "6cca5ca68297f0e9ad479a2261751d0ff395363ffa972d181b2482502f8cde0e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-observations.json",
+      "sha256": "47be1be514a385a191d601d1fa7c47d2310b3d13690a17fe3826924876d006b5"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/retention-revision-source-manifest.json",
+      "sha256": "e5864b61315b70afdc546a20da7af76a46ad9c53cc0beb99c5e6430184b27a0b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/rpi-zero2-source.json",
+      "sha256": "488f17f350079f608b4febeb9711e8cd10e886c8bfc651e8c0a1d2433592fa1b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/signal-wire-candidate.json",
+      "sha256": "c185074304126e712c43c9770aed140f4ebea9c4a68dd790468542b2a62084cc"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/source-inspection-manifest.json",
+      "sha256": "6cbfe8bba1f4228a702ee606e145dc40d2c3a3950cfb4072bc852d4711cbbe9d"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sourcing-observations.json",
+      "sha256": "912dc6b20813f0bb3eba83bfe493dc5075c6881ffa32d222a5a53a5330cd7cc9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/sparkfun-native-mechanical-evidence.json",
+      "sha256": "5259da497857352d6ed1dd63633a943af77645da21c7f277bd04a145cfbf9b94"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/integration-observations.json",
+      "sha256": "038a7e947fd171fc4ddf427c46af88f2fd1cb75273cd259add1506a611302762"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/alpha-3053.png",
+      "sha256": "25f18d67c9f7981bb387b77a06af40a44d5c8530790080c51b2e10ae08f18db8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/easycomposites-pultrusions.png",
+      "sha256": "570a4dde474c367cc0ede058099f7799c2f48073ddebf18eaf766ebe98b25d38"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page1.png",
+      "sha256": "f5e47ee1bac00b14b2080c97c7ad24e2077527034135f6641c2683b473fcfef7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page2.png",
+      "sha256": "b5c08f86057dbbbab95a8cc6ec36c73d8aa6e96aa0c014efdc0fa820f7bd99a7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-14.png",
+      "sha256": "cd119aeaecc4a68036eea3c2354eedd6a59c436a104f4cb74b681864de25292b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-page23.png",
+      "sha256": "0ecff3e460bdef06f86f9043a55db65f19d40ff4dbcf830bd8742843e8e75f1a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page4.png",
+      "sha256": "e9cc77d15934156950c6dee6d6797fe04c2cdbba15640d7edab9d6ad7dcd1248"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page5.png",
+      "sha256": "bd38f8ec7201edbd382653e3cce5bcba663b863e8b06f4538ebb4c8666f6738a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page1.png",
+      "sha256": "36d25d670830f98c4f4f64f7be6deef3deef5695f832abe82d2dae5fc5587668"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page2.png",
+      "sha256": "2d71e6362a2ccf6e3b0b961353f60c7a4d5422d559dee6d316bbddefd11ad9aa"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-54-00060-page1.png",
+      "sha256": "80d9828fe0264ded05f9e8e87a0dd36a8d16e80cd514ef4e93138fa22d36daf9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/alpha-3053.pdf",
+      "sha256": "a434a0fbbbbd96df37c7feae07d35874e4cd86ec87feda7434f9769e8e18d537"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/easycomposites-pultrusions.pdf",
+      "sha256": "d8f0272ba3babca19eb0a342048111f59d373c7654f0c67ba162313eb729fa5b"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-6116-drawing.pdf",
+      "sha256": "092937bfc9d9ec99f46f89fb6eb234bba2e9df7bc988509857bfb1a7e142efd8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pin-catalog.pdf",
+      "sha256": "5ad66d275f130650f22fd86a6afb956497788cb4ce24207a80cfb3ee22e8e9f7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pins-catalog-page23.pdf",
+      "sha256": "a3b7fc78d4bfdf7c6ee8b3b8e288c1a94e101d52c8c2753fcd36f43f57d8b47a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/rpi-camera-cables-pcn36.pdf",
+      "sha256": "b036e74dff1b2328a365e074620af38b0503e988fae27e24d93779daba311dc6"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-10-02875-revA.pdf",
+      "sha256": "4e93a18764e61b384b76e21b62eec5bd629e88b4976531b74ff34c0667040194"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-54-00060-revA2.pdf",
+      "sha256": "660ca24ef2a009203e7551a00bc009af53bab87fd5cdd829463912295a2ad48e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/root-source-inspection.json",
+      "sha256": "de7b90db06ce76bc067399c6f194f6523cb94c32d8d96f1bd85da97846f5a3fa"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/root-source-manifest.json",
+      "sha256": "3f2d47a102f7d23a119e4ec208faf7c4fab5aa0e8fd2653a10170f40f6f97fa7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/aurubis-c11000.pdf",
+      "sha256": "f60cecde75dde2de568d8fc9cfffe03476ab4616e6b94453622d15112389aecd"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/component-links.json",
+      "sha256": "18bea93b111630e46e96cbc44ea6042b3323a3351e0a1d04f440af39052e0ddd"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/custominsul-sheet.html.gz",
+      "sha256": "2d8ba1b71a2bfca454a4f6b998dfa739fa6bc49898b768a16abe490633e188ed"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/manifest.json",
+      "sha256": "0b6fb5925690371abc076e4db32d7fca73fb45aa8c396154908f24f88ec9265e"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/millmax-3305.pdf",
+      "sha256": "bf5f9fc7138dbb9ba3d830b2d420f8a7ae5b7c1532bb169ed1fb0221f1853a1a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/sheet-stock.json",
+      "sha256": "cddb8014bf7ad4b254edd5492bb3d0475231a5c121d3c5fb52f2d1b0dbd422ff"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/takachi-c-series.html.gz",
+      "sha256": "309b51386988b9fa8a76db70483d2b4a25efec2f380ee70fc340f31290c95b4a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-system-2026-12-05/takachi-panel-catalog.pdf",
+      "sha256": "88383002dc2fe8b0beb54ed51b5c430a09b419ddd9557f8c4b451b9df59b6530"
+    },
+    {
+      "path": "research/sources/solar-2026-12-02/sources/P126_ds.pdf",
+      "sha256": "5d3b3f08d3aa388608cc335b44caf0ae2270fadeadc811807ae3f77f95c2be10"
+    },
+    {
+      "path": "research/sources/solar-revision-2026-12-02/maxtena-100-00028-07.pdf",
+      "sha256": "427623de6065df21064304b6dc9d846e623cd1e26f2c2e5ea08a08d16c45d1fb"
+    },
+    {
+      "path": "results/junction-carrier/run-05/carrier/complete-bom.json",
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e"
+    },
+    {
+      "path": "results/junction-carrier/run-05/harness/complete-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc"
+    },
+    {
+      "path": "results/junction-carrier/run-05/harness/wire-cut-list.csv",
+      "sha256": "9aaa22e09727bf51546af4fb39b2d02d3815ecef5eaa54c9691aafb0701fdf47"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/design.json",
+      "sha256": "added5ed2542a1ba487bb43b91141900d8c734eff8039b43f8af5c200c2c4b70"
+    },
+    {
+      "path": "results/solar-routed-clearance/revision-P126-camera100-upright/base.step",
+      "sha256": "6e81b6d293b619df12eb2c7382e354369ab93a7a8aa444ceb070f75686e5ce45"
+    },
+    {
+      "path": "results/solar-routed-clearance/revision-P126-camera100-upright/lid.step",
+      "sha256": "79d03b6f442de89132ede60ffce9b9330313eb003e4a36d16fc698c3963e499a"
+    },
+    {
+      "path": "results/solar-routed-clearance/revision-P126-camera100-upright/report.json",
+      "sha256": "52f08633db27bb21b46ca4d4891ca4f05c6c40e38bc747207f5dae3dde6b388e"
+    },
+    {
+      "path": "results/solar-routed-clearance/revision-P126-camera100-upright/tray.step",
+      "sha256": "4e77ba0f6a0a4b08c42d4ad710795115c81446cdeb200a6e9fb99359c7b9f49f"
+    },
+    {
+      "path": "tests/test_mechanical_r2_cad.py",
+      "sha256": "f6539a3d0a82c5137b3c67d6cd2c3b4b36eec790222562a07c97f6dbdda6d568"
+    },
+    {
+      "path": "tests/test_mechanical_r2_exterior.py",
+      "sha256": "b787b5137386dc408006a2c0e6c34d39cd3e1460c10901e0ff78b7c4830108cb"
+    },
+    {
+      "path": "tests/test_mechanical_r2_geometry.py",
+      "sha256": "628525840c30f66440d209dbef73f12ec1f5b93ec2c7ac38712fb9aeae1c51cf"
+    },
+    {
+      "path": "tests/test_mechanical_r2_inventory.py",
+      "sha256": "bc1a2446974f748d114bdc52e3cd0c236cd905e533487ffb6b6595859efa6ef7"
+    },
+    {
+      "path": "tests/test_mechanical_r2_routing.py",
+      "sha256": "e9316bb7fd76f4cef014edc1a2f99fe5568bd71e718ce26f2d62359088534e86"
+    },
+    {
+      "path": "tests/test_mechanical_r2_subassembly_run.py",
+      "sha256": "5c046f29673a655182f233a8738ded1d57bcb2a4466d4da63b3a1fe554c07a4a"
+    },
+    {
+      "path": "tests/test_mechanical_r2_system.py",
+      "sha256": "2c8b4b03e13337735992e521fef410a730d6a7048fcdcdd9069a571bf883b698"
+    },
+    {
+      "path": "tests/test_mechanical_r2_system_docking.py",
+      "sha256": "bb058dd6faa1c613e398b7b29879c44310301aabee465d7a5fb0456849c12f59"
+    },
+    {
+      "path": "tests/test_mechanical_r2_system_run.py",
+      "sha256": "08cbf146f639e2751ff98fed15e424ae5d5d3fae8d4bc37c2d76c67e5091171c"
+    },
+    {
+      "path": "tools/capture_mechanical_r2_system.cjs",
+      "sha256": "b716425023e4dff5e4b0df40297f3ce7e52de6dcfe29716b2330b04ab3340ada"
+    },
+    {
+      "path": "web/mechanical-r2/app.js",
+      "sha256": "ca630a15a8701bc62c06faca2ffad802f653c4c50135f8465d3ba8cdcfba01a4"
+    },
+    {
+      "path": "web/mechanical-r2/index.html",
+      "sha256": "7f005178001081596556ffdc22cbc2210bc5a8d199cdedf821be5304534b6f30"
+    },
+    {
+      "path": "web/mechanical-r2/style.css",
+      "sha256": "3d0f96306739a8f8f2b4c413736d86dcfaafd66046e8b3b9a0763fa1c4c8026a"
+    },
+    {
+      "path": "web/mechanical-r2/subassemblies.css",
+      "sha256": "8b875374c34fe8da0904aec270ffcead5593eafd1445fce4a77a5c7521220855"
+    },
+    {
+      "path": "web/mechanical-r2/subassemblies.html",
+      "sha256": "a1868d3a155c5c468031eab6dc7d3fc5237d71e157ea89cd01bf50aa9b2f23c4"
+    },
+    {
+      "path": "web/mechanical-r2/subassemblies.js",
+      "sha256": "d3c06438a0c32b318834813d3ef4a210ef6f72aa25dc456c48398c8ff420cc7c"
+    }
+  ],
+  "tools": {
+    "python": "3.11.15",
+    "build123d": "0.13.0",
+    "cadquery-ocp-novtk": "8.0.1.1.0"
+  },
+  "started_at": "2026-12-05T20:57:58.181303+00:00",
+  "seed": null,
+  "units": {
+    "length": "mm",
+    "volume": "mm3",
+    "central_volume_inertia": "mm5"
+  },
+  "scope": "Native modeled assembly and wired service screens; no physical qualification"
+}

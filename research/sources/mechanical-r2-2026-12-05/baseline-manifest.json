@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+  "source_files": [
+    {
+      "path": "configs/interconnect/model.json",
+      "commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "bytes": 1193578,
+      "sha256": "a9acc605d2efb88696ac7d017ede786c8063fc16db719d9a51ca42e005db235c"
+    },
+    {
+      "path": "configs/interconnect/construction.json",
+      "commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "bytes": 18987,
+      "sha256": "ec1e0904056f95337a1706d7e2d276c77be314f28889834e2165bbc740d9b785"
+    },
+    {
+      "path": "results/junction-carrier/run-05/harness/complete-bom.json",
+      "commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "bytes": 642376,
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc"
+    },
+    {
+      "path": "results/junction-carrier/run-05/carrier/complete-bom.json",
+      "commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "bytes": 623045,
+      "sha256": "2dce29cfec1b22fcc4cd8558f26dbd41bf3cfce7de046f3f5fefc0c468dd322e"
+    },
+    {
+      "path": "configs/solar/revision-cad-protocol.json",
+      "commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "bytes": 66143,
+      "sha256": "f0daa9c832ec53676b53ead709fccb54796ae6388dcbcfc47ea25dfaab44c2c8"
+    },
+    {
+      "path": "configs/solar/revision-inventory.json",
+      "commit": "cb2caa57f730e6ac19ad6888ab3803cc6668a5c9",
+      "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+      "bytes": 79963,
+      "sha256": "b31bb5c90bf1e9bc3c8fbfe4b6cb483ed389da2f917461138029999c50264da1"
+    }
+  ],
+  "harness_rows": 520,
+  "carrier_rows": 509,
+  "mcp_loaded": {
+    "payload_sha256": "0c4dc41330b308965ae254c2ff07cb4e10f6a72ce1129dd9084f7e27893bf513",
+    "docs_commit": "ef1e18317d37473433c752acc6867c3d4f0e2bcb",
+    "lab_commit": "df07e5b304a9616502be2444951a8372ab4fdc0e"
+  },
+  "note": "Earlier solar lineage retrieved via MCP; current source commits are authoritative for later electronics. Catalog unchanged during preparation."
+}

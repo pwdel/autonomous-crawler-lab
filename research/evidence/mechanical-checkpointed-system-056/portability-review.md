@@ -1,0 +1,18 @@
+# Task 4 successor portability review
+
+The Linux core job 146023717114 for b53a230 ran 352 methods in 685.039 seconds. The sole failure was the newly added `test_current_pure_preparation_matches_saved_descriptor`. The exact frozen 055/056 physical identity test, negative component edits and registration checks passed. This failure concerns preparation test portability. It supplies no 056 native geometry or fit result.
+
+I traced the logged suffix before the unchanged `43.6956` coordinate to the saved `instances["harness/cut-014"]["size"][1]` for W1604. The frozen value is `50.125600000000006`. The field is a sampled route bounding-box side derived in `routing.tube_descriptor` from min/max points and padding. Its sampler evaluates floating trigonometry. The hosted traceback shows a differing final decimal suffix, but it does not establish the upstream arithmetic operation or count every difference. The routing module is unchanged from the 055 producer. The preparation module diff from that producer contains only the revision docstring, stage ID and checkpoint dependency.
+
+The registered runner verifies hashes against the committed input closure, reads the placement JSON in preflight and passes that descriptor into native work. It does not call `study.design`. Its existing pipeline test also asserts that the frozen descriptor reaches the build unchanged and in order. Cross-platform bitwise regeneration of a separately prepared descriptor is therefore an inappropriate gate for this checkpoint-only successor.
+
+Replace only the full regeneration assertion with an exact frozen dependency-list assertion: the saved 056 list must equal the 055 list in its original order after removing a single occurrence of the added checkpoint module. Assert that occurrence explicitly. Keep the pinned 055 digest, exact canonical comparison of every physical field, negative missing/resized mutations, and stage/case/protocol tests. Review the metadata-only source diff independently and freeze the tested exact source and descriptors. No numeric tolerance, geometry edit or relaxed native criterion is needed. Rerun the corrected test and full hosted gate before freezing. No project CAD, model preparation, edits to source, commits or pushes were performed in this review.
+
+A deeper arithmetic attribution is optional for any future cross-platform regeneration requirement. A narrow diagnostic would evaluate only the original W1604 route sampler against the saved path on Linux and log the first differing sampled-axis float in hexadecimal, its intermediate terms and the corresponding preparation-side result.
+
+
+## Portability test correction closure
+
+**Spec and method — PASS.** The fix replaces cross-platform descriptor regeneration with an exact ordered dependency comparison and a single occurrence check for the checkpoint helper. The frozen reference already uses sorted paths. Independent verification confirmed that removing the one helper from 056 recovers the original list in order, with 82 paths for 055 and 83 for 056. The pinned 055 digest, canonical comparison of all physical fields, negative component mutations, and stage, case and opt-in assertions remain intact. The scoped diff changes only the test and adds no tolerance or production, configuration or physical change.
+
+**Quality — PASS.** The live test SHA-256 matches the handoff, `0bbf5018251ece673f90f16024c79decc4a17dcf35baa681e5cda4121b2dcff3`. Independent execution passed all four successor tests in 1.840 seconds, and the whitespace check passed. No project model or native CAD ran. The refreshed hosted native gate and actual 056 fit evidence remain pending.

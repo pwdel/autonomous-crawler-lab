@@ -1,0 +1,21 @@
+{
+  "source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationspecificationspdf/430/43045/430450001-AS-000.pdf",
+  "document": "430450001-AS, part 000",
+  "revision": "A1",
+  "revision_approval_date": "2025-11-21",
+  "sheets": [
+    2,
+    3
+  ],
+  "evidence_type": "Primary manufacturer PDF text retrieved by the web tool. Original PDF bytes unavailable locally.",
+  "observed_date": "2026-12-05",
+  "table_excerpt": "2-6 0.50” (12.7mm)",
+  "circuit_count_range": [
+    2,
+    6
+  ],
+  "minimum_free_wire_mm": 12.7,
+  "guide_start_mm": 13,
+  "straight_route_mm": 17,
+  "open_gate": "Inspect delivered free length to first guide under actual alignment, strain and tolerance."
+}

@@ -1,0 +1,9 @@
+{
+  "error": "Missing native material in parent J1515/J1515-tray, member retainer/55: missing volume 635.8835296525624 mm3 exceeds 1e-07 mm3",
+  "omitted_actual_posts": true,
+  "parent": "J1515/J1515-tray",
+  "posts": 14,
+  "rejected": true,
+  "sha256": "b6790901cd051e741b01b738eb16b39fb3c097c951f76f87a17142d412be38ff",
+  "source": "configs/mechanical-r2/system-placement-055-freeze.json"
+}

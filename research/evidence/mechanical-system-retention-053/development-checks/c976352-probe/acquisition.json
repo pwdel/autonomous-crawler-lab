@@ -1,0 +1,80 @@
+{
+  "scope": "Isolated source-derived native unit checks only; no registered study",
+  "acquired_at": "2026-12-05T23:49:47.684211+00:00",
+  "artifact": {
+    "id": 15959387494,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk1OTM4NzQ5NA==",
+    "name": "mechanical-r2-isolated-probe-c976352bc5c20bddaabbdf0a50e64fbd515cbbcc",
+    "size_in_bytes": 4123,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15959387494",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15959387494/zip",
+    "expired": false,
+    "digest": "sha256:bc6731c7336da24794832cde4dcc880ce923961ee7f44e708599a9da61bb57f4",
+    "created_at": "2026-12-05T23:41:33Z",
+    "updated_at": "2026-12-05T23:41:33Z",
+    "expires_at": "2026-12-19T23:41:32Z",
+    "workflow_run": {
+      "id": 47583447246,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "c976352bc5c20bddaabbdf0a50e64fbd515cbbcc"
+    }
+  },
+  "archive_sha256": "bc6731c7336da24794832cde4dcc880ce923961ee7f44e708599a9da61bb57f4",
+  "files": [
+    {
+      "archive_path": "probe-scope.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/probe-scope.txt",
+      "size_bytes": 105,
+      "sha256": "e55f3d16c43f908a4841df61cc40479000a02bc3d3afe52764387e5493a83fd7"
+    },
+    {
+      "archive_path": "python-version.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/python-version.txt",
+      "size_bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "archive_path": "os-release.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/os-release.txt",
+      "size_bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "archive_path": "quick-native.json",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/quick-native.json",
+      "size_bytes": 17319,
+      "sha256": "18afd48aec53a0562874df925268d134514b4d3bb3629ba4ae59f053f69845d2"
+    },
+    {
+      "archive_path": "requirements-lock.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/requirements-lock.txt",
+      "size_bytes": 1064,
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "archive_path": "source-commit.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/source-commit.txt",
+      "size_bytes": 41,
+      "sha256": "1bef77be32fd0d34dc64824258cd14c33bb30b636ecc26d440d2e9111b43c5bf"
+    },
+    {
+      "archive_path": "uname.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/uname.txt",
+      "size_bytes": 128,
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/failure-transcript.txt",
+      "size_bytes": 38616,
+      "sha256": "e4147fb450a7097659dce27f2f164076a657105f72006814160d137428ca9369"
+    },
+    {
+      "derived_from": "failure-transcript.txt: Band phase trace JSON rows",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/c976352-probe/phase-records.json",
+      "size_bytes": 24349,
+      "sha256": "3185d8017b2a294573089caa0476b819a2574e1e7e3688ebf650659cad4e7229"
+    }
+  ]
+}

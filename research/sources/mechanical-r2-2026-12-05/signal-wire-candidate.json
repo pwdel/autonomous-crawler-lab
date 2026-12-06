@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "status": "Candidate wire replacement for next physical-routing revision; not yet applied to frozen selection",
+  "observed_date": "2026-12-05",
+  "mpn": "3051 BK005",
+  "manufacturer": "Alpha Wire",
+  "vendor_sku": "A2016B-100-ND",
+  "vendor_url": "https://www.digikey.com/en/products/detail/alpha-wire/3051-BK005/204370",
+  "source_kind": "manufacturer_specification_via_distributor",
+  "manual_url": "https://media.digikey.com/pdf/Data%20Sheets/Alpha%20Wire%20PDFs/3051_Spec.pdf",
+  "manual_file": "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-spec.pdf",
+  "manual_sha256": "f9bbf62f1ea4a59c0fae963f145071bf12f469b0bb59de90920bb08296650594",
+  "manual_bytes": 104824,
+  "construction": "Stranded tinned copper 22AWG,7/30; not3051/1solid",
+  "insulation_od_inch": {
+    "nominal": 0.062,
+    "plus_minus": 0.002
+  },
+  "insulation_od_mm": {
+    "minimum": 1.524,
+    "nominal": 1.5748,
+    "maximum": 1.6256
+  },
+  "tool_insulation_window_mm": [
+    1.4224,
+    1.8542
+  ],
+  "contact_wire_gauge_window_awg": [
+    20,
+    24
+  ],
+  "proposed_wire_gauge_awg": 22,
+  "geometric_window_pass": true,
+  "tool_source_url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/applicationtoolingspecificationpdf/640/64016/ATS-640160201-001.pdf",
+  "baseline_finding": "Released3050BK00524AWGnominal0.056in meets toolingminimum but0.054inlowerODendpointfallsbelow it.3051stranded22AWGhasentirepublishedODrangeinside namedtoolwindow.",
+  "spool_length_mm": 30480,
+  "observed_spool_usd": 84.15,
+  "quantity_basis": "One100ftspoolbeforefreight/tax; actualcutlengths and quantities depend on newCADrouting",
+  "limits": "Dimensional compatibility is not a passedcrimp. Revalidate terminal/toolapplication, actualwirelot, retention and current/thermal behavior. Finalwiremass must use documented/calculatedperlength and exactnewcuts; do notreuse24AWGmass.",
+  "manufacturer_product_url": "https://www.alphawire.com/products/wire/hook-up-wire/premium/3051?popup=pdf",
+  "manufacturer_page_file": "research/sources/mechanical-r2-2026-12-05/raw/alpha-3051-manufacturer-page.html",
+  "manufacturer_page_sha256": "6a1b2613811b2ab7803008d0472fcd34e4a84e7fb1863ba71acbeb3ef50c22e8",
+  "minimum_bend_radius_multiplier_od": 10,
+  "conservative_minimum_bend_radius_mm": 16.256,
+  "bend_radius_source_kind": "manufacturer_specification",
+  "conductor_nominal_od_mm": 0.762,
+  "dcr_ohm_per_1000ft_at_20C": 16.2
+}

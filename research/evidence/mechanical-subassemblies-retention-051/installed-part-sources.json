@@ -1,0 +1,261 @@
+{
+  "scope": "Installed candidate metadata derived from exact051 producing inputs; no new execution",
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "856e82429ca4d898054d16ff6342e30bb44756a9",
+    "path": "configs/mechanical-r2/selection.json"
+  },
+  "battery": {
+    "mpn": "GEA352S60X6GT",
+    "manufacturer_part_number": "GA-A-60C-3500-2S1P-XT60-GT",
+    "manufacturer": "Gens ace",
+    "region": "US",
+    "manufacturer_product_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+    "vendor_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/",
+    "manual_url": "https://genstattu.com/content/instock/Lipo-Manual.pdf",
+    "manual_kind": "manufacturer family operating instructions, public revision unmarked",
+    "product_guide_url": "https://genstattu.com/bw/",
+    "observed_date": "2026-12-05",
+    "status": "preferred R2 packaging candidate; pending fit, harness and physical qualification",
+    "vendor_observation": {
+      "source_kind": "manufacturer_direct_listing",
+      "currency": "USD",
+      "displayed_price": 31.49,
+      "regular_price_if_identified": 34.99,
+      "stock_text": ">100",
+      "quantity_basis": "one pack; excludes tax, shipping, hazmat and any optional cable"
+    },
+    "manufacturer_specification": {
+      "source_kind": "manufacturer_specification",
+      "capacity_mah": 3500,
+      "nominal_voltage_v": 7.4,
+      "configuration": "2S1P",
+      "advertised_discharge_c": 60,
+      "product_page_charge_rate_recommendation": null,
+      "nominal_body_lwh_mm": [
+        106,
+        35,
+        22
+      ],
+      "body_tolerance_plus_minus_lwh_mm": [
+        5,
+        2,
+        2
+      ],
+      "whole_pack_net_mass_g": 171,
+      "net_mass_tolerance_plus_minus_g": 20,
+      "main_connector": "XT60",
+      "main_factory_lead_length_mm": 120,
+      "main_factory_wire_awg": 14,
+      "balance_connector": "G-Tech-3P",
+      "balance_factory_lead_length_mm": 65,
+      "plug_geometry_mm": null,
+      "installed_plug_mating_and_release_envelope_mm": null,
+      "lead_length_tolerance_mm": null,
+      "wire_outer_diameter_mm": null,
+      "min_bend_radius_mm": null,
+      "pack_specific_temperature_cc_cv_and_termination": null
+    },
+    "calculated": {
+      "source_kind": "calculation_from_specification_and_listing",
+      "body_max_lwh_mm": [
+        111,
+        37,
+        24
+      ],
+      "whole_pack_net_mass_range_g": [
+        151,
+        191
+      ],
+      "nominal_energy_wh": 25.9,
+      "nominal_g_per_wh": 6.602,
+      "relative_to_current_2200": {
+        "nominal_energy_delta_wh": 9.62,
+        "net_mass_delta_g": 64,
+        "displayed_price_delta_usd": 6.3,
+        "net_mass_delta_per_added_wh": 6.653,
+        "added_wh_per_displayed_price_delta_usd": 1.527,
+        "regular_price_delta_usd": 7,
+        "added_wh_per_regular_price_delta_usd": 1.374,
+        "displayed_price_usd_per_added_wh": 0.655,
+        "regular_price_usd_per_added_wh": 0.728
+      }
+    },
+    "notes": [
+      "Specs separately identify power and balance plugs. The description's XT-60 balance heading conflicts with those fields.",
+      "The supplier gives body and wire length specifications. Lead exit geometry, housing drawings, lengths measured to specific plug datums, wire bend limits, complete transformed envelope and delivered pack revision remain unresolved.",
+      "The selected US product page gives no pack-specific charge limits, full CC/CV or pack protection description. Confirm actual factory plug and polarity, cell taps and G-Tech interface behavior before energized tests.",
+      "Verify the delivered SKU and manufacturer part number together, along with revision and physical interface. The conflicting reported UPCs cannot identify the pack by themselves."
+    ],
+    "additional_evidence": {
+      "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-manufacturer.html",
+      "sha256": "6f7bdff62b51a3e0bb2d7856d2e29c9c647d76d8206bf5a1e89502ba09f6c03d",
+      "bytes": 391001,
+      "retrieved_utc": "2026-12-05T16:12:40Z",
+      "kind": "manufacturer_product_page_raw_html",
+      "stock_text": "548 on captured direct page; browser text reported >100",
+      "upc_observations": {
+        "source_kind": "manufacturer_product_page_conflicting_identifiers",
+        "observed_date": "2026-12-05",
+        "html_product_metadata_upc": "889551121804",
+        "html_specification_table_upc": "889551120500",
+        "identity_basis": "US product metadata SKU and manufacturer part number agree with the page's product SKU and Specs Part N. A universal UPC is unresolved."
+      },
+      "source_url": "https://www.genstattu.com/gens-ace-g-tech-3500mah-2s-7-4v-60c-lipo-battery-pack-with-xt60-plug/"
+    },
+    "regional_observations": [
+      {
+        "source_kind": "manufacturer_regional_product_listing",
+        "observed_date": "2026-12-05",
+        "region": "EU",
+        "listing_url": "https://gensace.de/products/gea352s60x6gt",
+        "listing_sku": "GEA352S60X6GT",
+        "manufacturer_part_number": null,
+        "nominal_body_lwh_mm_approximate": [
+          109,
+          34,
+          22
+        ],
+        "whole_pack_net_mass_g_approximate": 173,
+        "charge_rate_recommendation_c": [
+          1,
+          3
+        ],
+        "charge_rate_max_c": 5,
+        "application_copy": "EU description calls it a TRX LiPo for Traxxas 1:16 VXL models, while the title says XT60 and the US page names Mini Maxx.",
+        "revision_equivalence_to_selected_us_pack_confirmed": false,
+        "use_boundary": "Regional listing observation only. Use selected US geometry and mass with the US tolerances. Keep the research pack charge inhibited and leave the EU charge rates unassigned to the selected US pack.",
+        "retained_current_snapshot": {
+          "path": "research/sources/mechanical-r2-2026-12-05/battery-gea352s60x6gt-eu-manufacturer.html",
+          "source_url": "https://gensace.de/products/gea352s60x6gt",
+          "retrieved_utc": "2026-12-05T16:22:29Z",
+          "bytes": 987542,
+          "sha256": "3c6f5ac66ee109e48151c382041abb550949f4503cdb89006479eb4e47cef59d",
+          "kind": "manufacturer_product_page_raw_html"
+        }
+      }
+    ],
+    "interconnect_crosswalk_qualification": {
+      "source_basis": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "J1103": {
+        "released_mpn": "XT60-F",
+        "r2_status": "unresolved factory XT60 interface included in BT1; preserve reference and quantity without additional cost or mass"
+      },
+      "J1104": {
+        "released_mpn": "XT60-M",
+        "r2_status": "vehicle-side mate, orientation and access unverified"
+      },
+      "J1105": {
+        "released_mpn": "B3B-XH-A(LF)(SN)",
+        "r2_status": "provisional midpoint-only JST-XH adapter; G-Tech-3P contact order and mating unresolved"
+      },
+      "distributor_observation": {
+        "source_kind": "distributor_observation",
+        "observed_date": "2026-12-05",
+        "url": "https://amr-rc.com/2s-3500mah-60c-7-4v-lipo-battery-pack-with-xt60-plug-gea352s60x6gt.html",
+        "connector_wording": "male XT60 plug",
+        "consequence": "The distributor wording differs from inherited J1103. Verify actual pins or sockets, polarity, geometrical mate and balance pinout on the delivered pack."
+      }
+    },
+    "reference": "BT1",
+    "installed_count_per_vehicle": 1,
+    "decision_path": "research/sources/mechanical-r2-2026-12-05/battery-decision.md",
+    "decision_sha256": "4e1c4b94f3d2a8d58b4fa1351d785dff6fbb6970b10e4609f34f74aed7673a76",
+    "options_path": "research/sources/mechanical-r2-2026-12-05/battery-options.json",
+    "options_sha256": "22311e89785514b84dabc58fd1e92b4c50e6b49673928c0bc6450cf467046f95",
+    "geometry_basis": "Product-page dimensions interpreted as pack-body axes for packaging. Upper bounds add stated per-axis tolerances. Wire sweeps, plug housings, finger access, padding and retention are separate.",
+    "mass_basis": "Vendor product net mass, never shipping mass or bare-cell mass. Scope of factory lead inclusion is not separately certified; weigh the delivered assembly as installed and add only vehicle-side components once.",
+    "replaces": "GEA222S60X76GT",
+    "incremental_cost_vs_2200_usd_per_wh": {
+      "displayed": 0.655,
+      "regular": 0.728
+    }
+  },
+  "hardware": [
+    {
+      "mpn": "SSCF-M2.5-10-A2",
+      "manufacturer": "AccuScrews",
+      "source_kind": "manufacturer_product_specification_observed_via_web",
+      "vendor_url": "https://accu-components.com/us/metric-cap-head-screws/3806-SSCF-M2-5-10-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=3806",
+      "raw_capture_status": "Direct product HTML returns HTTP403; fields inspected through web tool. Native CAD unavailable without vendor account; no download requested.",
+      "thread": "M2.5x0.45 metric coarse",
+      "standard": "DIN912 / ISO4762",
+      "material": "A2 stainless steel",
+      "nominal_length_mm": 10,
+      "length_tolerance_mm": null,
+      "head_diameter_mm": {
+        "nominal": 4.5,
+        "minimum": 4.32,
+        "maximum": 4.5
+      },
+      "head_height_mm": {
+        "nominal": 2.5,
+        "minimum": 2.36,
+        "maximum": 2.5
+      },
+      "hex_key_mm": 2,
+      "drive_depth_mm": 1.1,
+      "supplier_unit_mass_g": 0.52,
+      "mass_basis": "Published weight per100 divided by100; supplier value not a weighing",
+      "observed_price_usd": null,
+      "stock_status": "Not inferred from mutually hidden product-page availability templates",
+      "quantity": 95
+    },
+    {
+      "mpn": "HPN-M2.5-A2",
+      "manufacturer": "AccuScrews",
+      "source_kind": "manufacturer_product_specification_observed_via_web",
+      "vendor_url": "https://accu-components.com/us/hexagon-nuts/7886-HPN-M2-5-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=7886",
+      "raw_capture_status": "Direct product HTML returnedHTTP403; dimensions inspected through web tool",
+      "thread": "M2.5x0.45 metric coarse",
+      "standard": "DIN934",
+      "material": "A2 stainless steel",
+      "across_flats_mm": {
+        "nominal": 5,
+        "minimum": 4.82,
+        "maximum": 5
+      },
+      "thickness_mm": {
+        "nominal": 2,
+        "minimum": 1.75,
+        "maximum": 2
+      },
+      "supplier_unit_mass_g": 0.28,
+      "observed_price_usd": null,
+      "stock_status": "Unresolved dynamic availability",
+      "quantity": 97
+    },
+    {
+      "mpn": "SSCF-M2.5-16-A2",
+      "manufacturer": "AccuScrews",
+      "source_kind": "manufacturer_product_specification_observed_via_web",
+      "vendor_url": "https://accu-components.com/us/metric-cap-head-screws/3809-SSCF-M2-5-16-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=3809",
+      "raw_capture_status": "Direct product HTML returns HTTP403; fields inspected through web tool. Native CAD unavailable without vendor account; no download requested.",
+      "thread": "M2.5x0.45 metric coarse",
+      "standard": "DIN912 / ISO4762",
+      "material": "A2 stainless steel",
+      "nominal_length_mm": 16,
+      "length_tolerance_mm": null,
+      "head_diameter_mm": {
+        "nominal": 4.5,
+        "minimum": 4.32,
+        "maximum": 4.5
+      },
+      "head_height_mm": {
+        "nominal": 2.5,
+        "minimum": 2.36,
+        "maximum": 2.5
+      },
+      "hex_key_mm": 2,
+      "drive_depth_mm": 1.1,
+      "supplier_unit_mass_g": 0.7,
+      "mass_basis": "Published weight per100 divided by100; supplier value not a weighing",
+      "observed_price_usd": null,
+      "stock_status": "Not inferred from mutually hidden product-page availability templates",
+      "quantity": 2
+    }
+  ]
+}

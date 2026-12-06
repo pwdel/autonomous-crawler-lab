@@ -1,0 +1,58 @@
+{
+  "files": [
+    {
+      "acquisition": "Primary manufacturer drawing via supplier document mirror",
+      "received": "2026-12-05 19:58:36 UTC",
+      "time_basis": "UTC filesystem modification time at completed download",
+      "path": "millmax-3305.pdf",
+      "sha256": "bf5f9fc7138dbb9ba3d830b2d420f8a7ae5b7c1532bb169ed1fb0221f1853a1a",
+      "manufacturer": "Mill-Max",
+      "mpn": "3305-1-15-80-47-27-10-0",
+      "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6620/3305-1-15-80-47-27-10-0.pdf",
+      "supplier": "https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/3305-1-15-80-47-27-10-0/13901952",
+      "inspected": "Drawing page 1. Nominal barrel geometry for dedicated PV return adapter. Verify fit, insertion and assembled current on bench."
+    },
+    {
+      "path": "component-links.json",
+      "sha256": "18bea93b111630e46e96cbc44ea6042b3323a3351e0a1d04f440af39052e0ddd",
+      "received": "2026-12-05 19:47:21 UTC",
+      "acquisition": "indexed supplier and manufacturer document links",
+      "scope": "Exact MPN supplier listings and technical document links. Indexed links are reference pointers only. No price, stock or delivered dimensions claimed.",
+      "updated": "2026-12-05 20:41:38 UTC"
+    },
+    {
+      "path": "takachi-panel-catalog.pdf",
+      "sha256": "88383002dc2fe8b0beb54ed51b5c430a09b419ddd9557f8c4b451b9df59b6530",
+      "url": "https://www.takachi-el.co.jp/assets/attachments/images/abs_catalog.pdf",
+      "recorded": "2026-12-05 20:40:18 UTC",
+      "acquisition": "Supplier catalog or product page. Gzip entries contain original HTML."
+    },
+    {
+      "path": "aurubis-c11000.pdf",
+      "sha256": "f60cecde75dde2de568d8fc9cfffe03476ab4616e6b94453622d15112389aecd",
+      "url": "https://www.aurubis.com/en/dam/jcr%3A46190e64-c82a-4f86-b990-a0870243bbe8/PNA%2520211_Cu-ETP_C11000-E.N-%255BRP%255D.pdf",
+      "recorded": "2026-12-05 20:40:18 UTC",
+      "acquisition": "Supplier catalog or product page. Gzip entries contain original HTML."
+    },
+    {
+      "path": "custominsul-sheet.html.gz",
+      "sha256": "2d8ba1b71a2bfca454a4f6b998dfa739fa6bc49898b768a16abe490633e188ed",
+      "url": "https://custominsul.com/products/g10-fr4-fiberglass-sheet-335x300mm/",
+      "recorded": "2026-12-05 20:40:18 UTC",
+      "acquisition": "Supplier catalog or product page. Gzip entries contain original HTML."
+    },
+    {
+      "path": "takachi-c-series.html.gz",
+      "sha256": "309b51386988b9fa8a76db70483d2b4a25efec2f380ee70fc340f31290c95b4a",
+      "url": "https://www.takachi-el.co.jp/products/C",
+      "recorded": "2026-12-05 20:40:18 UTC",
+      "acquisition": "Supplier catalog or product page. Gzip entries contain original HTML."
+    },
+    {
+      "path": "sheet-stock.json",
+      "sha256": "cddb8014bf7ad4b254edd5492bb3d0475231a5c121d3c5fb52f2d1b0dbd422ff",
+      "recorded": "2026-12-05 20:40:18 UTC",
+      "acquisition": "Derived sheet selection and cut records from archived catalogs and listings."
+    }
+  ]
+}

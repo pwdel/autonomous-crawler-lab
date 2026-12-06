@@ -1,0 +1,88 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T04:59:19.180650+00:00",
+  "artifact": {
+    "id": 15971645588,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3MTY0NTU4OA==",
+    "name": "mechanical-r2-placed-source-e681f554e6705f960029b2a9a853a8b8608aeb88",
+    "size_in_bytes": 113171,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15971645588",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15971645588/zip",
+    "expired": false,
+    "digest": "sha256:d12cff252e2e2f80f9a46741f9f48b7b2c5024f06acfbda878210c84f00eefb1",
+    "created_at": "2026-12-06T04:58:29Z",
+    "updated_at": "2026-12-06T04:58:29Z",
+    "expires_at": "2026-12-20T04:58:27Z",
+    "workflow_run": {
+      "id": 47608448630,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "e681f554e6705f960029b2a9a853a8b8608aeb88"
+    }
+  },
+  "archive_sha256": "d12cff252e2e2f80f9a46741f9f48b7b2c5024f06acfbda878210c84f00eefb1",
+  "files": [
+    {
+      "archive_path": "jacket-owning-child.json",
+      "bytes": 1597,
+      "sha256": "651c85705fafbc651d56a18c48314b38b1f386698381dd3fcccd744ed6362c58",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/jacket-owning-child.json"
+    },
+    {
+      "archive_path": "os-release.txt",
+      "bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/os-release.txt"
+    },
+    {
+      "archive_path": "jacket-probe-initialization.json",
+      "bytes": 21638,
+      "sha256": "cc660a28eee126bd849b047b83eadf10d1cead67c98bf45d19e5f5a172e9d58c",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/jacket-probe-initialization.json"
+    },
+    {
+      "archive_path": "placed-guides.json",
+      "bytes": 1316520,
+      "sha256": "e80985b7052fcc5efb73e6afba8308f8a77864554ab56b4bc2650be60733f29c",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/placed-guides.json"
+    },
+    {
+      "archive_path": "probe-scope.txt",
+      "bytes": 132,
+      "sha256": "cf4c1491ff6e0065522a94cc590e17c67e4991554c9933b5e58b10da46911a36",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/probe-scope.txt"
+    },
+    {
+      "archive_path": "python-version.txt",
+      "bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/python-version.txt"
+    },
+    {
+      "archive_path": "requirements-lock.txt",
+      "bytes": 1064,
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/requirements-lock.txt"
+    },
+    {
+      "archive_path": "source-commit.txt",
+      "bytes": 41,
+      "sha256": "671824bad911d652fbf24699f9441bc968b052425f8c32fff7782e1f300c59de",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/source-commit.txt"
+    },
+    {
+      "archive_path": "uname.txt",
+      "bytes": 128,
+      "sha256": "1b3845f92d1a1f5d3efb4582586ef97dcaedbfcfb51bbd1d36367ae1ff6e7c06",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/uname.txt"
+    },
+    {
+      "archive_path": "world-jackets.json",
+      "bytes": 876489,
+      "sha256": "3b03064321a7544898d886d39fa7140076b983454574f50497f65f42b8f2e91e",
+      "retained_path": "research/evidence/mechanical-native-guide-055/development-checks/e681f55-placed/world-jackets.json"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

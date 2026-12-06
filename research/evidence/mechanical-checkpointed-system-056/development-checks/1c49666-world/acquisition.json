@@ -1,0 +1,70 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T10:12:38.619575+00:00",
+  "artifact": {
+    "id": 15982471302,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk4MjQ3MTMwMg==",
+    "name": "mechanical-r2-unit-1c4966685a2913ac614ad62cf74088ef09061a83-47633739307-1-world-guides",
+    "size_in_bytes": 126924,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15982471302",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15982471302/zip",
+    "expired": false,
+    "digest": "sha256:ddb87e5789590ee7ed35e55865e759c8886d7cf0a7fcc5f731ff083f11fcccf1",
+    "created_at": "2026-12-06T10:11:56Z",
+    "updated_at": "2026-12-06T10:11:56Z",
+    "expires_at": "2026-12-20T10:11:55Z",
+    "workflow_run": {
+      "id": 47633739307,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "1c4966685a2913ac614ad62cf74088ef09061a83"
+    }
+  },
+  "archive_sha256": "ddb87e5789590ee7ed35e55865e759c8886d7cf0a7fcc5f731ff083f11fcccf1",
+  "files": [
+    {
+      "archive_path": "fusion-omission.json",
+      "bytes": 393,
+      "sha256": "6cfdf00de0a782e1290d29fa2cdf7e7e513838761e450c61975583b757f5f74b",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/fusion-omission.json"
+    },
+    {
+      "archive_path": "placed-guides.json",
+      "bytes": 1316512,
+      "sha256": "bc1c79fb5844aa1c5e056e1eeed010f07c0114a6c2bf306323e3c8e8bbe797b5",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/placed-guides.json"
+    },
+    {
+      "archive_path": "placed-regression.json",
+      "bytes": 15348,
+      "sha256": "c2f5abc2efc7c37c6cd5b5eabeb3e2f7122a2b4b212f0e963f13a701494ff0ae",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/placed-regression.json"
+    },
+    {
+      "archive_path": "world-guide-diagnostic.json",
+      "bytes": 31825,
+      "sha256": "14fcd5148ba49fa86d02908d00a737ee22821e5e8b24ad0195ddbac9d12013b1",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guide-diagnostic.json"
+    },
+    {
+      "archive_path": "world-guides-unittest.json",
+      "bytes": 42420,
+      "sha256": "aa0ce92407b4248f46980bfb0e3a25d7f05d02f3683fc11af3e3db017990dc26",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guides-unittest.json"
+    },
+    {
+      "archive_path": "world-guides-unittest.log",
+      "bytes": 2409,
+      "sha256": "22861df5a282f582f06df4e98e907aac2562ec037d0a5eded3c7222de0d4544a",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-guides-unittest.log"
+    },
+    {
+      "archive_path": "world-jackets.json",
+      "bytes": 876471,
+      "sha256": "3746bb2a44a4aeeef553b25ac85ac77177c94ec367ed16b33eaa5b463a5598d8",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-world/world-jackets.json"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

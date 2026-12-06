@@ -1,0 +1,37 @@
+test_clip_keeps_sample_interval_and_thin_obstruction (test_mechanical_r2_isolated_guides.ClippedTravel.test_clip_keeps_sample_interval_and_thin_obstruction) ... ok
+test_clip_window_contains_every_translated_bound_with_pad (test_mechanical_r2_isolated_guides.ClippedTravel.test_clip_window_contains_every_translated_bound_with_pad) ... ok
+test_bored_parent_fixtures (test_mechanical_r2_isolated_guides.IsolatedGuides.test_bored_parent_fixtures) ... Isolated guide parent frame/deck-1 146 414.850992788 s True
+Isolated guide parent frame/deck-2 114 480.603509185 s True
+Isolated guide parent frame/deck-0 88 274.00778031100003 s True
+Isolated guide parent J1512/J1512-tray 18 9.368266191999965 s True
+Isolated guide parent J1518/J1518-tray 17 18.98850775799997 s True
+Isolated guide parent J1524/J1524-tray 17 10.906171933999985 s True
+Isolated guide parent J1515/J1515-tray 14 12.828420625000035 s True
+Isolated guide parent J1527/J1527-tray 12 15.040261968000095 s True
+Isolated guide parent J1500/J1500-tray 8 3.8086062909999328 s True
+Isolated guide parent J1503/J1503-tray 8 6.339054412999985 s True
+Isolated guide parent J1506/J1506-tray 7 6.543543831000079 s True
+Isolated guide parent J1530/J1530-tray 6 3.807645859999866 s True
+Isolated guide parent J1521/J1521-tray 4 3.3249625639998612 s True
+Isolated guide parent J1509/J1509-tray 3 1.7829087359998539 s True
+Isolated guide parent J1533/J1533-tray 3 1.2607337559998086 s True
+ok
+test_signed_gauge_relative_to_parent_datum (test_mechanical_r2_isolated_guides.IsolatedGuides.test_signed_gauge_relative_to_parent_datum) ... ok
+test_critical_parts_at_synthetic_origin (test_mechanical_r2_isolated_guides.QuickNativeProbes.test_critical_parts_at_synthetic_origin) ... ok
+test_boolean_module_in_source_closure (test_mechanical_r2_isolated_guides.StaticWindows.test_boolean_module_in_source_closure) ... ok
+test_complete_target_box_including_all_boundaries (test_mechanical_r2_isolated_guides.StaticWindows.test_complete_target_box_including_all_boundaries) ... ok
+test_default_profiled_native_query_enabled (test_mechanical_r2_isolated_guides.StaticWindows.test_default_profiled_native_query_enabled) ... ok
+test_impossible_measurements_fail_closed (test_mechanical_r2_isolated_guides.StaticWindows.test_impossible_measurements_fail_closed) ... ok
+test_invalid_result_rejected_and_auxiliary_window_falls_back (test_mechanical_r2_isolated_guides.StaticWindows.test_invalid_result_rejected_and_auxiliary_window_falls_back) ... ok
+test_invalid_volume_cannot_establish_region_or_travel_clearance (test_mechanical_r2_isolated_guides.StaticWindows.test_invalid_volume_cannot_establish_region_or_travel_clearance) ... ok
+test_mutation_guard_detects_vertex_tolerance_change (test_mechanical_r2_isolated_guides.StaticWindows.test_mutation_guard_detects_vertex_tolerance_change) ... ok
+test_static_contact_and_reimport (test_mechanical_r2_isolated_guides.StaticWindows.test_static_contact_and_reimport) ... ok
+test_fixture_family_tracks_all_labels_and_dimensions (test_mechanical_r2_isolated_topology.Topology.test_fixture_family_tracks_all_labels_and_dimensions) ... ok
+test_isolated_primitive_topology (test_mechanical_r2_isolated_topology.Topology.test_isolated_primitive_topology) ... Source-derived topology fixtures at synthetic origin. Primitive solids only. No installed fit or service evaluation. 1744 part IDs; 288 unique constructions; 0 failed
+ok
+test_local_y_axis_feature (test_mechanical_r2_isolated_topology.Topology.test_local_y_axis_feature) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1681.394s
+
+OK

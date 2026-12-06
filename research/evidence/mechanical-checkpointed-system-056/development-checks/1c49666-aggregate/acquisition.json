@@ -1,0 +1,46 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T10:13:25.108740+00:00",
+  "artifact": {
+    "id": 15982532062,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk4MjUzMjA2Mg==",
+    "name": "mechanical-r2-aggregate-1c4966685a2913ac614ad62cf74088ef09061a83-47633739307-1",
+    "size_in_bytes": 5046,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15982532062",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15982532062/zip",
+    "expired": false,
+    "digest": "sha256:24993d90e9b6fc5b9989980c75a1982ea54d2d4ea00b59f1c638c2d0e99a47a3",
+    "created_at": "2026-12-06T10:13:02Z",
+    "updated_at": "2026-12-06T10:13:02Z",
+    "expires_at": "2026-12-20T10:13:01Z",
+    "workflow_run": {
+      "id": 47633739307,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "1c4966685a2913ac614ad62cf74088ef09061a83"
+    }
+  },
+  "archive_sha256": "24993d90e9b6fc5b9989980c75a1982ea54d2d4ea00b59f1c638c2d0e99a47a3",
+  "files": [
+    {
+      "archive_path": "native-checks.json",
+      "bytes": 2335,
+      "sha256": "f420d03cfbdd90091e54fd9b5c2dd82c6f874f6ac713804043cbafacddd5f750",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/native-checks.json"
+    },
+    {
+      "archive_path": "toolchain-check.json",
+      "bytes": 220,
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/toolchain-check.json"
+    },
+    {
+      "archive_path": "synthetic-toolchain-probe.step",
+      "bytes": 15430,
+      "sha256": "2686b5776da8d8102e663ccad45a3390252eb34a6bc471aed216afd1108b965e",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-aggregate/synthetic-toolchain-probe.step"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

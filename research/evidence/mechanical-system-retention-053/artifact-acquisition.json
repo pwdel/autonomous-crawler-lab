@@ -1,0 +1,119 @@
+{
+  "scope": "Registered053 failed its descriptor audit before native assembly construction; no six-case verdicts or assembly exports",
+  "acquired_at": "2026-12-06T00:44:18.592896+00:00",
+  "artifact": {
+    "id": 15960879276,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk2MDg3OTI3Ng==",
+    "name": "mechanical-r2-toolchain-0d11830067916be61166e331cf806c9af8e5182d",
+    "size_in_bytes": 22789719,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15960879276",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15960879276/zip",
+    "expired": false,
+    "digest": "sha256:07f5f0df342a992453cf52ec8898842870159f4832ec87bc1da59e2c77ce6ab8",
+    "created_at": "2026-12-06T00:29:11Z",
+    "updated_at": "2026-12-06T00:29:11Z",
+    "expires_at": "2026-12-20T00:29:06Z",
+    "workflow_run": {
+      "id": 47586662499,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "0d11830067916be61166e331cf806c9af8e5182d"
+    }
+  },
+  "archive_sha256": "07f5f0df342a992453cf52ec8898842870159f4832ec87bc1da59e2c77ce6ab8",
+  "producer_input_git_hashes_verified": 414,
+  "output_digests_verified": 3,
+  "files": [
+    {
+      "archive_path": ".tools/mechanical-r2-runner/053-run-01-start.json",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/053-run-01-start.json",
+      "bytes": 80608,
+      "sha256": "e80db094c66f32475db20a5f09561cf4d0bec889e442cb8b940c3216e6bc91ec"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/isolated-topology.json",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/isolated-topology.json",
+      "bytes": 83789,
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/os-release.txt",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/os-release.txt",
+      "bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/isolated-guides.json",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/isolated-guides.json",
+      "bytes": 22756,
+      "sha256": "a1bb03a619513f3c56d6a86e2cc382b79442a7679d0219c71366e26adf6cecf8"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/python-version.txt",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/python-version.txt",
+      "bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/quick-native.json",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/quick-native.json",
+      "bytes": 17320,
+      "sha256": "40ea25cb6479c82e2661fae439349ce3b036599ae2767bf6ac43c50bd902d4af"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/requirements-lock.txt",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/requirements-lock.txt",
+      "bytes": 1064,
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/source-commit.txt",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/source-commit.txt",
+      "bytes": 41,
+      "sha256": "227d78bacdbb2ad0620533c60fc94f3a8f12b60b06247572656198fcec8c617b"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/synthetic-toolchain-probe.step",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/synthetic-toolchain-probe.step",
+      "bytes": 15430,
+      "sha256": "ad87c53ba69aa58f1628bd67e7050225e904b86d05860511cd8c4535a0bdb726"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/toolchain-check.json",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/toolchain-check.json",
+      "bytes": 220,
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/uname.txt",
+      "path": "research/evidence/mechanical-system-retention-053/producer-environment/uname.txt",
+      "bytes": 127,
+      "sha256": "dfb3f4312579e97d25c2bb21b686964433370a3895e3bf731403d7b57738a9cf"
+    },
+    {
+      "archive_path": "results/mechanical-r2/053-run-01/execution-failure.json",
+      "path": "results/mechanical-r2/053-run-01/execution-failure.json",
+      "bytes": 450,
+      "sha256": "e93e2d7ea21ba28944526591a671214352b306cbb271dd552bcee4501d5a4c95"
+    },
+    {
+      "archive_path": "results/mechanical-r2/053-run-01/manifest.json",
+      "path": "results/mechanical-r2/053-run-01/manifest.json",
+      "bytes": 81173,
+      "sha256": "d66de5cda84698f7329b116995c2f0ae4e99687ce45db1792c766aa45eff0e0c"
+    },
+    {
+      "archive_path": "results/mechanical-r2/053-run-01/runtime-coverage.json",
+      "path": "results/mechanical-r2/053-run-01/runtime-coverage.json",
+      "bytes": 7133,
+      "sha256": "6875639587f8c7a3a6d70a8e3e72e94055d58323e5a9d8dc91df8916cada19bc"
+    },
+    {
+      "archive_path": "results/mechanical-r2/053-run-01/runtime.json",
+      "path": "results/mechanical-r2/053-run-01/runtime.json",
+      "bytes": 80641,
+      "sha256": "68fe09d08ec348a6462e309f9a85e5446cde60fd43568893b2b570ff906d1d59"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "renderer": {
+    "name": "pdftoppm",
+    "version": "26.11.0"
+  },
+  "previews": [
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-610.png",
+      "sha256": "60ea9d61b9c2d003f6e9fd5269dc2d14c632ad2ecec565b65256b0a13be3e87f",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-610.pdf",
+      "source_sha256": "5ee523aa0a77faa692a0ecdb3c9a639f1d66df21d93ac76a67dfeabd5fbdee88",
+      "source_page_one_based": 1,
+      "rendered_at": "2026-12-05T17:13:07.205944+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/harwin-m20-976.png",
+      "sha256": "7573ec451fe65288095d9905b2669920c49601f4beeb53316edb057c3b90fdd8",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/harwin-m20-976.pdf",
+      "source_sha256": "16212ab5256bfe0ec8c4181a9a967ddff583c2c0cabd7fa20d2dc6d28780d048",
+      "source_page_one_based": 1,
+      "rendered_at": "2026-12-05T17:13:07.733211+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/samtec-ssw.png",
+      "sha256": "697f71834723eb44ed624eafd9da0d4f34c4a5a40d4706d8d25874a1fb7a6bd6",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/samtec-ssw-series-drawing.pdf",
+      "source_sha256": "890f20796637b7947c7655aabf919d055b56988a01c20338b635f2daf35b051f",
+      "source_page_one_based": 1,
+      "rendered_at": "2026-12-05T17:13:08.487705+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/esp32-v1.1-outline.png",
+      "sha256": "4d7719650377fddff45925731f6ea9c8be93ee53c000b041e6e2082649e7c3f6",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/esp32-v1.1-pcb.pdf",
+      "source_sha256": "3f67160841a5a730297b754befab33344c8fce5318950d688717dfc999dca562",
+      "source_page_one_based": 4,
+      "rendered_at": "2026-12-05T17:13:08.775631+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-switch-blocks.png",
+      "sha256": "9d0259ec84fb38a1929c1eab0e761a9a322ff40dffddf41d2d9d79c9f4b56ba2",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+      "source_sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2",
+      "source_page_one_based": 38,
+      "rendered_at": "2026-12-05T17:14:14.643879+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m.png",
+      "sha256": "6f4a73bbfea733baf3c923cc3bda0b225297383b0e752d2cf245debcc0cca85e",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+      "source_sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2",
+      "source_page_one_based": 41,
+      "rendered_at": "2026-12-05T17:14:15.117735+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-onepiece.png",
+      "sha256": "45478eb0b9517378cb2a524a13cd62f4c64d0c78ae1e1cbd6cc641967144f881",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+      "source_sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2",
+      "source_page_one_based": 42,
+      "rendered_at": "2026-12-05T17:14:15.559347+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/omron-a22e-m-detail.png",
+      "sha256": "84ad418c899979e6e5fb7df95ad778bdf3ae00d7f214620ff1368f6dd31e8bb9",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/omron-a22e-current-catalog.pdf",
+      "source_sha256": "9cc2611ebbc6ebf6ec5cf212a30c8b78462d0eeb70f4731978b9702e09a02da2",
+      "source_page_one_based": 41,
+      "rendered_at": "2026-12-05T17:15:47.089565+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/previews/followup/prusament-petg-properties.png",
+      "sha256": "c3329447f176b3cd4ee6f2647efd1addbffe5d00186ebd0a24d3a03389eaea35",
+      "source_path": "research/sources/mechanical-r2-2026-12-05/raw/prusament-petg-tds.pdf",
+      "source_sha256": "040164092e1986ed6a7daea37367ddcdfedc55105f9b7a01a23a4dc7682f34e9",
+      "source_page_one_based": 2,
+      "rendered_at": "2026-12-05T17:14:17.018308+00:00",
+      "inspection": "Visually inspected by active integration agent",
+      "kind": "manufacturer PDF rendition; not an actual experiment screenshot"
+    }
+  ]
+}

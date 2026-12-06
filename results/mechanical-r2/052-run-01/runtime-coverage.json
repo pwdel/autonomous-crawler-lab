@@ -1,0 +1,25 @@
+{
+  "descriptor": {
+    "missing_rows": [],
+    "missing_native": [],
+    "unplaced": [],
+    "unexpected_native": [],
+    "battery_error": false,
+    "quantity_errors": {},
+    "parent_errors": [],
+    "identity_errors": [],
+    "placement_errors": {},
+    "bad_labels": [],
+    "cut_errors": [],
+    "missing_cuts": [],
+    "extra_cuts": [],
+    "hardware_count_errors": [],
+    "unexpected_rows": [],
+    "pass": true,
+    "baseline_population": 520,
+    "original_native_count": 1524,
+    "required_count": 2799,
+    "actual_shapes": 2799,
+    "cut_count": 159
+  }
+}

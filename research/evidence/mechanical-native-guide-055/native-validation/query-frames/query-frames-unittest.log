@@ -1,0 +1,36 @@
+test_one_source_post_fresh_queries (test_mechanical_r2_query_frames.BoundQueryDiagnostic.test_one_source_post_fresh_queries) ... ok
+test_all_source_join_sites_and_adverse_materials (test_mechanical_r2_query_frames.JacketJoinDiagnostic.test_all_source_join_sites_and_adverse_materials) ... Join query diagnostic harness/cut-144 tack/cut-144-0
+Join query diagnostic harness/cut-144 tack/cut-144-2
+Join query diagnostic harness/cut-009 tack/cut-009-1
+Join query diagnostic harness/cut-016 tack/cut-016-0
+Join query diagnostic harness/cut-019 tack/cut-019-10
+Join query diagnostic harness/cut-019 tack/cut-019-2
+Join query diagnostic harness/cut-023 tack/cut-023-1
+Join query diagnostic harness/cut-023 tack/cut-023-2
+Join query diagnostic harness/cut-027 tack/cut-027-3
+Join query diagnostic harness/cut-029 tack/cut-029-0
+Join query diagnostic harness/cut-051 tack/cut-051-0
+Join query diagnostic harness/cut-052 tack/cut-052-0
+Join query diagnostic harness/cut-061 tack/cut-061-1
+Join query diagnostic harness/cut-068 tack/cut-068-0
+Join query diagnostic harness/cut-071 tack/cut-071-2
+Join query diagnostic harness/cut-072 tack/cut-072-0
+Join query diagnostic harness/cut-077 tack/cut-077-0
+Join query diagnostic harness/cut-081 tack/cut-081-0
+Join query diagnostic harness/cut-098 tack/cut-098-0
+Join query diagnostic harness/cut-100 tack/cut-100-2
+Join query diagnostic harness/cut-102 tack/cut-102-1
+Join query diagnostic harness/cut-113 tack/cut-113-1
+Join query diagnostic harness/cut-122 tack/cut-122-1
+Join query diagnostic harness/cut-137 tack/cut-137-3
+Join query diagnostic harness/cut-145 tack/cut-145-1
+Join query diagnostic harness/cut-153 tack/cut-153-3
+Join query diagnostic harness/pigtail/return tack/pigtail/return-0
+Join query diagnostic harness/servo/0 tack/servo/0-0
+ok
+test_curved_canonical_probe_query_phases (test_mechanical_r2_query_frames.ProbeStateDiagnostic.test_curved_canonical_probe_query_phases) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 278.361s
+
+OK

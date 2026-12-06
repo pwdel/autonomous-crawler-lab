@@ -1,0 +1,297 @@
+{
+  "descriptor": {
+    "missing_rows": [],
+    "missing_native": [],
+    "unplaced": [],
+    "unexpected_native": [],
+    "battery_error": false,
+    "quantity_errors": {},
+    "parent_errors": [],
+    "identity_errors": [],
+    "placement_errors": {},
+    "bad_labels": [],
+    "cut_errors": [],
+    "missing_cuts": [],
+    "extra_cuts": [],
+    "hardware_count_errors": [],
+    "unexpected_rows": [],
+    "functional_errors": [
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/513",
+        "parent": "J1506/J1506-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/55",
+        "parent": "J1515/J1515-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/170",
+        "parent": "J1515/J1515-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1120",
+        "parent": "J1518/J1518-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/364",
+        "parent": "J1521/J1521-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/128",
+        "parent": "J1524/J1524-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/139",
+        "parent": "J1524/J1524-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/334",
+        "parent": "J1524/J1524-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/200",
+        "parent": "J1527/J1527-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/386",
+        "parent": "J1527/J1527-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/163",
+        "parent": "J1530/J1530-tray"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/124",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/255",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/311",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/369",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/370",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/466",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1100",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1102",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1129",
+        "parent": "frame/deck-0"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/41",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/58",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/78",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/147",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/272",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/293",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/352",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/453",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/456",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1028",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1064",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1077",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1085",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1148",
+        "parent": "frame/deck-1"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/11",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/28",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/33",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/115",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/121",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/133",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/151",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/152",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/159",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/164",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/224",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/227",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/247",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/351",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/421",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/435",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/460",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/515",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1001",
+        "parent": "frame/deck-2"
+      },
+      {
+        "error": "wrong_bore_schedule",
+        "id": "retainer/1146",
+        "parent": "frame/deck-2"
+      }
+    ],
+    "pass": false,
+    "baseline_population": 520,
+    "original_native_count": 1524,
+    "required_count": 3402,
+    "actual_shapes": 3402,
+    "cut_count": 159
+  }
+}

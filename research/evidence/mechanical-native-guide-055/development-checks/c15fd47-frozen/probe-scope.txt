@@ -1,0 +1,1 @@
+Pure frozen-source numerical comparison. No CAD, FEM, installed assembly or registered project execution.

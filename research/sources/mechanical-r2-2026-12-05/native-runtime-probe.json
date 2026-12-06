@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic toolchain only; no rover CAD case executed",
+  "run_url": "https://github.com/pwdel/autonomous-crawler-lab/actions/runs/47542482797",
+  "head_commit": "1c994061479b3c45ee4e51c07f7f488c16b349cd",
+  "checked_out_pr_merge_commit": "55fea4788f468d95e0929b631dd57fbaf1003a85",
+  "conclusion": "success",
+  "native_step_volume_mm3": 6000.0,
+  "files": [
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/source-commit.txt",
+      "sha256": "8ac6d26e35ece5a8f0858689b7c21316b0bdb5f431a022e3ded21ddebc1dee98",
+      "bytes": 41
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/synthetic-toolchain-probe.step",
+      "sha256": "00eb26eb8b4aa7dd1d19c5b9c899765c39db9f4b8d1bd71475ecf0757c2ea09b",
+      "bytes": 15430
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/toolchain-check.json",
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653",
+      "bytes": 220
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/python-version.txt",
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0",
+      "bytes": 15
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/native-runtime-probe/requirements-lock.txt",
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b",
+      "bytes": 1064
+    }
+  ]
+}

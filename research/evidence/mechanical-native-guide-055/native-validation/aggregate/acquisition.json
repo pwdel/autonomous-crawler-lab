@@ -1,0 +1,46 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T07:00:49.644346+00:00",
+  "artifact": {
+    "id": 15975058532,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk3NTA1ODUzMg==",
+    "name": "mechanical-r2-aggregate-eea2bd399004cbd0d8715f96a84a1cbf0f180a35-47616985741-1",
+    "size_in_bytes": 5046,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15975058532",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15975058532/zip",
+    "expired": false,
+    "digest": "sha256:b321ed5523eda35aaa450f984f210e7ce9f17c2f9f74c93cda8a0b3b38128ce1",
+    "created_at": "2026-12-06T06:55:46Z",
+    "updated_at": "2026-12-06T06:55:46Z",
+    "expires_at": "2026-12-20T06:55:45Z",
+    "workflow_run": {
+      "id": 47616985741,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "eea2bd399004cbd0d8715f96a84a1cbf0f180a35"
+    }
+  },
+  "archive_sha256": "b321ed5523eda35aaa450f984f210e7ce9f17c2f9f74c93cda8a0b3b38128ce1",
+  "files": [
+    {
+      "archive_path": "native-checks.json",
+      "bytes": 2335,
+      "sha256": "fb7bfb9f3f2b04f208389243d79c83a4c48b54d6608464162079d52934dc760e",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/aggregate/native-checks.json"
+    },
+    {
+      "archive_path": "toolchain-check.json",
+      "bytes": 220,
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/aggregate/toolchain-check.json"
+    },
+    {
+      "archive_path": "synthetic-toolchain-probe.step",
+      "bytes": 15430,
+      "sha256": "b6762db85c0d2791b2109be7a3c2bfce391fa37f31fa1cc13642d03267c4a05a",
+      "retained_path": "research/evidence/mechanical-native-guide-055/native-validation/aggregate/synthetic-toolchain-probe.step"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

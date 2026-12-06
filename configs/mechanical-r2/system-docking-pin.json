@@ -1,0 +1,26 @@
+{
+  "source_status": "manufacturer drawing",
+  "manufacturer": "Mill-Max",
+  "mpn": "3111-2-00-15-00-00-08-0",
+  "manual_url": "https://www.mill-max.com/sites/default/files/external/catalog/2020-01/202-246_3.pdf",
+  "vendor_url": "https://www.mouser.de/de/ProductDetail/Mill-Max/3111-2-00-15-00-00-08-0?qs=xLD7pXi4nZ1n5YebdxsrUg%3D%3D",
+  "diameter_mm": 0.762,
+  "drawing_A_mm": 7.62,
+  "post_datum": "Distance from PCB face to male tip equals .300 inch shaft A plus .020 inch shoulder thickness.",
+  "post_mm": 8.128,
+  "collar_mm": 1.778,
+  "collar_h_mm": 0.508,
+  "tail_mm": 2.0828,
+  "tail_d_mm": 1.016,
+  "swage_cavity_d_mm": 0.635,
+  "swage_cavity_depth_mm": 1.016,
+  "mounting_hole_mm": 1.0922,
+  "board_target_mm": 1.5748,
+  "limits": {
+    "length_tolerance_mm": 0.127,
+    "diameter_tolerance_mm": 0.0508,
+    "current": "Application-specific. 12A derated applies to receptacle only.",
+    "contact": "Gold-plated brass. Swage mount using a controlled forming die. PCB1.60mm versus catalog1.5748mm requires checking retained tail projection.",
+    "assembly": "Mating array flatness, insertion force, temperature rise and insulation clearances need qualification. Centring jig required. Unplug only with power isolated."
+  }
+}

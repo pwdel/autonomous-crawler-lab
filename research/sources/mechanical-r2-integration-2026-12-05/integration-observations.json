@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "hardware": [
+    {
+      "mpn": "SSCF-M3-10-A2",
+      "manufacturer": "AccuScrews",
+      "vendor_url": "https://accu-components.com/us/metric-cap-head-screws/3819-SSCF-M3-10-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=3819",
+      "source_kind": "manufacturer_specification_observed_via_web",
+      "observed_at": "2026-12-05T20:12:18.061815+00:00",
+      "standard": "DIN912 / ISO4762",
+      "thread": "M3x0.5",
+      "nominal_length_mm": 10,
+      "length_tolerance_mm": null,
+      "full_thread": true,
+      "head_diameter_mm": {
+        "nominal": 5.5,
+        "minimum": 5.32,
+        "maximum": 5.5
+      },
+      "head_height_mm": {
+        "nominal": 3,
+        "minimum": 2.86,
+        "maximum": 3
+      },
+      "hex_key_mm": 2.5,
+      "drive_depth_mm": 1.3,
+      "supplier_unit_mass_g": 1.0,
+      "mass_basis": "Published100g/100pieces, not weighing",
+      "stock_status": "Not inferred from conflicting hidden page templates",
+      "raw_capture_status": "Direct requests403; official page fields inspected with web tool"
+    },
+    {
+      "mpn": "HPN-M3-A2",
+      "manufacturer": "AccuScrews",
+      "vendor_url": "https://accu-components.com/us/hexagon-nuts/7888-HPN-M3-A2",
+      "manual_url": "https://accu-components.com/us/api/product-datasheet?id=7888",
+      "source_kind": "manufacturer_specification_observed_via_web",
+      "observed_at": "2026-12-05T20:12:18.062034+00:00",
+      "standard": "DIN934 exactSKU; familyISO4032 is not an exactSKU claim",
+      "thread": "M3x0.5",
+      "across_flats_mm": {
+        "nominal": 5.5,
+        "minimum": 5.32,
+        "maximum": 5.5
+      },
+      "height_mm": {
+        "nominal": 2.4,
+        "minimum": 2.15,
+        "maximum": 2.4
+      },
+      "supplier_unit_mass_g": 0.38,
+      "mass_basis": "Published38g/100pieces, not weighing",
+      "stock_status": "Not inferred from conflicting hidden page templates",
+      "raw_capture_status": "Direct requests403; official page and generated datasheet inspected with web tool"
+    }
+  ],
+  "hammond": {
+    "mpn": "1554VB2GY",
+    "drawing_path": "research/sources/mechanical-r2-2026-12-05/raw/hammond-1554VB2GY.pdf",
+    "drawing_sha256": "912b26604ae70d3fc4b021dc60ad4e3b82ba2ef102bfeaee1036fda5c76e1986",
+    "drawing_revision": "28.02.2020",
+    "external_mm": [
+      240,
+      160,
+      120
+    ],
+    "section_inside_mm": [
+      230.24,
+      146.24,
+      113.3
+    ],
+    "cover_hole_pitch_mm": [
+      227,
+      147
+    ],
+    "floor_to_boss_top_callout_mm": 6,
+    "wall_or_floor_section_callout_mm": 3.2,
+    "lid_section_callout_mm": 3.5,
+    "native_archive_url": "https://www.hammfg.com/files/parts/stp/1554VB2GY.zip",
+    "native_archive_status": "Unavailable via directcanonical/officialaliases,HTTP403; no factorySTEP was obtained",
+    "limits": "Section dimensions are not an unobstructed rectangular cavity. Exact taper/fillets/boss diameters and gasket profile remain unspecified by this reconstruction."
+  },
+  "sources": {
+    "carbon_tube": {
+      "mpn": "CFPTUBE-4-3-1",
+      "vendor_url": "https://www.easycomposites.co.uk/4mm-pultruded-carbon-fibre-tube",
+      "manual_path": "research/sources/mechanical-r2-integration-2026-12-05/raw/easycomposites-pultrusions.pdf",
+      "density_g_cm3_typical_band": [
+        1.3,
+        1.5
+      ],
+      "tensile_modulus_lengthways_GPa_typical_band": [
+        28,
+        40
+      ],
+      "flexural_modulus_lengthways_GPa_typical_band": [
+        20,
+        30
+      ],
+      "limits": "TDSrev20Sep2024 representative typical data explicitly not specification minima/maxima. Verify delivered dimensions/strength/bonding."
+    },
+    "jack": {
+      "mpn": "54-00060",
+      "included_in": "10-02875",
+      "manual_path": "research/sources/mechanical-r2-integration-2026-12-05/raw/tensility-54-00060-revA2.pdf",
+      "panel_thickness_mm": [
+        1,
+        4.5
+      ],
+      "panel_hole_d_mm": [
+        11,
+        12
+      ],
+      "thread": "M11x1",
+      "flange_d_mm": [
+        12.2,
+        12.8
+      ],
+      "centre_pin_d_mm": [
+        0.95,
+        1.0
+      ],
+      "insertion_force_kgf": [
+        0.3,
+        3
+      ],
+      "withdrawal_force_kgf": [
+        0.2,
+        3
+      ],
+      "centre_pin_projection_mm": null,
+      "limits": "Pin projection undimensioned; CAD plug mating depth is conditional pending actual engagement check."
+    },
+    "alpha_3053": {
+      "manual_path": "research/sources/mechanical-r2-integration-2026-12-05/raw/alpha-3053.pdf",
+      "vendor_url": "https://www.alphawire.com/en/products/wire/hook-up-wire/premium/3053",
+      "awg": 20,
+      "strands": "10/30",
+      "nominal_od_mm": 1.7526,
+      "max_od_mm": 1.8034,
+      "min_bend_rule": "10x cable diameter",
+      "max_od_bend_mm": 18.034
+    },
+    "adhesive": {
+      "mpn": "DP420 Black",
+      "product_3m_id": "7100319970",
+      "vendor_url": "https://www.3m.com/3M/en_US/p/dc/v101657054/",
+      "manual_url": "https://multimedia.3m.com/mws/media/2365743O/3m-scotch-weld-epoxy-adhesive-dp420-black.pdf",
+      "observed_via": "web PDF inspection V7December2025, no raw download retained",
+      "observed_at": "2026-12-05T20:21:11.187443+00:00",
+      "uncured_base_density_g_cm3": 1.13,
+      "uncured_accelerator_density_g_cm3": 1.1,
+      "volume_mix_B_to_A": [
+        2,
+        1
+      ],
+      "calculated_uncured_mixture_proxy_g_cm3": 1.12,
+      "cured_density_g_cm3": null,
+      "limits": "Representative typical data only. No PETG-carbon bond strength qualification, no advertised shear values applied as allowables."
+    },
+    "camera_family_comparator": {
+      "manual_path": "research/sources/mechanical-r2-integration-2026-12-05/raw/rpi-camera-cables-pcn36.pdf",
+      "role": "Comparable RaspberryPi camera cable revision notice only; not evidence of exact Adafruit5820 construction",
+      "selected_mpn": "5820",
+      "selected_width_reservation_mm": 16,
+      "limits": "No verified equivalence between Adafruit5820 and officialPiRev2. Do not reduce selected envelope from comparator."
+    },
+    "millmax_pin": {
+      "mpn": "3111-2-00-15-00-00-08-0",
+      "manual_path": "research/sources/mechanical-r2-integration-2026-12-05/raw/millmax-pins-catalog-page23.pdf",
+      "catalog_page": 220,
+      "A_mm": 7.62,
+      "V_mm": 2.0828,
+      "collar_height_mm": 0.508,
+      "nominal_mating_d_mm": 0.762,
+      "mount_hole_mm": 1.0922,
+      "board_target_mm": 1.5748,
+      "limits": "Annealed brass360 swage mounting, controlled forming operation required. Standard length tolerance\u00b1.127mm, diameter\u00b1.0508mm unless otherwise specified. Application-specific paired current and aggregate insertion forces need bench qualification."
+    }
+  }
+}

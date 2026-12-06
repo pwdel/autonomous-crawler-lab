@@ -1,0 +1,14 @@
+{
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "0f25a5a844f435739af622327e3c362eb6d8132a",
+    "path": "web/mechanical-r2/sourcing.html"
+  },
+  "started_at": "2026-12-06T04:23:16.026Z",
+  "mode": "historical-source-record-replay",
+  "context": "Actual browser appearance and controls of dated 2026-12-05 manufacturer/source documentation; no native CAD, solver, bench test, purchase or live supplier lookup.",
+  "isolation": "Fresh temporary Chromium profile; sandbox enabled; 127.0.0.1 server origin only; no user browser/profile access",
+  "status": "failed",
+  "finished_at": "2026-12-06T04:23:16.825Z",
+  "error": "Error: Mobile document overflow\n    at main (/Users/patrick/.codex/worktrees/mechanical-r2-lab/tools/capture_mechanical_r2_sourcing.cjs:61:43)"
+}

@@ -1,0 +1,58 @@
+{
+  "scope": "Source-derived development fixtures or pure descriptor comparison only; no registered project execution",
+  "acquired_at": "2026-12-06T10:05:13.266146+00:00",
+  "artifact": {
+    "id": 15981604464,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk4MTYwNDQ2NA==",
+    "name": "mechanical-r2-unit-1c4966685a2913ac614ad62cf74088ef09061a83-47633739307-1-isolated-guides-topology",
+    "size_in_bytes": 36466,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15981604464",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15981604464/zip",
+    "expired": false,
+    "digest": "sha256:8746213f1d5b81378d31e191950551fa67bf248949dfb2466f8768c553b63b0f",
+    "created_at": "2026-12-06T10:03:43Z",
+    "updated_at": "2026-12-06T10:03:43Z",
+    "expires_at": "2026-12-20T10:03:42Z",
+    "workflow_run": {
+      "id": 47633739307,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "1c4966685a2913ac614ad62cf74088ef09061a83"
+    }
+  },
+  "archive_sha256": "8746213f1d5b81378d31e191950551fa67bf248949dfb2466f8768c553b63b0f",
+  "files": [
+    {
+      "archive_path": "isolated-guides-topology-unittest.json",
+      "bytes": 44681,
+      "sha256": "55d253cdbc000c2e5916cb9f7feb4a787b8d0003f3a7b3fe808a974b1581ffbc",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides-topology-unittest.json"
+    },
+    {
+      "archive_path": "isolated-guides-topology-unittest.log",
+      "bytes": 3612,
+      "sha256": "7a6db8339a2ff27b7038d948bf23ee645d1b57a9dd87f8165c356dd41ca4b655",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides-topology-unittest.log"
+    },
+    {
+      "archive_path": "isolated-guides.json",
+      "bytes": 22839,
+      "sha256": "119484640b8102a517424793e69e1611d48a972fcdd4d5146b757e0a236c777b",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-guides.json"
+    },
+    {
+      "archive_path": "isolated-topology.json",
+      "bytes": 83789,
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/isolated-topology.json"
+    },
+    {
+      "archive_path": "quick-native.json",
+      "bytes": 17406,
+      "sha256": "f7bfb979f86ca5f731306772a990b5800a48df316450563063ad5cd6db5cd918",
+      "retained_path": "research/evidence/mechanical-checkpointed-system-056/development-checks/1c49666-isolated/quick-native.json"
+    }
+  ],
+  "archive_retention": "Verified in memory; all runner outputs retained, historical duplicate results remain in Git"
+}

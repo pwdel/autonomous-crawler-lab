@@ -1,0 +1,612 @@
+{
+  "source": {
+    "repository": "https://github.com/pwdel/autonomous-crawler-lab",
+    "commit": "e1c4e42996f7dcd7fb469e4c847459ffe99930b0",
+    "path": "web/mechanical-r2/subassemblies.html"
+  },
+  "started_at": "2026-12-05T19:06:38.197Z",
+  "mode": "Recorded CAD replay; no new native execution",
+  "isolation": "Fresh temporary profile; Chromium sandbox enabled; local-server network only; no user browser/profile access",
+  "status": "passed",
+  "finished_at": "2026-12-05T19:07:02.540Z",
+  "capture_script": {
+    "path": "tools/capture_mechanical_r2.cjs",
+    "sha256": "884e528e7dd202afb26ca6b79da90468c7eaf5ae116d47434a7ccbd24b83060a"
+  },
+  "tools": {
+    "node": "26.13.1",
+    "playwright": "1.65.2",
+    "browser": "149.0.7827.55"
+  },
+  "station_count": 31,
+  "checks": [
+    {
+      "station": "PCB1",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "70 exported native solids · 50 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB2",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "64 exported native solids · 89 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB3",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "68 exported native solids · 54 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB4",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "63 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB5",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "167 exported native solids · 90 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB6",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 6,
+      "motions": 0,
+      "status": "158 exported native solids · 193 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB7",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "20 exported native solids · 24 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB8",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 15,
+      "motions": 2,
+      "status": "86 exported native solids · 256 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB9",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 4,
+      "status": "152 exported native solids · 284 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB10",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "22 exported native solids · 34 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "PCB11",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 2,
+      "status": "159 exported native solids · 299 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "GNSS",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "15 exported native solids · 18 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "ESC",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 11,
+      "motions": 0,
+      "status": "18 exported native solids · 17 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "stop",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "7 exported native solids · 3 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "pv-switch",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "14 exported native solids · 6 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "battery",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 30,
+      "motions": 2,
+      "status": "47 exported native solids · 94 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1103",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 0,
+      "motions": 0,
+      "status": "8 exported native solids · 10 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1500",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1503",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "25 exported native solids · 38 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1506",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "25 exported native solids · 38 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1509",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1512",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1515",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1518",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1521",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1524",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1527",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1530",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "29 exported native solids · 48 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1533",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "25 exported native solids · 38 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1536",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "25 exported native solids · 38 native boolean pairs tested · volume threshold 0.000001 mm³."
+    },
+    {
+      "station": "J1539",
+      "fit": "Declared numerical checks pass; independent review pending · 0 invalid solids · 0 unintended intersections · 0 obstructed operations. STEP round trip: pass. Bearings: pass; motions: pass.",
+      "bearings": 23,
+      "motions": 2,
+      "status": "25 exported native solids · 38 native boolean pairs tested · volume threshold 0.000001 mm³."
+    }
+  ],
+  "captures": [
+    {
+      "path": "battery-desktop.png",
+      "captured_at": "2026-12-05T19:06:54.235Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?run=051-run-01&station=battery",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Recorded selected battery, sensor holders and native restraint geometry"
+    },
+    {
+      "path": "reserve-desktop.png",
+      "captured_at": "2026-12-05T19:06:55.154Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?run=051-run-01&station=PCB8",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Recorded reserve cells, sensor and retainers"
+    },
+    {
+      "path": "regulator-desktop.png",
+      "captured_at": "2026-12-05T19:06:56.140Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?run=051-run-01&station=PCB6",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Recorded regulator, physical terminations and host capacity layout; circuits unrouted"
+    },
+    {
+      "path": "pi-exploded-desktop.png",
+      "captured_at": "2026-12-05T19:06:58.319Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?run=051-run-01&station=PCB9",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Explode viewing aid; not a physically validated removal motion"
+    },
+    {
+      "path": "pi-section-desktop.png",
+      "captured_at": "2026-12-05T19:07:00.270Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?run=051-run-01&station=PCB9",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "context": "Recorded Pi with viewing plane at50percent"
+    },
+    {
+      "path": "battery-mobile.png",
+      "captured_at": "2026-12-05T19:07:02.540Z",
+      "url": "http://127.0.0.1:8876/web/mechanical-r2/subassemblies.html?run=051-run-01&station=battery",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "context": "Recorded battery cassette at390x844"
+    }
+  ],
+  "served_committed_bytes": [
+    {
+      "path": "web/mechanical-r2/subassemblies.html",
+      "sha256": "a1868d3a155c5c468031eab6dc7d3fc5237d71e157ea89cd01bf50aa9b2f23c4"
+    },
+    {
+      "path": "web/mechanical-r2/subassemblies.css",
+      "sha256": "8b875374c34fe8da0904aec270ffcead5593eafd1445fce4a77a5c7521220855"
+    },
+    {
+      "path": "web/mechanical-r2/subassemblies.js",
+      "sha256": "dd26ba3c3163b739c90f384f95c9d50d35545230255602112f8ad5cb666b97c9"
+    },
+    {
+      "path": "web/solar/vendor/OrbitControls.js",
+      "sha256": "e7fca2fe9e7670a828af9b28084669a5909445b7f36f1f26cee9bf8f2961c32c"
+    },
+    {
+      "path": "web/solar/vendor/three.module.js",
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    {
+      "path": "web/solar/vendor/three.core.js",
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/manifest.json",
+      "sha256": "6c40f42351cedbc3da78d274152929ec960faa768339b9c0ff03be5056ca7660"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/design.json",
+      "sha256": "added5ed2542a1ba487bb43b91141900d8c734eff8039b43f8af5c200c2c4b70"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/baseline-harness-bom.json",
+      "sha256": "26d454bffb4023d9cd5589921a1b63939fbf6b233f84f3d58b075297026f73fc"
+    },
+    {
+      "path": "research/evidence/mechanical-subassemblies-retention-051/installed-part-sources.json",
+      "sha256": "cab5e87ed1cf656209714180a76143379981f0a5771bda393b6de1b1ed142159"
+    },
+    {
+      "path": "research/sources/mechanical-r2-2026-12-05/mechanical-followup-observations.json",
+      "sha256": "514cdbbf3ffcefbdf09495f9d6b338ee013985eb428d476c2853bf47dba2a56a"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/battery/mesh.json.gz",
+      "sha256": "2fa35b074b95ccd1c5ebc42ef4aa8ff0a6818ce885587f2ffd903840cbce76dd"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/battery/report.json",
+      "sha256": "04015016a227f926394b9c0a0366dbc70f9ca9be6b8f432ed8926a6be978ea2a"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/report.json",
+      "sha256": "cf3bf4cadfca3ef9b517d7bd7c7a60df644bb5d0f2668df7d0249892ec080d3c"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB1/mesh.json.gz",
+      "sha256": "82397bd2713b6c5128c5bad672d33c8dd0fbfa1f12e550ad735f74d0a4cf73c6"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/mesh.json.gz",
+      "sha256": "54734ceed1aaccb7b687986daac366ab3384374b028c75ceb2c2495c17a323ee"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB2/report.json",
+      "sha256": "bbcb06d585976db72607a573553803bf7fae856d9104d63ed1b17592ef1bbbaa"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/mesh.json.gz",
+      "sha256": "6c9324a71d39dc80cae5ceb468bd7ed00ea64f2e6626e2003c561013c72394f7"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB3/report.json",
+      "sha256": "d8f21503a1f411db017e053c668b55b1b4478377df5a711ccb188f82fe355380"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/mesh.json.gz",
+      "sha256": "a45656db44f7c57d64cdef870828b68ddd44f83c4d055615ceae353bf65b323d"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB4/report.json",
+      "sha256": "f5151c36ce49834f68e9b480c9801353f7391495c8ab74384121c9166fd9f5cc"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/mesh.json.gz",
+      "sha256": "3fddaff7e13266f11c3f4e5a62636c18ef1ca3bdfa941e5c9f54246f145741f2"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB5/report.json",
+      "sha256": "70148d66048fc3fa50fd2c9b0d4179fa85e44dea998a514ae3e0dd124ff34208"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/mesh.json.gz",
+      "sha256": "d0cc1cbec14aeb1797db415d3c6ac7ce76c6c94fbc9bca9fed1d20ed22cd99c8"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB6/report.json",
+      "sha256": "4991cf9159ee53fe43245ac8183fdad45057e0fa321542caadfe04340cacd1cb"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/mesh.json.gz",
+      "sha256": "12575bd8e14f12a1fe929e909ce7665e99a490a67d9820980ab694cb207022b9"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB7/report.json",
+      "sha256": "23aab5c19ac0db206d2e2613b52b78fb586aea0a9358418a5f45eac2dbd733d4"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/mesh.json.gz",
+      "sha256": "689f5efdc3115d1751abcc7f4201f2baef9fbdf38c0483f312ab6e0e597a5ed8"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB8/report.json",
+      "sha256": "94a31ed8a44ca3e735379735e10601be9aae7ef0b6fd74bf30e890f621d201ee"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/mesh.json.gz",
+      "sha256": "9cf1dd468fc88dd54469b9efaf662c3202ca962f83b0f849e99138d7fe2e176e"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB9/report.json",
+      "sha256": "36d8f99af0b303774b32062588f00de817940ce55ed5454a0ef709215b95133e"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/report.json",
+      "sha256": "c5924391484806b2f222f0232a2100e18e4825d931900b30e9d6e474f7cff1c6"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB10/mesh.json.gz",
+      "sha256": "4dd179cc8094de208e6ef2e746d43abbd8e78de8000ed838a51ea212c8d64771"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/report.json",
+      "sha256": "71f7d8823dfe02972b35c5e47075b00d30afda36251c9dc54cabd4c460f1a81b"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/PCB11/mesh.json.gz",
+      "sha256": "f249dad886d83537c934c42cce5cd102491ac93691cadf4f7a9573ff09ab1ef6"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/mesh.json.gz",
+      "sha256": "1012195858c8e009c66fdbceecfe55b1083f26f0c332a5730368a72b5d22e9d4"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/GNSS/report.json",
+      "sha256": "90c525a2a3b700891ebfe324e4c7ed156f636812513e15153d365a2689a21dee"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/ESC/mesh.json.gz",
+      "sha256": "7707b0c812cf39363408b82bf69d95ffce5c0e305ce1299de9f21043219e33b1"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/ESC/report.json",
+      "sha256": "ed709ddfd6dfd5aff56c7a2ab2c3f339dd1ba04e7d0781d773b5b9be86cfe98e"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/stop/mesh.json.gz",
+      "sha256": "4e77b23a5ace49b4392e82b50bb47c38b0fd6e657579eead025534c5d729bfb8"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/stop/report.json",
+      "sha256": "0883593e250170f7680b7854ead7219be05bb19e91fa3acdc86f0a43b2ac411b"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/mesh.json.gz",
+      "sha256": "a15e167c0c8584e7ba692d7a6c20531b19a2eaf5c37e235581c600541f876a90"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/pv-switch/report.json",
+      "sha256": "d5e739ea467c0dcfdaa08c8c419c2594cfd8a420962685ba873f0afe87e2a52f"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1103/mesh.json.gz",
+      "sha256": "2834198ca2ce64cfb6321c5db30431e20329c4161a84e2e4cf27941b92385e6a"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1103/report.json",
+      "sha256": "83f6c1b61b6707cbd85fb98f8665b421552afcbc1d5d3cb02437120a255cca66"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1500/report.json",
+      "sha256": "6d891ca5b10946f4ef1d9a3dbc0cbf33b9dfe526e6f3b0f0ec2aa3088a538c26"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1500/mesh.json.gz",
+      "sha256": "878082c2eafad06c55f78ebdcffead251dc442c967b1ee9c84866fba0d61f64f"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1503/mesh.json.gz",
+      "sha256": "43dfe9bf215a0ad8a923ebc9946a0e3581c44448a2557c9c5fabf5a0aa49a761"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1503/report.json",
+      "sha256": "a313db253351392573468084a2e0efea6a2044edb9d8295b3b5e46d61a2f2add"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1506/mesh.json.gz",
+      "sha256": "d66b0a8759ef5b3080b1aa54bdf26d3c269125b6a48972c600a8e8e22a7085b3"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1506/report.json",
+      "sha256": "daebfaa67a2f1c4263702474c9ac013d0f41eac735e8999c7d1719100402156b"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1509/mesh.json.gz",
+      "sha256": "0451093cc582c412434085eb89133458d4af62368392c949bc46f8b3d28c1d49"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1509/report.json",
+      "sha256": "40cff59a7c8a9b55f41063619eb510873c7ea2252d28fe0b5c31f6a5dee8d78b"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1512/mesh.json.gz",
+      "sha256": "bc93e8a28fe9b8c886bbc0539aecc0b8caebc7f033c0c7c4347941dc20d007db"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1512/report.json",
+      "sha256": "afa27b276f989b7d06b19c1d4b878ed19f0847c063ed56d76f65ba315f7024da"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1515/report.json",
+      "sha256": "e6ce0fb31e5de1923a07aec9c2563e51540099077b61541debdf14242a66a75f"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1515/mesh.json.gz",
+      "sha256": "35da2ab3b00d303f767fe96eb156fb78893e76435e1151925adffd052b062c72"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1518/mesh.json.gz",
+      "sha256": "7e5846dd51ccb9f599b4a0d427676903755e3c8908d8858354740513468e7bb3"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1518/report.json",
+      "sha256": "d32412fca02cf12259ed959b5cb0cab1803a7387a7125951a760690f4d2127e9"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1521/report.json",
+      "sha256": "d700ed4ad918587bad5e4adc1eb30c094659c69496d8c8fe98e0b7aeeb10d394"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1521/mesh.json.gz",
+      "sha256": "11289c9366f83bb0d522d1fbc1cabbc182c7966ab9399f6f91f5e28e81cc3462"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1524/mesh.json.gz",
+      "sha256": "bbac4c4f9e656cf0da22f0fedc2d90c677c5f8988ae84d6bd6416c332f6253e3"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1524/report.json",
+      "sha256": "591943f87dba883e94839ccf3dd4b2fc0967634d4cd56ac29f8503a2b282ac67"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1527/mesh.json.gz",
+      "sha256": "9811b4117aa2c7149aea82e9aefe7a6b9e2cac589482d2eb511736cbc15ab061"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1527/report.json",
+      "sha256": "29523ce58037ec0a64d49d22144bd40e72f8ad22666bb8ac1dc1ae3b7a3c578f"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1530/mesh.json.gz",
+      "sha256": "40282d544328a5dcc0ebad9c2e6d877fe2a7472dfe3acd3c3faae50fd707bd37"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1530/report.json",
+      "sha256": "67963c7aa2c3039d254b9e5ac14d77678a9ed64d06e6737d991f4cef555544b0"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1533/mesh.json.gz",
+      "sha256": "c5a9361386346925f571e6bedc4b4338ee2fe09ea8aacbca8919a7881ff11367"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1533/report.json",
+      "sha256": "ba041b498b1ab279e0c0c32688641a6d04026eac22e9d0f24139170677e40b27"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1536/mesh.json.gz",
+      "sha256": "a4e5293ece5e3e76812f31df969ca9bc056358775f8d52f0baf403e7b5efb4dc"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1536/report.json",
+      "sha256": "5128f13489c468783e7ae194e83b460c1cd7185e723c1530ddf595757f1069e1"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1539/mesh.json.gz",
+      "sha256": "cc4481c32711cffd4fc8f5c7f49031464161e5bfcd34e1dd20f3dbf31d8aa13f"
+    },
+    {
+      "path": "results/mechanical-r2/051-run-01/subassemblies/J1539/report.json",
+      "sha256": "958b6a98085c48a87cb37a628d327583050806326c41ab8e9152ecd7b576f73a"
+    }
+  ],
+  "controls": {
+    "station": true,
+    "explode_rendered_change": true,
+    "section_rendered_change": true,
+    "carrier_rendered_change": true,
+    "part_inspector": true,
+    "reset": true
+  },
+  "mobile": {
+    "width": 390,
+    "document": 390,
+    "context_lost": false
+  },
+  "page_errors": [],
+  "bad_responses": []
+}

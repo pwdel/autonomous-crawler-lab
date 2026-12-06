@@ -1,0 +1,10 @@
+{
+  "source_job": 145937953883,
+  "source_run": 47603867223,
+  "source_commit": "a798a563726dd20ece143a3980d2773735b8ae99",
+  "api": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/jobs/145937953883/logs",
+  "path": "research/evidence/mechanical-native-guide-055/development-checks/a798a56-query/job-transcript.txt",
+  "bytes": 58754,
+  "sha256": "49ad1a2d9b6ed468139513eed32421d5a50142e5820334d196482f17efda6c48",
+  "method": "GitHub completed-job API via gh --allow-escape-sequences; original log bytes retained, not terminal-rendered"
+}

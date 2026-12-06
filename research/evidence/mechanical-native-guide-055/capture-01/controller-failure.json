@@ -1,0 +1,19 @@
+{
+  "scope": "Controller-recorded failed capture attempt; not a native study or successful screenshot",
+  "recorded_at": "2026-12-06T08:40:59.533405+00:00",
+  "source_commit": "6c00fa014aa231972caf90eec70785b1ab04e4ae",
+  "capture_tool": "tools/capture_mechanical_r2_interruption.cjs",
+  "observed_exit_code": 1,
+  "observed_error": "Served bytes differ from committed source: research/evidence/mechanical-native-guide-055/producer-environment/raw-job-log.txt",
+  "reason": "HTTP served exact committed bytes, but CDP text response omitted the original three-byte UTF-8 BOM. Immediate unhandled validation rejection stopped the first capture process.",
+  "screenshots_present": 0,
+  "diagnostic": {
+    "scope": "Actual CDP text-response diagnostic in fresh sandboxed headless Chromium",
+    "expected_bytes": 95626,
+    "browser_reported_bytes": 95623,
+    "expected_sha256": "ed50f56cd00858d41b0d40e94e864d9ce52571d97902c6d7d1cde20fde00e8b2",
+    "browser_reported_sha256": "98f75cfd31f4cefe805f4a28ed8c6aa92c316b5445d665d70968427e58a2b16a",
+    "browser_matches_without_utf8_bom": true,
+    "browser_version": "149.0.7827.55"
+  }
+}

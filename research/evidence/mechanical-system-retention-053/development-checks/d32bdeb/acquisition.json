@@ -1,0 +1,86 @@
+{
+  "scope": "Source-derived isolated unit coupons and travel-query timings; no registered 053 project execution",
+  "acquired_at": "2026-12-05T22:44:53.402359+00:00",
+  "artifact": {
+    "id": 15957005859,
+    "node_id": "MDg6QXJ0aWZhY3QxNTk1NzAwNTg1OQ==",
+    "name": "mechanical-r2-toolchain-d32bdebff2a5a517f20a3ed18d1bc5cf4f039cb1",
+    "size_in_bytes": 22728172,
+    "url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15957005859",
+    "archive_download_url": "https://api.github.com/repos/pwdel/autonomous-crawler-lab/actions/artifacts/15957005859/zip",
+    "expired": false,
+    "digest": "sha256:f3e365ec6e192e37bfe3cc405ded1a831c7ee6ecefa1d03f5a5e7c2f63709414",
+    "created_at": "2026-12-05T22:28:48Z",
+    "updated_at": "2026-12-05T22:28:48Z",
+    "expires_at": "2026-12-19T22:28:44Z",
+    "workflow_run": {
+      "id": 47576423358,
+      "repository_id": 1478831484,
+      "head_repository_id": 1478831484,
+      "head_branch": "design/mechanical-r2",
+      "head_sha": "d32bdebff2a5a517f20a3ed18d1bc5cf4f039cb1"
+    }
+  },
+  "archive_sha256": "f3e365ec6e192e37bfe3cc405ded1a831c7ee6ecefa1d03f5a5e7c2f63709414",
+  "files": [
+    {
+      "archive_path": ".tools/mechanical-r2-runner/isolated-guides.json",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/isolated-guides.json",
+      "size_bytes": 7066,
+      "sha256": "38b4cfe71e6e854d5f6242e0763dbc63bffca04528e4114a0dd955324128bffe"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/os-release.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/os-release.txt",
+      "size_bytes": 400,
+      "sha256": "87458b3b1f1ca0e5c693ade771de7007c3783bdc692fa6b39eb6414bf2af2763"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/isolated-topology.json",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/isolated-topology.json",
+      "size_bytes": 83789,
+      "sha256": "7b6530f1028a87aa6c250bbef867792d9d0eb5dbf5ee28e35d44e319a639a917"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/python-version.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/python-version.txt",
+      "size_bytes": 15,
+      "sha256": "b1d173e941dbfa8bbabe0c832c75d9449f31942f882d76510e027fa02de2cae0"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/requirements-lock.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/requirements-lock.txt",
+      "size_bytes": 1064,
+      "sha256": "94ac369b53ce8f61b9443a06126d0c2315431527a06f8b9b3b42ae78051b2e4b"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/source-commit.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/source-commit.txt",
+      "size_bytes": 41,
+      "sha256": "3000341a7017b286d464d88fb26eac28d7b95ac674fa0577ed747fc809592e0f"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/synthetic-toolchain-probe.step",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/synthetic-toolchain-probe.step",
+      "size_bytes": 15430,
+      "sha256": "420a71164be9257a97b69332f35fe654c56675d0cd940f5791a971ed6ccc533f"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/toolchain-check.json",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/toolchain-check.json",
+      "size_bytes": 220,
+      "sha256": "c40cd1f70adf7f6d0144ee4ffded2d9f12b81fecdb2c5dadab3a9de7dd8f0653"
+    },
+    {
+      "archive_path": ".tools/mechanical-r2-runner/uname.txt",
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/uname.txt",
+      "size_bytes": 128,
+      "sha256": "ce12b5324c5c90c7758a282a1d26f9c2da6c3c298a6828ceee845584344eac62"
+    },
+    {
+      "path": "research/evidence/mechanical-system-retention-053/development-checks/d32bdeb/failure-transcript.txt",
+      "size_bytes": 67400,
+      "sha256": "9507de58800d316eac6e1922b6a34b0be791c4b3e282a0c47baddf81b27d08d8"
+    }
+  ]
+}

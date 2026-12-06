@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "scope": "Root visual source inspections; not experiment capture",
+  "inspected_at": "2026-12-05T20:21:11.187443+00:00",
+  "previews": [
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page1.png",
+      "sha256": "36d25d670830f98c4f4f64f7be6deef3deef5695f832abe82d2dae5fc5587668"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-10-02875-page2.png",
+      "sha256": "2d71e6362a2ccf6e3b0b961353f60c7a4d5422d559dee6d316bbddefd11ad9aa"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/tensility-54-00060-page1.png",
+      "sha256": "80d9828fe0264ded05f9e8e87a0dd36a8d16e80cd514ef4e93138fa22d36daf9"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/easycomposites-pultrusions.png",
+      "sha256": "570a4dde474c367cc0ede058099f7799c2f48073ddebf18eaf766ebe98b25d38"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/alpha-3053.png",
+      "sha256": "25f18d67c9f7981bb387b77a06af40a44d5c8530790080c51b2e10ae08f18db8"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-6116-page2.png",
+      "sha256": "b5c08f86057dbbbab95a8cc6ec36c73d8aa6e96aa0c014efdc0fa820f7bd99a7"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/millmax-pins-catalog-page23.png",
+      "sha256": "0ecff3e460bdef06f86f9043a55db65f19d40ff4dbcf830bd8742843e8e75f1a"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page4.png",
+      "sha256": "e9cc77d15934156950c6dee6d6797fe04c2cdbba15640d7edab9d6ad7dcd1248"
+    },
+    {
+      "path": "research/sources/mechanical-r2-integration-2026-12-05/previews/rpi-camera-cables-pcn36-page5.png",
+      "sha256": "bd38f8ec7201edbd382653e3cce5bcba663b863e8b06f4538ebb4c8666f6738a"
+    }
+  ]
+}

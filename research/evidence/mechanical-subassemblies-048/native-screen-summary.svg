@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="650" viewBox="0 0 1040 650" role="img" aria-labelledby="title desc">
+<title id="title">First native cassette screen and independent review</title>
+<desc id="desc">31 local assemblies and 1244 solids passed declared numerical screens. Five engineering review findings prevent retention acceptance.</desc>
+<rect width="1040" height="650" fill="#f7f9fa"/>
+<g font-family="Arial,sans-serif" fill="#203441">
+<text x="36" y="48" font-size="27">048-run-01 · first native cassette screen</text>
+<text x="36" y="78" font-size="16">Recorded native CAD, isolated stations · dimensions mm · volumes mm³</text>
+<text x="36" y="118" font-size="22">31 assemblies · 1,244 solids · 1,656 boolean pairs</text>
+<rect x="36" y="143" width="968" height="35" fill="#e4efea"/>
+<text x="50" y="167" font-size="18">Invalid native solids</text>
+<text x="950" y="167" font-size="20" text-anchor="end">0</text>
+<rect x="36" y="186" width="968" height="35" fill="#e4efea"/>
+<text x="50" y="210" font-size="18">Unintended intersections</text>
+<text x="950" y="210" font-size="20" text-anchor="end">0</text>
+<rect x="36" y="229" width="968" height="35" fill="#e4efea"/>
+<text x="50" y="253" font-size="18">Declared service-check failures</text>
+<text x="950" y="253" font-size="20" text-anchor="end">0</text>
+<rect x="36" y="272" width="968" height="35" fill="#e4efea"/>
+<text x="50" y="296" font-size="18">Nominal fastener-check failures</text>
+<text x="950" y="296" font-size="20" text-anchor="end">0</text>
+<rect x="36" y="315" width="968" height="35" fill="#e4efea"/>
+<text x="50" y="339" font-size="18">STEP round-trip failures</text>
+<text x="950" y="339" font-size="20" text-anchor="end">0</text>
+<text x="36" y="400" font-size="16">Intersection threshold: 1e−6 mm³ · AABB threshold: 1e−9 mm</text>
+<rect x="36" y="423" width="968" height="122" fill="#f7e7d2"/>
+<text x="50" y="453" font-size="23">Five important review findings · retention hypothesis remains failed</text>
+<text x="50" y="482" font-size="17">Loose sensors; incorrect clamp bodies; missing regulator landing;</text>
+<text x="50" y="508" font-size="17">incomplete removal motions; coverage verdict trusted instead of recomputed.</text>
+<text x="36" y="576" font-size="17">No physical acceptance. Finished carriers assumed; raw printed nut pocket fails.</text>
+<text x="36" y="605" font-size="13">CAD source c152c4bd59ba59077ee8074d4962029718c9b552 · 2026-12-05T17:41:46.251126+00:00</text>
+<text x="36" y="629" font-size="13">Raw evidence: manifest.json + subassemblies/report.json; review: independent-design-review.md</text>
+</g></svg>
